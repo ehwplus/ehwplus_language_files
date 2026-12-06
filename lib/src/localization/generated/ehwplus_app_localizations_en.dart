@@ -143,17 +143,6 @@ class EhwplusAppLocalizationsEn extends EhwplusAppLocalizations {
   String get advancePaymentDueDayOptionEndOfMonth => 'End of month';
 
   @override
-  String get advancePaymentFirstDueDateOptional => 'First due day (optional)';
-
-  @override
-  String get advancePaymentFirstDueInStartMonth => 'The first advance payment is due in the month the contract starts.';
-
-  @override
-  String advancePaymentFirstDueOnDate(String date) {
-    return 'The first advance payment is due on $date.';
-  }
-
-  @override
   String advancePaymentRecommendationMonthly(String recommendedAmount, String currentAmount) {
     return 'Recommended monthly advance payment: $recommendedAmount instead of $currentAmount';
   }
@@ -810,6 +799,67 @@ class EhwplusAppLocalizationsEn extends EhwplusAppLocalizations {
   }
 
   @override
+  String get contractPaymentAdd => 'Add payment';
+
+  @override
+  String get contractPaymentAmount => 'Amount';
+
+  @override
+  String contractPaymentChangeCount(int count) {
+    return 'Advance payments affected in the list: $count';
+  }
+
+  @override
+  String get contractPaymentDelete => 'Delete this payment?';
+
+  @override
+  String get contractPaymentFinalInvoice => 'Final invoice';
+
+  @override
+  String contractPaymentFromDate(String date) {
+    return 'From $date';
+  }
+
+  @override
+  String get contractPaymentOther => 'Other payment';
+
+  @override
+  String get contractPaymentPaid => 'Paid';
+
+  @override
+  String get contractPaymentPlan => 'Payment schedule';
+
+  @override
+  String get contractPaymentRhythm => 'Frequency';
+
+  @override
+  String get contractPaymentRefundInput => 'Enter a negative amount for a refund.';
+
+  @override
+  String get contractPaymentSaveFailed => 'The payment changes could not be saved.';
+
+  @override
+  String get contractPaymentTotal => 'Total payments';
+
+  @override
+  String get contractPaymentWholePeriod => 'Entire contract period';
+
+  @override
+  String get contractPaymentWholePeriodHint => 'Also changes advance payments already made.';
+
+  @override
+  String get contractPaymentsNeedStart => 'Enter the contract start date to manage payments.';
+
+  @override
+  String get contractPaymentsPaid => 'Payments made';
+
+  @override
+  String get contractPaymentsPlanned => 'Upcoming payments';
+
+  @override
+  String get contractPaymentsTitle => 'Past and upcoming payments';
+
+  @override
   String get contractStart => 'Contract start date';
 
   @override
@@ -859,6 +909,9 @@ class EhwplusAppLocalizationsEn extends EhwplusAppLocalizations {
 
   @override
   String get corresponds => 'corresponds';
+
+  @override
+  String get costOverviewPaymentAllocation => 'Prorated payments';
 
   @override
   String get costOverviewAdvancePaymentsBar => 'Advance payments made';

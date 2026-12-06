@@ -142,18 +142,6 @@ class EhwplusAppLocalizationsDe extends EhwplusAppLocalizations {
   String get advancePaymentDueDayOptionEndOfMonth => 'Monatsende';
 
   @override
-  String get advancePaymentFirstDueDateOptional => 'Erster Zahltag (optional)';
-
-  @override
-  String get advancePaymentFirstDueInStartMonth =>
-      'Der Abschlagsbetrag wird erstmals im Monat des Vertragsbeginns fällig.';
-
-  @override
-  String advancePaymentFirstDueOnDate(String date) {
-    return 'Der Abschlagsbetrag wird erstmals am $date fällig.';
-  }
-
-  @override
   String advancePaymentRecommendationMonthly(String recommendedAmount, String currentAmount) {
     return 'Empfohlener monatlicher Abschlag: $recommendedAmount anstelle $currentAmount';
   }
@@ -813,6 +801,67 @@ class EhwplusAppLocalizationsDe extends EhwplusAppLocalizations {
   }
 
   @override
+  String get contractPaymentAdd => 'Zahlung hinzufügen';
+
+  @override
+  String get contractPaymentAmount => 'Betrag';
+
+  @override
+  String contractPaymentChangeCount(int count) {
+    return 'Betroffene Abschläge in der Liste: $count';
+  }
+
+  @override
+  String get contractPaymentDelete => 'Diese Zahlung löschen?';
+
+  @override
+  String get contractPaymentFinalInvoice => 'Schlussrechnung';
+
+  @override
+  String contractPaymentFromDate(String date) {
+    return 'Ab $date';
+  }
+
+  @override
+  String get contractPaymentOther => 'Sonstige Zahlung';
+
+  @override
+  String get contractPaymentPaid => 'Geleistet';
+
+  @override
+  String get contractPaymentPlan => 'Zahlungsplan';
+
+  @override
+  String get contractPaymentRhythm => 'Rhythmus';
+
+  @override
+  String get contractPaymentRefundInput => 'Gib ein Guthaben als negativen Betrag ein.';
+
+  @override
+  String get contractPaymentSaveFailed => 'Die Zahlungsänderungen konnten nicht gespeichert werden.';
+
+  @override
+  String get contractPaymentTotal => 'Summe aller Zahlungen';
+
+  @override
+  String get contractPaymentWholePeriod => 'Gesamter Vertragszeitraum';
+
+  @override
+  String get contractPaymentWholePeriodHint => 'Ändert auch bereits geleistete Abschläge.';
+
+  @override
+  String get contractPaymentsNeedStart => 'Gib den Vertragsbeginn ein, um Zahlungen zu verwalten.';
+
+  @override
+  String get contractPaymentsPaid => 'Geleistete Zahlungen';
+
+  @override
+  String get contractPaymentsPlanned => 'Künftige Zahlungen';
+
+  @override
+  String get contractPaymentsTitle => 'Geleistete und künftige Zahlungen';
+
+  @override
   String get contractStart => 'Vertragsbeginn';
 
   @override
@@ -862,6 +911,9 @@ class EhwplusAppLocalizationsDe extends EhwplusAppLocalizations {
 
   @override
   String get corresponds => '≙';
+
+  @override
+  String get costOverviewPaymentAllocation => 'Rechnerischer Zahlungsanteil';
 
   @override
   String get costOverviewAdvancePaymentsBar => 'Geleistete Vorauszahlungen';

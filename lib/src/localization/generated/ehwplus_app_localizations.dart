@@ -421,24 +421,6 @@ abstract class EhwplusAppLocalizations {
   /// **'End of month'**
   String get advancePaymentDueDayOptionEndOfMonth;
 
-  /// No description provided for @advancePaymentFirstDueDateOptional.
-  ///
-  /// In en, this message translates to:
-  /// **'First due day (optional)'**
-  String get advancePaymentFirstDueDateOptional;
-
-  /// No description provided for @advancePaymentFirstDueInStartMonth.
-  ///
-  /// In en, this message translates to:
-  /// **'The first advance payment is due in the month the contract starts.'**
-  String get advancePaymentFirstDueInStartMonth;
-
-  /// No description provided for @advancePaymentFirstDueOnDate.
-  ///
-  /// In en, this message translates to:
-  /// **'The first advance payment is due on {date}.'**
-  String advancePaymentFirstDueOnDate(String date);
-
   /// No description provided for @advancePaymentRecommendationMonthly.
   ///
   /// In en, this message translates to:
@@ -1505,6 +1487,120 @@ abstract class EhwplusAppLocalizations {
   /// **'Ends {date}'**
   String contractReminderEndsAt(String date);
 
+  /// No description provided for @contractPaymentAdd.
+  ///
+  /// In en, this message translates to:
+  /// **'Add payment'**
+  String get contractPaymentAdd;
+
+  /// No description provided for @contractPaymentAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount'**
+  String get contractPaymentAmount;
+
+  /// No description provided for @contractPaymentChangeCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Advance payments affected in the list: {count}'**
+  String contractPaymentChangeCount(int count);
+
+  /// No description provided for @contractPaymentDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete this payment?'**
+  String get contractPaymentDelete;
+
+  /// No description provided for @contractPaymentFinalInvoice.
+  ///
+  /// In en, this message translates to:
+  /// **'Final invoice'**
+  String get contractPaymentFinalInvoice;
+
+  /// No description provided for @contractPaymentFromDate.
+  ///
+  /// In en, this message translates to:
+  /// **'From {date}'**
+  String contractPaymentFromDate(String date);
+
+  /// No description provided for @contractPaymentOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other payment'**
+  String get contractPaymentOther;
+
+  /// No description provided for @contractPaymentPaid.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid'**
+  String get contractPaymentPaid;
+
+  /// No description provided for @contractPaymentPlan.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment schedule'**
+  String get contractPaymentPlan;
+
+  /// No description provided for @contractPaymentRhythm.
+  ///
+  /// In en, this message translates to:
+  /// **'Frequency'**
+  String get contractPaymentRhythm;
+
+  /// No description provided for @contractPaymentRefundInput.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a negative amount for a refund.'**
+  String get contractPaymentRefundInput;
+
+  /// No description provided for @contractPaymentSaveFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'The payment changes could not be saved.'**
+  String get contractPaymentSaveFailed;
+
+  /// No description provided for @contractPaymentTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'Total payments'**
+  String get contractPaymentTotal;
+
+  /// No description provided for @contractPaymentWholePeriod.
+  ///
+  /// In en, this message translates to:
+  /// **'Entire contract period'**
+  String get contractPaymentWholePeriod;
+
+  /// No description provided for @contractPaymentWholePeriodHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Also changes advance payments already made.'**
+  String get contractPaymentWholePeriodHint;
+
+  /// No description provided for @contractPaymentsNeedStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the contract start date to manage payments.'**
+  String get contractPaymentsNeedStart;
+
+  /// No description provided for @contractPaymentsPaid.
+  ///
+  /// In en, this message translates to:
+  /// **'Payments made'**
+  String get contractPaymentsPaid;
+
+  /// No description provided for @contractPaymentsPlanned.
+  ///
+  /// In en, this message translates to:
+  /// **'Upcoming payments'**
+  String get contractPaymentsPlanned;
+
+  /// No description provided for @contractPaymentsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Past and upcoming payments'**
+  String get contractPaymentsTitle;
+
   /// No description provided for @contractStart.
   ///
   /// In en, this message translates to:
@@ -1606,6 +1702,12 @@ abstract class EhwplusAppLocalizations {
   /// In en, this message translates to:
   /// **'corresponds'**
   String get corresponds;
+
+  /// No description provided for @costOverviewPaymentAllocation.
+  ///
+  /// In en, this message translates to:
+  /// **'Prorated payments'**
+  String get costOverviewPaymentAllocation;
 
   /// No description provided for @costOverviewAdvancePaymentsBar.
   ///

@@ -144,18 +144,6 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
   String get advancePaymentDueDayOptionEndOfMonth => 'Cuối tháng';
 
   @override
-  String get advancePaymentFirstDueDateOptional => 'Ngày đến hạn đầu tiên (tùy chọn)';
-
-  @override
-  String get advancePaymentFirstDueInStartMonth =>
-      'Khoản thanh toán tạm ứng đầu tiên phải được thanh toán trong tháng bắt đầu hợp đồng.';
-
-  @override
-  String advancePaymentFirstDueOnDate(String date) {
-    return 'Kỳ thanh toán tạm ứng đầu tiên phải được thực hiện vào ngày $date.';
-  }
-
-  @override
   String advancePaymentRecommendationMonthly(String recommendedAmount, String currentAmount) {
     return 'Số tiền trả trước hàng tháng được khuyến nghị: $recommendedAmount thay vì $currentAmount';
   }
@@ -814,6 +802,67 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
   }
 
   @override
+  String get contractPaymentAdd => 'Add payment';
+
+  @override
+  String get contractPaymentAmount => 'Amount';
+
+  @override
+  String contractPaymentChangeCount(int count) {
+    return 'Advance payments affected in the list: $count';
+  }
+
+  @override
+  String get contractPaymentDelete => 'Delete this payment?';
+
+  @override
+  String get contractPaymentFinalInvoice => 'Final invoice';
+
+  @override
+  String contractPaymentFromDate(String date) {
+    return 'From $date';
+  }
+
+  @override
+  String get contractPaymentOther => 'Other payment';
+
+  @override
+  String get contractPaymentPaid => 'Paid';
+
+  @override
+  String get contractPaymentPlan => 'Payment schedule';
+
+  @override
+  String get contractPaymentRhythm => 'Frequency';
+
+  @override
+  String get contractPaymentRefundInput => 'Enter a negative amount for a refund.';
+
+  @override
+  String get contractPaymentSaveFailed => 'The payment changes could not be saved.';
+
+  @override
+  String get contractPaymentTotal => 'Total payments';
+
+  @override
+  String get contractPaymentWholePeriod => 'Entire contract period';
+
+  @override
+  String get contractPaymentWholePeriodHint => 'Also changes advance payments already made.';
+
+  @override
+  String get contractPaymentsNeedStart => 'Enter the contract start date to manage payments.';
+
+  @override
+  String get contractPaymentsPaid => 'Payments made';
+
+  @override
+  String get contractPaymentsPlanned => 'Upcoming payments';
+
+  @override
+  String get contractPaymentsTitle => 'Past and upcoming payments';
+
+  @override
   String get contractStart => 'Ngày bắt đầu hợp đồng';
 
   @override
@@ -863,6 +912,9 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
 
   @override
   String get corresponds => 'tương ứng';
+
+  @override
+  String get costOverviewPaymentAllocation => 'Prorated payments';
 
   @override
   String get costOverviewAdvancePaymentsBar => 'Các khoản thanh toán trước đã thực hiện';

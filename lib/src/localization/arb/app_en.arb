@@ -57,16 +57,6 @@
     }
   },
   "advancePaymentDueDayOptionEndOfMonth": "End of month",
-  "advancePaymentFirstDueDateOptional": "First due day (optional)",
-  "advancePaymentFirstDueInStartMonth": "The first advance payment is due in the month the contract starts.",
-  "advancePaymentFirstDueOnDate": "The first advance payment is due on {date}.",
-  "@advancePaymentFirstDueOnDate": {
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
-  },
   "advancePaymentRecommendationMonthly": "Recommended monthly advance payment: {recommendedAmount} instead of {currentAmount}",
   "@advancePaymentRecommendationMonthly": {
     "placeholders": {
@@ -367,6 +357,27 @@
       }
     }
   },
+  "contractPaymentAdd": "Add payment",
+  "contractPaymentAmount": "Amount",
+  "contractPaymentChangeCount": "Advance payments affected in the list: {count}",
+  "@contractPaymentChangeCount": {"placeholders": {"count": {"type": "int"}}},
+  "contractPaymentDelete": "Delete this payment?",
+  "contractPaymentFinalInvoice": "Final invoice",
+  "contractPaymentFromDate": "From {date}",
+  "@contractPaymentFromDate": {"placeholders": {"date": {"type": "String"}}},
+  "contractPaymentOther": "Other payment",
+  "contractPaymentPaid": "Paid",
+  "contractPaymentPlan": "Payment schedule",
+  "contractPaymentRhythm": "Frequency",
+  "contractPaymentRefundInput": "Enter a negative amount for a refund.",
+  "contractPaymentSaveFailed": "The payment changes could not be saved.",
+  "contractPaymentTotal": "Total payments",
+  "contractPaymentWholePeriod": "Entire contract period",
+  "contractPaymentWholePeriodHint": "Also changes advance payments already made.",
+  "contractPaymentsNeedStart": "Enter the contract start date to manage payments.",
+  "contractPaymentsPaid": "Payments made",
+  "contractPaymentsPlanned": "Upcoming payments",
+  "contractPaymentsTitle": "Past and upcoming payments",
   "contractStart": "Contract start date",
   "contractType": "Contract type",
   "contractTypeElectricityProvider": "Electricity provider",
@@ -384,6 +395,7 @@
   "consumptionPointType": "Consumption point type",
   "consumptionPoints": "Consumption points",
   "corresponds": "corresponds",
+  "costOverviewPaymentAllocation": "Prorated payments",
   "costOverviewAdvancePaymentsBar": "Advance payments made",
   "costOverviewContractCostsBar": "Consumption-based costs + base fees for the contract period",
   "costSummary": "Cost summary",

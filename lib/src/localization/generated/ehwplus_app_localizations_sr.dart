@@ -143,17 +143,6 @@ class EhwplusAppLocalizationsSr extends EhwplusAppLocalizations {
   String get advancePaymentDueDayOptionEndOfMonth => 'Крај месеца';
 
   @override
-  String get advancePaymentFirstDueDateOptional => 'Први рок за плаћање (опционално)';
-
-  @override
-  String get advancePaymentFirstDueInStartMonth => 'Прва авансна уплата доспева у месецу када уговор почиње.';
-
-  @override
-  String advancePaymentFirstDueOnDate(String date) {
-    return 'Прво авансно плаћање је доспело $date.';
-  }
-
-  @override
   String advancePaymentRecommendationMonthly(String recommendedAmount, String currentAmount) {
     return 'Препоручена месечна унапред уплата: $recommendedAmount уместо $currentAmount';
   }
@@ -811,6 +800,67 @@ class EhwplusAppLocalizationsSr extends EhwplusAppLocalizations {
   }
 
   @override
+  String get contractPaymentAdd => 'Add payment';
+
+  @override
+  String get contractPaymentAmount => 'Amount';
+
+  @override
+  String contractPaymentChangeCount(int count) {
+    return 'Advance payments affected in the list: $count';
+  }
+
+  @override
+  String get contractPaymentDelete => 'Delete this payment?';
+
+  @override
+  String get contractPaymentFinalInvoice => 'Final invoice';
+
+  @override
+  String contractPaymentFromDate(String date) {
+    return 'From $date';
+  }
+
+  @override
+  String get contractPaymentOther => 'Other payment';
+
+  @override
+  String get contractPaymentPaid => 'Paid';
+
+  @override
+  String get contractPaymentPlan => 'Payment schedule';
+
+  @override
+  String get contractPaymentRhythm => 'Frequency';
+
+  @override
+  String get contractPaymentRefundInput => 'Enter a negative amount for a refund.';
+
+  @override
+  String get contractPaymentSaveFailed => 'The payment changes could not be saved.';
+
+  @override
+  String get contractPaymentTotal => 'Total payments';
+
+  @override
+  String get contractPaymentWholePeriod => 'Entire contract period';
+
+  @override
+  String get contractPaymentWholePeriodHint => 'Also changes advance payments already made.';
+
+  @override
+  String get contractPaymentsNeedStart => 'Enter the contract start date to manage payments.';
+
+  @override
+  String get contractPaymentsPaid => 'Payments made';
+
+  @override
+  String get contractPaymentsPlanned => 'Upcoming payments';
+
+  @override
+  String get contractPaymentsTitle => 'Past and upcoming payments';
+
+  @override
   String get contractStart => 'Датум почетка уговора';
 
   @override
@@ -860,6 +910,9 @@ class EhwplusAppLocalizationsSr extends EhwplusAppLocalizations {
 
   @override
   String get corresponds => 'одговара';
+
+  @override
+  String get costOverviewPaymentAllocation => 'Prorated payments';
 
   @override
   String get costOverviewAdvancePaymentsBar => 'Уплате извршене';

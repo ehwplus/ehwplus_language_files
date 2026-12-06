@@ -48,16 +48,6 @@
     }
   },
   "advancePaymentDueDayOptionEndOfMonth": "Monatsende",
-  "advancePaymentFirstDueDateOptional": "Erster Zahltag (optional)",
-  "advancePaymentFirstDueInStartMonth": "Der Abschlagsbetrag wird erstmals im Monat des Vertragsbeginns fällig.",
-  "advancePaymentFirstDueOnDate": "Der Abschlagsbetrag wird erstmals am {date} fällig.",
-  "@advancePaymentFirstDueOnDate": {
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
-  },
   "advancePaymentRecommendationMonthly": "Empfohlener monatlicher Abschlag: {recommendedAmount} anstelle {currentAmount}",
   "@advancePaymentRecommendationMonthly": {
     "placeholders": {
@@ -289,6 +279,25 @@
   "contractReminder": "Vertragserinnerung",
   "contractReminderCancellationPeriod": "{weeks, plural, =1 {Kündigungsfrist 1 Woche} other {Kündigungsfrist {weeks} Wochen}}",
   "contractReminderEndsAt": "Endet {date}",
+  "contractPaymentAdd": "Zahlung hinzufügen",
+  "contractPaymentAmount": "Betrag",
+  "contractPaymentChangeCount": "Betroffene Abschläge in der Liste: {count}",
+  "contractPaymentDelete": "Diese Zahlung löschen?",
+  "contractPaymentFinalInvoice": "Schlussrechnung",
+  "contractPaymentFromDate": "Ab {date}",
+  "contractPaymentOther": "Sonstige Zahlung",
+  "contractPaymentPaid": "Geleistet",
+  "contractPaymentPlan": "Zahlungsplan",
+  "contractPaymentRhythm": "Rhythmus",
+  "contractPaymentRefundInput": "Gib ein Guthaben als negativen Betrag ein.",
+  "contractPaymentSaveFailed": "Die Zahlungsänderungen konnten nicht gespeichert werden.",
+  "contractPaymentTotal": "Summe aller Zahlungen",
+  "contractPaymentWholePeriod": "Gesamter Vertragszeitraum",
+  "contractPaymentWholePeriodHint": "Ändert auch bereits geleistete Abschläge.",
+  "contractPaymentsNeedStart": "Gib den Vertragsbeginn ein, um Zahlungen zu verwalten.",
+  "contractPaymentsPaid": "Geleistete Zahlungen",
+  "contractPaymentsPlanned": "Künftige Zahlungen",
+  "contractPaymentsTitle": "Geleistete und künftige Zahlungen",
   "contractStart": "Vertragsbeginn",
   "contractType": "Vertragsart",
   "contractTypeElectricityProvider": "Stromanbieter",
@@ -306,6 +315,7 @@
   "consumptionPointType": "Typ der Verbrauchsstelle",
   "consumptionPoints": "Verbrauchsstellen",
   "corresponds": "≙",
+  "costOverviewPaymentAllocation": "Rechnerischer Zahlungsanteil",
   "costOverviewAdvancePaymentsBar": "Geleistete Vorauszahlungen",
   "costOverviewContractCostsBar": "Verbrauchsabhängige Kosten + Grundgebühren für den Vertragszeitraum",
   "costSummary": "Kosten­überblick",
