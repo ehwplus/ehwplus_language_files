@@ -1541,6 +1541,18 @@ abstract class EhwplusAppLocalizations {
   /// **'Payment schedule'**
   String get contractPaymentPlan;
 
+  /// No description provided for @contractPaymentPlanDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete payment schedule'**
+  String get contractPaymentPlanDelete;
+
+  /// No description provided for @contractPaymentPlanDeleteConfirmation.
+  ///
+  /// In en, this message translates to:
+  /// **'All advance payments for this contract will be deleted. Other payments and the final invoice will be kept.'**
+  String get contractPaymentPlanDeleteConfirmation;
+
   /// No description provided for @contractPaymentRhythm.
   ///
   /// In en, this message translates to:
@@ -7972,6 +7984,12 @@ abstract class EhwplusAppLocalizations {
   /// In en, this message translates to:
   /// **'Stores your data in EHW+ Cloud with your EHW+ account. Works across your devices without Google Drive. Best if you use an EHW+ login.'**
   String get syncProviderEhwPlusSummary;
+
+  /// No description provided for @syncNoSubscription.
+  ///
+  /// In en, this message translates to:
+  /// **'No subscription'**
+  String get syncNoSubscription;
 
   /// No description provided for @syncProviderGoogleDetails.
   ///

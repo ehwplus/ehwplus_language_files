@@ -827,6 +827,13 @@ class EhwplusAppLocalizationsAr extends EhwplusAppLocalizations {
   String get contractPaymentPlan => 'Payment schedule';
 
   @override
+  String get contractPaymentPlanDelete => 'Delete payment schedule';
+
+  @override
+  String get contractPaymentPlanDeleteConfirmation =>
+      'All advance payments for this contract will be deleted. Other payments and the final invoice will be kept.';
+
+  @override
   String get contractPaymentRhythm => 'Frequency';
 
   @override
@@ -4474,6 +4481,9 @@ class EhwplusAppLocalizationsAr extends EhwplusAppLocalizations {
   @override
   String get syncProviderEhwPlusSummary =>
       'يخزن بياناتك في سحابة «EHW+» باستخدام حسابك على EHW+. يعمل عبر أجهزتك المختلفة دون الحاجة إلى Google Drive. يُفضل استخدامه عند تسجيل الدخول عبر EHW+.';
+
+  @override
+  String get syncNoSubscription => 'No subscription';
 
   @override
   String get syncProviderGoogleDetails =>
