@@ -2717,6 +2717,15 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
   String get purchasesUpgrade => 'Päivitä';
 
   @override
+  String get purchasesDebugCheckout => 'Select checkout for debugging';
+
+  @override
+  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+
+  @override
+  String get purchasesDebugCheckoutStripe => 'Stripe';
+
+  @override
   String get purchasesWebLegalNote =>
       'Oikeudellisista syistä osto on mahdollista vain iPhone- tai Android-puhelimella PlayStore-palveluilla.';
 

@@ -2721,6 +2721,15 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   String get purchasesUpgrade => 'အဆင့်မြှင့်တင်';
 
   @override
+  String get purchasesDebugCheckout => 'Select checkout for debugging';
+
+  @override
+  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+
+  @override
+  String get purchasesDebugCheckoutStripe => 'Stripe';
+
+  @override
   String get purchasesWebLegalNote =>
       'ဥပဒေရေးရာအကြောင်းပြချက်များအတွက်, iPhone သို့မဟုတ် Android ဖုန်းသည် PlayStore 0 န်ဆောင်မှုများဖြင့် 0 ယ်ယူမှုတစ်ခုသာဖြစ်နိုင်သည်။';
 

@@ -2716,6 +2716,15 @@ class EhwplusAppLocalizationsDe extends EhwplusAppLocalizations {
   String get purchasesUpgrade => 'Upgrade';
 
   @override
+  String get purchasesDebugCheckout => 'Kaufansicht zum Testen auswählen';
+
+  @override
+  String get purchasesDebugCheckoutAutomatic => 'Automatisch';
+
+  @override
+  String get purchasesDebugCheckoutStripe => 'Stripe';
+
+  @override
   String get purchasesWebLegalNote =>
       'Aus rechtlichen Gründen ist ein Kauf nur einem iPhone bzw. Android-Phone mit PlayStore-Diensten möglich.';
 

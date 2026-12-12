@@ -2720,6 +2720,15 @@ class EhwplusAppLocalizationsSr extends EhwplusAppLocalizations {
   String get purchasesUpgrade => 'Надоградите';
 
   @override
+  String get purchasesDebugCheckout => 'Select checkout for debugging';
+
+  @override
+  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+
+  @override
+  String get purchasesDebugCheckoutStripe => 'Stripe';
+
+  @override
   String get purchasesWebLegalNote =>
       'Из правних разлога, куповина је могућа само за иПхоне или Андроид телефон са ПлаиСторе услугама.';
 

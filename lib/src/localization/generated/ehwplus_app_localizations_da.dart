@@ -2717,6 +2717,15 @@ class EhwplusAppLocalizationsDa extends EhwplusAppLocalizations {
   String get purchasesUpgrade => 'Opgrader';
 
   @override
+  String get purchasesDebugCheckout => 'Select checkout for debugging';
+
+  @override
+  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+
+  @override
+  String get purchasesDebugCheckoutStripe => 'Stripe';
+
+  @override
   String get purchasesWebLegalNote =>
       'Af juridiske årsager er et køb kun muligt for en iPhone eller Android-telefon med PlayStore-tjenester.';
 

@@ -2714,6 +2714,15 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get purchasesUpgrade => 'Boresha';
 
   @override
+  String get purchasesDebugCheckout => 'Select checkout for debugging';
+
+  @override
+  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+
+  @override
+  String get purchasesDebugCheckoutStripe => 'Stripe';
+
+  @override
   String get purchasesWebLegalNote =>
       'Kwa sababu za kisheria, ununuzi unawezekana tu kwa simu ya iPhone au Android na huduma za playstore.';
 

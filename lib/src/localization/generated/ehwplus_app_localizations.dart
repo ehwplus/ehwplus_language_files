@@ -4889,6 +4889,24 @@ abstract class EhwplusAppLocalizations {
   /// **'Upgrade'**
   String get purchasesUpgrade;
 
+  /// No description provided for @purchasesDebugCheckout.
+  ///
+  /// In en, this message translates to:
+  /// **'Select checkout for debugging'**
+  String get purchasesDebugCheckout;
+
+  /// No description provided for @purchasesDebugCheckoutAutomatic.
+  ///
+  /// In en, this message translates to:
+  /// **'Automatic'**
+  String get purchasesDebugCheckoutAutomatic;
+
+  /// No description provided for @purchasesDebugCheckoutStripe.
+  ///
+  /// In en, this message translates to:
+  /// **'Stripe'**
+  String get purchasesDebugCheckoutStripe;
+
   /// No description provided for @purchasesWebLegalNote.
   ///
   /// In en, this message translates to:

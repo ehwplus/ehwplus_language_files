@@ -2723,6 +2723,15 @@ class EhwplusAppLocalizationsBs extends EhwplusAppLocalizations {
   String get purchasesUpgrade => 'Nadogradite';
 
   @override
+  String get purchasesDebugCheckout => 'Select checkout for debugging';
+
+  @override
+  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+
+  @override
+  String get purchasesDebugCheckoutStripe => 'Stripe';
+
+  @override
   String get purchasesWebLegalNote =>
       'Iz pravnih razloga, kupovina je moguća samo za iPhone ili Android telefon s PlayStore uslugama.';
 

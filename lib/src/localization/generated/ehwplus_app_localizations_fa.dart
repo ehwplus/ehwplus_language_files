@@ -2711,6 +2711,15 @@ class EhwplusAppLocalizationsFa extends EhwplusAppLocalizations {
   String get purchasesUpgrade => 'ارتقا';
 
   @override
+  String get purchasesDebugCheckout => 'Select checkout for debugging';
+
+  @override
+  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+
+  @override
+  String get purchasesDebugCheckoutStripe => 'Stripe';
+
+  @override
   String get purchasesWebLegalNote =>
       'به دلایل قانونی خرید فقط برای گوشی آیفون یا اندروید با خدمات پلی استور امکان پذیر است.';
 

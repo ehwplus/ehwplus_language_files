@@ -2722,6 +2722,15 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get purchasesUpgrade => 'Atnaujinti';
 
   @override
+  String get purchasesDebugCheckout => 'Select checkout for debugging';
+
+  @override
+  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+
+  @override
+  String get purchasesDebugCheckoutStripe => 'Stripe';
+
+  @override
   String get purchasesWebLegalNote =>
       'Dėl teisinių priežasčių pirkti galima tik iPhone arba Android telefoną su PlayStore paslaugomis.';
 

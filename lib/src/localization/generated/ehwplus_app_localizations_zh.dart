@@ -2643,6 +2643,15 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   String get purchasesUpgrade => '升级';
 
   @override
+  String get purchasesDebugCheckout => 'Select checkout for debugging';
+
+  @override
+  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+
+  @override
+  String get purchasesDebugCheckoutStripe => 'Stripe';
+
+  @override
   String get purchasesWebLegalNote => '出于法律原因，只能在具有 PlayStore 服务的 iPhone 或 Android 手机上进行购买。';
 
   @override

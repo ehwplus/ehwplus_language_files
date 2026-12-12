@@ -2724,6 +2724,15 @@ class EhwplusAppLocalizationsMl extends EhwplusAppLocalizations {
   String get purchasesUpgrade => 'അപ്‌ഗ്രേഡ്';
 
   @override
+  String get purchasesDebugCheckout => 'Select checkout for debugging';
+
+  @override
+  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+
+  @override
+  String get purchasesDebugCheckoutStripe => 'Stripe';
+
+  @override
   String get purchasesWebLegalNote =>
       'നിയമപരമായ കാരണങ്ങളാൽ, PlayStore സേവനങ്ങളുള്ള iPhone അല്ലെങ്കിൽ Android ഫോണിന് മാത്രമേ വാങ്ങൽ സാധ്യമാകൂ.';
 

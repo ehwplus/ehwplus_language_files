@@ -2727,6 +2727,15 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get purchasesUpgrade => 'Frissítés';
 
   @override
+  String get purchasesDebugCheckout => 'Select checkout for debugging';
+
+  @override
+  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+
+  @override
+  String get purchasesDebugCheckoutStripe => 'Stripe';
+
+  @override
   String get purchasesWebLegalNote =>
       'Jogi okokból a vásárlás csak a PlayStore szolgáltatással rendelkező iPhone vagy Android telefonon lehetséges.';
 
