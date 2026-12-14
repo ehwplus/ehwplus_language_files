@@ -938,8 +938,15 @@ class EhwplusAppLocalizationsDe extends EhwplusAppLocalizations {
   String get costSummaryPvSavings => 'Geschätzte Stromkostenersparnis';
 
   @override
+  String get costSummaryPvSavingsWithFeedIn => 'Geschätzte Ersparnis und Einspeisevergütung';
+
+  @override
+  String get costSummaryPvSavingsWithFeedInExplanation =>
+      'Eingespeister Solarstrom wird mit der Einspeisevergütung bewertet. Für den restlichen erzeugten Strom gilt der Arbeitspreis des Strombezugsvertrags.';
+
+  @override
   String get costSummaryPvSavingsExplanation =>
-      'Die Schätzung setzt voraus, dass der gesamte erfasste Solarstrom Netzbezug ersetzt.';
+      'Die geschätzte Stromkostenersparnis geht davon aus, dass abgesehen vom eingespeisten Strom der gesamte erzeugte Solarstrom selbst genutzt wurde.';
 
   @override
   String get costSummaryYield => 'Ertrags­überblick';

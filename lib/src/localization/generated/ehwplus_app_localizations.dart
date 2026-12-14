@@ -1751,10 +1751,22 @@ abstract class EhwplusAppLocalizations {
   /// **'Estimated electricity cost savings'**
   String get costSummaryPvSavings;
 
+  /// No description provided for @costSummaryPvSavingsWithFeedIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Estimated savings and feed-in payments'**
+  String get costSummaryPvSavingsWithFeedIn;
+
+  /// No description provided for @costSummaryPvSavingsWithFeedInExplanation.
+  ///
+  /// In en, this message translates to:
+  /// **'Solar power fed into the grid is valued at the feed-in rate. The remaining generation is valued at the unit price of the electricity supply contract.'**
+  String get costSummaryPvSavingsWithFeedInExplanation;
+
   /// No description provided for @costSummaryPvSavingsExplanation.
   ///
   /// In en, this message translates to:
-  /// **'This estimate assumes that all recorded solar generation replaces electricity from the grid.'**
+  /// **'The estimated savings on electricity costs are based on the assumption that, apart from the electricity fed into the grid, all of the solar electricity generated was used by the household itself.'**
   String get costSummaryPvSavingsExplanation;
 
   /// No description provided for @costSummaryYield.

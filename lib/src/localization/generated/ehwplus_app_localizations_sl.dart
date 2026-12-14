@@ -935,8 +935,15 @@ class EhwplusAppLocalizationsSl extends EhwplusAppLocalizations {
   String get costSummaryPvSavings => 'Estimated electricity cost savings';
 
   @override
+  String get costSummaryPvSavingsWithFeedIn => 'Estimated savings and feed-in payments';
+
+  @override
+  String get costSummaryPvSavingsWithFeedInExplanation =>
+      'Solar power fed into the grid is valued at the feed-in rate. The remaining generation is valued at the unit price of the electricity supply contract.';
+
+  @override
   String get costSummaryPvSavingsExplanation =>
-      'This estimate assumes that all recorded solar generation replaces electricity from the grid.';
+      'The estimated savings on electricity costs are based on the assumption that, apart from the electricity fed into the grid, all of the solar electricity generated was used by the household itself.';
 
   @override
   String get costSummaryYield => 'Cena plačila/osnovna cena';
