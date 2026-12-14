@@ -936,6 +936,13 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => 'Megtakarítások összefoglalása';
 
   @override
+  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+
+  @override
+  String get costSummaryPvSavingsExplanation =>
+      'This estimate assumes that all recorded solar generation replaces electricity from the grid.';
+
+  @override
   String get costSummaryYield => 'Javadalmazási ár/alapár';
 
   @override
@@ -3915,6 +3922,18 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String updateAvailable(String newVersion, String oldVersion) {
     return 'Az alkalmazás verziója ($oldVersion) nem naprakész. Frissítheti a $newVersion verzióra.';
   }
+
+  @override
+  String get appUpdateRequiredTitle => 'Update required';
+
+  @override
+  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+
+  @override
+  String get appUpdateRequiredOpenStore => 'Update now';
+
+  @override
+  String get appUpdateRequiredCheckAgain => 'Check again';
 
   @override
   String get updateObjectName => 'Objektumnevek módosítása';

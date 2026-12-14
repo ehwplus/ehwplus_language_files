@@ -935,6 +935,13 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => 'Taupymo suvestinė';
 
   @override
+  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+
+  @override
+  String get costSummaryPvSavingsExplanation =>
+      'This estimate assumes that all recorded solar generation replaces electricity from the grid.';
+
+  @override
   String get costSummaryYield => 'Atlyginimo kaina/-bazinė kaina';
 
   @override
@@ -3915,6 +3922,18 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String updateAvailable(String newVersion, String oldVersion) {
     return 'Programos versija $oldVersion neatnaujinta. Galite atnaujinti į $newVersion versiją.';
   }
+
+  @override
+  String get appUpdateRequiredTitle => 'Update required';
+
+  @override
+  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+
+  @override
+  String get appUpdateRequiredOpenStore => 'Update now';
+
+  @override
+  String get appUpdateRequiredCheckAgain => 'Check again';
 
   @override
   String get updateObjectName => 'Keisti objektų pavadinimus';

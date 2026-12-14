@@ -936,6 +936,13 @@ class EhwplusAppLocalizationsMl extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => 'സമ്പാദ്യ സംഗ്രഹം';
 
   @override
+  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+
+  @override
+  String get costSummaryPvSavingsExplanation =>
+      'This estimate assumes that all recorded solar generation replaces electricity from the grid.';
+
+  @override
   String get costSummaryYield => 'പ്രതിഫല വില/-അടിസ്ഥാന വില';
 
   @override
@@ -3914,6 +3921,18 @@ class EhwplusAppLocalizationsMl extends EhwplusAppLocalizations {
   String updateAvailable(String newVersion, String oldVersion) {
     return 'ആപ്പ് പതിപ്പ് $oldVersion കാലികമല്ല. നിങ്ങൾക്ക് $newVersion പതിപ്പിലേക്ക് അപ്ഡേറ്റ് ചെയ്യാം.';
   }
+
+  @override
+  String get appUpdateRequiredTitle => 'Update required';
+
+  @override
+  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+
+  @override
+  String get appUpdateRequiredOpenStore => 'Update now';
+
+  @override
+  String get appUpdateRequiredCheckAgain => 'Check again';
 
   @override
   String get updateObjectName => 'വസ്തുക്കളുടെ പേരുകൾ മാറ്റുക';

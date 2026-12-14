@@ -915,6 +915,13 @@ class EhwplusAppLocalizationsJa extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => '貯蓄の概要';
 
   @override
+  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+
+  @override
+  String get costSummaryPvSavingsExplanation =>
+      'This estimate assumes that all recorded solar generation replaces electricity from the grid.';
+
+  @override
   String get costSummaryYield => '報酬価格/-基本価格';
 
   @override
@@ -3809,6 +3816,18 @@ class EhwplusAppLocalizationsJa extends EhwplusAppLocalizations {
   String updateAvailable(String newVersion, String oldVersion) {
     return 'アプリのバージョン$oldVersionは最新ではありません。バージョン $newVersion に更新できます。';
   }
+
+  @override
+  String get appUpdateRequiredTitle => 'Update required';
+
+  @override
+  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+
+  @override
+  String get appUpdateRequiredOpenStore => 'Update now';
+
+  @override
+  String get appUpdateRequiredCheckAgain => 'Check again';
 
   @override
   String get updateObjectName => 'オブジェクト名の変更';

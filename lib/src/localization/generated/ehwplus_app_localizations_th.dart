@@ -930,6 +930,13 @@ class EhwplusAppLocalizationsTh extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => 'สรุปการออม';
 
   @override
+  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+
+  @override
+  String get costSummaryPvSavingsExplanation =>
+      'This estimate assumes that all recorded solar generation replaces electricity from the grid.';
+
+  @override
   String get costSummaryYield => 'ราคาค่าตอบแทน/-ราคาฐาน';
 
   @override
@@ -3895,6 +3902,18 @@ class EhwplusAppLocalizationsTh extends EhwplusAppLocalizations {
   String updateAvailable(String newVersion, String oldVersion) {
     return 'เวอร์ชันแอป $oldVersion ไม่เป็นปัจจุบัน คุณสามารถอัปเดตเป็นเวอร์ชัน $newVersion ได้';
   }
+
+  @override
+  String get appUpdateRequiredTitle => 'Update required';
+
+  @override
+  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+
+  @override
+  String get appUpdateRequiredOpenStore => 'Update now';
+
+  @override
+  String get appUpdateRequiredCheckAgain => 'Check again';
 
   @override
   String get updateObjectName => 'เปลี่ยนชื่อวัตถุ';

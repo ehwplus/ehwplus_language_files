@@ -1745,6 +1745,18 @@ abstract class EhwplusAppLocalizations {
   /// **'Savings summary'**
   String get costSummarySolarThermalSavings;
 
+  /// No description provided for @costSummaryPvSavings.
+  ///
+  /// In en, this message translates to:
+  /// **'Estimated electricity cost savings'**
+  String get costSummaryPvSavings;
+
+  /// No description provided for @costSummaryPvSavingsExplanation.
+  ///
+  /// In en, this message translates to:
+  /// **'This estimate assumes that all recorded solar generation replaces electricity from the grid.'**
+  String get costSummaryPvSavingsExplanation;
+
   /// No description provided for @costSummaryYield.
   ///
   /// In en, this message translates to:
@@ -6946,6 +6958,30 @@ abstract class EhwplusAppLocalizations {
   /// In en, this message translates to:
   /// **'The app version {oldVersion} is not up to date. You can update to version {newVersion}.'**
   String updateAvailable(String newVersion, String oldVersion);
+
+  /// No description provided for @appUpdateRequiredTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Update required'**
+  String get appUpdateRequiredTitle;
+
+  /// No description provided for @appUpdateRequiredMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Update EHW+ to continue using the app.'**
+  String get appUpdateRequiredMessage;
+
+  /// No description provided for @appUpdateRequiredOpenStore.
+  ///
+  /// In en, this message translates to:
+  /// **'Update now'**
+  String get appUpdateRequiredOpenStore;
+
+  /// No description provided for @appUpdateRequiredCheckAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Check again'**
+  String get appUpdateRequiredCheckAgain;
 
   /// No description provided for @updateObjectName.
   ///

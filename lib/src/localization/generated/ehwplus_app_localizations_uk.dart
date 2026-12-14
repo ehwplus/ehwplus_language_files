@@ -936,6 +936,13 @@ class EhwplusAppLocalizationsUk extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => 'Підсумки заощаджень';
 
   @override
+  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+
+  @override
+  String get costSummaryPvSavingsExplanation =>
+      'This estimate assumes that all recorded solar generation replaces electricity from the grid.';
+
+  @override
   String get costSummaryYield => 'Ціна винагороди/-базова ціна';
 
   @override
@@ -3923,6 +3930,18 @@ class EhwplusAppLocalizationsUk extends EhwplusAppLocalizations {
   String updateAvailable(String newVersion, String oldVersion) {
     return 'Версія програми $oldVersion не актуальна. Ви можете оновити до версії $newVersion.';
   }
+
+  @override
+  String get appUpdateRequiredTitle => 'Update required';
+
+  @override
+  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+
+  @override
+  String get appUpdateRequiredOpenStore => 'Update now';
+
+  @override
+  String get appUpdateRequiredCheckAgain => 'Check again';
 
   @override
   String get updateObjectName => 'Змінити назви об’єктів';

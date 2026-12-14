@@ -402,6 +402,8 @@
   "costOverviewContractCostsBar": "Consumption-based costs + base fees for the contract period",
   "costSummary": "Cost summary",
   "costSummarySolarThermalSavings": "Savings summary",
+  "costSummaryPvSavings": "Estimated electricity cost savings",
+  "costSummaryPvSavingsExplanation": "This estimate assumes that all recorded solar generation replaces electricity from the grid.",
   "costSummaryYield": "Remuneration price/-base price",
   "costs": "Costs",
   "costsUndefinedColdWater": "Cold water fees",
@@ -1831,6 +1833,10 @@
       }
     }
   },
+  "appUpdateRequiredTitle": "Update required",
+  "appUpdateRequiredMessage": "Update EHW+ to continue using the app.",
+  "appUpdateRequiredOpenStore": "Update now",
+  "appUpdateRequiredCheckAgain": "Check again",
   "updateObjectName": "Change object names",
   "upgradeDescription": "The app can do more. Better cost overview, more statistics, Excel export, more counters, ...",
   "useDismissibleSettings": "Delete by swipe gesture",

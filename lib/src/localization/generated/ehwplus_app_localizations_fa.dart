@@ -932,6 +932,13 @@ class EhwplusAppLocalizationsFa extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => 'خلاصه پس‌انداز';
 
   @override
+  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+
+  @override
+  String get costSummaryPvSavingsExplanation =>
+      'This estimate assumes that all recorded solar generation replaces electricity from the grid.';
+
+  @override
   String get costSummaryYield => 'قیمت جبرانی/قیمت پایه';
 
   @override
@@ -3883,6 +3890,18 @@ class EhwplusAppLocalizationsFa extends EhwplusAppLocalizations {
   String updateAvailable(String newVersion, String oldVersion) {
     return 'نسخه برنامه $oldVersion به روز نیست.می‌توانید به نسخه $newVersion به‌روزرسانی کنید.';
   }
+
+  @override
+  String get appUpdateRequiredTitle => 'Update required';
+
+  @override
+  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+
+  @override
+  String get appUpdateRequiredOpenStore => 'Update now';
+
+  @override
+  String get appUpdateRequiredCheckAgain => 'Check again';
 
   @override
   String get updateObjectName => 'تغییر نام اشیا';

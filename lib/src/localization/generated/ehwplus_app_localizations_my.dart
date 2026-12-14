@@ -937,6 +937,13 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => 'စုဆောင်းငွေ အကျဉ်းချုပ်';
 
   @override
+  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+
+  @override
+  String get costSummaryPvSavingsExplanation =>
+      'This estimate assumes that all recorded solar generation replaces electricity from the grid.';
+
+  @override
   String get costSummaryYield => 'လစာစျေးနှုန်း / -base စျေးနှုန်း';
 
   @override
@@ -3911,6 +3918,18 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   String updateAvailable(String newVersion, String oldVersion) {
     return 'Phtoked0 သည် Phtoked0 သည်နောက်ဆုံးပေါ်မဟုတ်ပါ။ သငျသညျ Phtoked1 version ကို update လုပ်နိုင်ပါတယ်။';
   }
+
+  @override
+  String get appUpdateRequiredTitle => 'Update required';
+
+  @override
+  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+
+  @override
+  String get appUpdateRequiredOpenStore => 'Update now';
+
+  @override
+  String get appUpdateRequiredCheckAgain => 'Check again';
 
   @override
   String get updateObjectName => 'အရာဝတ်ထုအမည်များကိုပြောင်းလဲပါ';

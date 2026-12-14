@@ -931,6 +931,13 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => 'Muhtasari wa akiba';
 
   @override
+  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+
+  @override
+  String get costSummaryPvSavingsExplanation =>
+      'This estimate assumes that all recorded solar generation replaces electricity from the grid.';
+
+  @override
   String get costSummaryYield => 'Bei ya malipo/-Base Bei';
 
   @override
@@ -3902,6 +3909,18 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String updateAvailable(String newVersion, String oldVersion) {
     return 'Toleo la programu phtoken0 sio ya kisasa. Unaweza kusasisha kwa toleo la phtoken1.';
   }
+
+  @override
+  String get appUpdateRequiredTitle => 'Update required';
+
+  @override
+  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+
+  @override
+  String get appUpdateRequiredOpenStore => 'Update now';
+
+  @override
+  String get appUpdateRequiredCheckAgain => 'Check again';
 
   @override
   String get updateObjectName => 'Badilisha majina ya kitu';

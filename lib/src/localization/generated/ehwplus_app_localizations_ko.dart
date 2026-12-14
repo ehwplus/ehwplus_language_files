@@ -917,6 +917,13 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => '절약 요약';
 
   @override
+  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+
+  @override
+  String get costSummaryPvSavingsExplanation =>
+      'This estimate assumes that all recorded solar generation replaces electricity from the grid.';
+
+  @override
   String get costSummaryYield => '보상 단가/기본 요금';
 
   @override
@@ -3810,6 +3817,18 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String updateAvailable(String newVersion, String oldVersion) {
     return '앱 버전 $oldVersion은 최신이 아닙니다. $newVersion 버전으로 업데이트할 수 있습니다.';
   }
+
+  @override
+  String get appUpdateRequiredTitle => 'Update required';
+
+  @override
+  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+
+  @override
+  String get appUpdateRequiredOpenStore => 'Update now';
+
+  @override
+  String get appUpdateRequiredCheckAgain => 'Check again';
 
   @override
   String get updateObjectName => '객체 이름 변경';
