@@ -1751,22 +1751,16 @@ abstract class EhwplusAppLocalizations {
   /// **'Estimated electricity cost savings'**
   String get costSummaryPvSavings;
 
-  /// No description provided for @costSummaryPvSavingsWithFeedIn.
-  ///
-  /// In en, this message translates to:
-  /// **'Estimated savings and feed-in payments'**
-  String get costSummaryPvSavingsWithFeedIn;
-
   /// No description provided for @costSummaryPvSavingsWithFeedInExplanation.
   ///
   /// In en, this message translates to:
-  /// **'Solar power fed into the grid is valued at the feed-in rate. The remaining generation is valued at the unit price of the electricity supply contract.'**
+  /// **'The estimated electricity cost savings are based on the assumption that, apart from the electricity fed into the grid, all of the solar electricity generated was used by the household. The savings are calculated based on the feed-in tariff and the standard electricity contract.'**
   String get costSummaryPvSavingsWithFeedInExplanation;
 
   /// No description provided for @costSummaryPvSavingsExplanation.
   ///
   /// In en, this message translates to:
-  /// **'The estimated savings on electricity costs are based on the assumption that, apart from the electricity fed into the grid, all of the solar electricity generated was used by the household itself.'**
+  /// **'The estimated electricity cost savings are based on the assumption that all the solar power generated was used by the household. The savings are calculated based on the standard electricity contract.'**
   String get costSummaryPvSavingsExplanation;
 
   /// No description provided for @costSummaryYield.
@@ -2440,6 +2434,96 @@ abstract class EhwplusAppLocalizations {
   /// In en, this message translates to:
   /// **'Power consumption'**
   String get electricityConsumption;
+
+  /// No description provided for @electricityAutarkyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Estimated energy self-sufficiency'**
+  String get electricityAutarkyTitle;
+
+  /// No description provided for @electricityAutarkyBalanceTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Electricity balance'**
+  String get electricityAutarkyBalanceTitle;
+
+  /// No description provided for @electricityAutarkyHouseholdConsumption.
+  ///
+  /// In en, this message translates to:
+  /// **'Household use'**
+  String get electricityAutarkyHouseholdConsumption;
+
+  /// No description provided for @electricityAutarkyShareLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Self-sufficiency'**
+  String get electricityAutarkyShareLabel;
+
+  /// No description provided for @electricityAutarkyTrendExplanation.
+  ///
+  /// In en, this message translates to:
+  /// **'Above zero, grid import and self-consumed solar power make up household electricity use. Below zero, the bars show electricity fed into the grid in kWh. Tap a household use bar to see its estimated self-sufficiency.'**
+  String get electricityAutarkyTrendExplanation;
+
+  /// No description provided for @electricityAutarkyPvGeneration.
+  ///
+  /// In en, this message translates to:
+  /// **'Solar generation'**
+  String get electricityAutarkyPvGeneration;
+
+  /// No description provided for @electricityAutarkyGridExport.
+  ///
+  /// In en, this message translates to:
+  /// **'Grid export'**
+  String get electricityAutarkyGridExport;
+
+  /// No description provided for @electricityAutarkyGridImport.
+  ///
+  /// In en, this message translates to:
+  /// **'Grid import'**
+  String get electricityAutarkyGridImport;
+
+  /// No description provided for @electricityAutarkyGridImportCost.
+  ///
+  /// In en, this message translates to:
+  /// **'Grid import cost'**
+  String get electricityAutarkyGridImportCost;
+
+  /// No description provided for @electricityAutarkyGridExportRevenue.
+  ///
+  /// In en, this message translates to:
+  /// **'Feed-in remuneration'**
+  String get electricityAutarkyGridExportRevenue;
+
+  /// No description provided for @electricityAutarkyMissingReadings.
+  ///
+  /// In en, this message translates to:
+  /// **'There are insufficient overlapping readings for the electricity meters included in this period.'**
+  String get electricityAutarkyMissingReadings;
+
+  /// No description provided for @electricityAutarkyInvalidBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'The electricity values do not balance. Check the readings for generation, grid export, and grid import.'**
+  String get electricityAutarkyInvalidBalance;
+
+  /// No description provided for @electricityAutarkyZeroConsumption.
+  ///
+  /// In en, this message translates to:
+  /// **'Self-sufficiency cannot be calculated when total consumption is 0 kWh.'**
+  String get electricityAutarkyZeroConsumption;
+
+  /// No description provided for @electricityAutarkyStorageAssumption.
+  ///
+  /// In en, this message translates to:
+  /// **'The estimate uses the days covered by all included meters. It does not account separately for battery losses or changes in charge level.'**
+  String get electricityAutarkyStorageAssumption;
+
+  /// No description provided for @electricityAutarkyNoFeedInAssumption.
+  ///
+  /// In en, this message translates to:
+  /// **'With no feed-in meter included, the estimate assumes 0 kWh fed into the grid.'**
+  String get electricityAutarkyNoFeedInAssumption;
 
   /// No description provided for @electricityGenerated.
   ///

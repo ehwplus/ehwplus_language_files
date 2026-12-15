@@ -935,15 +935,12 @@ class EhwplusAppLocalizationsDa extends EhwplusAppLocalizations {
   String get costSummaryPvSavings => 'Estimated electricity cost savings';
 
   @override
-  String get costSummaryPvSavingsWithFeedIn => 'Estimated savings and feed-in payments';
-
-  @override
   String get costSummaryPvSavingsWithFeedInExplanation =>
-      'Solar power fed into the grid is valued at the feed-in rate. The remaining generation is valued at the unit price of the electricity supply contract.';
+      'The estimated electricity cost savings are based on the assumption that, apart from the electricity fed into the grid, all of the solar electricity generated was used by the household. The savings are calculated based on the feed-in tariff and the standard electricity contract.';
 
   @override
   String get costSummaryPvSavingsExplanation =>
-      'The estimated savings on electricity costs are based on the assumption that, apart from the electricity fed into the grid, all of the solar electricity generated was used by the household itself.';
+      'The estimated electricity cost savings are based on the assumption that all the solar power generated was used by the household. The savings are calculated based on the standard electricity contract.';
 
   @override
   String get costSummaryYield => 'Vederlagspris/-basispris';
@@ -1309,6 +1306,57 @@ class EhwplusAppLocalizationsDa extends EhwplusAppLocalizations {
 
   @override
   String get electricityConsumption => 'Strømforbrug';
+
+  @override
+  String get electricityAutarkyTitle => 'Estimated energy self-sufficiency';
+
+  @override
+  String get electricityAutarkyBalanceTitle => 'Electricity balance';
+
+  @override
+  String get electricityAutarkyHouseholdConsumption => 'Household use';
+
+  @override
+  String get electricityAutarkyShareLabel => 'Self-sufficiency';
+
+  @override
+  String get electricityAutarkyTrendExplanation =>
+      'Above zero, grid import and self-consumed solar power make up household electricity use. Below zero, the bars show electricity fed into the grid in kWh. Tap a household use bar to see its estimated self-sufficiency.';
+
+  @override
+  String get electricityAutarkyPvGeneration => 'Solar generation';
+
+  @override
+  String get electricityAutarkyGridExport => 'Grid export';
+
+  @override
+  String get electricityAutarkyGridImport => 'Grid import';
+
+  @override
+  String get electricityAutarkyGridImportCost => 'Grid import cost';
+
+  @override
+  String get electricityAutarkyGridExportRevenue => 'Feed-in remuneration';
+
+  @override
+  String get electricityAutarkyMissingReadings =>
+      'There are insufficient overlapping readings for the electricity meters included in this period.';
+
+  @override
+  String get electricityAutarkyInvalidBalance =>
+      'The electricity values do not balance. Check the readings for generation, grid export, and grid import.';
+
+  @override
+  String get electricityAutarkyZeroConsumption =>
+      'Self-sufficiency cannot be calculated when total consumption is 0 kWh.';
+
+  @override
+  String get electricityAutarkyStorageAssumption =>
+      'The estimate uses the days covered by all included meters. It does not account separately for battery losses or changes in charge level.';
+
+  @override
+  String get electricityAutarkyNoFeedInAssumption =>
+      'With no feed-in meter included, the estimate assumes 0 kWh fed into the grid.';
 
   @override
   String get electricityGenerated => 'Genereret elektricitet';

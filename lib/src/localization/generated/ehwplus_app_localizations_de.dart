@@ -938,15 +938,12 @@ class EhwplusAppLocalizationsDe extends EhwplusAppLocalizations {
   String get costSummaryPvSavings => 'Geschätzte Stromkostenersparnis';
 
   @override
-  String get costSummaryPvSavingsWithFeedIn => 'Geschätzte Ersparnis und Einspeisevergütung';
-
-  @override
   String get costSummaryPvSavingsWithFeedInExplanation =>
-      'Eingespeister Solarstrom wird mit der Einspeisevergütung bewertet. Für den restlichen erzeugten Strom gilt der Arbeitspreis des Strombezugsvertrags.';
+      'Die geschätzte Stromkostenersparnis geht davon aus, dass abgesehen vom eingespeisten Strom der gesamte erzeugte Solarstrom selbst genutzt wurde. Die Ersparnis wird anhand der Einspeisevergütung und dem regulären Stromvertrag errechnet.';
 
   @override
   String get costSummaryPvSavingsExplanation =>
-      'Die geschätzte Stromkostenersparnis geht davon aus, dass abgesehen vom eingespeisten Strom der gesamte erzeugte Solarstrom selbst genutzt wurde.';
+      'Die geschätzte Stromkostenersparnis geht davon aus, dass der gesamte erzeugte Solarstrom selbst genutzt wurde. Die Ersparnis wird anhand dem regulären Stromvertrag errechnet.';
 
   @override
   String get costSummaryYield => 'Ertrags­überblick';
@@ -1312,6 +1309,56 @@ class EhwplusAppLocalizationsDe extends EhwplusAppLocalizations {
 
   @override
   String get electricityConsumption => 'Stromverbrauch';
+
+  @override
+  String get electricityAutarkyTitle => 'Geschätzter Autarkiegrad';
+
+  @override
+  String get electricityAutarkyBalanceTitle => 'Strombilanz';
+
+  @override
+  String get electricityAutarkyHouseholdConsumption => 'Haushaltsstrom';
+
+  @override
+  String get electricityAutarkyShareLabel => 'Autarkiegrad';
+
+  @override
+  String get electricityAutarkyTrendExplanation =>
+      'Oberhalb der Nulllinie bilden Netzbezug und selbst genutzter Solarstrom zusammen den Haushaltsstrom. Unterhalb der Nulllinie steht die Einspeisung in kWh. Tippen Sie auf einen Haushaltsstrombalken, um den geschätzten Autarkiegrad zu sehen.';
+
+  @override
+  String get electricityAutarkyPvGeneration => 'PV-Erzeugung';
+
+  @override
+  String get electricityAutarkyGridExport => 'Einspeisung';
+
+  @override
+  String get electricityAutarkyGridImport => 'Netzbezug';
+
+  @override
+  String get electricityAutarkyGridImportCost => 'Strombezugskosten';
+
+  @override
+  String get electricityAutarkyGridExportRevenue => 'Einspeisevergütung';
+
+  @override
+  String get electricityAutarkyMissingReadings =>
+      'Für diesen Zeitraum fehlen gemeinsame Messdaten für die einbezogenen Stromzähler.';
+
+  @override
+  String get electricityAutarkyInvalidBalance =>
+      'Die Strommengen ergeben keine plausible Energiebilanz. Prüfen Sie die Werte für Erzeugung, Einspeisung und Netzbezug.';
+
+  @override
+  String get electricityAutarkyZeroConsumption => 'Bei 0 kWh Gesamtverbrauch lässt sich kein Autarkiegrad berechnen.';
+
+  @override
+  String get electricityAutarkyStorageAssumption =>
+      'Die Schätzung basiert auf den gemeinsamen Messtagen. Speicherverluste und Änderungen des Ladestands werden nicht gesondert berücksichtigt.';
+
+  @override
+  String get electricityAutarkyNoFeedInAssumption =>
+      'Ohne einbezogenen Einspeisezähler nimmt die Schätzung 0 kWh Netzeinspeisung an.';
 
   @override
   String get electricityGenerated => 'Erzeugter Strom';
