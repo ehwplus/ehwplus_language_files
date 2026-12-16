@@ -1079,6 +1079,37 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   String get counterName => '柜台名称';
 
   @override
+  String get counterMove => 'Move counter';
+
+  @override
+  String get counterMoveAction => 'Move';
+
+  @override
+  String counterMoveConfirm(String source, String destination) {
+    return 'The counter and its readings will be moved from “$source” to “$destination”. Room and contract assignments do not move with it.';
+  }
+
+  @override
+  String get counterMoveDestination => 'Destination object';
+
+  @override
+  String get counterMoveFailed => 'The counter could not be moved. Check both objects and try again.';
+
+  @override
+  String get counterMoveLinked =>
+      'Remove links to other counters, activities or object-specific smart meter services before moving this counter.';
+
+  @override
+  String counterMoveSelectDestination(String source) {
+    return 'Choose where to move the counter from “$source”.';
+  }
+
+  @override
+  String counterMoveSuccess(String source, String destination) {
+    return 'The counter was moved from “$source” to “$destination”.';
+  }
+
+  @override
   String get counterNew => '新柜台';
 
   @override
@@ -2927,6 +2958,13 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
 
   @override
   String get settingColor => '颜色';
+
+  @override
+  String get settingCounterColor => 'Color for this counter';
+
+  @override
+  String get settingCounterColorDescription =>
+      'If you do not like the default colour for this counter, you can assign a different colour.';
 
   @override
   String get settingCounterTypeColor => '此计数器类型的颜色';

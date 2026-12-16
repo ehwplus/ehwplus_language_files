@@ -1108,6 +1108,38 @@ class EhwplusAppLocalizationsDe extends EhwplusAppLocalizations {
   String get counterName => 'Zählername';
 
   @override
+  String get counterMove => 'Zähler verschieben';
+
+  @override
+  String get counterMoveAction => 'Verschieben';
+
+  @override
+  String counterMoveConfirm(String source, String destination) {
+    return 'Der Zähler und seine Zählerstände werden von „$source“ nach „$destination“ verschoben. Raum- und Vertragszuordnungen werden nicht übernommen.';
+  }
+
+  @override
+  String get counterMoveDestination => 'Zielobjekt';
+
+  @override
+  String get counterMoveFailed =>
+      'Der Zähler konnte nicht verschoben werden. Prüfe beide Objekte und versuche es erneut.';
+
+  @override
+  String get counterMoveLinked =>
+      'Löse zuerst die Verknüpfungen zu anderen Zählern, Aktivitäten oder objektgebundenen Smart-Meter-Diensten.';
+
+  @override
+  String counterMoveSelectDestination(String source) {
+    return 'Wähle das Zielobjekt für den Zähler aus „$source“ aus.';
+  }
+
+  @override
+  String counterMoveSuccess(String source, String destination) {
+    return 'Der Zähler wurde von „$source“ nach „$destination“ verschoben.';
+  }
+
+  @override
   String get counterNew => 'Neuer Zähler';
 
   @override
@@ -3007,6 +3039,13 @@ class EhwplusAppLocalizationsDe extends EhwplusAppLocalizations {
 
   @override
   String get settingColor => 'Farbe';
+
+  @override
+  String get settingCounterColor => 'Farbe für diesen Zähler';
+
+  @override
+  String get settingCounterColorDescription =>
+      'Wenn Ihnen die Standardfarbe für diesen Zähler nicht gefällt, können Sie eine andere Farbe vergeben.';
 
   @override
   String get settingCounterTypeColor => 'Farbe für diesen Zählertyp';

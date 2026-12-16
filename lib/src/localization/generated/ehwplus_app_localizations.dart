@@ -2069,6 +2069,54 @@ abstract class EhwplusAppLocalizations {
   /// **'Counter name'**
   String get counterName;
 
+  /// No description provided for @counterMove.
+  ///
+  /// In en, this message translates to:
+  /// **'Move counter'**
+  String get counterMove;
+
+  /// No description provided for @counterMoveAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Move'**
+  String get counterMoveAction;
+
+  /// No description provided for @counterMoveConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'The counter and its readings will be moved from “{source}” to “{destination}”. Room and contract assignments do not move with it.'**
+  String counterMoveConfirm(String source, String destination);
+
+  /// No description provided for @counterMoveDestination.
+  ///
+  /// In en, this message translates to:
+  /// **'Destination object'**
+  String get counterMoveDestination;
+
+  /// No description provided for @counterMoveFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'The counter could not be moved. Check both objects and try again.'**
+  String get counterMoveFailed;
+
+  /// No description provided for @counterMoveLinked.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove links to other counters, activities or object-specific smart meter services before moving this counter.'**
+  String get counterMoveLinked;
+
+  /// No description provided for @counterMoveSelectDestination.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose where to move the counter from “{source}”.'**
+  String counterMoveSelectDestination(String source);
+
+  /// No description provided for @counterMoveSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'The counter was moved from “{source}” to “{destination}”.'**
+  String counterMoveSuccess(String source, String destination);
+
   /// No description provided for @counterNew.
   ///
   /// In en, this message translates to:
@@ -5410,6 +5458,18 @@ abstract class EhwplusAppLocalizations {
   /// In en, this message translates to:
   /// **'Color'**
   String get settingColor;
+
+  /// No description provided for @settingCounterColor.
+  ///
+  /// In en, this message translates to:
+  /// **'Color for this counter'**
+  String get settingCounterColor;
+
+  /// No description provided for @settingCounterColorDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'If you do not like the default colour for this counter, you can assign a different colour.'**
+  String get settingCounterColorDescription;
 
   /// No description provided for @settingCounterTypeColor.
   ///

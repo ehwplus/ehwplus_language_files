@@ -466,6 +466,31 @@
   "counterMessageRoomOptional": "A room assignment helps with grouping but is optional.",
   "counterMeterId": "Meter ID",
   "counterName": "Counter name",
+  "counterMove": "Move counter",
+  "counterMoveAction": "Move",
+  "counterMoveConfirm": "The counter and its readings will be moved from “{source}” to “{destination}”. Room and contract assignments do not move with it.",
+  "@counterMoveConfirm": {
+    "placeholders": {
+      "source": {"type": "String"},
+      "destination": {"type": "String"}
+    }
+  },
+  "counterMoveDestination": "Destination object",
+  "counterMoveFailed": "The counter could not be moved. Check both objects and try again.",
+  "counterMoveLinked": "Remove links to other counters, activities or object-specific smart meter services before moving this counter.",
+  "counterMoveSelectDestination": "Choose where to move the counter from “{source}”.",
+  "@counterMoveSelectDestination": {
+    "placeholders": {
+      "source": {"type": "String"}
+    }
+  },
+  "counterMoveSuccess": "The counter was moved from “{source}” to “{destination}”.",
+  "@counterMoveSuccess": {
+    "placeholders": {
+      "source": {"type": "String"},
+      "destination": {"type": "String"}
+    }
+  },
   "counterNew": "New counter",
   "counterNoContractSelected": "No contract selected",
   "counterNoRoomConnection": "No room connection",
@@ -1408,6 +1433,8 @@
   "selectedActivity": "Selected activity \"${activityName}\"",
   "selectedAtAppStart": "The topmost object is selected at app start",
   "settingColor": "Color",
+  "settingCounterColor": "Color for this counter",
+  "settingCounterColorDescription": "If you do not like the default colour for this counter, you can assign a different colour.",
   "settingCounterTypeColor": "Color for this counter type",
   "settingCounterTypeColorAdvanced": "Color picker for experts",
   "settingCounterTypeColorDescription": "If you do not like the default colour for this counter type, you can assign a different colour.",
