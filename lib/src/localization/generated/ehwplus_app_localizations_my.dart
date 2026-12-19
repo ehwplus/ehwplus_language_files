@@ -641,6 +641,11 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   }
 
   @override
+  String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
+    return 'Your household electricity consumption $ofRange amounts to $consumption kWh per year.';
+  }
+
+  @override
   String get consumptionYearlyDetailedAboutSame => 'အတူတူပင်အကြောင်းကို';
 
   @override
@@ -693,6 +698,17 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
     Object yearlyConsumption,
   ) {
     return 'သင်၏ဓာတ်ငွေ့သုံးစွဲမှု Phtoken0 (Phtoken1 KWH ≈ KWH ≈ KWH / KWH / Year) $consumptionLevel.';
+  }
+
+  @override
+  String consumptionYearlyDetailedHouseholdElectricity(
+    Object consumptionLevel,
+    Object monthlyConsumption,
+    Object ofRange,
+    Object totalConsumption,
+    Object yearlyConsumption,
+  ) {
+    return 'Your household electricity consumption $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/year ≈ $monthlyConsumption kWh/month) is $consumptionLevel.';
   }
 
   @override
@@ -1397,6 +1413,11 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
 
   @override
   String get electricityGenerated => 'လျှပ်စစ်ဓာတ်အားထုတ်လုပ်လိုက်ပါတယ်';
+
+  @override
+  String electricityGridImportSavings(Object percentage) {
+    return 'With your own generation, you draw about $percentage less electricity from the grid than a comparable average household. Using the electricity you generate helps reduce your carbon footprint and save on electricity costs.';
+  }
 
   @override
   String get enableCounterViewsMerging => 'မီတာနံပါတ်တူသော အုပ်စုအလိုက် လျှပ်စစ်မီတာများ';

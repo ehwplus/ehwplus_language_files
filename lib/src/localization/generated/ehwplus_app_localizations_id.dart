@@ -641,6 +641,11 @@ class EhwplusAppLocalizationsId extends EhwplusAppLocalizations {
   }
 
   @override
+  String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
+    return 'Your household electricity consumption $ofRange amounts to $consumption kWh per year.';
+  }
+
+  @override
   String get consumptionYearlyDetailedAboutSame => 'hampir sama dengan';
 
   @override
@@ -693,6 +698,17 @@ class EhwplusAppLocalizationsId extends EhwplusAppLocalizations {
     Object yearlyConsumption,
   ) {
     return 'Konsumsi gas Anda $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/tahun ≈ $monthlyConsumption kWh/bulan) adalah $consumptionLevel.';
+  }
+
+  @override
+  String consumptionYearlyDetailedHouseholdElectricity(
+    Object consumptionLevel,
+    Object monthlyConsumption,
+    Object ofRange,
+    Object totalConsumption,
+    Object yearlyConsumption,
+  ) {
+    return 'Your household electricity consumption $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/year ≈ $monthlyConsumption kWh/month) is $consumptionLevel.';
   }
 
   @override
@@ -1396,6 +1412,11 @@ class EhwplusAppLocalizationsId extends EhwplusAppLocalizations {
 
   @override
   String get electricityGenerated => 'Listrik yang dihasilkan';
+
+  @override
+  String electricityGridImportSavings(Object percentage) {
+    return 'With your own generation, you draw about $percentage less electricity from the grid than a comparable average household. Using the electricity you generate helps reduce your carbon footprint and save on electricity costs.';
+  }
 
   @override
   String get enableCounterViewsMerging => 'Menggabungkan meteran listrik dengan nomor meteran yang sama';

@@ -636,6 +636,11 @@ class EhwplusAppLocalizationsPt extends EhwplusAppLocalizations {
   }
 
   @override
+  String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
+    return 'Your household electricity consumption $ofRange amounts to $consumption kWh per year.';
+  }
+
+  @override
   String get consumptionYearlyDetailedAboutSame => 'aproximadamente o mesmo que';
 
   @override
@@ -688,6 +693,17 @@ class EhwplusAppLocalizationsPt extends EhwplusAppLocalizations {
     Object yearlyConsumption,
   ) {
     return 'O seu consumo de gás $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/ano ≈ $monthlyConsumption kWh/mês) $consumptionLevel.';
+  }
+
+  @override
+  String consumptionYearlyDetailedHouseholdElectricity(
+    Object consumptionLevel,
+    Object monthlyConsumption,
+    Object ofRange,
+    Object totalConsumption,
+    Object yearlyConsumption,
+  ) {
+    return 'Your household electricity consumption $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/year ≈ $monthlyConsumption kWh/month) is $consumptionLevel.';
   }
 
   @override
@@ -1392,6 +1408,11 @@ class EhwplusAppLocalizationsPt extends EhwplusAppLocalizations {
 
   @override
   String get electricityGenerated => 'Electricidade produzida';
+
+  @override
+  String electricityGridImportSavings(Object percentage) {
+    return 'With your own generation, you draw about $percentage less electricity from the grid than a comparable average household. Using the electricity you generate helps reduce your carbon footprint and save on electricity costs.';
+  }
 
   @override
   String get enableCounterViewsMerging => 'Resumir os contadores de eletricidade com o mesmo número de contador';

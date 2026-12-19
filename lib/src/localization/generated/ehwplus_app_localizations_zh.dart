@@ -620,6 +620,11 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   }
 
   @override
+  String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
+    return 'Your household electricity consumption $ofRange amounts to $consumption kWh per year.';
+  }
+
+  @override
   String get consumptionYearlyDetailedAboutSame => '大约与';
 
   @override
@@ -672,6 +677,17 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
     Object yearlyConsumption,
   ) {
     return '您的燃气消耗量 $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/年 ≈ $monthlyConsumption kWh/月) $consumptionLevel.';
+  }
+
+  @override
+  String consumptionYearlyDetailedHouseholdElectricity(
+    Object consumptionLevel,
+    Object monthlyConsumption,
+    Object ofRange,
+    Object totalConsumption,
+    Object yearlyConsumption,
+  ) {
+    return 'Your household electricity consumption $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/year ≈ $monthlyConsumption kWh/month) is $consumptionLevel.';
   }
 
   @override
@@ -1362,6 +1378,11 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
 
   @override
   String get electricityGenerated => '发电量';
+
+  @override
+  String electricityGridImportSavings(Object percentage) {
+    return 'With your own generation, you draw about $percentage less electricity from the grid than a comparable average household. Using the electricity you generate helps reduce your carbon footprint and save on electricity costs.';
+  }
 
   @override
   String get enableCounterViewsMerging => '汇总具有相同电表编号的电表';

@@ -639,6 +639,11 @@ class EhwplusAppLocalizationsHi extends EhwplusAppLocalizations {
   }
 
   @override
+  String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
+    return 'Your household electricity consumption $ofRange amounts to $consumption kWh per year.';
+  }
+
+  @override
   String get consumptionYearlyDetailedAboutSame => 'लगभग उसी के समान';
 
   @override
@@ -691,6 +696,17 @@ class EhwplusAppLocalizationsHi extends EhwplusAppLocalizations {
     Object yearlyConsumption,
   ) {
     return 'आपका गैस प्लांट $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/वर्ष ≈ $monthlyConsumption kWh/महीना) $consumptionLevel.';
+  }
+
+  @override
+  String consumptionYearlyDetailedHouseholdElectricity(
+    Object consumptionLevel,
+    Object monthlyConsumption,
+    Object ofRange,
+    Object totalConsumption,
+    Object yearlyConsumption,
+  ) {
+    return 'Your household electricity consumption $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/year ≈ $monthlyConsumption kWh/month) is $consumptionLevel.';
   }
 
   @override
@@ -1394,6 +1410,11 @@ class EhwplusAppLocalizationsHi extends EhwplusAppLocalizations {
 
   @override
   String get electricityGenerated => 'बिजली पैदा की';
+
+  @override
+  String electricityGridImportSavings(Object percentage) {
+    return 'With your own generation, you draw about $percentage less electricity from the grid than a comparable average household. Using the electricity you generate helps reduce your carbon footprint and save on electricity costs.';
+  }
 
   @override
   String get enableCounterViewsMerging => 'एक ही मीटर नंबर वाले बिजली मीटरों को समूहबद्ध करें';

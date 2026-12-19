@@ -1249,6 +1249,12 @@ abstract class EhwplusAppLocalizations {
   /// **'Your electricity consumption {ofRange} amounts to {consumption} kWh per year.'**
   String consumptionYearly(Object consumption, Object ofRange);
 
+  /// No description provided for @consumptionYearlyHouseholdElectricity.
+  ///
+  /// In en, this message translates to:
+  /// **'Your household electricity consumption {ofRange} amounts to {consumption} kWh per year.'**
+  String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange);
+
   /// No description provided for @consumptionYearlyDetailedAboutSame.
   ///
   /// In en, this message translates to:
@@ -1306,6 +1312,18 @@ abstract class EhwplusAppLocalizations {
   /// In en, this message translates to:
   /// **'Your gas consumption {ofRange} ({totalConsumption} kWh ≈ {yearlyConsumption} kWh/year ≈ {monthlyConsumption} kWh/month) is {consumptionLevel}.'**
   String consumptionYearlyDetailedGas(
+    Object consumptionLevel,
+    Object monthlyConsumption,
+    Object ofRange,
+    Object totalConsumption,
+    Object yearlyConsumption,
+  );
+
+  /// No description provided for @consumptionYearlyDetailedHouseholdElectricity.
+  ///
+  /// In en, this message translates to:
+  /// **'Your household electricity consumption {ofRange} ({totalConsumption} kWh ≈ {yearlyConsumption} kWh/year ≈ {monthlyConsumption} kWh/month) is {consumptionLevel}.'**
+  String consumptionYearlyDetailedHouseholdElectricity(
     Object consumptionLevel,
     Object monthlyConsumption,
     Object ofRange,
@@ -2578,6 +2596,12 @@ abstract class EhwplusAppLocalizations {
   /// In en, this message translates to:
   /// **'Generated electricity'**
   String get electricityGenerated;
+
+  /// No description provided for @electricityGridImportSavings.
+  ///
+  /// In en, this message translates to:
+  /// **'With your own generation, you draw about {percentage} less electricity from the grid than a comparable average household. Using the electricity you generate helps reduce your carbon footprint and save on electricity costs.'**
+  String electricityGridImportSavings(Object percentage);
 
   /// No description provided for @enableCounterViewsMerging.
   ///

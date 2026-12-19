@@ -638,6 +638,11 @@ class EhwplusAppLocalizationsDe extends EhwplusAppLocalizations {
   }
 
   @override
+  String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
+    return 'Ihr Haushaltsstromverbrauch $ofRange beträgt auf das Jahr gerechnet $consumption kWh.';
+  }
+
+  @override
   String get consumptionYearlyDetailedAboutSame => 'etwa genauso viel wie';
 
   @override
@@ -690,6 +695,17 @@ class EhwplusAppLocalizationsDe extends EhwplusAppLocalizations {
     Object yearlyConsumption,
   ) {
     return 'Ihr Gasverbrauch $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/Jahr ≈ $monthlyConsumption kWh/Monat) ist $consumptionLevel.';
+  }
+
+  @override
+  String consumptionYearlyDetailedHouseholdElectricity(
+    Object consumptionLevel,
+    Object monthlyConsumption,
+    Object ofRange,
+    Object totalConsumption,
+    Object yearlyConsumption,
+  ) {
+    return 'Ihr Haushaltsstromverbrauch $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/Jahr ≈ $monthlyConsumption kWh/Monat) ist $consumptionLevel.';
   }
 
   @override
@@ -1393,6 +1409,11 @@ class EhwplusAppLocalizationsDe extends EhwplusAppLocalizations {
 
   @override
   String get electricityGenerated => 'Erzeugter Strom';
+
+  @override
+  String electricityGridImportSavings(Object percentage) {
+    return 'Mit selbst erzeugtem Strom beziehen Sie schätzungsweise $percentage weniger Strom aus dem Netz als ein vergleichbarer Durchschnittshaushalt. Der Eigenverbrauch hilft Ihnen, Ihren CO₂-Fußabdruck zu verkleinern und Stromkosten zu sparen.';
+  }
 
   @override
   String get enableCounterViewsMerging => 'Stromzähler mit gleicher Zählernummer zusammenfassen';
