@@ -235,8 +235,7 @@ class EhwplusAppLocalizationsDe extends EhwplusAppLocalizations {
       'Im Schnitt nutzt jede Person in Deutschland täglich 127 Liter Trinkwasser im Haushalt. Die blaue Linie steht für Kaltwasser (60%), die rote Linie für Warmwasser (40%), hochgerechnet auf die Anzahl der Tage des Zeitraums und die Anzahl der Personen.';
 
   @override
-  String get chartHorizontalLines =>
-      'Die gestrichelten horizontalen Linien sollen eine Rückmeldung zum eigenen Verbrauch geben.';
+  String get chartHorizontalLines => 'Die gestrichelten Linien sollen eine Rückmeldung zum eigenen Verbrauch geben.';
 
   @override
   String get chooseActivity => 'Aktivität auswählen';

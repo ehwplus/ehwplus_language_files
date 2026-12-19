@@ -130,7 +130,7 @@
   "chartDottedLinesSeasonal": "Die gestrichelten Kurven stehen für den Vorzeitraum:\n\n- Für die Auswahl \"Letzte 12 Wochen\" erscheinen dann z.B. 24 Wochen. Die gestrichelte Linie bezieht sich dabei auf den gleichen Zeitraum im Vorjahr.\n\n- Für die Auswahl \"Letzte 14 Tage\" bezieht sich die gestrichelte Linie auf die älteren 14 Tage der angezeigten 28 Tage.",
   "chartHorizontalLineElectricityGas": "Die grüne Linie steht für einen sehr guten Verbrauch, die gelbe Linie für einen guten Verbrauch, die rote Linie für den deutschen Durchschnittsverbrauch.",
   "chartHorizontalLineWater": "Im Schnitt nutzt jede Person in Deutschland täglich 127 Liter Trinkwasser im Haushalt. Die blaue Linie steht für Kaltwasser (60%), die rote Linie für Warmwasser (40%), hochgerechnet auf die Anzahl der Tage des Zeitraums und die Anzahl der Personen.",
-  "chartHorizontalLines": "Die gestrichelten horizontalen Linien sollen eine Rückmeldung zum eigenen Verbrauch geben.",
+  "chartHorizontalLines": "Die gestrichelten Linien sollen eine Rückmeldung zum eigenen Verbrauch geben.",
   "chooseActivity": "Aktivität auswählen",
   "chooseActivityIcon": "Symbol auswählen",
   "coldWater": "Kaltwasser",
