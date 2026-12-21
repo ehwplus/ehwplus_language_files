@@ -382,14 +382,13 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   String get logShareFailed => '无法共享日志。请重试。';
 
   @override
-  String get logShareMail => 'Send by email';
+  String get logShareMail => '通过电子邮件发送';
 
   @override
-  String get logShareOther => 'Share another way';
+  String get logShareOther => '分享另一种方式';
 
   @override
-  String get logMailFailed =>
-      'Email with an attachment is unavailable or could not be opened. You can share the logs another way.';
+  String get logMailFailed => '带有附件的电子邮件无法使用或无法打开。您可以通过其他方式分享日志。';
 
   @override
   String get commonUpdateNow => '立即更新';
@@ -621,7 +620,7 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
 
   @override
   String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
-    return 'Your household electricity consumption $ofRange amounts to $consumption kWh per year.';
+    return '您家中的用电量$ofRange为每年$consumption千瓦时。';
   }
 
   @override
@@ -687,7 +686,7 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
     Object totalConsumption,
     Object yearlyConsumption,
   ) {
-    return 'Your household electricity consumption $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/year ≈ $monthlyConsumption kWh/month) is $consumptionLevel.';
+    return '您家中的用电量$ofRange（$totalConsumption千瓦时 ≈ $yearlyConsumption千瓦时/年 ≈ $monthlyConsumption千瓦时/月）属于$consumptionLevel级别。';
   }
 
   @override
@@ -791,72 +790,71 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   }
 
   @override
-  String get contractPaymentAdd => 'Add payment';
+  String get contractPaymentAdd => '添加付款方式';
 
   @override
-  String get contractPaymentAmount => 'Amount';
+  String get contractPaymentAmount => '金额';
 
   @override
   String contractPaymentChangeCount(int count) {
-    return 'Advance payments affected in the list: $count';
+    return '列表中受影响的预付款：$count';
   }
 
   @override
-  String get contractPaymentDelete => 'Delete this payment?';
+  String get contractPaymentDelete => '删除这笔付款吗？';
 
   @override
-  String get contractPaymentFinalInvoice => 'Final invoice';
+  String get contractPaymentFinalInvoice => '最终发票';
 
   @override
   String contractPaymentFromDate(String date) {
-    return 'From $date';
+    return '自 $date 起';
   }
 
   @override
-  String get contractPaymentOther => 'Other payment';
+  String get contractPaymentOther => '其他支付方式';
 
   @override
-  String get contractPaymentPaid => 'Paid';
+  String get contractPaymentPaid => '已支付';
 
   @override
-  String get contractPaymentPlan => 'Payment schedule';
+  String get contractPaymentPlan => '付款时间表';
 
   @override
-  String get contractPaymentPlanDelete => 'Delete payment schedule';
+  String get contractPaymentPlanDelete => '删除付款计划';
 
   @override
-  String get contractPaymentPlanDeleteConfirmation =>
-      'All advance payments for this contract will be deleted. Other payments and the final invoice will be kept.';
+  String get contractPaymentPlanDeleteConfirmation => '本合同的所有预付款项都将被删除。其他款项和最终发票将予以保留。';
 
   @override
-  String get contractPaymentRhythm => 'Frequency';
+  String get contractPaymentRhythm => '频率';
 
   @override
-  String get contractPaymentRefundInput => 'Enter a negative amount for a refund.';
+  String get contractPaymentRefundInput => '如需退款，请输入负数金额。';
 
   @override
-  String get contractPaymentSaveFailed => 'The payment changes could not be saved.';
+  String get contractPaymentSaveFailed => '无法保存付款信息变更。';
 
   @override
-  String get contractPaymentTotal => 'Total payments';
+  String get contractPaymentTotal => '付款总额';
 
   @override
-  String get contractPaymentWholePeriod => 'Entire contract period';
+  String get contractPaymentWholePeriod => '整个合同期限';
 
   @override
-  String get contractPaymentWholePeriodHint => 'Also changes advance payments already made.';
+  String get contractPaymentWholePeriodHint => '此外，还对已支付的预付款进行了调整。';
 
   @override
-  String get contractPaymentsNeedStart => 'Enter the contract start date to manage payments.';
+  String get contractPaymentsNeedStart => '请输入合同起始日期以管理付款。';
 
   @override
-  String get contractPaymentsPaid => 'Payments made';
+  String get contractPaymentsPaid => '已支付的款项';
 
   @override
-  String get contractPaymentsPlanned => 'Upcoming payments';
+  String get contractPaymentsPlanned => '即将到期的付款';
 
   @override
-  String get contractPaymentsTitle => 'Past and upcoming payments';
+  String get contractPaymentsTitle => '已支付和待支付款项';
 
   @override
   String get contractStart => '合同开始日期';
@@ -910,7 +908,7 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   String get corresponds => '对应';
 
   @override
-  String get costOverviewPaymentAllocation => 'Prorated payments';
+  String get costOverviewPaymentAllocation => '按比例分摊的付款';
 
   @override
   String get costOverviewAdvancePaymentsBar => '预付款';
@@ -925,15 +923,14 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => '节余摘要';
 
   @override
-  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+  String get costSummaryPvSavings => '预计节省的电费';
 
   @override
   String get costSummaryPvSavingsWithFeedInExplanation =>
-      'The estimated electricity cost savings are based on the assumption that, apart from the electricity fed into the grid, all of the solar electricity generated was used by the household. The savings are calculated based on the feed-in tariff and the standard electricity contract.';
+      '预计的电费节省额是基于以下假设得出的：除并入电网的电量外，所产生的全部太阳能电力均由该家庭使用。节省额是根据上网电价和标准电力合同计算得出的。';
 
   @override
-  String get costSummaryPvSavingsExplanation =>
-      'The estimated electricity cost savings are based on the assumption that all the solar power generated was used by the household. The savings are calculated based on the standard electricity contract.';
+  String get costSummaryPvSavingsExplanation => '预计的电费节省额是基于以下假设：家庭所产生的所有太阳能电力均由该家庭使用。节省额是根据标准电力合同计算得出的。';
 
   @override
   String get costSummaryYield => '报酬价格/-基本价格';
@@ -1095,34 +1092,33 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   String get counterName => '柜台名称';
 
   @override
-  String get counterMove => 'Move counter';
+  String get counterMove => '移动计数器';
 
   @override
-  String get counterMoveAction => 'Move';
+  String get counterMoveAction => '移动';
 
   @override
   String counterMoveConfirm(String source, String destination) {
-    return 'The counter and its readings will be moved from “$source” to “$destination”. Room and contract assignments do not move with it.';
+    return '该计数器及其读数将从“$source”迁移至“$destination”。房间和合同分配信息不会随其一起迁移。';
   }
 
   @override
-  String get counterMoveDestination => 'Destination object';
+  String get counterMoveDestination => '目标对象';
 
   @override
-  String get counterMoveFailed => 'The counter could not be moved. Check both objects and try again.';
+  String get counterMoveFailed => '无法移动该柜台。请检查这两个物体，然后重试。';
 
   @override
-  String get counterMoveLinked =>
-      'Remove links to other counters, activities or object-specific smart meter services before moving this counter.';
+  String get counterMoveLinked => '在移动该电表之前，请先删除指向其他电表、活动或特定对象的智能电表服务的链接。';
 
   @override
   String counterMoveSelectDestination(String source) {
-    return 'Choose where to move the counter from “$source”.';
+    return '从“$source”中选择计数器的移动源。';
   }
 
   @override
   String counterMoveSuccess(String source, String destination) {
-    return 'The counter was moved from “$source” to “$destination”.';
+    return '计数器已从“$source”移动到“$destination”。';
   }
 
   @override
@@ -1326,62 +1322,57 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   String get electricityConsumption => '功耗';
 
   @override
-  String get electricityAutarkyTitle => 'Estimated energy self-sufficiency';
+  String get electricityAutarkyTitle => '预计能源自给率';
 
   @override
-  String get electricityAutarkyBalanceTitle => 'Electricity balance';
+  String get electricityAutarkyBalanceTitle => '电力平衡';
 
   @override
-  String get electricityAutarkyHouseholdConsumption => 'Household use';
+  String get electricityAutarkyHouseholdConsumption => '家庭用途';
 
   @override
-  String get electricityAutarkyShareLabel => 'Self-sufficiency';
+  String get electricityAutarkyShareLabel => '自给自足';
 
   @override
   String get electricityAutarkyTrendExplanation =>
-      'Above zero, grid import and self-consumed solar power make up household electricity use. Below zero, the bars show electricity fed into the grid in kWh. Tap a household use bar to see its estimated self-sufficiency.';
+      '零轴上方，家庭用电由并网电量和自用太阳能发电构成。零轴下方，柱状图显示了并入电网的电量（单位：千瓦时）。点击某户家庭的用电柱状图，即可查看其估算的自给率。';
 
   @override
-  String get electricityAutarkyPvGeneration => 'Solar generation';
+  String get electricityAutarkyPvGeneration => '太阳能发电';
 
   @override
-  String get electricityAutarkyGridExport => 'Grid export';
+  String get electricityAutarkyGridExport => '网格导出';
 
   @override
-  String get electricityAutarkyGridImport => 'Grid import';
+  String get electricityAutarkyGridImport => '网格导入';
 
   @override
-  String get electricityAutarkyGridImportCost => 'Grid import cost';
+  String get electricityAutarkyGridImportCost => '电网进口成本';
 
   @override
-  String get electricityAutarkyGridExportRevenue => 'Feed-in remuneration';
+  String get electricityAutarkyGridExportRevenue => '上网电价';
 
   @override
-  String get electricityAutarkyMissingReadings =>
-      'There are insufficient overlapping readings for the electricity meters included in this period.';
+  String get electricityAutarkyMissingReadings => '该期间内，所包含的电表的重叠读数不足。';
 
   @override
-  String get electricityAutarkyInvalidBalance =>
-      'The electricity values do not balance. Check the readings for generation, grid export, and grid import.';
+  String get electricityAutarkyInvalidBalance => '电量数据不平衡。请检查发电量、向电网输送电量和从电网接收电量的读数。';
 
   @override
-  String get electricityAutarkyZeroConsumption =>
-      'Self-sufficiency cannot be calculated when total consumption is 0 kWh.';
+  String get electricityAutarkyZeroConsumption => '当总消耗量为 0 千瓦时，无法计算自给率。';
 
   @override
-  String get electricityAutarkyStorageAssumption =>
-      'The estimate uses the days covered by all included meters. It does not account separately for battery losses or changes in charge level.';
+  String get electricityAutarkyStorageAssumption => '该估算值基于所有纳入统计的电表所记录的天数。它并未单独考虑电池损耗或电量水平的变化。';
 
   @override
-  String get electricityAutarkyNoFeedInAssumption =>
-      'With no feed-in meter included, the estimate assumes 0 kWh fed into the grid.';
+  String get electricityAutarkyNoFeedInAssumption => '由于未包含并网电表，该估算值假设并入电网的电量为 0 千瓦时。';
 
   @override
   String get electricityGenerated => '发电量';
 
   @override
   String electricityGridImportSavings(Object percentage) {
-    return 'With your own generation, you draw about $percentage less electricity from the grid than a comparable average household. Using the electricity you generate helps reduce your carbon footprint and save on electricity costs.';
+    return '通过自发电，您从电网获取的电量比同类普通家庭少约$percentage。使用自发电不仅有助于减少碳足迹，还能节省电费。';
   }
 
   @override
@@ -1456,6 +1447,102 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
 
   @override
   String get exportOptionReadingsTitle => '读取数值';
+
+  @override
+  String get exportPdfWhatToExport => 'PDF文件应包含哪些内容？';
+
+  @override
+  String get exportPdfStatistics => '统计数据';
+
+  @override
+  String get exportPdfStatisticsSubtitle => '一份简明扼要的月度消费与开支概览。';
+
+  @override
+  String get exportPdfStatisticsBillingNotice => '注：本报告仅供参考，不适用于计费。EHW+ Services GmbH 对计算结果的准确性不承担任何责任。';
+
+  @override
+  String get exportPdfOriginalData => '原始数据';
+
+  @override
+  String get exportPdfOriginalDataSubtitle => '记录的表读数或用量记录。';
+
+  @override
+  String get exportPdfStatisticsScope => '应该显示哪些统计数据？';
+
+  @override
+  String get exportPdfTotalStatistics => '总体统计数据';
+
+  @override
+  String get exportPdfIndividualCounters => '独立电表';
+
+  @override
+  String get exportPdfSelectCounters => '选择仪表';
+
+  @override
+  String get exportPdfSelectedPeriod => '时期';
+
+  @override
+  String get exportPdfWhichPeriod => '哪个时期？';
+
+  @override
+  String get exportPdfLastQuarter => '上个季度';
+
+  @override
+  String get exportPdfCurrentYear => '本年度';
+
+  @override
+  String get exportPdfAllTime => '有史以来';
+
+  @override
+  String get exportPdfSubmittedReadingsOnly => '仅限提交给服务提供商的读数';
+
+  @override
+  String get exportPdfNoData => '所选时间段内没有相关数据。';
+
+  @override
+  String get exportPdfCreatedWith => '使用 EHW+ 创建';
+
+  @override
+  String get exportPdfTotal => '总计';
+
+  @override
+  String get exportPdfPeriodTotal => '本期合计';
+
+  @override
+  String get exportPdfEnergy => '能源';
+
+  @override
+  String get exportPdfHeating => '供暖';
+
+  @override
+  String get exportPdfWater => '水';
+
+  @override
+  String get exportPdfVariableCosts => '按使用量计费';
+
+  @override
+  String get exportPdfVariableYield => '基于使用量的收益';
+
+  @override
+  String get exportPdfFixedCosts => '固定成本';
+
+  @override
+  String get exportPdfFixedAmount => '固定金额';
+
+  @override
+  String get exportPdfTariffDetails => '资费详情';
+
+  @override
+  String get exportPdfWasteWaterPrice => '污水费';
+
+  @override
+  String get exportPdfStormwaterFee => '雨水费';
+
+  @override
+  String get exportPdfWithoutFactor => '无因子';
+
+  @override
+  String get exportPdfWithFactor => '带因子';
 
   @override
   String get exportTabHowToExport => '您想如何导出数据？';
@@ -1761,14 +1848,13 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   String get homeAssistantHistoricalConsumptionsTitle => 'EHW+ 的历史消耗量';
 
   @override
-  String get homeAssistantImportFromConfirmation =>
-      'The consumption history for this meter will be rebuilt from Home Assistant using the selected start time. Existing values before this time will be removed.';
+  String get homeAssistantImportFromConfirmation => '该电表的用电记录将根据所选的起始时间，通过Home Assistant重新生成。此时间之前的现有数据将被删除。';
 
   @override
-  String get homeAssistantImportFrom => 'Use values from';
+  String get homeAssistantImportFrom => '使用来自';
 
   @override
-  String get homeAssistantImportAllHistory => 'All available history';
+  String get homeAssistantImportAllHistory => '所有可用的历史记录';
 
   @override
   String get homeAssistantLinkSensor => '链接传感器';
@@ -2724,43 +2810,43 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   }
 
   @override
-  String get purchasesSettingsTitle => 'Purchases';
+  String get purchasesSettingsTitle => '购买';
 
   @override
-  String get purchasesOnDevice => 'Available on this device';
+  String get purchasesOnDevice => '可在该设备上使用';
 
   @override
-  String get purchasesCloudDownloaded => 'Downloaded from EHW+ Cloud';
+  String get purchasesCloudDownloaded => '从EHW+云端下载';
 
   @override
-  String get purchasesCloudNotLoaded => 'Not downloaded yet';
+  String get purchasesCloudNotLoaded => '尚未下载';
 
   @override
-  String get purchasesCloudUploaded => 'Uploaded to EHW+ Cloud';
+  String get purchasesCloudUploaded => '已上传至EHW+云端';
 
   @override
-  String get purchasesCloudUploadFailed => 'Upload failed';
+  String get purchasesCloudUploadFailed => '上传失败';
 
   @override
-  String get purchasesCloudSignInHint => 'Back up purchases across devices';
+  String get purchasesCloudSignInHint => '在不同设备上备份购买内容';
 
   @override
-  String get purchasesOnDeviceShort => 'On device';
+  String get purchasesOnDeviceShort => '在设备上';
 
   @override
-  String get purchasesCloudDownloadedShort => 'Downloaded';
+  String get purchasesCloudDownloadedShort => '已下载';
 
   @override
-  String get purchasesCloudUploadedShort => 'Uploaded';
+  String get purchasesCloudUploadedShort => '已上传';
 
   @override
   String get purchasesUpgrade => '升级';
 
   @override
-  String get purchasesDebugCheckout => 'Select checkout for debugging';
+  String get purchasesDebugCheckout => '选择“结账”进行调试';
 
   @override
-  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+  String get purchasesDebugCheckoutAutomatic => '自动';
 
   @override
   String get purchasesDebugCheckoutStripe => 'Stripe';
@@ -2981,11 +3067,10 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   String get settingColor => '颜色';
 
   @override
-  String get settingCounterColor => 'Color for this counter';
+  String get settingCounterColor => '此计数器的颜色';
 
   @override
-  String get settingCounterColorDescription =>
-      'If you do not like the default colour for this counter, you can assign a different colour.';
+  String get settingCounterColorDescription => '如果您不喜欢此计数器的默认颜色，可以为其指定其他颜色。';
 
   @override
   String get settingCounterTypeColor => '此计数器类型的颜色';
@@ -3036,7 +3121,7 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   String get settingShowHeatmap => '显示热图';
 
   @override
-  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+  String get settingShowOutdoorTemperature => '使用室外温度';
 
   @override
   String get settingShowPreliminaryCurve => '显示初步曲线';
@@ -3907,16 +3992,16 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   }
 
   @override
-  String get appUpdateRequiredTitle => 'Update required';
+  String get appUpdateRequiredTitle => '需要更新';
 
   @override
-  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+  String get appUpdateRequiredMessage => '请更新EHW+，以便继续使用该应用。';
 
   @override
-  String get appUpdateRequiredOpenStore => 'Update now';
+  String get appUpdateRequiredOpenStore => '立即更新';
 
   @override
-  String get appUpdateRequiredCheckAgain => 'Check again';
+  String get appUpdateRequiredCheckAgain => '请再次检查';
 
   @override
   String get updateObjectName => '更改对象名称';
@@ -4501,7 +4586,7 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   String get syncProviderEhwPlusSummary => '使用您的EHW+账户将数据存储在EHW+云端。无需Google Drive即可在您的各设备上使用。若使用EHW+登录，效果最佳。';
 
   @override
-  String get syncNoSubscription => 'No subscription';
+  String get syncNoSubscription => '无需订阅';
 
   @override
   String get syncProviderGoogleDetails =>
@@ -5233,33 +5318,31 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
 
   @override
   String wearReadingBelowPrevious(String reading, String previous) {
-    return 'Your reading ($reading) is below the latest reading on your phone ($previous). Please check both readings.';
+    return '您的读数（$reading）低于手机上的最新读数（$previous）。请核对这两个读数。';
   }
 
   @override
   String wearReadingAbovePrevious(String reading, String previous) {
-    return 'Your reading ($reading) is above the latest reading on your phone ($previous) although this meter counts backwards. Please check both readings.';
+    return '您的读数（$reading）高于手机上的最新读数（$previous），尽管该电表是倒计时的。请核对这两个读数。';
   }
 
   @override
   String wearReadingDateConflict(String readingDate, String previousDate) {
-    return 'Your reading ($readingDate) is not newer than the latest reading on your phone ($previousDate). Please check both readings.';
+    return '您的读数（$readingDate）并未比手机上的最新读数（$previousDate）更新。请核对这两个读数。';
   }
 
   @override
-  String get wearReadingConfigurationChanged =>
-      'The meter configuration has changed. Please check this reading in EHW+ on your phone.';
+  String get wearReadingConfigurationChanged => '电表配置已发生变更。请在手机上的EHW+应用中查看该读数。';
 
   @override
-  String get wearDiscardReading => 'Discard reading';
+  String get wearDiscardReading => '跳过阅读';
 
   @override
-  String get wearDiscardReadingConfirmation =>
-      'Discard this entry and any pending transmission? Readings already saved on your phone will be kept.';
+  String get wearDiscardReadingConfirmation => '是否要删除此条目及任何待发送的数据？手机上已保存的读数将予以保留。';
 
   @override
-  String get wearDiscardUpdatePhone => 'Update EHW+ on your phone to discard a saved reading.';
+  String get wearDiscardUpdatePhone => '请在手机上更新EHW+，以删除已保存的读数。';
 
   @override
-  String get wearDiscardPending => 'Discarding reading. The request will sync when your phone is connected.';
+  String get wearDiscardPending => '已忽略该消息。当您的手机连接上网络时，该请求将自动同步。';
 }

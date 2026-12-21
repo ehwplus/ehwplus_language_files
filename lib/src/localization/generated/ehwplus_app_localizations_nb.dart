@@ -391,14 +391,14 @@ class EhwplusAppLocalizationsNb extends EhwplusAppLocalizations {
   String get logShareFailed => 'Loggfilene kunne ikke deles. Prøv på nytt.';
 
   @override
-  String get logShareMail => 'Send by email';
+  String get logShareMail => 'Send via e-post';
 
   @override
-  String get logShareOther => 'Share another way';
+  String get logShareOther => 'Del på en annen måte';
 
   @override
   String get logMailFailed =>
-      'Email with an attachment is unavailable or could not be opened. You can share the logs another way.';
+      'E-posten med vedlegget er utilgjengelig eller kunne ikke åpnes. Du kan dele loggene på en annen måte.';
 
   @override
   String get commonUpdateNow => 'Oppdater nå';
@@ -637,7 +637,7 @@ class EhwplusAppLocalizationsNb extends EhwplusAppLocalizations {
 
   @override
   String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
-    return 'Your household electricity consumption $ofRange amounts to $consumption kWh per year.';
+    return 'Strømforbruket i husholdningen din $ofRange utgjør $consumption kWh per år.';
   }
 
   @override
@@ -703,7 +703,7 @@ class EhwplusAppLocalizationsNb extends EhwplusAppLocalizations {
     Object totalConsumption,
     Object yearlyConsumption,
   ) {
-    return 'Your household electricity consumption $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/year ≈ $monthlyConsumption kWh/month) is $consumptionLevel.';
+    return 'Strømforbruket i husholdningen din $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/år ≈ $monthlyConsumption kWh/måned) ligger på $consumptionLevel.';
   }
 
   @override
@@ -814,72 +814,72 @@ class EhwplusAppLocalizationsNb extends EhwplusAppLocalizations {
   }
 
   @override
-  String get contractPaymentAdd => 'Add payment';
+  String get contractPaymentAdd => 'Legg til betaling';
 
   @override
-  String get contractPaymentAmount => 'Amount';
+  String get contractPaymentAmount => 'Beløp';
 
   @override
   String contractPaymentChangeCount(int count) {
-    return 'Advance payments affected in the list: $count';
+    return 'Forskuddsbetalinger som er berørt i listen: $count';
   }
 
   @override
-  String get contractPaymentDelete => 'Delete this payment?';
+  String get contractPaymentDelete => 'Skal denne betalingen slettes?';
 
   @override
-  String get contractPaymentFinalInvoice => 'Final invoice';
+  String get contractPaymentFinalInvoice => 'Sluttregning';
 
   @override
   String contractPaymentFromDate(String date) {
-    return 'From $date';
+    return 'Fra $date';
   }
 
   @override
-  String get contractPaymentOther => 'Other payment';
+  String get contractPaymentOther => 'Annen betalingsmåte';
 
   @override
-  String get contractPaymentPaid => 'Paid';
+  String get contractPaymentPaid => 'Betalt';
 
   @override
-  String get contractPaymentPlan => 'Payment schedule';
+  String get contractPaymentPlan => 'Betalingsplan';
 
   @override
-  String get contractPaymentPlanDelete => 'Delete payment schedule';
+  String get contractPaymentPlanDelete => 'Slett betalingsplan';
 
   @override
   String get contractPaymentPlanDeleteConfirmation =>
-      'All advance payments for this contract will be deleted. Other payments and the final invoice will be kept.';
+      'Alle forskuddsbetalinger knyttet til denne kontrakten vil bli slettet. Øvrige betalinger og sluttfakturaen vil bli beholdt.';
 
   @override
-  String get contractPaymentRhythm => 'Frequency';
+  String get contractPaymentRhythm => 'Frekvens';
 
   @override
-  String get contractPaymentRefundInput => 'Enter a negative amount for a refund.';
+  String get contractPaymentRefundInput => 'Skriv inn et negativt beløp for å få en refusjon.';
 
   @override
-  String get contractPaymentSaveFailed => 'The payment changes could not be saved.';
+  String get contractPaymentSaveFailed => 'Betalingsendringene kunne ikke lagres.';
 
   @override
-  String get contractPaymentTotal => 'Total payments';
+  String get contractPaymentTotal => 'Totale utbetalinger';
 
   @override
-  String get contractPaymentWholePeriod => 'Entire contract period';
+  String get contractPaymentWholePeriod => 'Hele kontraktsperioden';
 
   @override
-  String get contractPaymentWholePeriodHint => 'Also changes advance payments already made.';
+  String get contractPaymentWholePeriodHint => 'Dette påvirker også forskuddsbetalinger som allerede er foretatt.';
 
   @override
-  String get contractPaymentsNeedStart => 'Enter the contract start date to manage payments.';
+  String get contractPaymentsNeedStart => 'Angi kontraktens startdato for å administrere betalinger.';
 
   @override
-  String get contractPaymentsPaid => 'Payments made';
+  String get contractPaymentsPaid => 'Foretatte betalinger';
 
   @override
-  String get contractPaymentsPlanned => 'Upcoming payments';
+  String get contractPaymentsPlanned => 'Kommende betalinger';
 
   @override
-  String get contractPaymentsTitle => 'Past and upcoming payments';
+  String get contractPaymentsTitle => 'Tidligere og kommende betalinger';
 
   @override
   String get contractStart => 'Kontraktens startdato';
@@ -933,7 +933,7 @@ class EhwplusAppLocalizationsNb extends EhwplusAppLocalizations {
   String get corresponds => 'tilsvarer';
 
   @override
-  String get costOverviewPaymentAllocation => 'Prorated payments';
+  String get costOverviewPaymentAllocation => 'Pro rata-betalinger';
 
   @override
   String get costOverviewAdvancePaymentsBar => 'Forskuddsbetalinger';
@@ -948,15 +948,15 @@ class EhwplusAppLocalizationsNb extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => 'Sammendrag av besparelser';
 
   @override
-  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+  String get costSummaryPvSavings => 'Anslåtte besparelser på strømkostnadene';
 
   @override
   String get costSummaryPvSavingsWithFeedInExplanation =>
-      'The estimated electricity cost savings are based on the assumption that, apart from the electricity fed into the grid, all of the solar electricity generated was used by the household. The savings are calculated based on the feed-in tariff and the standard electricity contract.';
+      'De anslåtte besparelsene på strømkostnadene er basert på antakelsen om at all solenergi som ble produsert, bortsett fra den som ble matet inn i nettet, ble brukt av husholdningen. Besparelsene er beregnet ut fra innmatingstariffen og standard strømavtalen.';
 
   @override
   String get costSummaryPvSavingsExplanation =>
-      'The estimated electricity cost savings are based on the assumption that all the solar power generated was used by the household. The savings are calculated based on the standard electricity contract.';
+      'De anslåtte besparelsene på strømkostnadene er basert på antakelsen om at all den produserte solenergien ble brukt av husholdningen. Besparelsene er beregnet ut fra standard strømavtalen.';
 
   @override
   String get costSummaryYield => 'Vederlagspris/-grunnpris';
@@ -1121,34 +1121,34 @@ class EhwplusAppLocalizationsNb extends EhwplusAppLocalizations {
   String get counterName => 'Tellernavn';
 
   @override
-  String get counterMove => 'Move counter';
+  String get counterMove => 'Flytt teller';
 
   @override
-  String get counterMoveAction => 'Move';
+  String get counterMoveAction => 'Flytt';
 
   @override
   String counterMoveConfirm(String source, String destination) {
-    return 'The counter and its readings will be moved from “$source” to “$destination”. Room and contract assignments do not move with it.';
+    return 'Telleren og måleverdiene vil bli flyttet fra «$source» til «$destination». Rom- og kontraktstildelinger flyttes ikke sammen med den.';
   }
 
   @override
-  String get counterMoveDestination => 'Destination object';
+  String get counterMoveDestination => 'Målobjekt';
 
   @override
-  String get counterMoveFailed => 'The counter could not be moved. Check both objects and try again.';
+  String get counterMoveFailed => 'Tellerplaten kunne ikke flyttes. Sjekk begge gjenstandene og prøv på nytt.';
 
   @override
   String get counterMoveLinked =>
-      'Remove links to other counters, activities or object-specific smart meter services before moving this counter.';
+      'Fjern lenker til andre målere, aktiviteter eller objektspesifikke smartmåler-tjenester før du flytter denne måleren.';
 
   @override
   String counterMoveSelectDestination(String source) {
-    return 'Choose where to move the counter from “$source”.';
+    return 'Velg hvor telleren skal flyttes fra «$source».';
   }
 
   @override
   String counterMoveSuccess(String source, String destination) {
-    return 'The counter was moved from “$source” to “$destination”.';
+    return 'Telleren ble flyttet fra «$source» til «$destination».';
   }
 
   @override
@@ -1355,62 +1355,62 @@ class EhwplusAppLocalizationsNb extends EhwplusAppLocalizations {
   String get electricityConsumption => 'Strømforbruk';
 
   @override
-  String get electricityAutarkyTitle => 'Estimated energy self-sufficiency';
+  String get electricityAutarkyTitle => 'Anslått energiselvforsyning';
 
   @override
-  String get electricityAutarkyBalanceTitle => 'Electricity balance';
+  String get electricityAutarkyBalanceTitle => 'Strømbalanse';
 
   @override
-  String get electricityAutarkyHouseholdConsumption => 'Household use';
+  String get electricityAutarkyHouseholdConsumption => 'Bruk i husholdningen';
 
   @override
-  String get electricityAutarkyShareLabel => 'Self-sufficiency';
+  String get electricityAutarkyShareLabel => 'Selvforsyning';
 
   @override
   String get electricityAutarkyTrendExplanation =>
-      'Above zero, grid import and self-consumed solar power make up household electricity use. Below zero, the bars show electricity fed into the grid in kWh. Tap a household use bar to see its estimated self-sufficiency.';
+      'Når temperaturen er over null, utgjøres husholdningens strømforbruk av strøm fra nettet og egenforbruket av solenergi. Når temperaturen er under null, viser stolpene strøm som mates inn i nettet i kWh. Trykk på en stolpe for husholdningsforbruk for å se den anslåtte selvforsyningsgraden.';
 
   @override
-  String get electricityAutarkyPvGeneration => 'Solar generation';
+  String get electricityAutarkyPvGeneration => 'Solkraftproduksjon';
 
   @override
-  String get electricityAutarkyGridExport => 'Grid export';
+  String get electricityAutarkyGridExport => 'Eksport til tabell';
 
   @override
-  String get electricityAutarkyGridImport => 'Grid import';
+  String get electricityAutarkyGridImport => 'Import fra nettet';
 
   @override
-  String get electricityAutarkyGridImportCost => 'Grid import cost';
+  String get electricityAutarkyGridImportCost => 'Kostnad ved import fra nettet';
 
   @override
-  String get electricityAutarkyGridExportRevenue => 'Feed-in remuneration';
+  String get electricityAutarkyGridExportRevenue => 'Innmatingsgodtgjørelse';
 
   @override
   String get electricityAutarkyMissingReadings =>
-      'There are insufficient overlapping readings for the electricity meters included in this period.';
+      'Det er ikke nok overlappende avlesninger for strømmålerne som inngår i denne perioden.';
 
   @override
   String get electricityAutarkyInvalidBalance =>
-      'The electricity values do not balance. Check the readings for generation, grid export, and grid import.';
+      'Strømverdiene stemmer ikke overens. Kontroller måleverdiene for produksjon, eksport til nettet og import fra nettet.';
 
   @override
   String get electricityAutarkyZeroConsumption =>
-      'Self-sufficiency cannot be calculated when total consumption is 0 kWh.';
+      'Selvforsyningsgraden kan ikke beregnes når det totale forbruket er 0 kWh.';
 
   @override
   String get electricityAutarkyStorageAssumption =>
-      'The estimate uses the days covered by all included meters. It does not account separately for battery losses or changes in charge level.';
+      'Estimatet tar utgangspunkt i antall dager som dekkes av alle inkluderte målere. Det tar ikke separat hensyn til batteritap eller endringer i ladningsnivået.';
 
   @override
   String get electricityAutarkyNoFeedInAssumption =>
-      'With no feed-in meter included, the estimate assumes 0 kWh fed into the grid.';
+      'Siden det ikke følger med noen innmatingsteller, forutsetter beregningen at det mates inn 0 kWh til nettet.';
 
   @override
   String get electricityGenerated => 'Generert elektrisitet';
 
   @override
   String electricityGridImportSavings(Object percentage) {
-    return 'With your own generation, you draw about $percentage less electricity from the grid than a comparable average household. Using the electricity you generate helps reduce your carbon footprint and save on electricity costs.';
+    return 'Med din egen strømproduksjon bruker du omtrent $percentage mindre strøm fra strømnettet enn en sammenlignbar gjennomsnittshusholdning. Ved å bruke strømmen du selv produserer, bidrar du til å redusere ditt karbonavtrykk og spare på strømkostnadene.';
   }
 
   @override
@@ -1487,6 +1487,103 @@ class EhwplusAppLocalizationsNb extends EhwplusAppLocalizations {
 
   @override
   String get exportOptionReadingsTitle => 'Lese verdier';
+
+  @override
+  String get exportPdfWhatToExport => 'Hva bør PDF-filen inneholde?';
+
+  @override
+  String get exportPdfStatistics => 'Statistikk';
+
+  @override
+  String get exportPdfStatisticsSubtitle => 'En oversiktlig månedlig oversikt over forbruk og kostnader.';
+
+  @override
+  String get exportPdfStatisticsBillingNotice =>
+      'Merk: Denne rapporten er kun ment som informasjon og egner seg ikke til fakturering. EHW+ Services GmbH påtar seg ikke ansvar for nøyaktigheten av beregningene.';
+
+  @override
+  String get exportPdfOriginalData => 'Opprinnelige data';
+
+  @override
+  String get exportPdfOriginalDataSubtitle => 'Registrerte måleravlesninger eller forbruksoppføringer.';
+
+  @override
+  String get exportPdfStatisticsScope => 'Hvilke statistikker bør vises?';
+
+  @override
+  String get exportPdfTotalStatistics => 'Samlet statistikk';
+
+  @override
+  String get exportPdfIndividualCounters => 'Individuelle målere';
+
+  @override
+  String get exportPdfSelectCounters => 'Velg målere';
+
+  @override
+  String get exportPdfSelectedPeriod => 'Periode';
+
+  @override
+  String get exportPdfWhichPeriod => 'Hvilken periode?';
+
+  @override
+  String get exportPdfLastQuarter => 'Forrige kvartal';
+
+  @override
+  String get exportPdfCurrentYear => 'Inngående år';
+
+  @override
+  String get exportPdfAllTime => 'Gjennom tidene';
+
+  @override
+  String get exportPdfSubmittedReadingsOnly => 'Kun målinger som er sendt inn til leverandøren';
+
+  @override
+  String get exportPdfNoData => 'Det foreligger ingen data for den valgte perioden.';
+
+  @override
+  String get exportPdfCreatedWith => 'Laget med EHW+';
+
+  @override
+  String get exportPdfTotal => 'Totalt';
+
+  @override
+  String get exportPdfPeriodTotal => 'Totalt for perioden';
+
+  @override
+  String get exportPdfEnergy => 'Energi';
+
+  @override
+  String get exportPdfHeating => 'Oppvarming';
+
+  @override
+  String get exportPdfWater => 'Vann';
+
+  @override
+  String get exportPdfVariableCosts => 'Forbruksbaserte kostnader';
+
+  @override
+  String get exportPdfVariableYield => 'Brukbaserte inntekter';
+
+  @override
+  String get exportPdfFixedCosts => 'Faste kostnader';
+
+  @override
+  String get exportPdfFixedAmount => 'Fast beløp';
+
+  @override
+  String get exportPdfTariffDetails => 'Detaljer om takster';
+
+  @override
+  String get exportPdfWasteWaterPrice => 'Avløpsavgift';
+
+  @override
+  String get exportPdfStormwaterFee => 'Avgift for overvann';
+
+  @override
+  String get exportPdfWithoutFactor => 'Uten faktor';
+
+  @override
+  String get exportPdfWithFactor => 'Med faktor';
 
   @override
   String get exportTabHowToExport => 'Hvordan vil du eksportere dataene?';
@@ -1803,13 +1900,13 @@ class EhwplusAppLocalizationsNb extends EhwplusAppLocalizations {
 
   @override
   String get homeAssistantImportFromConfirmation =>
-      'The consumption history for this meter will be rebuilt from Home Assistant using the selected start time. Existing values before this time will be removed.';
+      'Forbrukshistorikken for denne måleren vil bli gjenopprettet fra Home Assistant, basert på den valgte starttidspunktet. Eksisterende verdier fra før dette tidspunktet vil bli slettet.';
 
   @override
-  String get homeAssistantImportFrom => 'Use values from';
+  String get homeAssistantImportFrom => 'Bruk verdier fra';
 
   @override
-  String get homeAssistantImportAllHistory => 'All available history';
+  String get homeAssistantImportAllHistory => 'All tilgjengelig historikk';
 
   @override
   String get homeAssistantLinkSensor => 'Koblingssensor';
@@ -2800,43 +2897,43 @@ class EhwplusAppLocalizationsNb extends EhwplusAppLocalizations {
   }
 
   @override
-  String get purchasesSettingsTitle => 'Purchases';
+  String get purchasesSettingsTitle => 'Kjøp';
 
   @override
-  String get purchasesOnDevice => 'Available on this device';
+  String get purchasesOnDevice => 'Tilgjengelig på denne enheten';
 
   @override
-  String get purchasesCloudDownloaded => 'Downloaded from EHW+ Cloud';
+  String get purchasesCloudDownloaded => 'Lastet ned fra EHW+-skyen';
 
   @override
-  String get purchasesCloudNotLoaded => 'Not downloaded yet';
+  String get purchasesCloudNotLoaded => 'Ikke lastet ned ennå';
 
   @override
-  String get purchasesCloudUploaded => 'Uploaded to EHW+ Cloud';
+  String get purchasesCloudUploaded => 'Lastet opp til EHW+-skyen';
 
   @override
-  String get purchasesCloudUploadFailed => 'Upload failed';
+  String get purchasesCloudUploadFailed => 'Opplastingen mislyktes';
 
   @override
-  String get purchasesCloudSignInHint => 'Back up purchases across devices';
+  String get purchasesCloudSignInHint => 'Sikkerhetskopier kjøp på tvers av enheter';
 
   @override
-  String get purchasesOnDeviceShort => 'On device';
+  String get purchasesOnDeviceShort => 'På enheten';
 
   @override
-  String get purchasesCloudDownloadedShort => 'Downloaded';
+  String get purchasesCloudDownloadedShort => 'Lastet ned';
 
   @override
-  String get purchasesCloudUploadedShort => 'Uploaded';
+  String get purchasesCloudUploadedShort => 'Lastet opp';
 
   @override
   String get purchasesUpgrade => 'Oppgrader';
 
   @override
-  String get purchasesDebugCheckout => 'Select checkout for debugging';
+  String get purchasesDebugCheckout => 'Velg «Checkout» for feilsøking';
 
   @override
-  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+  String get purchasesDebugCheckoutAutomatic => 'Automatisk';
 
   @override
   String get purchasesDebugCheckoutStripe => 'Stripe';
@@ -3060,11 +3157,11 @@ class EhwplusAppLocalizationsNb extends EhwplusAppLocalizations {
   String get settingColor => 'Farge';
 
   @override
-  String get settingCounterColor => 'Color for this counter';
+  String get settingCounterColor => 'Farge for denne telleren';
 
   @override
   String get settingCounterColorDescription =>
-      'If you do not like the default colour for this counter, you can assign a different colour.';
+      'Hvis du ikke liker standardfargen på denne telleren, kan du velge en annen farge.';
 
   @override
   String get settingCounterTypeColor => 'Farge for denne disktypen';
@@ -3117,7 +3214,7 @@ class EhwplusAppLocalizationsNb extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Vis varmekart';
 
   @override
-  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+  String get settingShowOutdoorTemperature => 'Bruk utetemperaturen';
 
   @override
   String get settingShowPreliminaryCurve => 'Vis foreløpig kurve';
@@ -4025,16 +4122,16 @@ class EhwplusAppLocalizationsNb extends EhwplusAppLocalizations {
   }
 
   @override
-  String get appUpdateRequiredTitle => 'Update required';
+  String get appUpdateRequiredTitle => 'Oppdatering nødvendig';
 
   @override
-  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+  String get appUpdateRequiredMessage => 'Oppdater EHW+ for å kunne fortsette å bruke appen.';
 
   @override
-  String get appUpdateRequiredOpenStore => 'Update now';
+  String get appUpdateRequiredOpenStore => 'Oppdater nå';
 
   @override
-  String get appUpdateRequiredCheckAgain => 'Check again';
+  String get appUpdateRequiredCheckAgain => 'Sjekk igjen';
 
   @override
   String get updateObjectName => 'Endre objektnavn';
@@ -4666,7 +4763,7 @@ class EhwplusAppLocalizationsNb extends EhwplusAppLocalizations {
       'Lagrer dataene dine i EHW+ Cloud via din EHW+-konto. Fungerer på alle enhetene dine uten Google Drive. Fungerer best hvis du bruker en EHW+-pålogging.';
 
   @override
-  String get syncNoSubscription => 'No subscription';
+  String get syncNoSubscription => 'Ingen abonnement';
 
   @override
   String get syncProviderGoogleDetails =>
@@ -5426,33 +5523,33 @@ class EhwplusAppLocalizationsNb extends EhwplusAppLocalizations {
 
   @override
   String wearReadingBelowPrevious(String reading, String previous) {
-    return 'Your reading ($reading) is below the latest reading on your phone ($previous). Please check both readings.';
+    return 'Måleverdien din ($reading) er lavere enn den siste måleverdien på telefonen din ($previous). Vennligst sjekk begge måleverdiene.';
   }
 
   @override
   String wearReadingAbovePrevious(String reading, String previous) {
-    return 'Your reading ($reading) is above the latest reading on your phone ($previous) although this meter counts backwards. Please check both readings.';
+    return 'Måleverdien din ($reading) er høyere enn den siste måleverdien på telefonen din ($previous), selv om denne måleren teller baklengs. Vennligst sjekk begge måleverdiene.';
   }
 
   @override
   String wearReadingDateConflict(String readingDate, String previousDate) {
-    return 'Your reading ($readingDate) is not newer than the latest reading on your phone ($previousDate). Please check both readings.';
+    return 'Måleverdien din ($readingDate) er ikke nyere enn den siste måleverdien på telefonen din ($previousDate). Vennligst sjekk begge måleverdiene.';
   }
 
   @override
   String get wearReadingConfigurationChanged =>
-      'The meter configuration has changed. Please check this reading in EHW+ on your phone.';
+      'Målerkonfigurasjonen er endret. Vennligst sjekk denne avlesningen i EHW+-appen på telefonen din.';
 
   @override
-  String get wearDiscardReading => 'Discard reading';
+  String get wearDiscardReading => 'Avbryt lesingen';
 
   @override
   String get wearDiscardReadingConfirmation =>
-      'Discard this entry and any pending transmission? Readings already saved on your phone will be kept.';
+      'Skal denne oppføringen og eventuelle ventende overføringer slettes? Målingene som allerede er lagret på telefonen din, vil bli beholdt.';
 
   @override
-  String get wearDiscardUpdatePhone => 'Update EHW+ on your phone to discard a saved reading.';
+  String get wearDiscardUpdatePhone => 'Oppdater EHW+-appen på telefonen din for å slette en lagret måling.';
 
   @override
-  String get wearDiscardPending => 'Discarding reading. The request will sync when your phone is connected.';
+  String get wearDiscardPending => 'Lesing blir ignorert. Forespørselen synkroniseres når telefonen er tilkoblet.';
 }

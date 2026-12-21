@@ -392,14 +392,14 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get logShareFailed => 'Logi hazikuweza kushirikiwa. Tafadhali jaribu tena.';
 
   @override
-  String get logShareMail => 'Send by email';
+  String get logShareMail => 'Tuma kwa barua pepe';
 
   @override
-  String get logShareOther => 'Share another way';
+  String get logShareOther => 'Shiriki njia nyingine';
 
   @override
   String get logMailFailed =>
-      'Email with an attachment is unavailable or could not be opened. You can share the logs another way.';
+      'Barua pepe yenye kiambatisho haipatikani au haiwezi kufunguliwa. Unaweza kushiriki kumbukumbu kwa njia nyingine.';
 
   @override
   String get commonUpdateNow => 'Sasisha sasa';
@@ -636,7 +636,7 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
 
   @override
   String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
-    return 'Your household electricity consumption $ofRange amounts to $consumption kWh per year.';
+    return 'Matumizi ya umeme ya kaya yako $ofRange ni $consumption kWh kwa mwaka.';
   }
 
   @override
@@ -702,7 +702,7 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
     Object totalConsumption,
     Object yearlyConsumption,
   ) {
-    return 'Your household electricity consumption $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/year ≈ $monthlyConsumption kWh/month) is $consumptionLevel.';
+    return 'Matumizi ya umeme nyumbani kwako $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh kwa mwaka ≈ $monthlyConsumption kWh kwa mwezi) ni $consumptionLevel.';
   }
 
   @override
@@ -813,72 +813,72 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String get contractPaymentAdd => 'Add payment';
+  String get contractPaymentAdd => 'Ongeza malipo';
 
   @override
-  String get contractPaymentAmount => 'Amount';
+  String get contractPaymentAmount => 'Kiasi';
 
   @override
   String contractPaymentChangeCount(int count) {
-    return 'Advance payments affected in the list: $count';
+    return 'Malipo ya awali yaliyoathiriwa kwenye orodha: $count';
   }
 
   @override
-  String get contractPaymentDelete => 'Delete this payment?';
+  String get contractPaymentDelete => 'Futa malipo haya?';
 
   @override
-  String get contractPaymentFinalInvoice => 'Final invoice';
+  String get contractPaymentFinalInvoice => 'Faktura ya mwisho';
 
   @override
   String contractPaymentFromDate(String date) {
-    return 'From $date';
+    return 'Kuanzia tarehe$date';
   }
 
   @override
-  String get contractPaymentOther => 'Other payment';
+  String get contractPaymentOther => 'Malipo mengine';
 
   @override
-  String get contractPaymentPaid => 'Paid';
+  String get contractPaymentPaid => 'Imelipwa';
 
   @override
-  String get contractPaymentPlan => 'Payment schedule';
+  String get contractPaymentPlan => 'Ratiba ya malipo';
 
   @override
-  String get contractPaymentPlanDelete => 'Delete payment schedule';
+  String get contractPaymentPlanDelete => 'Futa ratiba ya malipo';
 
   @override
   String get contractPaymentPlanDeleteConfirmation =>
-      'All advance payments for this contract will be deleted. Other payments and the final invoice will be kept.';
+      'Malipo yote ya awali kwa mkataba huu yatafutwa. Malipo mengine na ankara ya mwisho zitahifadhiwa.';
 
   @override
-  String get contractPaymentRhythm => 'Frequency';
+  String get contractPaymentRhythm => 'Mzunguko';
 
   @override
-  String get contractPaymentRefundInput => 'Enter a negative amount for a refund.';
+  String get contractPaymentRefundInput => 'Weka kiasi hasi ili kupata marejesho.';
 
   @override
-  String get contractPaymentSaveFailed => 'The payment changes could not be saved.';
+  String get contractPaymentSaveFailed => 'Mabadiliko ya malipo hayakuweza kuhifadhiwa.';
 
   @override
-  String get contractPaymentTotal => 'Total payments';
+  String get contractPaymentTotal => 'Malipo yote';
 
   @override
-  String get contractPaymentWholePeriod => 'Entire contract period';
+  String get contractPaymentWholePeriod => 'Muda wote wa mkataba';
 
   @override
-  String get contractPaymentWholePeriodHint => 'Also changes advance payments already made.';
+  String get contractPaymentWholePeriodHint => 'Pia hubadilisha malipo ya awali yaliyofanywa tayari.';
 
   @override
-  String get contractPaymentsNeedStart => 'Enter the contract start date to manage payments.';
+  String get contractPaymentsNeedStart => 'Ingiza tarehe ya kuanza kwa mkataba ili kusimamia malipo.';
 
   @override
-  String get contractPaymentsPaid => 'Payments made';
+  String get contractPaymentsPaid => 'Malipo yamefanywa';
 
   @override
-  String get contractPaymentsPlanned => 'Upcoming payments';
+  String get contractPaymentsPlanned => 'Malipo yajayo';
 
   @override
-  String get contractPaymentsTitle => 'Past and upcoming payments';
+  String get contractPaymentsTitle => 'Malipo yaliyopita na yajayo';
 
   @override
   String get contractStart => 'Tarehe ya kuanza mkataba';
@@ -932,7 +932,7 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get corresponds => 'inalingana';
 
   @override
-  String get costOverviewPaymentAllocation => 'Prorated payments';
+  String get costOverviewPaymentAllocation => 'Malipo yaliyopimwa';
 
   @override
   String get costOverviewAdvancePaymentsBar => 'Malipo ya awali yamefanywa';
@@ -947,15 +947,15 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => 'Muhtasari wa akiba';
 
   @override
-  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+  String get costSummaryPvSavings => 'Akiba ya gharama ya umeme iliyokadiriwa';
 
   @override
   String get costSummaryPvSavingsWithFeedInExplanation =>
-      'The estimated electricity cost savings are based on the assumption that, apart from the electricity fed into the grid, all of the solar electricity generated was used by the household. The savings are calculated based on the feed-in tariff and the standard electricity contract.';
+      'Akiba ya gharama za umeme iliyokadiriwa inategemea dhana kwamba, isipokuwa umeme uliotolewa kwenye gridi, umeme wote wa jua uliotengenezwa ulitumika na kaya. Akiba hiyo inahesabiwa kulingana na ada ya kuingiza umeme kwenye gridi na mkataba wa kawaida wa umeme.';
 
   @override
   String get costSummaryPvSavingsExplanation =>
-      'The estimated electricity cost savings are based on the assumption that all the solar power generated was used by the household. The savings are calculated based on the standard electricity contract.';
+      'Akiba ya gharama za umeme iliyokadiriwa inategemea dhana kwamba umeme wote wa jua uliotengenezwa ulitumika na kaya. Akiba hiyo inahesabiwa kulingana na mkataba wa kawaida wa umeme.';
 
   @override
   String get costSummaryYield => 'Bei ya malipo/-Base Bei';
@@ -1120,34 +1120,34 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get counterName => 'Jina la kukabiliana';
 
   @override
-  String get counterMove => 'Move counter';
+  String get counterMove => 'Sogeza kihesabu';
 
   @override
-  String get counterMoveAction => 'Move';
+  String get counterMoveAction => 'Sogeza';
 
   @override
   String counterMoveConfirm(String source, String destination) {
-    return 'The counter and its readings will be moved from “$source” to “$destination”. Room and contract assignments do not move with it.';
+    return 'Kaunta na usomaji wake vitahamishwa kutoka \"$source\" hadi \"$destination\". Maagizo ya vyumba na mikataba havihamishwi pamoja nayo.';
   }
 
   @override
-  String get counterMoveDestination => 'Destination object';
+  String get counterMoveDestination => 'Kituo cha mwisho';
 
   @override
-  String get counterMoveFailed => 'The counter could not be moved. Check both objects and try again.';
+  String get counterMoveFailed => 'Kaunta haikuweza kusogezwa. Angalia vitu vyote viwili na jaribu tena.';
 
   @override
   String get counterMoveLinked =>
-      'Remove links to other counters, activities or object-specific smart meter services before moving this counter.';
+      'Ondoa viungo vya kaunta nyingine, shughuli au huduma maalum za mita mahiri zinazohusiana na kitu kabla ya kuhamisha kaunta hii.';
 
   @override
   String counterMoveSelectDestination(String source) {
-    return 'Choose where to move the counter from “$source”.';
+    return 'Chagua mahali pa kuhamisha kipima kutoka \"$source\".';
   }
 
   @override
   String counterMoveSuccess(String source, String destination) {
-    return 'The counter was moved from “$source” to “$destination”.';
+    return 'Kaunta ilihamishwa kutoka \"$source\" hadi \"$destination\".';
   }
 
   @override
@@ -1355,62 +1355,61 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get electricityConsumption => 'Matumizi ya nguvu';
 
   @override
-  String get electricityAutarkyTitle => 'Estimated energy self-sufficiency';
+  String get electricityAutarkyTitle => 'Ujitegemeaji wa nishati uliokadiriwa';
 
   @override
-  String get electricityAutarkyBalanceTitle => 'Electricity balance';
+  String get electricityAutarkyBalanceTitle => 'Salio la umeme';
 
   @override
-  String get electricityAutarkyHouseholdConsumption => 'Household use';
+  String get electricityAutarkyHouseholdConsumption => 'Matumizi ya nyumbani';
 
   @override
-  String get electricityAutarkyShareLabel => 'Self-sufficiency';
+  String get electricityAutarkyShareLabel => 'Ujitegemezi';
 
   @override
   String get electricityAutarkyTrendExplanation =>
-      'Above zero, grid import and self-consumed solar power make up household electricity use. Below zero, the bars show electricity fed into the grid in kWh. Tap a household use bar to see its estimated self-sufficiency.';
+      'Zaidi ya sifuri, uingizaji kwenye gridi na matumizi ya nishati ya jua ndani ya kaya huunda matumizi ya umeme ya kaya. Chini ya sifuri, milia inaonyesha umeme uliotolewa kwenye gridi kwa kWh. Gusa mstari wa matumizi ya kaya ili kuona kiwango chake kinachokadiriwa cha kujitegemea.';
 
   @override
-  String get electricityAutarkyPvGeneration => 'Solar generation';
+  String get electricityAutarkyPvGeneration => 'Uzalishaji wa nishati ya jua';
 
   @override
-  String get electricityAutarkyGridExport => 'Grid export';
+  String get electricityAutarkyGridExport => 'Usafirishaji wa gridi';
 
   @override
-  String get electricityAutarkyGridImport => 'Grid import';
+  String get electricityAutarkyGridImport => 'Uingizaji wa gridi';
 
   @override
-  String get electricityAutarkyGridImportCost => 'Grid import cost';
+  String get electricityAutarkyGridImportCost => 'Gharama ya kuagiza gridi';
 
   @override
-  String get electricityAutarkyGridExportRevenue => 'Feed-in remuneration';
+  String get electricityAutarkyGridExportRevenue => 'Malipo ya kuingiza umeme';
 
   @override
   String get electricityAutarkyMissingReadings =>
-      'There are insufficient overlapping readings for the electricity meters included in this period.';
+      'Hakuna usomaji unaoendana vya kutosha kwa mita za umeme zilizojumuishwa katika kipindi hiki.';
 
   @override
   String get electricityAutarkyInvalidBalance =>
-      'The electricity values do not balance. Check the readings for generation, grid export, and grid import.';
+      'Thamani za umeme hazilingani. Angalia usomaji wa uzalishaji, usafirishaji nje kwenye gridi, na uingizaji kutoka gridi.';
 
   @override
-  String get electricityAutarkyZeroConsumption =>
-      'Self-sufficiency cannot be calculated when total consumption is 0 kWh.';
+  String get electricityAutarkyZeroConsumption => 'Ujitegemezi hauwezi kuhesabiwa wakati matumizi yote ni 0 kWh.';
 
   @override
   String get electricityAutarkyStorageAssumption =>
-      'The estimate uses the days covered by all included meters. It does not account separately for battery losses or changes in charge level.';
+      'Makadirio yanatumia siku zilizofunikwa na mita zote zilizojumuishwa. Hayazingatii kwa utofauti upotevu wa betri au mabadiliko ya kiwango cha chaji.';
 
   @override
   String get electricityAutarkyNoFeedInAssumption =>
-      'With no feed-in meter included, the estimate assumes 0 kWh fed into the grid.';
+      'Kwa kuwa hakuna mita ya kuingiza umeme iliyojumuishwa, makadirio yanadhani kWh 0 zimeingizwa kwenye gridi.';
 
   @override
   String get electricityGenerated => 'Umeme uliotengenezwa';
 
   @override
   String electricityGridImportSavings(Object percentage) {
-    return 'With your own generation, you draw about $percentage less electricity from the grid than a comparable average household. Using the electricity you generate helps reduce your carbon footprint and save on electricity costs.';
+    return 'Kwa kizazi chako, unachukua takriban $percentage chini ya umeme kutoka kwenye gridi ikilinganishwa na kaya ya wastani. Kutumia umeme unaotengeneza husaidia kupunguza alama yako ya kaboni na kuokoa gharama za umeme.';
   }
 
   @override
@@ -1486,6 +1485,103 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
 
   @override
   String get exportOptionReadingsTitle => 'Maadili ya kusoma';
+
+  @override
+  String get exportPdfWhatToExport => 'PDF inapaswa kuwa na nini?';
+
+  @override
+  String get exportPdfStatistics => 'Takwimu';
+
+  @override
+  String get exportPdfStatisticsSubtitle => 'Muhtasari mfupi wa kila mwezi wa matumizi na gharama.';
+
+  @override
+  String get exportPdfStatisticsBillingNotice =>
+      'Kumbuka: Ripoti hii ni kwa taarifa tu na haifai kwa malipo.  EHW+ Services GmbH haibebi uwajibikaji wa usahihi wa mahesabu.';
+
+  @override
+  String get exportPdfOriginalData => 'Takwimu halisi';
+
+  @override
+  String get exportPdfOriginalDataSubtitle => 'Soma za mita zilizorekodiwa au maingizo ya matumizi.';
+
+  @override
+  String get exportPdfStatisticsScope => 'Ni takwimu gani zinapaswa kuonyeshwa?';
+
+  @override
+  String get exportPdfTotalStatistics => 'Takwimu kwa jumla';
+
+  @override
+  String get exportPdfIndividualCounters => 'Mitambo ya mtu binafsi';
+
+  @override
+  String get exportPdfSelectCounters => 'Chagua mita';
+
+  @override
+  String get exportPdfSelectedPeriod => 'Mwisho';
+
+  @override
+  String get exportPdfWhichPeriod => 'Kipindi gani?';
+
+  @override
+  String get exportPdfLastQuarter => 'Robo ya mwisho';
+
+  @override
+  String get exportPdfCurrentYear => 'Mwaka wa sasa';
+
+  @override
+  String get exportPdfAllTime => 'Wakati wote';
+
+  @override
+  String get exportPdfSubmittedReadingsOnly => 'Vipimo pekee vilivyowasilishwa kwa mtoa huduma';
+
+  @override
+  String get exportPdfNoData => 'Hakuna data inayopatikana kwa kipindi kilichochaguliwa.';
+
+  @override
+  String get exportPdfCreatedWith => 'Imetengenezwa kwa kutumia EHW+';
+
+  @override
+  String get exportPdfTotal => 'Jumla';
+
+  @override
+  String get exportPdfPeriodTotal => 'Jumla ya kipindi';
+
+  @override
+  String get exportPdfEnergy => 'Nishati';
+
+  @override
+  String get exportPdfHeating => 'Upasishaji joto';
+
+  @override
+  String get exportPdfWater => 'Maji';
+
+  @override
+  String get exportPdfVariableCosts => 'Gharama kulingana na matumizi';
+
+  @override
+  String get exportPdfVariableYield => 'Mapato kulingana na matumizi';
+
+  @override
+  String get exportPdfFixedCosts => 'Gharama zisizobadilika';
+
+  @override
+  String get exportPdfFixedAmount => 'Kiasi kilichowekwa';
+
+  @override
+  String get exportPdfTariffDetails => 'Maelezo ya ushuru';
+
+  @override
+  String get exportPdfWasteWaterPrice => 'Bei ya maji machafu';
+
+  @override
+  String get exportPdfStormwaterFee => 'Ada ya maji ya dhoruba';
+
+  @override
+  String get exportPdfWithoutFactor => 'Bila kigezo';
+
+  @override
+  String get exportPdfWithFactor => 'Kwa sababu';
 
   @override
   String get exportTabHowToExport => 'Je! Ungependa kuuza nje data?';
@@ -1802,13 +1898,13 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
 
   @override
   String get homeAssistantImportFromConfirmation =>
-      'The consumption history for this meter will be rebuilt from Home Assistant using the selected start time. Existing values before this time will be removed.';
+      'Historia ya matumizi ya mita hii itajengwa upya kutoka kwaHome Assistant kwa kutumia muda uliochaguliwa wa kuanza. Thamani zilizopo kabla ya muda huu zitaondolewa.';
 
   @override
-  String get homeAssistantImportFrom => 'Use values from';
+  String get homeAssistantImportFrom => 'Tumia thamani kutoka';
 
   @override
-  String get homeAssistantImportAllHistory => 'All available history';
+  String get homeAssistantImportAllHistory => 'Historia yote inayopatikana';
 
   @override
   String get homeAssistantLinkSensor => 'Kiunganishi cha kihisi';
@@ -2795,46 +2891,46 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String get purchasesSettingsTitle => 'Purchases';
+  String get purchasesSettingsTitle => 'Manunuzi';
 
   @override
-  String get purchasesOnDevice => 'Available on this device';
+  String get purchasesOnDevice => 'Inapatikana kwenye kifaa hiki';
 
   @override
-  String get purchasesCloudDownloaded => 'Downloaded from EHW+ Cloud';
+  String get purchasesCloudDownloaded => 'Imetolewa kutoka kwa Wingu la EHW+';
 
   @override
-  String get purchasesCloudNotLoaded => 'Not downloaded yet';
+  String get purchasesCloudNotLoaded => 'Bado haijashekelewa';
 
   @override
-  String get purchasesCloudUploaded => 'Uploaded to EHW+ Cloud';
+  String get purchasesCloudUploaded => 'Imepakuliwa kwenye Wingu la EHW+';
 
   @override
-  String get purchasesCloudUploadFailed => 'Upload failed';
+  String get purchasesCloudUploadFailed => 'Upakiaji umeshindikana';
 
   @override
-  String get purchasesCloudSignInHint => 'Back up purchases across devices';
+  String get purchasesCloudSignInHint => 'Hifadhi ununuzi zako kwenye vifaa vyote';
 
   @override
-  String get purchasesOnDeviceShort => 'On device';
+  String get purchasesOnDeviceShort => 'Kwenye kifaa';
 
   @override
-  String get purchasesCloudDownloadedShort => 'Downloaded';
+  String get purchasesCloudDownloadedShort => 'Imeteleza';
 
   @override
-  String get purchasesCloudUploadedShort => 'Uploaded';
+  String get purchasesCloudUploadedShort => 'Imepakuliwa';
 
   @override
   String get purchasesUpgrade => 'Boresha';
 
   @override
-  String get purchasesDebugCheckout => 'Select checkout for debugging';
+  String get purchasesDebugCheckout => 'Chagua checkout kwa ajili ya utatuzi wa hitilafu';
 
   @override
-  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+  String get purchasesDebugCheckoutAutomatic => 'Kiotomatiki';
 
   @override
-  String get purchasesDebugCheckoutStripe => 'Stripe';
+  String get purchasesDebugCheckoutStripe => 'Mstari';
 
   @override
   String get purchasesWebLegalNote =>
@@ -3060,11 +3156,11 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get settingColor => 'Rangi';
 
   @override
-  String get settingCounterColor => 'Color for this counter';
+  String get settingCounterColor => 'Rangi kwa kaunta hii';
 
   @override
   String get settingCounterColorDescription =>
-      'If you do not like the default colour for this counter, you can assign a different colour.';
+      'Ikiwa hupendi rangi chaguo-msingi ya kihesabu hiki, unaweza kuteua rangi tofauti.';
 
   @override
   String get settingCounterTypeColor => 'Rangi ya aina hii ya kukabiliana';
@@ -3116,7 +3212,7 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Onyesha Heatmap';
 
   @override
-  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+  String get settingShowOutdoorTemperature => 'Tumia joto la nje';
 
   @override
   String get settingShowPreliminaryCurve => 'Onyesha Curve ya awali';
@@ -4028,16 +4124,16 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String get appUpdateRequiredTitle => 'Update required';
+  String get appUpdateRequiredTitle => 'Sasisho linahitajika';
 
   @override
-  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+  String get appUpdateRequiredMessage => 'SasishaEHW+ ili kuendelea kutumia programu.';
 
   @override
-  String get appUpdateRequiredOpenStore => 'Update now';
+  String get appUpdateRequiredOpenStore => 'Sasisha sasa';
 
   @override
-  String get appUpdateRequiredCheckAgain => 'Check again';
+  String get appUpdateRequiredCheckAgain => 'Angalia tena';
 
   @override
   String get updateObjectName => 'Badilisha majina ya kitu';
@@ -4668,7 +4764,7 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Huhifadhi data zako kwenye wingu laEHW+ na akaunti yako ya EHW+. Inafanya kazi kwenye vifaa vyako vyote bila Google Drive. Ni bora zaidi ikiwa utatumia kuingia kwa EHW+.';
 
   @override
-  String get syncNoSubscription => 'No subscription';
+  String get syncNoSubscription => 'Hakuna usajili';
 
   @override
   String get syncProviderGoogleDetails =>
@@ -5425,33 +5521,33 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
 
   @override
   String wearReadingBelowPrevious(String reading, String previous) {
-    return 'Your reading ($reading) is below the latest reading on your phone ($previous). Please check both readings.';
+    return 'Usomaji wako ($reading) uko chini ya usomaji wa hivi karibuni kwenye simu yako ($previous). Tafadhali angalia usomaji zote mbili.';
   }
 
   @override
   String wearReadingAbovePrevious(String reading, String previous) {
-    return 'Your reading ($reading) is above the latest reading on your phone ($previous) although this meter counts backwards. Please check both readings.';
+    return 'Usomaji wako ($reading) uko juu ya usomaji wa hivi karibuni kwenye simu yako ($previous), ingawa kipimo hiki hihesabu nyuma. Tafadhali angalia usomaji zote mbili.';
   }
 
   @override
   String wearReadingDateConflict(String readingDate, String previousDate) {
-    return 'Your reading ($readingDate) is not newer than the latest reading on your phone ($previousDate). Please check both readings.';
+    return 'Usomaji wako ($readingDate) si mpya kuliko usomaji wa hivi karibuni kwenye simu yako ($previousDate). Tafadhali angalia usomaji zote mbili.';
   }
 
   @override
   String get wearReadingConfigurationChanged =>
-      'The meter configuration has changed. Please check this reading in EHW+ on your phone.';
+      'Mpangilio wa mita umebadilika. Tafadhali angalia usomaji huu kwenye EHW+ kwenye simu yako.';
 
   @override
-  String get wearDiscardReading => 'Discard reading';
+  String get wearDiscardReading => 'Tupa usomaji';
 
   @override
   String get wearDiscardReadingConfirmation =>
-      'Discard this entry and any pending transmission? Readings already saved on your phone will be kept.';
+      'Tupa kumbukumbu hii na uhamishaji wowote uliosubiriwa? Soma zilizohifadhiwa tayari kwenye simu yako zitahifadhiwa.';
 
   @override
-  String get wearDiscardUpdatePhone => 'Update EHW+ on your phone to discard a saved reading.';
+  String get wearDiscardUpdatePhone => 'Sasisha EHW+ kwenye simu yako ili kuondoa usomaji uliohifadhiwa.';
 
   @override
-  String get wearDiscardPending => 'Discarding reading. The request will sync when your phone is connected.';
+  String get wearDiscardPending => 'Kutupa kusoma. Ombi litaendana na wakati simu yako itakapounganishwa.';
 }

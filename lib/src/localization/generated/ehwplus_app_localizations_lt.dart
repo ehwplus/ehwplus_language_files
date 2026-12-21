@@ -392,14 +392,14 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get logShareFailed => 'Nepavyko pasidalinti žurnalų. Prašome bandyti dar kartą.';
 
   @override
-  String get logShareMail => 'Send by email';
+  String get logShareMail => 'Siųsti el. paštu';
 
   @override
-  String get logShareOther => 'Share another way';
+  String get logShareOther => 'Pasidalinkite kitu būdu';
 
   @override
   String get logMailFailed =>
-      'Email with an attachment is unavailable or could not be opened. You can share the logs another way.';
+      'El. laiškas su priedu yra nepasiekiamas arba jo nepavyko atidaryti. Žurnalus galite perduoti kitu būdu.';
 
   @override
   String get commonUpdateNow => 'Atnaujinkite dabar';
@@ -639,7 +639,7 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
 
   @override
   String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
-    return 'Your household electricity consumption $ofRange amounts to $consumption kWh per year.';
+    return 'Jūsų namų ūkio elektros energijos suvartojimas $ofRange sudaro $consumption kWh per metus.';
   }
 
   @override
@@ -705,7 +705,7 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
     Object totalConsumption,
     Object yearlyConsumption,
   ) {
-    return 'Your household electricity consumption $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/year ≈ $monthlyConsumption kWh/month) is $consumptionLevel.';
+    return 'Jūsų namų ūkio elektros energijos suvartojimas $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/metus ≈ $monthlyConsumption kWh/mėnesį) yra $consumptionLevel.';
   }
 
   @override
@@ -816,72 +816,72 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String get contractPaymentAdd => 'Add payment';
+  String get contractPaymentAdd => 'Pridėti mokėjimą';
 
   @override
-  String get contractPaymentAmount => 'Amount';
+  String get contractPaymentAmount => 'Suma';
 
   @override
   String contractPaymentChangeCount(int count) {
-    return 'Advance payments affected in the list: $count';
+    return 'Sąraše nurodyti išankstiniai mokėjimai: $count';
   }
 
   @override
-  String get contractPaymentDelete => 'Delete this payment?';
+  String get contractPaymentDelete => 'Ar norite ištrinti šį mokėjimą?';
 
   @override
-  String get contractPaymentFinalInvoice => 'Final invoice';
+  String get contractPaymentFinalInvoice => 'Galutinė sąskaita-faktūra';
 
   @override
   String contractPaymentFromDate(String date) {
-    return 'From $date';
+    return 'Nuo $date';
   }
 
   @override
-  String get contractPaymentOther => 'Other payment';
+  String get contractPaymentOther => 'Kitas mokėjimo būdas';
 
   @override
-  String get contractPaymentPaid => 'Paid';
+  String get contractPaymentPaid => 'Apmokėta';
 
   @override
-  String get contractPaymentPlan => 'Payment schedule';
+  String get contractPaymentPlan => 'Mokėjimų grafikas';
 
   @override
-  String get contractPaymentPlanDelete => 'Delete payment schedule';
+  String get contractPaymentPlanDelete => 'Ištrinti mokėjimų grafiką';
 
   @override
   String get contractPaymentPlanDeleteConfirmation =>
-      'All advance payments for this contract will be deleted. Other payments and the final invoice will be kept.';
+      'Visi išankstiniai mokėjimai pagal šią sutartį bus panaikinti. Kiti mokėjimai ir galutinė sąskaita faktūra bus išsaugoti.';
 
   @override
-  String get contractPaymentRhythm => 'Frequency';
+  String get contractPaymentRhythm => 'Dažnis';
 
   @override
-  String get contractPaymentRefundInput => 'Enter a negative amount for a refund.';
+  String get contractPaymentRefundInput => 'Norėdami gauti grąžinamą sumą, įveskite neigiamą sumą.';
 
   @override
-  String get contractPaymentSaveFailed => 'The payment changes could not be saved.';
+  String get contractPaymentSaveFailed => 'Mokėjimo pakeitimų nepavyko išsaugoti.';
 
   @override
-  String get contractPaymentTotal => 'Total payments';
+  String get contractPaymentTotal => 'Bendra mokėjimų suma';
 
   @override
-  String get contractPaymentWholePeriod => 'Entire contract period';
+  String get contractPaymentWholePeriod => 'Visas sutarties galiojimo laikotarpis';
 
   @override
-  String get contractPaymentWholePeriodHint => 'Also changes advance payments already made.';
+  String get contractPaymentWholePeriodHint => 'Be to, keičiami jau atlikti išankstiniai mokėjimai.';
 
   @override
-  String get contractPaymentsNeedStart => 'Enter the contract start date to manage payments.';
+  String get contractPaymentsNeedStart => 'Įveskite sutarties pradžios datą, kad galėtumėte tvarkyti mokėjimus.';
 
   @override
-  String get contractPaymentsPaid => 'Payments made';
+  String get contractPaymentsPaid => 'Atlikti mokėjimai';
 
   @override
-  String get contractPaymentsPlanned => 'Upcoming payments';
+  String get contractPaymentsPlanned => 'Būsimi mokėjimai';
 
   @override
-  String get contractPaymentsTitle => 'Past and upcoming payments';
+  String get contractPaymentsTitle => 'Ankstesni ir būsimi mokėjimai';
 
   @override
   String get contractStart => 'Sutarties pradžios data';
@@ -935,7 +935,7 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get corresponds => 'atitinka';
 
   @override
-  String get costOverviewPaymentAllocation => 'Prorated payments';
+  String get costOverviewPaymentAllocation => 'Proporcingai paskirstyti mokėjimai';
 
   @override
   String get costOverviewAdvancePaymentsBar => 'Atlikti išankstiniai mokėjimai';
@@ -951,15 +951,15 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => 'Taupymo suvestinė';
 
   @override
-  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+  String get costSummaryPvSavings => 'Numatoma sutaupyta suma už elektrą';
 
   @override
   String get costSummaryPvSavingsWithFeedInExplanation =>
-      'The estimated electricity cost savings are based on the assumption that, apart from the electricity fed into the grid, all of the solar electricity generated was used by the household. The savings are calculated based on the feed-in tariff and the standard electricity contract.';
+      'Numatomos elektros energijos sąnaudų sutaupymo sumos apskaičiuotos remiantis prielaida, kad, išskyrus į tinklą tiekiamą elektros energiją, visa pagaminta saulės energija buvo sunaudota namų ūkyje. Sutaupytos sumos apskaičiuotos remiantis supirkimo tarifu ir standartine elektros energijos tiekimo sutartimi.';
 
   @override
   String get costSummaryPvSavingsExplanation =>
-      'The estimated electricity cost savings are based on the assumption that all the solar power generated was used by the household. The savings are calculated based on the standard electricity contract.';
+      'Numatomos elektros energijos sąnaudų sutaupymo sumos apskaičiuotos remiantis prielaida, kad visa pagaminta saulės energija buvo sunaudota namų ūkyje. Sutaupytos sumos apskaičiuotos remiantis standartine elektros energijos tiekimo sutartimi.';
 
   @override
   String get costSummaryYield => 'Atlyginimo kaina/-bazinė kaina';
@@ -1124,34 +1124,34 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get counterName => 'Skaitiklio pavadinimas';
 
   @override
-  String get counterMove => 'Move counter';
+  String get counterMove => 'Perkelti skaitiklį';
 
   @override
-  String get counterMoveAction => 'Move';
+  String get counterMoveAction => 'Perkelti';
 
   @override
   String counterMoveConfirm(String source, String destination) {
-    return 'The counter and its readings will be moved from “$source” to “$destination”. Room and contract assignments do not move with it.';
+    return 'Skaitiklis ir jo rodmenys bus perkelti iš „$source“ į „$destination“. Kambario ir sutarties priskyrimai nebus perkelti kartu su juo.';
   }
 
   @override
-  String get counterMoveDestination => 'Destination object';
+  String get counterMoveDestination => 'Paskirties objektas';
 
   @override
-  String get counterMoveFailed => 'The counter could not be moved. Check both objects and try again.';
+  String get counterMoveFailed => 'Skaitiklio nepavyko perkelti. Patikrinkite abu objektus ir pabandykite dar kartą.';
 
   @override
   String get counterMoveLinked =>
-      'Remove links to other counters, activities or object-specific smart meter services before moving this counter.';
+      'Prieš perkeliant šį skaitiklį, pašalinkite nuorodas į kitus skaitiklius, veiklas ar konkrečiam objektui skirtas išmaniųjų skaitiklių paslaugas.';
 
   @override
   String counterMoveSelectDestination(String source) {
-    return 'Choose where to move the counter from “$source”.';
+    return 'Pasirinkite, iš kur perkelti skaitiklį iš „$source“.';
   }
 
   @override
   String counterMoveSuccess(String source, String destination) {
-    return 'The counter was moved from “$source” to “$destination”.';
+    return 'Skaitiklis buvo perkeltas iš „$source“ į „$destination“.';
   }
 
   @override
@@ -1358,62 +1358,62 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get electricityConsumption => 'Energijos suvartojimas';
 
   @override
-  String get electricityAutarkyTitle => 'Estimated energy self-sufficiency';
+  String get electricityAutarkyTitle => 'Numatomas energetinis savarankiškumas';
 
   @override
-  String get electricityAutarkyBalanceTitle => 'Electricity balance';
+  String get electricityAutarkyBalanceTitle => 'Elektros energijos balansas';
 
   @override
-  String get electricityAutarkyHouseholdConsumption => 'Household use';
+  String get electricityAutarkyHouseholdConsumption => 'Naudojimas buityje';
 
   @override
-  String get electricityAutarkyShareLabel => 'Self-sufficiency';
+  String get electricityAutarkyShareLabel => 'Savarankiškumas';
 
   @override
   String get electricityAutarkyTrendExplanation =>
-      'Above zero, grid import and self-consumed solar power make up household electricity use. Below zero, the bars show electricity fed into the grid in kWh. Tap a household use bar to see its estimated self-sufficiency.';
+      'Kai rodiklis yra virš nulio, namų ūkio elektros energijos suvartojimą sudaro iš tinklo importuota ir pačių suvartota saulės energija. Kai rodiklis yra žemiau nulio, stulpeliai rodo į tinklą tiekiamą elektros energiją kilovatvalandėmis (kWh). Bakstelėkite namų ūkio suvartojimo stulpelį, kad pamatytumėte jo apskaičiuotą savarankiškumo lygį.';
 
   @override
-  String get electricityAutarkyPvGeneration => 'Solar generation';
+  String get electricityAutarkyPvGeneration => 'Elektros gamyba iš saulės energijos';
 
   @override
-  String get electricityAutarkyGridExport => 'Grid export';
+  String get electricityAutarkyGridExport => 'Eksportavimas į lentelę';
 
   @override
-  String get electricityAutarkyGridImport => 'Grid import';
+  String get electricityAutarkyGridImport => 'Importavimas iš lentelės';
 
   @override
-  String get electricityAutarkyGridImportCost => 'Grid import cost';
+  String get electricityAutarkyGridImportCost => 'Tinklo importo kaina';
 
   @override
-  String get electricityAutarkyGridExportRevenue => 'Feed-in remuneration';
+  String get electricityAutarkyGridExportRevenue => 'Atlygis už tiekiamą elektros energiją';
 
   @override
   String get electricityAutarkyMissingReadings =>
-      'There are insufficient overlapping readings for the electricity meters included in this period.';
+      'Šiam laikotarpiui priskirtų elektros skaitiklių duomenų sutapimų nepakanka.';
 
   @override
   String get electricityAutarkyInvalidBalance =>
-      'The electricity values do not balance. Check the readings for generation, grid export, and grid import.';
+      'Elektros energijos rodikliai nesutampa. Patikrinkite elektros energijos gamybos, eksporto į tinklą ir importo iš tinklo rodmenis.';
 
   @override
   String get electricityAutarkyZeroConsumption =>
-      'Self-sufficiency cannot be calculated when total consumption is 0 kWh.';
+      'Savarankiškumo lygis negali būti apskaičiuotas, kai bendras suvartojimas yra 0 kWh.';
 
   @override
   String get electricityAutarkyStorageAssumption =>
-      'The estimate uses the days covered by all included meters. It does not account separately for battery losses or changes in charge level.';
+      'Įvertinime atsižvelgiama į dienas, kurias užregistravo visi įtraukti skaitikliai. Jame atskirai neatsižvelgiama į baterijų energijos nuostolius ar įkrovos lygio pokyčius.';
 
   @override
   String get electricityAutarkyNoFeedInAssumption =>
-      'With no feed-in meter included, the estimate assumes 0 kWh fed into the grid.';
+      'Kadangi į komplektą neįeina elektros energijos tiekimo skaitiklis, skaičiavimuose daroma prielaida, kad į tinklą tiekiama 0 kWh energijos.';
 
   @override
   String get electricityGenerated => 'Gaminama elektra';
 
   @override
   String electricityGridImportSavings(Object percentage) {
-    return 'With your own generation, you draw about $percentage less electricity from the grid than a comparable average household. Using the electricity you generate helps reduce your carbon footprint and save on electricity costs.';
+    return 'Naudodamiesi savo pačių pagaminta elektros energija, iš elektros tinklo suvartojate maždaug $percentage mažiau elektros energijos nei vidutinis panašus namų ūkis. Naudodami savo pačių pagamintą elektros energiją, sumažinate savo anglies pėdsaką ir sutaupote elektros sąnaudų.';
   }
 
   @override
@@ -1491,6 +1491,103 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
 
   @override
   String get exportOptionReadingsTitle => 'Vertybių skaitymas';
+
+  @override
+  String get exportPdfWhatToExport => 'Ką turėtų būti įtraukta į PDF failą?';
+
+  @override
+  String get exportPdfStatistics => 'Statistika';
+
+  @override
+  String get exportPdfStatisticsSubtitle => 'Trumpas mėnesio suvartojimo ir išlaidų apžvalga.';
+
+  @override
+  String get exportPdfStatisticsBillingNotice =>
+      'Pastaba: ši ataskaita skirta tik informaciniais tikslais ir netinka sąskaitoms išrašyti. „EHW+ Services GmbH“ neatsako už skaičiavimų tikslumą.';
+
+  @override
+  String get exportPdfOriginalData => 'Pirminiai duomenys';
+
+  @override
+  String get exportPdfOriginalDataSubtitle => 'Užregistruoti skaitiklių rodmenys arba suvartojimo duomenys.';
+
+  @override
+  String get exportPdfStatisticsScope => 'Kokius statistinius duomenis reikėtų pateikti?';
+
+  @override
+  String get exportPdfTotalStatistics => 'Bendrieji statistiniai duomenys';
+
+  @override
+  String get exportPdfIndividualCounters => 'Atskiri skaitikliai';
+
+  @override
+  String get exportPdfSelectCounters => 'Pasirinkite matuoklius';
+
+  @override
+  String get exportPdfSelectedPeriod => 'Laikotarpis';
+
+  @override
+  String get exportPdfWhichPeriod => 'Koks laikotarpis?';
+
+  @override
+  String get exportPdfLastQuarter => 'Praėjusį ketvirtį';
+
+  @override
+  String get exportPdfCurrentYear => 'Šie metai';
+
+  @override
+  String get exportPdfAllTime => 'Visų laikų';
+
+  @override
+  String get exportPdfSubmittedReadingsOnly => 'Tik paslaugų teikėjui pateikti matavimų duomenys';
+
+  @override
+  String get exportPdfNoData => 'Nėra duomenų apie pasirinktą laikotarpį.';
+
+  @override
+  String get exportPdfCreatedWith => 'Sukurta naudojant EHW+';
+
+  @override
+  String get exportPdfTotal => 'Iš viso';
+
+  @override
+  String get exportPdfPeriodTotal => 'Laikotarpio suma';
+
+  @override
+  String get exportPdfEnergy => 'Energija';
+
+  @override
+  String get exportPdfHeating => 'Šildymas';
+
+  @override
+  String get exportPdfWater => 'Vanduo';
+
+  @override
+  String get exportPdfVariableCosts => 'Išlaidos, priklausančios nuo naudojimo';
+
+  @override
+  String get exportPdfVariableYield => 'Pajamos, priklausančios nuo naudojimo apimties';
+
+  @override
+  String get exportPdfFixedCosts => 'Fiksuotos išlaidos';
+
+  @override
+  String get exportPdfFixedAmount => 'Fiksuota suma';
+
+  @override
+  String get exportPdfTariffDetails => 'Tarifų informacija';
+
+  @override
+  String get exportPdfWasteWaterPrice => 'Nuotekų kaina';
+
+  @override
+  String get exportPdfStormwaterFee => 'Lietaus vandens mokestis';
+
+  @override
+  String get exportPdfWithoutFactor => 'Be veiksnio';
+
+  @override
+  String get exportPdfWithFactor => 'Atsižvelgiant į veiksnį';
 
   @override
   String get exportTabHowToExport => 'Kaip norėtumėte eksportuoti duomenis?';
@@ -1807,13 +1904,13 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
 
   @override
   String get homeAssistantImportFromConfirmation =>
-      'The consumption history for this meter will be rebuilt from Home Assistant using the selected start time. Existing values before this time will be removed.';
+      'Šio skaitiklio suvartojimo istorija bus atkurta iš Home Assistant, remiantis pasirinktu pradžios laiku. Iki to laiko buvusios reikšmės bus pašalintos.';
 
   @override
-  String get homeAssistantImportFrom => 'Use values from';
+  String get homeAssistantImportFrom => 'Naudokite reikšmes iš';
 
   @override
-  String get homeAssistantImportAllHistory => 'All available history';
+  String get homeAssistantImportAllHistory => 'Visa turima istorija';
 
   @override
   String get homeAssistantLinkSensor => 'Nuorodos jutiklis';
@@ -2803,46 +2900,46 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String get purchasesSettingsTitle => 'Purchases';
+  String get purchasesSettingsTitle => 'Pirkimai';
 
   @override
-  String get purchasesOnDevice => 'Available on this device';
+  String get purchasesOnDevice => 'Galima naudoti šiame įrenginyje';
 
   @override
-  String get purchasesCloudDownloaded => 'Downloaded from EHW+ Cloud';
+  String get purchasesCloudDownloaded => 'Atsisiųsta iš EHW+ debesies';
 
   @override
-  String get purchasesCloudNotLoaded => 'Not downloaded yet';
+  String get purchasesCloudNotLoaded => 'Dar neatsisiųsta';
 
   @override
-  String get purchasesCloudUploaded => 'Uploaded to EHW+ Cloud';
+  String get purchasesCloudUploaded => 'Įkelta į EHW+ debesį';
 
   @override
-  String get purchasesCloudUploadFailed => 'Upload failed';
+  String get purchasesCloudUploadFailed => 'Įkėlimas nepavyko';
 
   @override
-  String get purchasesCloudSignInHint => 'Back up purchases across devices';
+  String get purchasesCloudSignInHint => 'Pirkimų atsarginės kopijos visuose įrenginiuose';
 
   @override
-  String get purchasesOnDeviceShort => 'On device';
+  String get purchasesOnDeviceShort => 'Įrenginyje';
 
   @override
-  String get purchasesCloudDownloadedShort => 'Downloaded';
+  String get purchasesCloudDownloadedShort => 'Atsisiųsta';
 
   @override
-  String get purchasesCloudUploadedShort => 'Uploaded';
+  String get purchasesCloudUploadedShort => 'Įkelta';
 
   @override
   String get purchasesUpgrade => 'Atnaujinti';
 
   @override
-  String get purchasesDebugCheckout => 'Select checkout for debugging';
+  String get purchasesDebugCheckout => 'Pasirinkite „Checkout“ debuginimui';
 
   @override
-  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+  String get purchasesDebugCheckoutAutomatic => 'Automatinis';
 
   @override
-  String get purchasesDebugCheckoutStripe => 'Stripe';
+  String get purchasesDebugCheckoutStripe => 'Juostelė';
 
   @override
   String get purchasesWebLegalNote =>
@@ -3068,11 +3165,11 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get settingColor => 'Spalva';
 
   @override
-  String get settingCounterColor => 'Color for this counter';
+  String get settingCounterColor => 'Šio skaitiklio spalva';
 
   @override
   String get settingCounterColorDescription =>
-      'If you do not like the default colour for this counter, you can assign a different colour.';
+      'Jei jums nepatinka numatytoji šio skaitiklio spalva, galite pasirinkti kitą spalvą.';
 
   @override
   String get settingCounterTypeColor => 'Šio skaitiklio tipo spalva';
@@ -3125,7 +3222,7 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Rodyti šilumos žemėlapį';
 
   @override
-  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+  String get settingShowOutdoorTemperature => 'Naudokite lauko temperatūrą';
 
   @override
   String get settingShowPreliminaryCurve => 'Rodyti preliminarią kreivę';
@@ -4041,16 +4138,16 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String get appUpdateRequiredTitle => 'Update required';
+  String get appUpdateRequiredTitle => 'Reikia atnaujinti';
 
   @override
-  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+  String get appUpdateRequiredMessage => 'Atnaujinkite EHW+, kad galėtumėte toliau naudotis programa.';
 
   @override
-  String get appUpdateRequiredOpenStore => 'Update now';
+  String get appUpdateRequiredOpenStore => 'Atnaujinkite dabar';
 
   @override
-  String get appUpdateRequiredCheckAgain => 'Check again';
+  String get appUpdateRequiredCheckAgain => 'Patikrinkite dar kartą';
 
   @override
   String get updateObjectName => 'Keisti objektų pavadinimus';
@@ -4681,7 +4778,7 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Jūsų duomenys saugomi „EHW+“ debesyje, naudojant jūsų „EHW+“ paskyrą. Veikia visuose jūsų įrenginiuose be „Google Drive“. Geriausiai tinka, jei prisijungiate naudodami „EHW+“ prisijungimo duomenis.';
 
   @override
-  String get syncNoSubscription => 'No subscription';
+  String get syncNoSubscription => 'Nėra prenumeratos';
 
   @override
   String get syncProviderGoogleDetails =>
@@ -5447,33 +5544,34 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
 
   @override
   String wearReadingBelowPrevious(String reading, String previous) {
-    return 'Your reading ($reading) is below the latest reading on your phone ($previous). Please check both readings.';
+    return 'Jūsų rodmuo ($reading) yra mažesnis už paskutinį jūsų telefone užregistruotą rodmenį ($previous). Prašome patikrinti abu rodmenis.';
   }
 
   @override
   String wearReadingAbovePrevious(String reading, String previous) {
-    return 'Your reading ($reading) is above the latest reading on your phone ($previous) although this meter counts backwards. Please check both readings.';
+    return 'Jūsų rodmuo ($reading) yra didesnis už paskutinį jūsų telefone užregistruotą rodmenį ($previous), nors šis skaitiklis skaičiuoja atgal. Prašome patikrinti abu rodmenis.';
   }
 
   @override
   String wearReadingDateConflict(String readingDate, String previousDate) {
-    return 'Your reading ($readingDate) is not newer than the latest reading on your phone ($previousDate). Please check both readings.';
+    return 'Jūsų matavimo duomenys ($readingDate) nėra naujesni už paskutinius jūsų telefone užregistruotus matavimo duomenis ($previousDate). Prašome patikrinti abu matavimo duomenis.';
   }
 
   @override
   String get wearReadingConfigurationChanged =>
-      'The meter configuration has changed. Please check this reading in EHW+ on your phone.';
+      'Skaitiklio nustatymai pasikeitė. Prašome patikrinti šį rodmenį savo telefone esančioje programėlėje EHW+.';
 
   @override
-  String get wearDiscardReading => 'Discard reading';
+  String get wearDiscardReading => 'Atmesti skaitymą';
 
   @override
   String get wearDiscardReadingConfirmation =>
-      'Discard this entry and any pending transmission? Readings already saved on your phone will be kept.';
+      'Ar norite ištrinti šį įrašą ir visus laukiančius duomenų perdavimus? Jūsų telefone jau išsaugoti matavimų duomenys bus išsaugoti.';
 
   @override
-  String get wearDiscardUpdatePhone => 'Update EHW+ on your phone to discard a saved reading.';
+  String get wearDiscardUpdatePhone =>
+      'Atnaujinkite EHW+ programą savo telefone, kad ištrintumėte išsaugotą matavimo rezultatą.';
 
   @override
-  String get wearDiscardPending => 'Discarding reading. The request will sync when your phone is connected.';
+  String get wearDiscardPending => 'Skaitymo atmetimas. Prašymas bus sinchronizuotas, kai telefonas bus prijungtas.';
 }

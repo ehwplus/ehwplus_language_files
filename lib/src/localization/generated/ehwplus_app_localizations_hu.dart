@@ -394,14 +394,14 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get logShareFailed => 'A naplófájlokat nem sikerült megosztani. Kérjük, próbálja meg újra.';
 
   @override
-  String get logShareMail => 'Send by email';
+  String get logShareMail => 'Elküldés e-mailben';
 
   @override
-  String get logShareOther => 'Share another way';
+  String get logShareOther => 'Egy másik módszer megosztása';
 
   @override
   String get logMailFailed =>
-      'Email with an attachment is unavailable or could not be opened. You can share the logs another way.';
+      'A mellékletet tartalmazó e-mail nem érhető el, vagy nem sikerült megnyitni. A naplófájlokat más módon is megoszthatja.';
 
   @override
   String get commonUpdateNow => 'Frissítés most';
@@ -640,7 +640,7 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
 
   @override
   String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
-    return 'Your household electricity consumption $ofRange amounts to $consumption kWh per year.';
+    return 'A háztartás villamosenergia-fogyasztása $ofRange, ami évente $consumption kWh-t tesz ki.';
   }
 
   @override
@@ -706,7 +706,7 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
     Object totalConsumption,
     Object yearlyConsumption,
   ) {
-    return 'Your household electricity consumption $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/year ≈ $monthlyConsumption kWh/month) is $consumptionLevel.';
+    return 'A háztartás villamosenergia-fogyasztása $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/év ≈ $monthlyConsumption kWh/hónap) $consumptionLevel szintű.';
   }
 
   @override
@@ -817,72 +817,72 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String get contractPaymentAdd => 'Add payment';
+  String get contractPaymentAdd => 'Fizetés hozzáadása';
 
   @override
-  String get contractPaymentAmount => 'Amount';
+  String get contractPaymentAmount => 'Összeg';
 
   @override
   String contractPaymentChangeCount(int count) {
-    return 'Advance payments affected in the list: $count';
+    return 'A listában szereplő előlegek száma: $count';
   }
 
   @override
-  String get contractPaymentDelete => 'Delete this payment?';
+  String get contractPaymentDelete => 'Törölje ezt a befizetést?';
 
   @override
-  String get contractPaymentFinalInvoice => 'Final invoice';
+  String get contractPaymentFinalInvoice => 'Végszámla';
 
   @override
   String contractPaymentFromDate(String date) {
-    return 'From $date';
+    return '$date-től';
   }
 
   @override
-  String get contractPaymentOther => 'Other payment';
+  String get contractPaymentOther => 'Egyéb fizetési mód';
 
   @override
-  String get contractPaymentPaid => 'Paid';
+  String get contractPaymentPaid => 'Fizetett';
 
   @override
-  String get contractPaymentPlan => 'Payment schedule';
+  String get contractPaymentPlan => 'Fizetési ütemterv';
 
   @override
-  String get contractPaymentPlanDelete => 'Delete payment schedule';
+  String get contractPaymentPlanDelete => 'Fizetési ütemterv törlése';
 
   @override
   String get contractPaymentPlanDeleteConfirmation =>
-      'All advance payments for this contract will be deleted. Other payments and the final invoice will be kept.';
+      'A jelen szerződéshez kapcsolódó összes előleget töröljük. Az egyéb kifizetéseket és a zárószámlát megőrizzük.';
 
   @override
-  String get contractPaymentRhythm => 'Frequency';
+  String get contractPaymentRhythm => 'Frekvencia';
 
   @override
-  String get contractPaymentRefundInput => 'Enter a negative amount for a refund.';
+  String get contractPaymentRefundInput => 'A visszatérítéshez adjon meg negatív összeget.';
 
   @override
-  String get contractPaymentSaveFailed => 'The payment changes could not be saved.';
+  String get contractPaymentSaveFailed => 'A fizetési módosításokat nem sikerült elmenteni.';
 
   @override
-  String get contractPaymentTotal => 'Total payments';
+  String get contractPaymentTotal => 'Kifizetések összesen';
 
   @override
-  String get contractPaymentWholePeriod => 'Entire contract period';
+  String get contractPaymentWholePeriod => 'A szerződés teljes időtartama';
 
   @override
-  String get contractPaymentWholePeriodHint => 'Also changes advance payments already made.';
+  String get contractPaymentWholePeriodHint => 'Ezenkívül módosítja a már befizetett előlegeket is.';
 
   @override
-  String get contractPaymentsNeedStart => 'Enter the contract start date to manage payments.';
+  String get contractPaymentsNeedStart => 'Adja meg a szerződés kezdő dátumát a kifizetések kezeléséhez.';
 
   @override
-  String get contractPaymentsPaid => 'Payments made';
+  String get contractPaymentsPaid => 'Teljesített kifizetések';
 
   @override
-  String get contractPaymentsPlanned => 'Upcoming payments';
+  String get contractPaymentsPlanned => 'Közelgő kifizetések';
 
   @override
-  String get contractPaymentsTitle => 'Past and upcoming payments';
+  String get contractPaymentsTitle => 'Múltbeli és jövőbeli kifizetések';
 
   @override
   String get contractStart => 'A szerződés kezdete';
@@ -936,7 +936,7 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get corresponds => 'megfelel';
 
   @override
-  String get costOverviewPaymentAllocation => 'Prorated payments';
+  String get costOverviewPaymentAllocation => 'Arányos kifizetések';
 
   @override
   String get costOverviewAdvancePaymentsBar => 'Megtörtént előlegfizetések';
@@ -952,15 +952,15 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => 'Megtakarítások összefoglalása';
 
   @override
-  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+  String get costSummaryPvSavings => 'Becsült villamosenergia-megtakarítás';
 
   @override
   String get costSummaryPvSavingsWithFeedInExplanation =>
-      'The estimated electricity cost savings are based on the assumption that, apart from the electricity fed into the grid, all of the solar electricity generated was used by the household. The savings are calculated based on the feed-in tariff and the standard electricity contract.';
+      'A becsült villamosenergia-megtakarítás azon a feltételezésen alapul, hogy a hálózatba visszatáplált villamos energia kivételével a háztartás az összes megtermelt napenergiát felhasznált. A megtakarításokat a visszatáplálási díj és a standard villamosenergia-szerződés alapján számították ki.';
 
   @override
   String get costSummaryPvSavingsExplanation =>
-      'The estimated electricity cost savings are based on the assumption that all the solar power generated was used by the household. The savings are calculated based on the standard electricity contract.';
+      'A becsült villamosenergia-megtakarítás azon a feltételezésen alapul, hogy a háztartás az összes megtermelt napenergiát felhasznált. A megtakarításokat a szokásos villamosenergia-szerződés alapján számították ki.';
 
   @override
   String get costSummaryYield => 'Javadalmazási ár/alapár';
@@ -1125,34 +1125,35 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get counterName => 'Számláló neve';
 
   @override
-  String get counterMove => 'Move counter';
+  String get counterMove => 'Számláló mozgatása';
 
   @override
-  String get counterMoveAction => 'Move';
+  String get counterMoveAction => 'Mozgás';
 
   @override
   String counterMoveConfirm(String source, String destination) {
-    return 'The counter and its readings will be moved from “$source” to “$destination”. Room and contract assignments do not move with it.';
+    return 'A mérő és az általa jelzett értékek átkerülnek a „$source”-ből a „$destination”-be. A helyiség- és szerződés-hozzárendelések nem kerülnek át vele együtt.';
   }
 
   @override
-  String get counterMoveDestination => 'Destination object';
+  String get counterMoveDestination => 'Célobjektum';
 
   @override
-  String get counterMoveFailed => 'The counter could not be moved. Check both objects and try again.';
+  String get counterMoveFailed =>
+      'A pultot nem lehetett elmozdítani. Ellenőrizze mindkét tárgyat, majd próbálja meg újra.';
 
   @override
   String get counterMoveLinked =>
-      'Remove links to other counters, activities or object-specific smart meter services before moving this counter.';
+      'A mérő áthelyezése előtt távolítsa el az egyéb mérőkre, tevékenységekre vagy tárgy-specifikus intelligens mérőszolgáltatásokra mutató hivatkozásokat.';
 
   @override
   String counterMoveSelectDestination(String source) {
-    return 'Choose where to move the counter from “$source”.';
+    return 'Válassza ki, hogy a számlálót hová szeretné áthelyezni a „$source” helyről.';
   }
 
   @override
   String counterMoveSuccess(String source, String destination) {
-    return 'The counter was moved from “$source” to “$destination”.';
+    return 'A számlálót a „$source”-ből a „$destination”-be helyezték át.';
   }
 
   @override
@@ -1359,62 +1360,62 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get electricityConsumption => 'Energiafogyasztás';
 
   @override
-  String get electricityAutarkyTitle => 'Estimated energy self-sufficiency';
+  String get electricityAutarkyTitle => 'Becsült energiaellátási önellátás';
 
   @override
-  String get electricityAutarkyBalanceTitle => 'Electricity balance';
+  String get electricityAutarkyBalanceTitle => 'Villamosenergia-mérleg';
 
   @override
-  String get electricityAutarkyHouseholdConsumption => 'Household use';
+  String get electricityAutarkyHouseholdConsumption => 'Háztartási felhasználás';
 
   @override
-  String get electricityAutarkyShareLabel => 'Self-sufficiency';
+  String get electricityAutarkyShareLabel => 'Önellátás';
 
   @override
   String get electricityAutarkyTrendExplanation =>
-      'Above zero, grid import and self-consumed solar power make up household electricity use. Below zero, the bars show electricity fed into the grid in kWh. Tap a household use bar to see its estimated self-sufficiency.';
+      'A nulla feletti tartományban a háztartások villamosenergia-fogyasztását a hálózatból beszívott és a saját fogyasztásra termelt napenergia alkotja. A nulla alatti tartományban az oszlopok a hálózatba visszatáplált villamos energiát mutatják kWh-ban. Érintse meg egy háztartási fogyasztási oszlopot, hogy megtekintse annak becsült önellátási arányát.';
 
   @override
-  String get electricityAutarkyPvGeneration => 'Solar generation';
+  String get electricityAutarkyPvGeneration => 'Napenergia-termelés';
 
   @override
-  String get electricityAutarkyGridExport => 'Grid export';
+  String get electricityAutarkyGridExport => 'Táblázat exportálása';
 
   @override
-  String get electricityAutarkyGridImport => 'Grid import';
+  String get electricityAutarkyGridImport => 'Rács importálása';
 
   @override
-  String get electricityAutarkyGridImportCost => 'Grid import cost';
+  String get electricityAutarkyGridImportCost => 'Hálózati importköltség';
 
   @override
-  String get electricityAutarkyGridExportRevenue => 'Feed-in remuneration';
+  String get electricityAutarkyGridExportRevenue => 'Betáplálási díjazás';
 
   @override
   String get electricityAutarkyMissingReadings =>
-      'There are insufficient overlapping readings for the electricity meters included in this period.';
+      'Az ebben az időszakban szereplő villamosenergia-fogyasztásmérőkre vonatkozóan nincs elegendő átfedő leolvasási adat.';
 
   @override
   String get electricityAutarkyInvalidBalance =>
-      'The electricity values do not balance. Check the readings for generation, grid export, and grid import.';
+      'Az áramértékek nem egyenlőek. Ellenőrizze a termelés, a hálózatba történő export és a hálózatból történő import mérési adatait.';
 
   @override
   String get electricityAutarkyZeroConsumption =>
-      'Self-sufficiency cannot be calculated when total consumption is 0 kWh.';
+      'A sajátellátási arány nem számítható ki, ha a teljes fogyasztás 0 kWh.';
 
   @override
   String get electricityAutarkyStorageAssumption =>
-      'The estimate uses the days covered by all included meters. It does not account separately for battery losses or changes in charge level.';
+      'A becslés az összes figyelembe vett mérőóra által lefedett napokat veszi alapul. Nem veszi külön figyelembe az akkumulátorveszteségeket, illetve a töltöttségi szint változásait.';
 
   @override
   String get electricityAutarkyNoFeedInAssumption =>
-      'With no feed-in meter included, the estimate assumes 0 kWh fed into the grid.';
+      'Mivel a becslés nem tartalmazza a visszatápláló mérőórát, a számítás 0 kWh hálózatba visszatáplált energiát feltételez.';
 
   @override
   String get electricityGenerated => 'Termelt villamos energia';
 
   @override
   String electricityGridImportSavings(Object percentage) {
-    return 'With your own generation, you draw about $percentage less electricity from the grid than a comparable average household. Using the electricity you generate helps reduce your carbon footprint and save on electricity costs.';
+    return 'A saját áramtermelésnek köszönhetően körülbelül $percentage-kal kevesebb áramot vesz fel a hálózatból, mint egy hasonló átlagos háztartás. Az Ön által termelt áram felhasználásával csökkentheti a szén-dioxid-lábnyomát és megtakaríthat az áramköltségeken.';
   }
 
   @override
@@ -1494,6 +1495,103 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
 
   @override
   String get exportOptionReadingsTitle => 'Olvasási értékek';
+
+  @override
+  String get exportPdfWhatToExport => 'Mit kell tartalmaznia a PDF-fájlnak?';
+
+  @override
+  String get exportPdfStatistics => 'Statisztikák';
+
+  @override
+  String get exportPdfStatisticsSubtitle => 'A fogyasztásról és a költségekről szóló rövid havi áttekintés.';
+
+  @override
+  String get exportPdfStatisticsBillingNotice =>
+      'Megjegyzés: Ez a jelentés kizárólag tájékoztató jellegű, és nem alkalmas számlázási célokra. Az EHW+ Services GmbH nem vállal felelősséget a számítások pontosságáért.';
+
+  @override
+  String get exportPdfOriginalData => 'Eredeti adatok';
+
+  @override
+  String get exportPdfOriginalDataSubtitle => 'Rögzített mérőállások vagy fogyasztási adatok.';
+
+  @override
+  String get exportPdfStatisticsScope => 'Mely statisztikákat kell megjeleníteni?';
+
+  @override
+  String get exportPdfTotalStatistics => 'Átfogó statisztikák';
+
+  @override
+  String get exportPdfIndividualCounters => 'Egyedi mérőórák';
+
+  @override
+  String get exportPdfSelectCounters => 'Mérőórák kiválasztása';
+
+  @override
+  String get exportPdfSelectedPeriod => 'Időszak';
+
+  @override
+  String get exportPdfWhichPeriod => 'Melyik időszakról van szó?';
+
+  @override
+  String get exportPdfLastQuarter => 'Az elmúlt negyedév';
+
+  @override
+  String get exportPdfCurrentYear => 'A jelenlegi év';
+
+  @override
+  String get exportPdfAllTime => 'Összesen';
+
+  @override
+  String get exportPdfSubmittedReadingsOnly => 'Kizárólag a szolgáltatónak benyújtott mérési eredmények';
+
+  @override
+  String get exportPdfNoData => 'A kiválasztott időszakra vonatkozóan nincs rendelkezésre álló adat.';
+
+  @override
+  String get exportPdfCreatedWith => 'EHW+ segítségével készült';
+
+  @override
+  String get exportPdfTotal => 'Összesen';
+
+  @override
+  String get exportPdfPeriodTotal => 'Összesen az időszakban';
+
+  @override
+  String get exportPdfEnergy => 'Energia';
+
+  @override
+  String get exportPdfHeating => 'Fűtés';
+
+  @override
+  String get exportPdfWater => 'Víz';
+
+  @override
+  String get exportPdfVariableCosts => 'Használat alapú költségek';
+
+  @override
+  String get exportPdfVariableYield => 'Használat alapú bevételek';
+
+  @override
+  String get exportPdfFixedCosts => 'Állandó költségek';
+
+  @override
+  String get exportPdfFixedAmount => 'Rögzített összeg';
+
+  @override
+  String get exportPdfTariffDetails => 'A díjszabás részletei';
+
+  @override
+  String get exportPdfWasteWaterPrice => 'Szennyvízdíj';
+
+  @override
+  String get exportPdfStormwaterFee => 'Esővíz-díj';
+
+  @override
+  String get exportPdfWithoutFactor => 'Tényező nélkül';
+
+  @override
+  String get exportPdfWithFactor => 'A tényezővel';
 
   @override
   String get exportTabHowToExport => 'Hogyan szeretné exportálni az adatokat?';
@@ -1810,13 +1908,13 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
 
   @override
   String get homeAssistantImportFromConfirmation =>
-      'The consumption history for this meter will be rebuilt from Home Assistant using the selected start time. Existing values before this time will be removed.';
+      'A mérő fogyasztási előzményeit aHome Assistant segítségével a kiválasztott kezdési időpont alapján állítjuk helyre. Az ezen időpontot megelőző értékeket töröljük.';
 
   @override
-  String get homeAssistantImportFrom => 'Use values from';
+  String get homeAssistantImportFrom => 'Használja a következő forrásból származó értékeket:';
 
   @override
-  String get homeAssistantImportAllHistory => 'All available history';
+  String get homeAssistantImportAllHistory => 'Az összes elérhető előzmény';
 
   @override
   String get homeAssistantLinkSensor => 'Link érzékelő';
@@ -2808,46 +2906,46 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String get purchasesSettingsTitle => 'Purchases';
+  String get purchasesSettingsTitle => 'Vásárlások';
 
   @override
-  String get purchasesOnDevice => 'Available on this device';
+  String get purchasesOnDevice => 'Ezen az eszközön elérhető';
 
   @override
-  String get purchasesCloudDownloaded => 'Downloaded from EHW+ Cloud';
+  String get purchasesCloudDownloaded => 'Letöltve az EHW+ Cloudból';
 
   @override
-  String get purchasesCloudNotLoaded => 'Not downloaded yet';
+  String get purchasesCloudNotLoaded => 'Még nem töltötték le';
 
   @override
-  String get purchasesCloudUploaded => 'Uploaded to EHW+ Cloud';
+  String get purchasesCloudUploaded => 'Feltöltve az EHW+ felhőbe';
 
   @override
-  String get purchasesCloudUploadFailed => 'Upload failed';
+  String get purchasesCloudUploadFailed => 'A feltöltés nem sikerült';
 
   @override
-  String get purchasesCloudSignInHint => 'Back up purchases across devices';
+  String get purchasesCloudSignInHint => 'A vásárlások biztonsági mentése az összes eszközön';
 
   @override
-  String get purchasesOnDeviceShort => 'On device';
+  String get purchasesOnDeviceShort => 'Az eszközön';
 
   @override
-  String get purchasesCloudDownloadedShort => 'Downloaded';
+  String get purchasesCloudDownloadedShort => 'Letöltve';
 
   @override
-  String get purchasesCloudUploadedShort => 'Uploaded';
+  String get purchasesCloudUploadedShort => 'Feltöltve';
 
   @override
   String get purchasesUpgrade => 'Frissítés';
 
   @override
-  String get purchasesDebugCheckout => 'Select checkout for debugging';
+  String get purchasesDebugCheckout => 'A hibakereséshez válassza a „Checkout” lehetőséget';
 
   @override
-  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+  String get purchasesDebugCheckoutAutomatic => 'Automatikus';
 
   @override
-  String get purchasesDebugCheckoutStripe => 'Stripe';
+  String get purchasesDebugCheckoutStripe => 'Csík';
 
   @override
   String get purchasesWebLegalNote =>
@@ -3073,11 +3171,11 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get settingColor => 'Színes';
 
   @override
-  String get settingCounterColor => 'Color for this counter';
+  String get settingCounterColor => 'Ennek a számlálónak a színe';
 
   @override
   String get settingCounterColorDescription =>
-      'If you do not like the default colour for this counter, you can assign a different colour.';
+      'Ha nem tetszik a számláló alapértelmezett színe, akkor más színt is beállíthat.';
 
   @override
   String get settingCounterTypeColor => 'Szín ehhez a számlálótípushoz';
@@ -3130,7 +3228,7 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Hőtérkép megjelenítése';
 
   @override
-  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+  String get settingShowOutdoorTemperature => 'A külső hőmérséklet használata';
 
   @override
   String get settingShowPreliminaryCurve => 'Előzetes görbe megjelenítése';
@@ -4041,16 +4139,16 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String get appUpdateRequiredTitle => 'Update required';
+  String get appUpdateRequiredTitle => 'Frissítés szükséges';
 
   @override
-  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+  String get appUpdateRequiredMessage => 'Frissítse az EHW+-t, hogy továbbra is használhassa az alkalmazást.';
 
   @override
-  String get appUpdateRequiredOpenStore => 'Update now';
+  String get appUpdateRequiredOpenStore => 'Frissítsd most!';
 
   @override
-  String get appUpdateRequiredCheckAgain => 'Check again';
+  String get appUpdateRequiredCheckAgain => 'Ellenőrizd újra';
 
   @override
   String get updateObjectName => 'Objektumnevek módosítása';
@@ -4686,7 +4784,7 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Az adataidat az EHW+ felhőben tárolja az EHW+ fiókod segítségével. Az Google Drive használata nélkül is működik az összes eszközödön. A legjobb megoldás, ha az EHW+ bejelentkezési adataidat használod.';
 
   @override
-  String get syncNoSubscription => 'No subscription';
+  String get syncNoSubscription => 'Nincs előfizetés';
 
   @override
   String get syncProviderGoogleDetails =>
@@ -5451,33 +5549,34 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
 
   @override
   String wearReadingBelowPrevious(String reading, String previous) {
-    return 'Your reading ($reading) is below the latest reading on your phone ($previous). Please check both readings.';
+    return 'Az Ön mérési értéke ($reading) alacsonyabb, mint a telefonján szereplő legutóbbi mérési érték ($previous). Kérjük, ellenőrizze mindkét mérési értéket.';
   }
 
   @override
   String wearReadingAbovePrevious(String reading, String previous) {
-    return 'Your reading ($reading) is above the latest reading on your phone ($previous) although this meter counts backwards. Please check both readings.';
+    return 'Az Ön mérési értéke ($reading) magasabb, mint a telefonján szereplő legutóbbi mérési érték ($previous), noha ez a mérő visszafelé számol. Kérjük, ellenőrizze mindkét mérési értéket.';
   }
 
   @override
   String wearReadingDateConflict(String readingDate, String previousDate) {
-    return 'Your reading ($readingDate) is not newer than the latest reading on your phone ($previousDate). Please check both readings.';
+    return 'Az Ön mérési eredménye ($readingDate) nem újabb, mint a telefonján szereplő legutóbbi mérési eredmény ($previousDate). Kérjük, ellenőrizze mindkét mérési eredményt.';
   }
 
   @override
   String get wearReadingConfigurationChanged =>
-      'The meter configuration has changed. Please check this reading in EHW+ on your phone.';
+      'A mérő beállítása megváltozott. Kérjük, ellenőrizze ezt az értéket az EHW+-ban a telefonján.';
 
   @override
-  String get wearDiscardReading => 'Discard reading';
+  String get wearDiscardReading => 'Olvasás elvetése';
 
   @override
   String get wearDiscardReadingConfirmation =>
-      'Discard this entry and any pending transmission? Readings already saved on your phone will be kept.';
+      'Törölje ezt a bejegyzést és az összes függőben lévő adatátvitelt? A telefonjára már mentett mérési eredmények megmaradnak.';
 
   @override
-  String get wearDiscardUpdatePhone => 'Update EHW+ on your phone to discard a saved reading.';
+  String get wearDiscardUpdatePhone => 'Frissítse az EHW+-t a telefonján, hogy törölje a mentett mérési értéket.';
 
   @override
-  String get wearDiscardPending => 'Discarding reading. The request will sync when your phone is connected.';
+  String get wearDiscardPending =>
+      'Az olvasás elvetése. A kérés akkor szinkronizálódik, amikor a telefonod csatlakozik.';
 }

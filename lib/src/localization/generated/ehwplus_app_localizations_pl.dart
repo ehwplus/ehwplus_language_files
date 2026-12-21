@@ -394,14 +394,14 @@ class EhwplusAppLocalizationsPl extends EhwplusAppLocalizations {
   String get logShareFailed => 'Nie udało się udostępnić plików dziennika. Proszę spróbować ponownie.';
 
   @override
-  String get logShareMail => 'Send by email';
+  String get logShareMail => 'Wyślij e-mailem';
 
   @override
-  String get logShareOther => 'Share another way';
+  String get logShareOther => 'Podziel się w inny sposób';
 
   @override
   String get logMailFailed =>
-      'Email with an attachment is unavailable or could not be opened. You can share the logs another way.';
+      'Wiadomość e-mail z załącznikiem jest niedostępna lub nie udało się jej otworzyć. Mogą Państwo udostępnić logi w inny sposób.';
 
   @override
   String get commonUpdateNow => 'Zaktualizuj teraz';
@@ -642,7 +642,7 @@ class EhwplusAppLocalizationsPl extends EhwplusAppLocalizations {
 
   @override
   String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
-    return 'Your household electricity consumption $ofRange amounts to $consumption kWh per year.';
+    return 'Roczne zużycie energii elektrycznej w Państwa gospodarstwie domowym $ofRange wynosi $consumption kWh.';
   }
 
   @override
@@ -708,7 +708,7 @@ class EhwplusAppLocalizationsPl extends EhwplusAppLocalizations {
     Object totalConsumption,
     Object yearlyConsumption,
   ) {
-    return 'Your household electricity consumption $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/year ≈ $monthlyConsumption kWh/month) is $consumptionLevel.';
+    return 'Zużycie energii elektrycznej w Państwa gospodarstwie domowym $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/rok ≈ $monthlyConsumption kWh/miesiąc) wynosi $consumptionLevel.';
   }
 
   @override
@@ -819,72 +819,72 @@ class EhwplusAppLocalizationsPl extends EhwplusAppLocalizations {
   }
 
   @override
-  String get contractPaymentAdd => 'Add payment';
+  String get contractPaymentAdd => 'Dodaj płatność';
 
   @override
-  String get contractPaymentAmount => 'Amount';
+  String get contractPaymentAmount => 'Kwota';
 
   @override
   String contractPaymentChangeCount(int count) {
-    return 'Advance payments affected in the list: $count';
+    return 'Liczba zaliczek objętych wykazem: $count';
   }
 
   @override
-  String get contractPaymentDelete => 'Delete this payment?';
+  String get contractPaymentDelete => 'Czy chce Pan/Pani usunąć tę płatność?';
 
   @override
-  String get contractPaymentFinalInvoice => 'Final invoice';
+  String get contractPaymentFinalInvoice => 'Faktura końcowa';
 
   @override
   String contractPaymentFromDate(String date) {
-    return 'From $date';
+    return 'Od dnia $date';
   }
 
   @override
-  String get contractPaymentOther => 'Other payment';
+  String get contractPaymentOther => 'Inne formy płatności';
 
   @override
-  String get contractPaymentPaid => 'Paid';
+  String get contractPaymentPaid => 'Płatne';
 
   @override
-  String get contractPaymentPlan => 'Payment schedule';
+  String get contractPaymentPlan => 'Harmonogram płatności';
 
   @override
-  String get contractPaymentPlanDelete => 'Delete payment schedule';
+  String get contractPaymentPlanDelete => 'Usuń harmonogram płatności';
 
   @override
   String get contractPaymentPlanDeleteConfirmation =>
-      'All advance payments for this contract will be deleted. Other payments and the final invoice will be kept.';
+      'Wszystkie zaliczki związane z niniejszą umową zostaną usunięte. Pozostałe płatności oraz faktura końcowa zostaną zachowane.';
 
   @override
-  String get contractPaymentRhythm => 'Frequency';
+  String get contractPaymentRhythm => 'Częstotliwość';
 
   @override
-  String get contractPaymentRefundInput => 'Enter a negative amount for a refund.';
+  String get contractPaymentRefundInput => 'Aby uzyskać zwrot, proszę wprowadzić kwotę ujemną.';
 
   @override
-  String get contractPaymentSaveFailed => 'The payment changes could not be saved.';
+  String get contractPaymentSaveFailed => 'Nie udało się zapisać zmian dotyczących płatności.';
 
   @override
-  String get contractPaymentTotal => 'Total payments';
+  String get contractPaymentTotal => 'Łączna kwota płatności';
 
   @override
-  String get contractPaymentWholePeriod => 'Entire contract period';
+  String get contractPaymentWholePeriod => 'Cały okres obowiązywania umowy';
 
   @override
-  String get contractPaymentWholePeriodHint => 'Also changes advance payments already made.';
+  String get contractPaymentWholePeriodHint => 'Zmiany dotyczą również już dokonanych płatności zaliczkowych.';
 
   @override
-  String get contractPaymentsNeedStart => 'Enter the contract start date to manage payments.';
+  String get contractPaymentsNeedStart => 'Proszę wprowadzić datę rozpoczęcia umowy, aby zarządzać płatnościami.';
 
   @override
-  String get contractPaymentsPaid => 'Payments made';
+  String get contractPaymentsPaid => 'Dokonane płatności';
 
   @override
-  String get contractPaymentsPlanned => 'Upcoming payments';
+  String get contractPaymentsPlanned => 'Nadchodzące płatności';
 
   @override
-  String get contractPaymentsTitle => 'Past and upcoming payments';
+  String get contractPaymentsTitle => 'Dotychczasowe i przyszłe płatności';
 
   @override
   String get contractStart => 'Data rozpoczęcia umowy';
@@ -938,7 +938,7 @@ class EhwplusAppLocalizationsPl extends EhwplusAppLocalizations {
   String get corresponds => 'odpowiada';
 
   @override
-  String get costOverviewPaymentAllocation => 'Prorated payments';
+  String get costOverviewPaymentAllocation => 'Płatności proporcjonalne';
 
   @override
   String get costOverviewAdvancePaymentsBar => 'Wpłacone zaliczki';
@@ -954,15 +954,15 @@ class EhwplusAppLocalizationsPl extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => 'Podsumowanie oszczędności';
 
   @override
-  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+  String get costSummaryPvSavings => 'Szacowane oszczędności w kosztach energii elektrycznej';
 
   @override
   String get costSummaryPvSavingsWithFeedInExplanation =>
-      'The estimated electricity cost savings are based on the assumption that, apart from the electricity fed into the grid, all of the solar electricity generated was used by the household. The savings are calculated based on the feed-in tariff and the standard electricity contract.';
+      'Szacowane oszczędności w kosztach energii elektrycznej opierają się na założeniu, że – poza energią elektryczną wprowadzoną do sieci – cała wyprodukowana energia słoneczna została zużyta przez gospodarstwo domowe. Oszczędności obliczono na podstawie taryfy gwarantowanej oraz standardowej umowy na dostawę energii elektrycznej.';
 
   @override
   String get costSummaryPvSavingsExplanation =>
-      'The estimated electricity cost savings are based on the assumption that all the solar power generated was used by the household. The savings are calculated based on the standard electricity contract.';
+      'Szacowane oszczędności w kosztach energii elektrycznej opierają się na założeniu, że cała wygenerowana energia słoneczna została wykorzystana przez gospodarstwo domowe. Oszczędności obliczono na podstawie standardowej umowy na dostawę energii elektrycznej.';
 
   @override
   String get costSummaryYield => 'Cena wynagrodzenia/cena bazowa';
@@ -1127,34 +1127,35 @@ class EhwplusAppLocalizationsPl extends EhwplusAppLocalizations {
   String get counterName => 'Nazwa licznika';
 
   @override
-  String get counterMove => 'Move counter';
+  String get counterMove => 'Licznik ruchów';
 
   @override
-  String get counterMoveAction => 'Move';
+  String get counterMoveAction => 'Przenieś';
 
   @override
   String counterMoveConfirm(String source, String destination) {
-    return 'The counter and its readings will be moved from “$source” to “$destination”. Room and contract assignments do not move with it.';
+    return 'Licznik wraz z odczytami zostanie przeniesiony z „$source” do „$destination”. Przypisania do pomieszczeń i umów nie zostaną przeniesione wraz z nim.';
   }
 
   @override
-  String get counterMoveDestination => 'Destination object';
+  String get counterMoveDestination => 'Obiekt docelowy';
 
   @override
-  String get counterMoveFailed => 'The counter could not be moved. Check both objects and try again.';
+  String get counterMoveFailed =>
+      'Nie udało się przesunąć licznika. Proszę sprawdzić oba obiekty i spróbować ponownie.';
 
   @override
   String get counterMoveLinked =>
-      'Remove links to other counters, activities or object-specific smart meter services before moving this counter.';
+      'Przed przeniesieniem tego licznika prosimy o usunięcie linków do innych liczników, działań lub usług związanych z konkretnymi urządzeniami w ramach inteligentnych liczników.';
 
   @override
   String counterMoveSelectDestination(String source) {
-    return 'Choose where to move the counter from “$source”.';
+    return 'Proszę wybrać miejsce, do którego ma zostać przeniesiony licznik z „$source”.';
   }
 
   @override
   String counterMoveSuccess(String source, String destination) {
-    return 'The counter was moved from “$source” to “$destination”.';
+    return 'Licznik został przeniesiony z „$source” do „$destination”.';
   }
 
   @override
@@ -1362,62 +1363,62 @@ class EhwplusAppLocalizationsPl extends EhwplusAppLocalizations {
   String get electricityConsumption => 'Zużycie energii';
 
   @override
-  String get electricityAutarkyTitle => 'Estimated energy self-sufficiency';
+  String get electricityAutarkyTitle => 'Szacowana samowystarczalność energetyczna';
 
   @override
-  String get electricityAutarkyBalanceTitle => 'Electricity balance';
+  String get electricityAutarkyBalanceTitle => 'Bilans energetyczny';
 
   @override
-  String get electricityAutarkyHouseholdConsumption => 'Household use';
+  String get electricityAutarkyHouseholdConsumption => 'Zastosowanie w gospodarstwie domowym';
 
   @override
-  String get electricityAutarkyShareLabel => 'Self-sufficiency';
+  String get electricityAutarkyShareLabel => 'Samowystarczalność';
 
   @override
   String get electricityAutarkyTrendExplanation =>
-      'Above zero, grid import and self-consumed solar power make up household electricity use. Below zero, the bars show electricity fed into the grid in kWh. Tap a household use bar to see its estimated self-sufficiency.';
+      'W zakresie powyżej zera zużycie energii elektrycznej w gospodarstwie domowym składa się z energii importowanej z sieci oraz energii słonecznej zużywanej na własne potrzeby. W zakresie poniżej zera słupki przedstawiają energię elektryczną dostarczoną do sieci w kWh. Proszę kliknąć słupek przedstawiający zużycie w gospodarstwie domowym, aby wyświetlić szacunkowy wskaźnik samowystarczalności.';
 
   @override
-  String get electricityAutarkyPvGeneration => 'Solar generation';
+  String get electricityAutarkyPvGeneration => 'Wytwarzanie energii słonecznej';
 
   @override
-  String get electricityAutarkyGridExport => 'Grid export';
+  String get electricityAutarkyGridExport => 'Eksport do siatki';
 
   @override
-  String get electricityAutarkyGridImport => 'Grid import';
+  String get electricityAutarkyGridImport => 'Import z sieci';
 
   @override
-  String get electricityAutarkyGridImportCost => 'Grid import cost';
+  String get electricityAutarkyGridImportCost => 'Koszt importu energii z sieci';
 
   @override
-  String get electricityAutarkyGridExportRevenue => 'Feed-in remuneration';
+  String get electricityAutarkyGridExportRevenue => 'Wynagrodzenie za dostarczanie energii';
 
   @override
   String get electricityAutarkyMissingReadings =>
-      'There are insufficient overlapping readings for the electricity meters included in this period.';
+      'W odniesieniu do liczników energii elektrycznej objętych tym okresem nie ma wystarczającej liczby odczytów pokrywających się.';
 
   @override
   String get electricityAutarkyInvalidBalance =>
-      'The electricity values do not balance. Check the readings for generation, grid export, and grid import.';
+      'Wartości dotyczące energii elektrycznej nie są zrównoważone. Proszę sprawdzić odczyty dotyczące wytwarzania, dostaw do sieci oraz poboru z sieci.';
 
   @override
   String get electricityAutarkyZeroConsumption =>
-      'Self-sufficiency cannot be calculated when total consumption is 0 kWh.';
+      'Nie można obliczyć samowystarczalności, gdy całkowite zużycie wynosi 0 kWh.';
 
   @override
   String get electricityAutarkyStorageAssumption =>
-      'The estimate uses the days covered by all included meters. It does not account separately for battery losses or changes in charge level.';
+      'W szacunku uwzględniono dni objęte pomiarami wszystkich uwzględnionych liczników. Nie uwzględniono w nim oddzielnie strat energii z akumulatorów ani zmian poziomu naładowania.';
 
   @override
   String get electricityAutarkyNoFeedInAssumption =>
-      'With no feed-in meter included, the estimate assumes 0 kWh fed into the grid.';
+      'Ponieważ w zestawie nie ma licznika zasilania sieci, w szacunkach przyjęto, że do sieci nie dostarczono żadnej energii (0 kWh).';
 
   @override
   String get electricityGenerated => 'Wytworzona energia elektryczna';
 
   @override
   String electricityGridImportSavings(Object percentage) {
-    return 'With your own generation, you draw about $percentage less electricity from the grid than a comparable average household. Using the electricity you generate helps reduce your carbon footprint and save on electricity costs.';
+    return 'Dzięki własnej produkcji energii pobierają Państwo z sieci o około $percentage mniej energii elektrycznej niż przeciętne gospodarstwo domowe o podobnym zużyciu. Wykorzystanie wyprodukowanej przez Państwa energii elektrycznej pozwala zmniejszyć ślad węglowy oraz obniżyć koszty zużycia energii elektrycznej.';
   }
 
   @override
@@ -1496,6 +1497,103 @@ class EhwplusAppLocalizationsPl extends EhwplusAppLocalizations {
 
   @override
   String get exportOptionReadingsTitle => 'Odczyt wartości';
+
+  @override
+  String get exportPdfWhatToExport => 'Co powinien zawierać plik PDF?';
+
+  @override
+  String get exportPdfStatistics => 'Statystyki';
+
+  @override
+  String get exportPdfStatisticsSubtitle => 'Zwięzły miesięczny przegląd zużycia i kosztów.';
+
+  @override
+  String get exportPdfStatisticsBillingNotice =>
+      'Uwaga: Niniejszy raport ma charakter wyłącznie informacyjny i nie nadaje się do celów rozliczeniowych. Firma EHW+ Services GmbH nie ponosi odpowiedzialności za dokładność obliczeń.';
+
+  @override
+  String get exportPdfOriginalData => 'Dane źródłowe';
+
+  @override
+  String get exportPdfOriginalDataSubtitle => 'Zarejestrowane odczyty liczników lub dane dotyczące zużycia.';
+
+  @override
+  String get exportPdfStatisticsScope => 'Jakie dane statystyczne należy przedstawić?';
+
+  @override
+  String get exportPdfTotalStatistics => 'Ogólne statystyki';
+
+  @override
+  String get exportPdfIndividualCounters => 'Liczniki indywidualne';
+
+  @override
+  String get exportPdfSelectCounters => 'Wybierz liczniki';
+
+  @override
+  String get exportPdfSelectedPeriod => 'Okres';
+
+  @override
+  String get exportPdfWhichPeriod => 'Który okres?';
+
+  @override
+  String get exportPdfLastQuarter => 'W ostatnim kwartale';
+
+  @override
+  String get exportPdfCurrentYear => 'Rok bieżący';
+
+  @override
+  String get exportPdfAllTime => 'W całej historii';
+
+  @override
+  String get exportPdfSubmittedReadingsOnly => 'Wyłącznie odczyty przekazane dostawcy';
+
+  @override
+  String get exportPdfNoData => 'Brak dostępnych danych dla wybranego okresu.';
+
+  @override
+  String get exportPdfCreatedWith => 'Stworzono przy użyciu EHW+';
+
+  @override
+  String get exportPdfTotal => 'Razem';
+
+  @override
+  String get exportPdfPeriodTotal => 'Suma za okres';
+
+  @override
+  String get exportPdfEnergy => 'Energia';
+
+  @override
+  String get exportPdfHeating => 'Ogrzewanie';
+
+  @override
+  String get exportPdfWater => 'Woda';
+
+  @override
+  String get exportPdfVariableCosts => 'Koszty oparte na zużyciu';
+
+  @override
+  String get exportPdfVariableYield => 'Wynagrodzenie uzależnione od wykorzystania';
+
+  @override
+  String get exportPdfFixedCosts => 'Koszty stałe';
+
+  @override
+  String get exportPdfFixedAmount => 'Stała kwota';
+
+  @override
+  String get exportPdfTariffDetails => 'Szczegóły taryfy';
+
+  @override
+  String get exportPdfWasteWaterPrice => 'Opłata za odprowadzanie ścieków';
+
+  @override
+  String get exportPdfStormwaterFee => 'Opłata za odprowadzanie wód opadowych';
+
+  @override
+  String get exportPdfWithoutFactor => 'Bez współczynnika';
+
+  @override
+  String get exportPdfWithFactor => 'Z uwzględnieniem czynnika';
 
   @override
   String get exportTabHowToExport => 'Jak chcesz wyeksportować dane?';
@@ -1812,13 +1910,13 @@ class EhwplusAppLocalizationsPl extends EhwplusAppLocalizations {
 
   @override
   String get homeAssistantImportFromConfirmation =>
-      'The consumption history for this meter will be rebuilt from Home Assistant using the selected start time. Existing values before this time will be removed.';
+      'Historia zużycia dla tego licznika zostanie odtworzona z aplikacji Home Assistant na podstawie wybranego czasu rozpoczęcia. Dotychczasowe wartości sprzed tego czasu zostaną usunięte.';
 
   @override
-  String get homeAssistantImportFrom => 'Use values from';
+  String get homeAssistantImportFrom => 'Proszę wykorzystać wartości z';
 
   @override
-  String get homeAssistantImportAllHistory => 'All available history';
+  String get homeAssistantImportAllHistory => 'Cała dostępna historia';
 
   @override
   String get homeAssistantLinkSensor => 'Czujnik połączenia';
@@ -2811,46 +2909,46 @@ class EhwplusAppLocalizationsPl extends EhwplusAppLocalizations {
   }
 
   @override
-  String get purchasesSettingsTitle => 'Purchases';
+  String get purchasesSettingsTitle => 'Zakupy';
 
   @override
-  String get purchasesOnDevice => 'Available on this device';
+  String get purchasesOnDevice => 'Dostępne na tym urządzeniu';
 
   @override
-  String get purchasesCloudDownloaded => 'Downloaded from EHW+ Cloud';
+  String get purchasesCloudDownloaded => 'Pobrano z chmury EHW+';
 
   @override
-  String get purchasesCloudNotLoaded => 'Not downloaded yet';
+  String get purchasesCloudNotLoaded => 'Jeszcze nie pobrano';
 
   @override
-  String get purchasesCloudUploaded => 'Uploaded to EHW+ Cloud';
+  String get purchasesCloudUploaded => 'Przesłano do chmury EHW+';
 
   @override
-  String get purchasesCloudUploadFailed => 'Upload failed';
+  String get purchasesCloudUploadFailed => 'Przesyłanie nie powiodło się';
 
   @override
-  String get purchasesCloudSignInHint => 'Back up purchases across devices';
+  String get purchasesCloudSignInHint => 'Tworzenie kopii zapasowych zakupów na różnych urządzeniach';
 
   @override
-  String get purchasesOnDeviceShort => 'On device';
+  String get purchasesOnDeviceShort => 'W urządzeniu';
 
   @override
-  String get purchasesCloudDownloadedShort => 'Downloaded';
+  String get purchasesCloudDownloadedShort => 'Pobrano';
 
   @override
-  String get purchasesCloudUploadedShort => 'Uploaded';
+  String get purchasesCloudUploadedShort => 'Przesłano';
 
   @override
   String get purchasesUpgrade => 'Aktualizacja';
 
   @override
-  String get purchasesDebugCheckout => 'Select checkout for debugging';
+  String get purchasesDebugCheckout => 'Proszę wybrać opcję „Checkout” w celu przeprowadzenia debugowania';
 
   @override
-  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+  String get purchasesDebugCheckoutAutomatic => 'Automatyczny';
 
   @override
-  String get purchasesDebugCheckoutStripe => 'Stripe';
+  String get purchasesDebugCheckoutStripe => 'Pasek';
 
   @override
   String get purchasesWebLegalNote =>
@@ -3077,11 +3175,11 @@ class EhwplusAppLocalizationsPl extends EhwplusAppLocalizations {
   String get settingColor => 'Kolor';
 
   @override
-  String get settingCounterColor => 'Color for this counter';
+  String get settingCounterColor => 'Kolor tego licznika';
 
   @override
   String get settingCounterColorDescription =>
-      'If you do not like the default colour for this counter, you can assign a different colour.';
+      'Jeśli nie podoba się Panu/Pani domyślny kolor tego licznika, może Pan/Pani przypisać mu inny kolor.';
 
   @override
   String get settingCounterTypeColor => 'Kolor dla tego typu licznika';
@@ -3134,7 +3232,7 @@ class EhwplusAppLocalizationsPl extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Pokaż mapę popularności';
 
   @override
-  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+  String get settingShowOutdoorTemperature => 'Proszę podać temperaturę zewnętrzną';
 
   @override
   String get settingShowPreliminaryCurve => 'Pokaż wstępną krzywą';
@@ -4047,16 +4145,16 @@ class EhwplusAppLocalizationsPl extends EhwplusAppLocalizations {
   }
 
   @override
-  String get appUpdateRequiredTitle => 'Update required';
+  String get appUpdateRequiredTitle => 'Konieczna aktualizacja';
 
   @override
-  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+  String get appUpdateRequiredMessage => 'Aby móc nadal korzystać z aplikacji, należy zaktualizować aplikację EHW+.';
 
   @override
-  String get appUpdateRequiredOpenStore => 'Update now';
+  String get appUpdateRequiredOpenStore => 'Zaktualizuj teraz';
 
   @override
-  String get appUpdateRequiredCheckAgain => 'Check again';
+  String get appUpdateRequiredCheckAgain => 'Proszę sprawdzić jeszcze raz';
 
   @override
   String get updateObjectName => 'Zmiana nazw obiektów';
@@ -4691,7 +4789,7 @@ class EhwplusAppLocalizationsPl extends EhwplusAppLocalizations {
       'Przechowuje Państwa dane w chmurze EHW+ za pośrednictwem konta EHW+. Działa na wszystkich Państwa urządzeniach bez konieczności korzystania z Google Drive. Najlepiej sprawdza się w przypadku logowania za pomocą adresu EHW+.';
 
   @override
-  String get syncNoSubscription => 'No subscription';
+  String get syncNoSubscription => 'Brak subskrypcji';
 
   @override
   String get syncProviderGoogleDetails =>
@@ -5464,33 +5562,33 @@ class EhwplusAppLocalizationsPl extends EhwplusAppLocalizations {
 
   @override
   String wearReadingBelowPrevious(String reading, String previous) {
-    return 'Your reading ($reading) is below the latest reading on your phone ($previous). Please check both readings.';
+    return 'Pański odczyt ($reading) jest niższy od ostatniego odczytu w Pańskim telefonie ($previous). Proszę sprawdzić oba odczyty.';
   }
 
   @override
   String wearReadingAbovePrevious(String reading, String previous) {
-    return 'Your reading ($reading) is above the latest reading on your phone ($previous) although this meter counts backwards. Please check both readings.';
+    return 'Pański odczyt ($reading) jest wyższy od ostatniego odczytu w telefonie ($previous), mimo że licznik ten działa wstecz. Proszę sprawdzić oba odczyty.';
   }
 
   @override
   String wearReadingDateConflict(String readingDate, String previousDate) {
-    return 'Your reading ($readingDate) is not newer than the latest reading on your phone ($previousDate). Please check both readings.';
+    return 'Pański odczyt ($readingDate) nie jest nowszy od ostatniego odczytu w Pańskim telefonie ($previousDate). Proszę sprawdzić oba odczyty.';
   }
 
   @override
   String get wearReadingConfigurationChanged =>
-      'The meter configuration has changed. Please check this reading in EHW+ on your phone.';
+      'Konfiguracja licznika uległa zmianie. Proszę sprawdzić ten odczyt w aplikacji EHW+ na swoim telefonie.';
 
   @override
-  String get wearDiscardReading => 'Discard reading';
+  String get wearDiscardReading => 'Zrezygnuj z czytania';
 
   @override
   String get wearDiscardReadingConfirmation =>
-      'Discard this entry and any pending transmission? Readings already saved on your phone will be kept.';
+      'Czy chce Pan/Pani usunąć ten wpis oraz wszelkie oczekujące transmisje? Dane już zapisane w telefonie zostaną zachowane.';
 
   @override
-  String get wearDiscardUpdatePhone => 'Update EHW+ on your phone to discard a saved reading.';
+  String get wearDiscardUpdatePhone => 'Zaktualizuj aplikację EHW+ na swoim telefonie, aby usunąć zapisany odczyt.';
 
   @override
-  String get wearDiscardPending => 'Discarding reading. The request will sync when your phone is connected.';
+  String get wearDiscardPending => 'Odrzucenie odczytu. Żądanie zostanie zsynchronizowane po podłączeniu telefonu.';
 }

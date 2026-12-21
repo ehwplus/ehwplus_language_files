@@ -2729,6 +2729,198 @@ abstract class EhwplusAppLocalizations {
   /// **'Reading values'**
   String get exportOptionReadingsTitle;
 
+  /// No description provided for @exportPdfWhatToExport.
+  ///
+  /// In en, this message translates to:
+  /// **'What should the PDF contain?'**
+  String get exportPdfWhatToExport;
+
+  /// No description provided for @exportPdfStatistics.
+  ///
+  /// In en, this message translates to:
+  /// **'Statistics'**
+  String get exportPdfStatistics;
+
+  /// No description provided for @exportPdfStatisticsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'A compact monthly overview of consumption and costs.'**
+  String get exportPdfStatisticsSubtitle;
+
+  /// No description provided for @exportPdfStatisticsBillingNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'Note: This report is for information only and is not suitable for billing. EHW+ Services GmbH is not liable for the accuracy of the calculations.'**
+  String get exportPdfStatisticsBillingNotice;
+
+  /// No description provided for @exportPdfOriginalData.
+  ///
+  /// In en, this message translates to:
+  /// **'Original data'**
+  String get exportPdfOriginalData;
+
+  /// No description provided for @exportPdfOriginalDataSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Recorded meter readings or consumption entries.'**
+  String get exportPdfOriginalDataSubtitle;
+
+  /// No description provided for @exportPdfStatisticsScope.
+  ///
+  /// In en, this message translates to:
+  /// **'Which statistics should be shown?'**
+  String get exportPdfStatisticsScope;
+
+  /// No description provided for @exportPdfTotalStatistics.
+  ///
+  /// In en, this message translates to:
+  /// **'Overall statistics'**
+  String get exportPdfTotalStatistics;
+
+  /// No description provided for @exportPdfIndividualCounters.
+  ///
+  /// In en, this message translates to:
+  /// **'Individual meters'**
+  String get exportPdfIndividualCounters;
+
+  /// No description provided for @exportPdfSelectCounters.
+  ///
+  /// In en, this message translates to:
+  /// **'Select meters'**
+  String get exportPdfSelectCounters;
+
+  /// No description provided for @exportPdfSelectedPeriod.
+  ///
+  /// In en, this message translates to:
+  /// **'Period'**
+  String get exportPdfSelectedPeriod;
+
+  /// No description provided for @exportPdfWhichPeriod.
+  ///
+  /// In en, this message translates to:
+  /// **'Which period?'**
+  String get exportPdfWhichPeriod;
+
+  /// No description provided for @exportPdfLastQuarter.
+  ///
+  /// In en, this message translates to:
+  /// **'Last quarter'**
+  String get exportPdfLastQuarter;
+
+  /// No description provided for @exportPdfCurrentYear.
+  ///
+  /// In en, this message translates to:
+  /// **'Current year'**
+  String get exportPdfCurrentYear;
+
+  /// No description provided for @exportPdfAllTime.
+  ///
+  /// In en, this message translates to:
+  /// **'All time'**
+  String get exportPdfAllTime;
+
+  /// No description provided for @exportPdfSubmittedReadingsOnly.
+  ///
+  /// In en, this message translates to:
+  /// **'Only readings submitted to the provider'**
+  String get exportPdfSubmittedReadingsOnly;
+
+  /// No description provided for @exportPdfNoData.
+  ///
+  /// In en, this message translates to:
+  /// **'No data is available for the selected period.'**
+  String get exportPdfNoData;
+
+  /// No description provided for @exportPdfCreatedWith.
+  ///
+  /// In en, this message translates to:
+  /// **'Created with EHW+'**
+  String get exportPdfCreatedWith;
+
+  /// No description provided for @exportPdfTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'Total'**
+  String get exportPdfTotal;
+
+  /// No description provided for @exportPdfPeriodTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'Period total'**
+  String get exportPdfPeriodTotal;
+
+  /// No description provided for @exportPdfEnergy.
+  ///
+  /// In en, this message translates to:
+  /// **'Energy'**
+  String get exportPdfEnergy;
+
+  /// No description provided for @exportPdfHeating.
+  ///
+  /// In en, this message translates to:
+  /// **'Heating'**
+  String get exportPdfHeating;
+
+  /// No description provided for @exportPdfWater.
+  ///
+  /// In en, this message translates to:
+  /// **'Water'**
+  String get exportPdfWater;
+
+  /// No description provided for @exportPdfVariableCosts.
+  ///
+  /// In en, this message translates to:
+  /// **'Usage-based costs'**
+  String get exportPdfVariableCosts;
+
+  /// No description provided for @exportPdfVariableYield.
+  ///
+  /// In en, this message translates to:
+  /// **'Usage-based earnings'**
+  String get exportPdfVariableYield;
+
+  /// No description provided for @exportPdfFixedCosts.
+  ///
+  /// In en, this message translates to:
+  /// **'Fixed costs'**
+  String get exportPdfFixedCosts;
+
+  /// No description provided for @exportPdfFixedAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Fixed amount'**
+  String get exportPdfFixedAmount;
+
+  /// No description provided for @exportPdfTariffDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Tariff details'**
+  String get exportPdfTariffDetails;
+
+  /// No description provided for @exportPdfWasteWaterPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Waste water price'**
+  String get exportPdfWasteWaterPrice;
+
+  /// No description provided for @exportPdfStormwaterFee.
+  ///
+  /// In en, this message translates to:
+  /// **'Stormwater fee'**
+  String get exportPdfStormwaterFee;
+
+  /// No description provided for @exportPdfWithoutFactor.
+  ///
+  /// In en, this message translates to:
+  /// **'Without factor'**
+  String get exportPdfWithoutFactor;
+
+  /// No description provided for @exportPdfWithFactor.
+  ///
+  /// In en, this message translates to:
+  /// **'With factor'**
+  String get exportPdfWithFactor;
+
   /// No description provided for @exportTabHowToExport.
   ///
   /// In en, this message translates to:
@@ -3758,7 +3950,7 @@ abstract class EhwplusAppLocalizations {
   /// No description provided for @importExport.
   ///
   /// In en, this message translates to:
-  /// **'Backup/Restore'**
+  /// **'Import/Export'**
   String get importExport;
 
   /// No description provided for @importNewOrExistingCounter.

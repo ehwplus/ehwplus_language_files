@@ -1492,6 +1492,103 @@ class EhwplusAppLocalizationsDe extends EhwplusAppLocalizations {
   String get exportOptionReadingsTitle => 'Ablesewerte';
 
   @override
+  String get exportPdfWhatToExport => 'Was soll die PDF enthalten?';
+
+  @override
+  String get exportPdfStatistics => 'Auswertung';
+
+  @override
+  String get exportPdfStatisticsSubtitle => 'Kompakte Monatsübersicht zu Verbrauch und Kosten.';
+
+  @override
+  String get exportPdfStatisticsBillingNotice =>
+      'Hinweis: Diese Auswertung dient nur zur Information und ist nicht als Abrechnung geeignet. EHW+ Services GmbH haftet nicht für die Korrektheit der Berechnungen.';
+
+  @override
+  String get exportPdfOriginalData => 'Originaldaten';
+
+  @override
+  String get exportPdfOriginalDataSubtitle => 'Erfasste Zählerstände oder Verbrauchseingaben.';
+
+  @override
+  String get exportPdfStatisticsScope => 'Welche Auswertung soll angezeigt werden?';
+
+  @override
+  String get exportPdfTotalStatistics => 'Gesamtstatistik';
+
+  @override
+  String get exportPdfIndividualCounters => 'Einzelzähler';
+
+  @override
+  String get exportPdfSelectCounters => 'Zähler auswählen';
+
+  @override
+  String get exportPdfSelectedPeriod => 'Zeitraum';
+
+  @override
+  String get exportPdfWhichPeriod => 'Für welchen Zeitraum?';
+
+  @override
+  String get exportPdfLastQuarter => 'Letztes Quartal';
+
+  @override
+  String get exportPdfCurrentYear => 'Aktuelles Jahr';
+
+  @override
+  String get exportPdfAllTime => 'Gesamtzeitraum';
+
+  @override
+  String get exportPdfSubmittedReadingsOnly => 'Nur an Anbieter übermittelte Zählerstände';
+
+  @override
+  String get exportPdfNoData => 'Im ausgewählten Zeitraum sind keine Daten vorhanden.';
+
+  @override
+  String get exportPdfCreatedWith => 'Erstellt mit EHW+';
+
+  @override
+  String get exportPdfTotal => 'Gesamt';
+
+  @override
+  String get exportPdfPeriodTotal => 'Summe im Zeitraum';
+
+  @override
+  String get exportPdfEnergy => 'Energie';
+
+  @override
+  String get exportPdfHeating => 'Heizung';
+
+  @override
+  String get exportPdfWater => 'Wasser';
+
+  @override
+  String get exportPdfVariableCosts => 'Verbrauchsabhängige Kosten';
+
+  @override
+  String get exportPdfVariableYield => 'Verbrauchsabhängiger Ertrag';
+
+  @override
+  String get exportPdfFixedCosts => 'Verbrauchsunabhängige Kosten';
+
+  @override
+  String get exportPdfFixedAmount => 'Verbrauchsunabhängiger Betrag';
+
+  @override
+  String get exportPdfTariffDetails => 'Tarifdetails';
+
+  @override
+  String get exportPdfWasteWaterPrice => 'Abwasserpreis';
+
+  @override
+  String get exportPdfStormwaterFee => 'Niederschlagsgebühr';
+
+  @override
+  String get exportPdfWithoutFactor => 'Ohne Faktor';
+
+  @override
+  String get exportPdfWithFactor => 'Mit Faktor';
+
+  @override
   String get exportTabHowToExport => 'Wie möchten Sie die Daten exportieren?';
 
   @override
@@ -2073,7 +2170,7 @@ class EhwplusAppLocalizationsDe extends EhwplusAppLocalizations {
   String get importExplanation => 'Sie haben bereits Werte von Zählern erfasst und möchten diese jetzt einfügen?';
 
   @override
-  String get importExport => 'Sichern/Wiederherstellen';
+  String get importExport => 'Import/Export';
 
   @override
   String get importNewOrExistingCounter => 'In neuen oder bestehenden Zähler einfügen?';

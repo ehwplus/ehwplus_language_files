@@ -394,14 +394,14 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
   String get logShareFailed => 'Nu s-au putut partaja jurnalele. Vă rugăm să încercați din nou.';
 
   @override
-  String get logShareMail => 'Send by email';
+  String get logShareMail => 'Trimite prin e-mail';
 
   @override
-  String get logShareOther => 'Share another way';
+  String get logShareOther => 'Împărtășește o altă modalitate';
 
   @override
   String get logMailFailed =>
-      'Email with an attachment is unavailable or could not be opened. You can share the logs another way.';
+      'E-mailul cu atașament nu este disponibil sau nu a putut fi deschis. Puteți partaja jurnalele într-un alt mod.';
 
   @override
   String get commonUpdateNow => 'Actualizați acum';
@@ -641,7 +641,7 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
 
   @override
   String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
-    return 'Your household electricity consumption $ofRange amounts to $consumption kWh per year.';
+    return 'Consumul de energie electrică al gospodăriei dumneavoastră $ofRange se ridică la $consumption kWh pe an.';
   }
 
   @override
@@ -707,7 +707,7 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
     Object totalConsumption,
     Object yearlyConsumption,
   ) {
-    return 'Your household electricity consumption $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/year ≈ $monthlyConsumption kWh/month) is $consumptionLevel.';
+    return 'Consumul de energie electrică al gospodăriei dumneavoastră $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/an ≈ $monthlyConsumption kWh/lună) este de $consumptionLevel.';
   }
 
   @override
@@ -818,72 +818,72 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
   }
 
   @override
-  String get contractPaymentAdd => 'Add payment';
+  String get contractPaymentAdd => 'Adaugă o plată';
 
   @override
-  String get contractPaymentAmount => 'Amount';
+  String get contractPaymentAmount => 'Suma';
 
   @override
   String contractPaymentChangeCount(int count) {
-    return 'Advance payments affected in the list: $count';
+    return 'Plățile în avans incluse în listă: $count';
   }
 
   @override
-  String get contractPaymentDelete => 'Delete this payment?';
+  String get contractPaymentDelete => 'Doriți să ștergeți această plată?';
 
   @override
-  String get contractPaymentFinalInvoice => 'Final invoice';
+  String get contractPaymentFinalInvoice => 'Factura finală';
 
   @override
   String contractPaymentFromDate(String date) {
-    return 'From $date';
+    return 'Din $date';
   }
 
   @override
-  String get contractPaymentOther => 'Other payment';
+  String get contractPaymentOther => 'Alte modalități de plată';
 
   @override
-  String get contractPaymentPaid => 'Paid';
+  String get contractPaymentPaid => 'Plătit';
 
   @override
-  String get contractPaymentPlan => 'Payment schedule';
+  String get contractPaymentPlan => 'Calendarul plăților';
 
   @override
-  String get contractPaymentPlanDelete => 'Delete payment schedule';
+  String get contractPaymentPlanDelete => 'Șterge programul de plăți';
 
   @override
   String get contractPaymentPlanDeleteConfirmation =>
-      'All advance payments for this contract will be deleted. Other payments and the final invoice will be kept.';
+      'Toate plățile în avans aferente acestui contract vor fi anulate. Celelalte plăți și factura finală vor fi păstrate.';
 
   @override
-  String get contractPaymentRhythm => 'Frequency';
+  String get contractPaymentRhythm => 'Frecvență';
 
   @override
-  String get contractPaymentRefundInput => 'Enter a negative amount for a refund.';
+  String get contractPaymentRefundInput => 'Introduceți o sumă negativă pentru o rambursare.';
 
   @override
-  String get contractPaymentSaveFailed => 'The payment changes could not be saved.';
+  String get contractPaymentSaveFailed => 'Modificările privind plățile nu au putut fi salvate.';
 
   @override
-  String get contractPaymentTotal => 'Total payments';
+  String get contractPaymentTotal => 'Plăți totale';
 
   @override
-  String get contractPaymentWholePeriod => 'Entire contract period';
+  String get contractPaymentWholePeriod => 'Întreaga durată a contractului';
 
   @override
-  String get contractPaymentWholePeriodHint => 'Also changes advance payments already made.';
+  String get contractPaymentWholePeriodHint => 'De asemenea, modifică plățile în avans deja efectuate.';
 
   @override
-  String get contractPaymentsNeedStart => 'Enter the contract start date to manage payments.';
+  String get contractPaymentsNeedStart => 'Introduceți data de începere a contractului pentru a gestiona plățile.';
 
   @override
-  String get contractPaymentsPaid => 'Payments made';
+  String get contractPaymentsPaid => 'Plățile efectuate';
 
   @override
-  String get contractPaymentsPlanned => 'Upcoming payments';
+  String get contractPaymentsPlanned => 'Plăți viitoare';
 
   @override
-  String get contractPaymentsTitle => 'Past and upcoming payments';
+  String get contractPaymentsTitle => 'Plăți efectuate și viitoare';
 
   @override
   String get contractStart => 'Data de începere a contractului';
@@ -937,7 +937,7 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
   String get corresponds => 'corespunde';
 
   @override
-  String get costOverviewPaymentAllocation => 'Prorated payments';
+  String get costOverviewPaymentAllocation => 'Plăți proporționale';
 
   @override
   String get costOverviewAdvancePaymentsBar => 'Plăți în avans efectuate';
@@ -952,15 +952,15 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => 'Rezumatul economiilor';
 
   @override
-  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+  String get costSummaryPvSavings => 'Economii estimate la costurile cu energia electrică';
 
   @override
   String get costSummaryPvSavingsWithFeedInExplanation =>
-      'The estimated electricity cost savings are based on the assumption that, apart from the electricity fed into the grid, all of the solar electricity generated was used by the household. The savings are calculated based on the feed-in tariff and the standard electricity contract.';
+      'Economiile estimate la costul energiei electrice se bazează pe ipoteza că, în afară de energia electrică injectată în rețea, toată energia electrică solară generată a fost consumată de gospodărie. Economiile sunt calculate pe baza tarifului de injecție în rețea și a contractului standard de furnizare a energiei electrice.';
 
   @override
   String get costSummaryPvSavingsExplanation =>
-      'The estimated electricity cost savings are based on the assumption that all the solar power generated was used by the household. The savings are calculated based on the standard electricity contract.';
+      'Economiile estimate la costul energiei electrice se bazează pe ipoteza că toată energia solară generată a fost consumată de gospodărie. Economiile sunt calculate pe baza contractului standard de furnizare a energiei electrice.';
 
   @override
   String get costSummaryYield => 'Prețul remunerației/prețul de bază';
@@ -1125,34 +1125,34 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
   String get counterName => 'Denumirea contorului';
 
   @override
-  String get counterMove => 'Move counter';
+  String get counterMove => 'Contor de mișcări';
 
   @override
-  String get counterMoveAction => 'Move';
+  String get counterMoveAction => 'Deplasare';
 
   @override
   String counterMoveConfirm(String source, String destination) {
-    return 'The counter and its readings will be moved from “$source” to “$destination”. Room and contract assignments do not move with it.';
+    return 'Contorul și valorile înregistrate de acesta vor fi mutate de la „$source” la „$destination”. Alocările de încăperi și contracte nu se mută odată cu acesta.';
   }
 
   @override
-  String get counterMoveDestination => 'Destination object';
+  String get counterMoveDestination => 'Obiectul destinație';
 
   @override
-  String get counterMoveFailed => 'The counter could not be moved. Check both objects and try again.';
+  String get counterMoveFailed => 'Contorul nu a putut fi mutat. Verificați ambele obiecte și încercați din nou.';
 
   @override
   String get counterMoveLinked =>
-      'Remove links to other counters, activities or object-specific smart meter services before moving this counter.';
+      'Înainte de a muta acest contor, eliminați legăturile către alte contoare, activități sau servicii specifice contorului inteligent.';
 
   @override
   String counterMoveSelectDestination(String source) {
-    return 'Choose where to move the counter from “$source”.';
+    return 'Alegeți de unde să mutați contorul din „$source”.';
   }
 
   @override
   String counterMoveSuccess(String source, String destination) {
-    return 'The counter was moved from “$source” to “$destination”.';
+    return 'Contorul a fost mutat de la „$source” la „$destination”.';
   }
 
   @override
@@ -1360,62 +1360,62 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
   String get electricityConsumption => 'Consumul de energie';
 
   @override
-  String get electricityAutarkyTitle => 'Estimated energy self-sufficiency';
+  String get electricityAutarkyTitle => 'Autosuficiența energetică estimată';
 
   @override
-  String get electricityAutarkyBalanceTitle => 'Electricity balance';
+  String get electricityAutarkyBalanceTitle => 'Bilanțul energetic';
 
   @override
-  String get electricityAutarkyHouseholdConsumption => 'Household use';
+  String get electricityAutarkyHouseholdConsumption => 'Utilizare casnică';
 
   @override
-  String get electricityAutarkyShareLabel => 'Self-sufficiency';
+  String get electricityAutarkyShareLabel => 'Autosuficiență';
 
   @override
   String get electricityAutarkyTrendExplanation =>
-      'Above zero, grid import and self-consumed solar power make up household electricity use. Below zero, the bars show electricity fed into the grid in kWh. Tap a household use bar to see its estimated self-sufficiency.';
+      'Deasupra valorii zero, importul din rețea și energia solară autoconsumată reprezintă consumul de energie electrică al gospodăriei. Sub valoarea zero, barele indică energia electrică injectată în rețea, exprimată în kWh. Atingeți o bară reprezentând consumul gospodăriei pentru a vedea gradul estimat de autosuficiență.';
 
   @override
-  String get electricityAutarkyPvGeneration => 'Solar generation';
+  String get electricityAutarkyPvGeneration => 'Producția de energie solară';
 
   @override
-  String get electricityAutarkyGridExport => 'Grid export';
+  String get electricityAutarkyGridExport => 'Export în format tabel';
 
   @override
-  String get electricityAutarkyGridImport => 'Grid import';
+  String get electricityAutarkyGridImport => 'Import din tabel';
 
   @override
-  String get electricityAutarkyGridImportCost => 'Grid import cost';
+  String get electricityAutarkyGridImportCost => 'Costul importului de energie electrică din rețea';
 
   @override
-  String get electricityAutarkyGridExportRevenue => 'Feed-in remuneration';
+  String get electricityAutarkyGridExportRevenue => 'Remunerația pentru energia livrată în rețea';
 
   @override
   String get electricityAutarkyMissingReadings =>
-      'There are insufficient overlapping readings for the electricity meters included in this period.';
+      'Nu există suficiente citiri suprapuse pentru contoarele de energie electrică incluse în această perioadă.';
 
   @override
   String get electricityAutarkyInvalidBalance =>
-      'The electricity values do not balance. Check the readings for generation, grid export, and grid import.';
+      'Valorile consumului de energie electrică nu se echilibrează. Verificați valorile înregistrate pentru producție, exportul către rețea și importul din rețea.';
 
   @override
   String get electricityAutarkyZeroConsumption =>
-      'Self-sufficiency cannot be calculated when total consumption is 0 kWh.';
+      'Autosuficiența nu poate fi calculată atunci când consumul total este de 0 kWh.';
 
   @override
   String get electricityAutarkyStorageAssumption =>
-      'The estimate uses the days covered by all included meters. It does not account separately for battery losses or changes in charge level.';
+      'Estimarea se bazează pe numărul de zile acoperite de toate contoarele incluse. Aceasta nu ia în calcul separat pierderile de baterie sau variațiile nivelului de încărcare.';
 
   @override
   String get electricityAutarkyNoFeedInAssumption =>
-      'With no feed-in meter included, the estimate assumes 0 kWh fed into the grid.';
+      'Întrucât nu este inclus un contor de alimentare, estimarea pornește de la premisa că nu se alimentează rețeaua cu energie electrică.';
 
   @override
   String get electricityGenerated => 'Electricitate generată';
 
   @override
   String electricityGridImportSavings(Object percentage) {
-    return 'With your own generation, you draw about $percentage less electricity from the grid than a comparable average household. Using the electricity you generate helps reduce your carbon footprint and save on electricity costs.';
+    return 'Datorită energiei pe care o produci, consumi cu aproximativ $percentage mai puțină energie electrică din rețea decât o gospodărie medie comparabilă. Utilizarea energiei electrice pe care o produci contribuie la reducerea amprentei de carbon și la economisirea costurilor cu energia electrică.';
   }
 
   @override
@@ -1493,6 +1493,103 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
 
   @override
   String get exportOptionReadingsTitle => 'Valori de citire';
+
+  @override
+  String get exportPdfWhatToExport => 'Ce ar trebui să conțină fișierul PDF?';
+
+  @override
+  String get exportPdfStatistics => 'Statistici';
+
+  @override
+  String get exportPdfStatisticsSubtitle => 'O prezentare generală lunară concisă a consumului și a costurilor.';
+
+  @override
+  String get exportPdfStatisticsBillingNotice =>
+      'Notă: Acest raport are doar caracter informativ și nu este destinat facturării. EHW+ Services GmbH nu își asumă răspunderea pentru acuratețea calculelor.';
+
+  @override
+  String get exportPdfOriginalData => 'Date originale';
+
+  @override
+  String get exportPdfOriginalDataSubtitle => 'Citirile contorului înregistrate sau înregistrările privind consumul.';
+
+  @override
+  String get exportPdfStatisticsScope => 'Ce statistici ar trebui afișate?';
+
+  @override
+  String get exportPdfTotalStatistics => 'Statistici generale';
+
+  @override
+  String get exportPdfIndividualCounters => 'Contoare individuale';
+
+  @override
+  String get exportPdfSelectCounters => 'Selectați contoarele';
+
+  @override
+  String get exportPdfSelectedPeriod => 'Perioadă';
+
+  @override
+  String get exportPdfWhichPeriod => 'Care perioadă?';
+
+  @override
+  String get exportPdfLastQuarter => 'Trimestrul trecut';
+
+  @override
+  String get exportPdfCurrentYear => 'Anul curent';
+
+  @override
+  String get exportPdfAllTime => 'De-a lungul timpului';
+
+  @override
+  String get exportPdfSubmittedReadingsOnly => 'Doar valorile măsurate transmise furnizorului';
+
+  @override
+  String get exportPdfNoData => 'Nu sunt disponibile date pentru perioada selectată.';
+
+  @override
+  String get exportPdfCreatedWith => 'Creat cu EHW+';
+
+  @override
+  String get exportPdfTotal => 'Total';
+
+  @override
+  String get exportPdfPeriodTotal => 'Total pe perioadă';
+
+  @override
+  String get exportPdfEnergy => 'Energie';
+
+  @override
+  String get exportPdfHeating => 'Încălzire';
+
+  @override
+  String get exportPdfWater => 'Apă';
+
+  @override
+  String get exportPdfVariableCosts => 'Costuri bazate pe consum';
+
+  @override
+  String get exportPdfVariableYield => 'Venituri bazate pe consum';
+
+  @override
+  String get exportPdfFixedCosts => 'Costuri fixe';
+
+  @override
+  String get exportPdfFixedAmount => 'Suma fixă';
+
+  @override
+  String get exportPdfTariffDetails => 'Detalii privind tarifele';
+
+  @override
+  String get exportPdfWasteWaterPrice => 'Prețul apei uzate';
+
+  @override
+  String get exportPdfStormwaterFee => 'Taxa pentru apele pluviale';
+
+  @override
+  String get exportPdfWithoutFactor => 'Fără factor';
+
+  @override
+  String get exportPdfWithFactor => 'Cu factorul';
 
   @override
   String get exportTabHowToExport => 'Cum doriți să exportați datele?';
@@ -1809,13 +1906,13 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
 
   @override
   String get homeAssistantImportFromConfirmation =>
-      'The consumption history for this meter will be rebuilt from Home Assistant using the selected start time. Existing values before this time will be removed.';
+      'Istoricul consumului pentru acest contor va fi reconstituit din Home Assistant, pe baza orei de începere selectate. Valorile existente înainte de această oră vor fi eliminate.';
 
   @override
-  String get homeAssistantImportFrom => 'Use values from';
+  String get homeAssistantImportFrom => 'Utilizați valorile din';
 
   @override
-  String get homeAssistantImportAllHistory => 'All available history';
+  String get homeAssistantImportAllHistory => 'Toate înregistrările disponibile';
 
   @override
   String get homeAssistantLinkSensor => 'Senzor de legătură';
@@ -2809,46 +2906,46 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
   }
 
   @override
-  String get purchasesSettingsTitle => 'Purchases';
+  String get purchasesSettingsTitle => 'Achiziții';
 
   @override
-  String get purchasesOnDevice => 'Available on this device';
+  String get purchasesOnDevice => 'Disponibil pe acest dispozitiv';
 
   @override
-  String get purchasesCloudDownloaded => 'Downloaded from EHW+ Cloud';
+  String get purchasesCloudDownloaded => 'Descărcat din Cloud-ul EHW+';
 
   @override
-  String get purchasesCloudNotLoaded => 'Not downloaded yet';
+  String get purchasesCloudNotLoaded => 'Nu a fost descărcat încă';
 
   @override
-  String get purchasesCloudUploaded => 'Uploaded to EHW+ Cloud';
+  String get purchasesCloudUploaded => 'Încărcat în cloud-ul EHW+';
 
   @override
-  String get purchasesCloudUploadFailed => 'Upload failed';
+  String get purchasesCloudUploadFailed => 'Încărcarea a eșuat';
 
   @override
-  String get purchasesCloudSignInHint => 'Back up purchases across devices';
+  String get purchasesCloudSignInHint => 'Salvați achizițiile pe toate dispozitivele';
 
   @override
-  String get purchasesOnDeviceShort => 'On device';
+  String get purchasesOnDeviceShort => 'Pe dispozitiv';
 
   @override
-  String get purchasesCloudDownloadedShort => 'Downloaded';
+  String get purchasesCloudDownloadedShort => 'Descărcat';
 
   @override
-  String get purchasesCloudUploadedShort => 'Uploaded';
+  String get purchasesCloudUploadedShort => 'Încărcat';
 
   @override
   String get purchasesUpgrade => 'Actualizare';
 
   @override
-  String get purchasesDebugCheckout => 'Select checkout for debugging';
+  String get purchasesDebugCheckout => 'Selectați „Checkout” pentru depanare';
 
   @override
-  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+  String get purchasesDebugCheckoutAutomatic => 'Automat';
 
   @override
-  String get purchasesDebugCheckoutStripe => 'Stripe';
+  String get purchasesDebugCheckoutStripe => 'Dungă';
 
   @override
   String get purchasesWebLegalNote =>
@@ -3074,11 +3171,11 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
   String get settingColor => 'Culoare';
 
   @override
-  String get settingCounterColor => 'Color for this counter';
+  String get settingCounterColor => 'Culoarea pentru acest contor';
 
   @override
   String get settingCounterColorDescription =>
-      'If you do not like the default colour for this counter, you can assign a different colour.';
+      'Dacă nu îți place culoarea implicită a acestui contor, poți să îi atribui o altă culoare.';
 
   @override
   String get settingCounterTypeColor => 'Culoare pentru acest tip de contor';
@@ -3131,7 +3228,7 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Afișați harta termică';
 
   @override
-  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+  String get settingShowOutdoorTemperature => 'Utilizați temperatura exterioară';
 
   @override
   String get settingShowPreliminaryCurve => 'Afișați curba preliminară';
@@ -4042,16 +4139,16 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
   }
 
   @override
-  String get appUpdateRequiredTitle => 'Update required';
+  String get appUpdateRequiredTitle => 'Este necesară o actualizare';
 
   @override
-  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+  String get appUpdateRequiredMessage => 'Actualizează EHW+ pentru a putea continua să folosești aplicația.';
 
   @override
-  String get appUpdateRequiredOpenStore => 'Update now';
+  String get appUpdateRequiredOpenStore => 'Actualizează acum';
 
   @override
-  String get appUpdateRequiredCheckAgain => 'Check again';
+  String get appUpdateRequiredCheckAgain => 'Verifică din nou';
 
   @override
   String get updateObjectName => 'Modificarea numelor obiectelor';
@@ -4687,7 +4784,7 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
       'Îți stochează datele în Cloud-ul EHW+ prin contul tău de pe EHW+. Funcționează pe toate dispozitivele tale fără Google Drive. Este ideal dacă te conectezi folosind EHW+.';
 
   @override
-  String get syncNoSubscription => 'No subscription';
+  String get syncNoSubscription => 'Fără abonament';
 
   @override
   String get syncProviderGoogleDetails =>
@@ -5455,33 +5552,35 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
 
   @override
   String wearReadingBelowPrevious(String reading, String previous) {
-    return 'Your reading ($reading) is below the latest reading on your phone ($previous). Please check both readings.';
+    return 'Valoarea afișată ($reading) este mai mică decât ultima valoare afișată pe telefon ($previous). Vă rugăm să verificați ambele valori.';
   }
 
   @override
   String wearReadingAbovePrevious(String reading, String previous) {
-    return 'Your reading ($reading) is above the latest reading on your phone ($previous) although this meter counts backwards. Please check both readings.';
+    return 'Valoarea afișată ($reading) este mai mare decât ultima valoare înregistrată pe telefonul dumneavoastră ($previous), deși acest contor funcționează în sens invers. Vă rugăm să verificați ambele valori.';
   }
 
   @override
   String wearReadingDateConflict(String readingDate, String previousDate) {
-    return 'Your reading ($readingDate) is not newer than the latest reading on your phone ($previousDate). Please check both readings.';
+    return 'Valoarea înregistrată de tine ($readingDate) nu este mai recentă decât cea mai recentă valoare înregistrată pe telefonul tău ($previousDate). Te rugăm să verifici ambele valori.';
   }
 
   @override
   String get wearReadingConfigurationChanged =>
-      'The meter configuration has changed. Please check this reading in EHW+ on your phone.';
+      'Configurația contorului s-a modificat. Vă rugăm să verificați această citire în aplicația EHW+ de pe telefonul dumneavoastră.';
 
   @override
-  String get wearDiscardReading => 'Discard reading';
+  String get wearDiscardReading => 'Renunță la citire';
 
   @override
   String get wearDiscardReadingConfirmation =>
-      'Discard this entry and any pending transmission? Readings already saved on your phone will be kept.';
+      'Să ștergi această înregistrare și orice transmisie în așteptare? Valorile deja salvate pe telefon vor fi păstrate.';
 
   @override
-  String get wearDiscardUpdatePhone => 'Update EHW+ on your phone to discard a saved reading.';
+  String get wearDiscardUpdatePhone =>
+      'Actualizează aplicația EHW+ de pe telefon pentru a șterge o valoare înregistrată.';
 
   @override
-  String get wearDiscardPending => 'Discarding reading. The request will sync when your phone is connected.';
+  String get wearDiscardPending =>
+      'Ignorarea citirii. Solicitarea se va sincroniza atunci când telefonul va fi conectat.';
 }

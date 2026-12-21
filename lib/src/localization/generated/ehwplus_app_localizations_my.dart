@@ -395,14 +395,14 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   String get logShareFailed => 'စာရင်းများကို မမျှဝေနိုင်ပါ။ ထပ်မံကြိုးစားပါ။';
 
   @override
-  String get logShareMail => 'Send by email';
+  String get logShareMail => 'အီးမေးလ်ဖြင့် ပို့ပါ';
 
   @override
-  String get logShareOther => 'Share another way';
+  String get logShareOther => 'တစ်ခြားနည်းလမ်းတစ်ခုမျှဝေပါ။';
 
   @override
   String get logMailFailed =>
-      'Email with an attachment is unavailable or could not be opened. You can share the logs another way.';
+      'ပူးတွဲဖိုင်ပါသော အီးမေးလ်ကို အသုံးမပြုနိုင်ပါ သို့မဟုတ် ဖွင့်၍ မရပါ။ မှတ်တမ်းများကို အခြားနည်းဖြင့် မျှဝေနိုင်ပါသည်။';
 
   @override
   String get commonUpdateNow => 'ယခု update ကို';
@@ -642,7 +642,7 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
 
   @override
   String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
-    return 'Your household electricity consumption $ofRange amounts to $consumption kWh per year.';
+    return 'သင့်အိမ်သုံးလျှပ်စစ်ဓာတ်အားသုံးစွဲမှု$ofRangeသည် တစ်နှစ်လျှင်$consumptionကီလိုဝပ်နာရီ ဖြစ်ပါသည်။';
   }
 
   @override
@@ -708,7 +708,7 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
     Object totalConsumption,
     Object yearlyConsumption,
   ) {
-    return 'Your household electricity consumption $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/year ≈ $monthlyConsumption kWh/month) is $consumptionLevel.';
+    return 'သင့်အိမ်သုံးလျှပ်စစ်ဓာတ်အားသုံးစွဲမှု $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/နှစ် ≈ $monthlyConsumption kWh/လ) သည် $consumptionLevel ဖြစ်သည်။';
   }
 
   @override
@@ -819,72 +819,72 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   }
 
   @override
-  String get contractPaymentAdd => 'Add payment';
+  String get contractPaymentAdd => 'ငွေပေးချေမှုထည့်ပါ';
 
   @override
-  String get contractPaymentAmount => 'Amount';
+  String get contractPaymentAmount => 'ပမာဏ';
 
   @override
   String contractPaymentChangeCount(int count) {
-    return 'Advance payments affected in the list: $count';
+    return 'စာရင်းတွင် ထိခိုက်သက်ရောက်သော ကြိုပေးငွေများ: $count';
   }
 
   @override
-  String get contractPaymentDelete => 'Delete this payment?';
+  String get contractPaymentDelete => 'ဤငွေပေးချေမှုကို ဖျက်မည်လား?';
 
   @override
-  String get contractPaymentFinalInvoice => 'Final invoice';
+  String get contractPaymentFinalInvoice => 'နောက်ဆုံးငွေတောင်းခံလွှာ';
 
   @override
   String contractPaymentFromDate(String date) {
-    return 'From $date';
+    return '$dateမှ';
   }
 
   @override
-  String get contractPaymentOther => 'Other payment';
+  String get contractPaymentOther => 'အခြားငွေပေးချေမှု';
 
   @override
-  String get contractPaymentPaid => 'Paid';
+  String get contractPaymentPaid => 'ပေးချေထားသော';
 
   @override
-  String get contractPaymentPlan => 'Payment schedule';
+  String get contractPaymentPlan => 'ငွေပေးချေမှုအချိန်ဇယား';
 
   @override
-  String get contractPaymentPlanDelete => 'Delete payment schedule';
+  String get contractPaymentPlanDelete => 'ငွေပေးချေမှုအချိန်ဇယားကို ဖျက်ရန်';
 
   @override
   String get contractPaymentPlanDeleteConfirmation =>
-      'All advance payments for this contract will be deleted. Other payments and the final invoice will be kept.';
+      'ဤစာချုပ်အတွက် ကြိုပေးချေမှုအားလုံးကို ဖျက်ပစ်မည်။ အခြားပေးချေမှုများနှင့် နောက်ဆုံးငွေတောင်းခံလွှာကို သိမ်းဆည်းထားမည်။';
 
   @override
-  String get contractPaymentRhythm => 'Frequency';
+  String get contractPaymentRhythm => 'ကြိမ်နှုန်း';
 
   @override
-  String get contractPaymentRefundInput => 'Enter a negative amount for a refund.';
+  String get contractPaymentRefundInput => 'ပြန်အမ်းငွေ ရယူရန် အနုတ်တန်ဖိုး ထည့်ပါ။';
 
   @override
-  String get contractPaymentSaveFailed => 'The payment changes could not be saved.';
+  String get contractPaymentSaveFailed => 'ငွေပေးချေမှုပြောင်းလဲချက်များကို သိမ်းဆည်း၍ မရနိုင်ခဲ့ပါ။';
 
   @override
-  String get contractPaymentTotal => 'Total payments';
+  String get contractPaymentTotal => 'စုစုပေါင်းပေးချေငွေများ';
 
   @override
-  String get contractPaymentWholePeriod => 'Entire contract period';
+  String get contractPaymentWholePeriod => 'စာချုပ်ကာလတစ်လျှောက်လုံး';
 
   @override
-  String get contractPaymentWholePeriodHint => 'Also changes advance payments already made.';
+  String get contractPaymentWholePeriodHint => 'ထို့အပြင် ယခင်က ပြုလုပ်ပြီးသား ကြိုပေးငွေများကိုလည်း ပြောင်းလဲသည်။';
 
   @override
-  String get contractPaymentsNeedStart => 'Enter the contract start date to manage payments.';
+  String get contractPaymentsNeedStart => 'ငွေပေးချေမှုများကို စီမံရန် စာချုပ်စတင်ရက်စွဲကို ထည့်ပါ။';
 
   @override
-  String get contractPaymentsPaid => 'Payments made';
+  String get contractPaymentsPaid => 'ပေးချေမှုများ ပြုလုပ်ပြီးပါပြီ။';
 
   @override
-  String get contractPaymentsPlanned => 'Upcoming payments';
+  String get contractPaymentsPlanned => 'မကြာမီပေးချေရမည့်ငွေများ';
 
   @override
-  String get contractPaymentsTitle => 'Past and upcoming payments';
+  String get contractPaymentsTitle => 'ပြီးခဲ့ပြီး မကြာမီဖြစ်မည့် ငွေပေးချေမှုများ';
 
   @override
   String get contractStart => 'ကန်ထရိုက်စတင်ရက်စွဲ';
@@ -938,7 +938,7 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   String get corresponds => 'ကိုက်ညီ';
 
   @override
-  String get costOverviewPaymentAllocation => 'Prorated payments';
+  String get costOverviewPaymentAllocation => 'အချိုးကျတွက်ချက်ထားသော ငွေပေးချေမှုများ';
 
   @override
   String get costOverviewAdvancePaymentsBar => 'ကြိုပေးချေမှုများ ပြုလုပ်ပြီးပါပြီ။';
@@ -953,15 +953,15 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => 'စုဆောင်းငွေ အကျဉ်းချုပ်';
 
   @override
-  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+  String get costSummaryPvSavings => 'ခန့်မှန်းထားသော လျှပ်စစ်ကုန်ကျစရိတ် သက်သာမှု';
 
   @override
   String get costSummaryPvSavingsWithFeedInExplanation =>
-      'The estimated electricity cost savings are based on the assumption that, apart from the electricity fed into the grid, all of the solar electricity generated was used by the household. The savings are calculated based on the feed-in tariff and the standard electricity contract.';
+      'ခန့်မှန်းထားသော လျှပ်စစ်ကုန်ကျစရိတ်သက်သာမှုများမှာ၊ ကွန်ယက်သို့ ထည့်သွင်းသည့် လျှပ်စစ်အားကို မပါဘဲ ထုတ်လုပ်သည့် နေရောင်လျှပ်စစ်အားလုံးကို အိမ်သုံးအတွက် အသုံးပြုခဲ့သည်ဟု ယူဆထားခြင်းအပေါ် အခြေခံထားသည်။ သက်သာမှုများကို feed-in tariff နှုန်းနှင့် စံလျှပ်စစ်စာချုပ်အရ တွက်ချက်ထားသည်။';
 
   @override
   String get costSummaryPvSavingsExplanation =>
-      'The estimated electricity cost savings are based on the assumption that all the solar power generated was used by the household. The savings are calculated based on the standard electricity contract.';
+      'ခန့်မှန်းထားသော လျှပ်စစ်ကုန်ကျစရိတ်သက်သာမှုများသည် ထုတ်လုပ်သည့် နေရောင်စွမ်းအင်အားလုံးကို အိမ်သုံးအတွက် အသုံးပြုခဲ့သည်ဟု ယူဆထားခြင်းအပေါ် အခြေခံသည်။ သက်သာမှုများကို စံနှုန်းလျှပ်စစ်စာချုပ်အရ တွက်ချက်ထားသည်။';
 
   @override
   String get costSummaryYield => 'လစာစျေးနှုန်း / -base စျေးနှုန်း';
@@ -1126,34 +1126,34 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   String get counterName => 'ကောင်တာနာမည်';
 
   @override
-  String get counterMove => 'Move counter';
+  String get counterMove => 'ရွေ့ကောင်တာ';
 
   @override
-  String get counterMoveAction => 'Move';
+  String get counterMoveAction => 'ရွှေ့';
 
   @override
   String counterMoveConfirm(String source, String destination) {
-    return 'The counter and its readings will be moved from “$source” to “$destination”. Room and contract assignments do not move with it.';
+    return 'ကောင်တာနှင့် ၎င်း၏ ဖတ်ချက်များကို \"$source\" မှ \"$destination\" သို့ ရွှေ့ပြောင်းမည်။ အခန်းနှင့် စာချုပ် ခန့်အပ်ချက်များသည် ထိုနှင့်အတူ မရွှေ့ပြောင်းပါ။';
   }
 
   @override
-  String get counterMoveDestination => 'Destination object';
+  String get counterMoveDestination => 'ရောက်ရှိရာအရာဝတ္ထု';
 
   @override
-  String get counterMoveFailed => 'The counter could not be moved. Check both objects and try again.';
+  String get counterMoveFailed => 'ကောင်တာကို ရွှေ့၍ မရပါ။ ပစ္စည်းနှစ်ခုလုံးကို စစ်ဆေးပြီး ထပ်မံကြိုးစားပါ။';
 
   @override
   String get counterMoveLinked =>
-      'Remove links to other counters, activities or object-specific smart meter services before moving this counter.';
+      'ဤကောင်တာကိုရွှေ့ပြောင်းမပြုမီ အခြားကောင်တာများ၊ လှုပ်ရှားမှုများ သို့မဟုတ် ပစ္စည်းအထူးသတ်မှတ် စမတ်မီတာဝန်ဆောင်မှုများနှင့် ဆက်သွယ်ထားသော လင့်ခ်များအားလုံးကို ဖယ်ရှားပါ။';
 
   @override
   String counterMoveSelectDestination(String source) {
-    return 'Choose where to move the counter from “$source”.';
+    return '\"$source\" မှ ကောင်တာကို ဘယ်နေရာသို့ ရွှေ့မလဲ ရွေးပါ။';
   }
 
   @override
   String counterMoveSuccess(String source, String destination) {
-    return 'The counter was moved from “$source” to “$destination”.';
+    return 'ကောင်တာကို \"$source\" မှ \"$destination\" သို့ ရွှေ့ပြောင်းခဲ့သည်။';
   }
 
   @override
@@ -1361,62 +1361,62 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   String get electricityConsumption => 'စွမ်းအင်သုံးစွဲမှု';
 
   @override
-  String get electricityAutarkyTitle => 'Estimated energy self-sufficiency';
+  String get electricityAutarkyTitle => 'ခန့်မှန်းထားသော စွမ်းအင် ကိုယ်တိုင်လုံလောက်မှု';
 
   @override
-  String get electricityAutarkyBalanceTitle => 'Electricity balance';
+  String get electricityAutarkyBalanceTitle => 'လျှပ်စစ်ချိန်ခွဲ';
 
   @override
-  String get electricityAutarkyHouseholdConsumption => 'Household use';
+  String get electricityAutarkyHouseholdConsumption => 'အိမ်သုံး';
 
   @override
-  String get electricityAutarkyShareLabel => 'Self-sufficiency';
+  String get electricityAutarkyShareLabel => 'ကိုယ်တိုင်လုံလောက်ခြင်း';
 
   @override
   String get electricityAutarkyTrendExplanation =>
-      'Above zero, grid import and self-consumed solar power make up household electricity use. Below zero, the bars show electricity fed into the grid in kWh. Tap a household use bar to see its estimated self-sufficiency.';
+      'သုညအထက်တွင်၊ မီးကြိုးကွန်ယက်မှ တင်သွင်းသုံးစွဲသည့် လျှပ်စစ်ဓာတ်အားနှင့် ကိုယ်တိုင်သုံးစွဲသည့် နေရောင်ဓာတ်အားတို့က အိမ်သုံးလျှပ်စစ်လိုအပ်ချက်ကို ဖွဲ့စည်းပေးသည်။ သုညအောက်တွင်၊ ဘားများသည် kWh အဖြစ် မီးကြိုးကွန်ယက်သို့ ထည့်သွင်းပို့ဆောင်သည့် လျှပ်စစ်ဓာတ်အားကို ပြသသည်။ အိမ်သုံးဘားတစ်ခုကို နှိပ်၍ ၎င်း၏ ခန့်မှန်းထားသည့် ကိုယ်တိုင်လုံလောက်မှုကို ကြည့်ရှုနိုင်သည်။';
 
   @override
-  String get electricityAutarkyPvGeneration => 'Solar generation';
+  String get electricityAutarkyPvGeneration => 'နေစွမ်းအင်ထုတ်လုပ်မှု';
 
   @override
-  String get electricityAutarkyGridExport => 'Grid export';
+  String get electricityAutarkyGridExport => 'ကွက်ပုံစံဖြင့် ထုတ်ပို့ခြင်း';
 
   @override
-  String get electricityAutarkyGridImport => 'Grid import';
+  String get electricityAutarkyGridImport => 'ကွက်တန်းတင်သွင်းခြင်း';
 
   @override
-  String get electricityAutarkyGridImportCost => 'Grid import cost';
+  String get electricityAutarkyGridImportCost => 'ကွက်တန်းတင်သွင်းကုန်ကျစရိတ်';
 
   @override
-  String get electricityAutarkyGridExportRevenue => 'Feed-in remuneration';
+  String get electricityAutarkyGridExportRevenue => 'ထည့်သွင်းခကြေးငွေ';
 
   @override
   String get electricityAutarkyMissingReadings =>
-      'There are insufficient overlapping readings for the electricity meters included in this period.';
+      'ဤကာလအတွင်း ပါဝင်သော လျှပ်စစ်မီတာများအတွက် ထပ်တူဖတ်ရှုမှုများ မလုံလောက်ပါ။';
 
   @override
   String get electricityAutarkyInvalidBalance =>
-      'The electricity values do not balance. Check the readings for generation, grid export, and grid import.';
+      'လျှပ်စစ်တန်ဖိုးများ မကိုက်ညီပါ။ ထုတ်လုပ်မှု၊ ကွန်ယက်ထုတ်ပို့မှုနှင့် ကွန်ယက်ထည့်သွင်းမှု တိုင်းတာချက်များကို စစ်ဆေးပါ။';
 
   @override
   String get electricityAutarkyZeroConsumption =>
-      'Self-sufficiency cannot be calculated when total consumption is 0 kWh.';
+      'စုစုပေါင်းသုံးစွဲမှု 0 kWh ဖြစ်သောအခါ ကိုယ်တိုင်ထောက်ပံ့နိုင်မှုကို တွက်ချက်၍ မရပါ။';
 
   @override
   String get electricityAutarkyStorageAssumption =>
-      'The estimate uses the days covered by all included meters. It does not account separately for battery losses or changes in charge level.';
+      'ဤခန့်မှန်းချက်တွင် ပါဝင်သော မီတာများအားလုံး ဖုံးလွှမ်းထားသည့် ရက်များအရ တွက်ချက်ထားသည်။ ဘက်ထရီဆုံးရှုံးမှုများ သို့မဟုတ် အားသွင်းအဆင့်ပြောင်းလဲမှုများကို သီးခြားမတွက်ချက်ပါ။';
 
   @override
   String get electricityAutarkyNoFeedInAssumption =>
-      'With no feed-in meter included, the estimate assumes 0 kWh fed into the grid.';
+      'ထည့်သွင်းမီတာ မပါဝင်သောကြောင့် ခန့်မှန်းချက်တွင် ကွန်ယက်သို့ ထည့်သွင်းသော လျှပ်စစ်ဓာတ်အားကို 0 kWh ဟု ယူဆထားသည်။';
 
   @override
   String get electricityGenerated => 'လျှပ်စစ်ဓာတ်အားထုတ်လုပ်လိုက်ပါတယ်';
 
   @override
   String electricityGridImportSavings(Object percentage) {
-    return 'With your own generation, you draw about $percentage less electricity from the grid than a comparable average household. Using the electricity you generate helps reduce your carbon footprint and save on electricity costs.';
+    return 'သင့်ကိုယ်ပိုင်ထုတ်လုပ်သော စွမ်းအင်ဖြင့် သင်သည် ပုံမှန်အိမ်ထောင်စုတစ်စုနှင့် နှိုင်းယှဉ်လျှင် လျှပ်စစ်ကွန်ယက်မှ လျှပ်စစ်ဓာတ်အားကို ခန့်မှန်း၍ $percentage ခန့် လျော့သုံးစွဲသည်။ သင်ထုတ်လုပ်သော လျှပ်စစ်ဓာတ်အားကို အသုံးပြုခြင်းဖြင့် သင့်ကာဗွန်ခြေတစ်စုံကို လျော့နည်းစေပြီး လျှပ်စစ်ကုန်ကျစရိတ်ကိုလည်း သက်သာစေသည်။';
   }
 
   @override
@@ -1495,6 +1495,103 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
 
   @override
   String get exportOptionReadingsTitle => 'စာဖတ်ခြင်းတန်ဖိုးများ';
+
+  @override
+  String get exportPdfWhatToExport => 'PDF တွင် ဘာတွေ ပါသင့်သလဲ?';
+
+  @override
+  String get exportPdfStatistics => 'စာရင်းအင်း';
+
+  @override
+  String get exportPdfStatisticsSubtitle => 'စားသုံးမှုနှင့် ကုန်ကျစရိတ်များအတွက် တစ်လတာ အကျဉ်းချုပ် အနှစ်ချုပ်';
+
+  @override
+  String get exportPdfStatisticsBillingNotice =>
+      'မှတ်ချက်: ဤအစီရင်ခံစာသည် သတင်းအချက်အလက်အတွက်သာဖြစ်ပြီး ငွေတောင်းခံရန် မသင့်ပါ။ EHW+ Services GmbH သည် တွက်ချက်မှုများ၏ တိကျမှန်ကန်မှုအတွက် တာဝန်မယူပါ။';
+
+  @override
+  String get exportPdfOriginalData => 'မူရင်းဒေတာ';
+
+  @override
+  String get exportPdfOriginalDataSubtitle => 'မှတ်တမ်းတင်ထားသော မီတာဖတ်ချက်များ သို့မဟုတ် သုံးစွဲမှု မှတ်တမ်းများ။';
+
+  @override
+  String get exportPdfStatisticsScope => 'ဘယ်စာရင်းအင်းတွေကို ပြသသင့်ပါသလဲ?';
+
+  @override
+  String get exportPdfTotalStatistics => 'စုစုပေါင်းစာရင်းအချက်အလက်များ';
+
+  @override
+  String get exportPdfIndividualCounters => 'တစ်ဦးချင်းမီတာများ';
+
+  @override
+  String get exportPdfSelectCounters => 'မီတာများကိုရွေးချယ်ပါ';
+
+  @override
+  String get exportPdfSelectedPeriod => 'ကာလ';
+
+  @override
+  String get exportPdfWhichPeriod => 'ဘယ်ကာလလဲ?';
+
+  @override
+  String get exportPdfLastQuarter => 'နောက်ဆုံး သုံးလကာလ';
+
+  @override
+  String get exportPdfCurrentYear => 'လက်ရှိနှစ်';
+
+  @override
+  String get exportPdfAllTime => 'အချိန်အားလုံး';
+
+  @override
+  String get exportPdfSubmittedReadingsOnly => 'ပံ့ပိုးသူထံ တင်သွင်းထားသော ဖတ်ရှုမှုများသာ';
+
+  @override
+  String get exportPdfNoData => 'ရွေးထားသော ကာလအတွက် ဒေတာ မရရှိနိုင်ပါ။';
+
+  @override
+  String get exportPdfCreatedWith => 'EHW+ဖြင့် ဖန်တီးထားသည်။';
+
+  @override
+  String get exportPdfTotal => 'စုစုပေါင်း';
+
+  @override
+  String get exportPdfPeriodTotal => 'ကာလစုစုပေါင်း';
+
+  @override
+  String get exportPdfEnergy => 'စွမ်းအင်';
+
+  @override
+  String get exportPdfHeating => 'အပူပေးခြင်း';
+
+  @override
+  String get exportPdfWater => 'ရေ';
+
+  @override
+  String get exportPdfVariableCosts => 'အသုံးပြုမှုအခြေပြု ကုန်ကျစရိတ်များ';
+
+  @override
+  String get exportPdfVariableYield => 'အသုံးပြုမှုအခြေပြု ဝင်ငွေများ';
+
+  @override
+  String get exportPdfFixedCosts => 'တည်ငြိမ်သော ကုန်ကျစရိတ်များ';
+
+  @override
+  String get exportPdfFixedAmount => 'သတ်မှတ်ထားသောငွေပမာဏ';
+
+  @override
+  String get exportPdfTariffDetails => 'အခွန်နှုန်းအသေးစိတ်';
+
+  @override
+  String get exportPdfWasteWaterPrice => 'အမှိုက်ရေဈေး';
+
+  @override
+  String get exportPdfStormwaterFee => 'မိုးရေထွက်ကြေး';
+
+  @override
+  String get exportPdfWithoutFactor => 'ဖက်တာမပါဘဲ';
+
+  @override
+  String get exportPdfWithFactor => 'နှင့်အတူ ဖက်တာ';
 
   @override
   String get exportTabHowToExport => 'ဒေတာကိုဘယ်လိုတင်ပို့ချင်ပါသလဲ';
@@ -1812,13 +1909,13 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
 
   @override
   String get homeAssistantImportFromConfirmation =>
-      'The consumption history for this meter will be rebuilt from Home Assistant using the selected start time. Existing values before this time will be removed.';
+      'ဤမီတာ၏ စားသုံးမှုမှတ်တမ်းကို ရွေးချယ်ထားသည့် စတင်ချိန်မှစ၍ Home Assistant မှ ပြန်လည်တည်ဆောက်မည်။ ထိုအချိန်မတိုင်မီ ရှိခဲ့သည့် တန်ဖိုးများအားလုံးကို ဖျက်ပစ်မည်။';
 
   @override
-  String get homeAssistantImportFrom => 'Use values from';
+  String get homeAssistantImportFrom => 'မှ တန်ဖိုးများကို အသုံးပြုပါ';
 
   @override
-  String get homeAssistantImportAllHistory => 'All available history';
+  String get homeAssistantImportAllHistory => 'ရရှိနိုင်သည့် သမိုင်းအားလုံး';
 
   @override
   String get homeAssistantLinkSensor => 'လင့်ခ်ဆင်ဆာ';
@@ -2802,46 +2899,46 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   }
 
   @override
-  String get purchasesSettingsTitle => 'Purchases';
+  String get purchasesSettingsTitle => 'ဝယ်ယူမှုများ';
 
   @override
-  String get purchasesOnDevice => 'Available on this device';
+  String get purchasesOnDevice => 'ဤစက်တွင် ရရှိနိုင်ပါသည်။';
 
   @override
-  String get purchasesCloudDownloaded => 'Downloaded from EHW+ Cloud';
+  String get purchasesCloudDownloaded => 'EHW+ Cloud မှ ဒေါင်းလုဒ်လုပ်ထားသည်။';
 
   @override
-  String get purchasesCloudNotLoaded => 'Not downloaded yet';
+  String get purchasesCloudNotLoaded => 'မဒေါင်းလုဒ်လုပ်ရသေးပါ';
 
   @override
-  String get purchasesCloudUploaded => 'Uploaded to EHW+ Cloud';
+  String get purchasesCloudUploaded => 'EHW+ Cloud သို့ တင်ထားသည်။';
 
   @override
-  String get purchasesCloudUploadFailed => 'Upload failed';
+  String get purchasesCloudUploadFailed => 'အပ်လိုဒ် မအောင်မြင်ပါ။';
 
   @override
-  String get purchasesCloudSignInHint => 'Back up purchases across devices';
+  String get purchasesCloudSignInHint => 'ကိရိယာများအကြား ဝယ်ယူမှုများကို မိတ္တူသိမ်းဆည်းခြင်း';
 
   @override
-  String get purchasesOnDeviceShort => 'On device';
+  String get purchasesOnDeviceShort => 'စက်ပေါ်တွင်';
 
   @override
-  String get purchasesCloudDownloadedShort => 'Downloaded';
+  String get purchasesCloudDownloadedShort => 'ဒေါင်းလုဒ်ပြီးပါပြီ';
 
   @override
-  String get purchasesCloudUploadedShort => 'Uploaded';
+  String get purchasesCloudUploadedShort => 'တင်ပြီးပါပြီ';
 
   @override
   String get purchasesUpgrade => 'အဆင့်မြှင့်တင်';
 
   @override
-  String get purchasesDebugCheckout => 'Select checkout for debugging';
+  String get purchasesDebugCheckout => 'စစ်ဆေးရန်အတွက် Checkout ကိုရွေးပါ။';
 
   @override
-  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+  String get purchasesDebugCheckoutAutomatic => 'အလိုအလျောက်';
 
   @override
-  String get purchasesDebugCheckoutStripe => 'Stripe';
+  String get purchasesDebugCheckoutStripe => 'စထရိုက်ပ်';
 
   @override
   String get purchasesWebLegalNote =>
@@ -3067,11 +3164,11 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   String get settingColor => 'အရောင်';
 
   @override
-  String get settingCounterColor => 'Color for this counter';
+  String get settingCounterColor => 'ဤကောင်တာအတွက် အရောင်';
 
   @override
   String get settingCounterColorDescription =>
-      'If you do not like the default colour for this counter, you can assign a different colour.';
+      'ဤကောင်တာအတွက် မူလအရောင်ကို မကြိုက်ပါက အခြားအရောင်တစ်ခု သတ်မှတ်နိုင်ပါသည်။';
 
   @override
   String get settingCounterTypeColor => 'ဒီကောင်တာအမျိုးအစားအတွက်အရောင်';
@@ -3124,7 +3221,7 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'HeTmap ကိုပြပါ';
 
   @override
-  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+  String get settingShowOutdoorTemperature => 'ပြင်ပအပူချိန်ကို အသုံးပြုပါ';
 
   @override
   String get settingShowPreliminaryCurve => 'ပဏာမကွေးပြပါ';
@@ -4037,16 +4134,16 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   }
 
   @override
-  String get appUpdateRequiredTitle => 'Update required';
+  String get appUpdateRequiredTitle => 'အပ်ဒိတ် လိုအပ်ပါသည်';
 
   @override
-  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+  String get appUpdateRequiredMessage => 'EHW+ ကို အပ်ဒိတ်လုပ်၍ အက်ပ်ကို ဆက်လက်အသုံးပြုနိုင်ပါသည်။';
 
   @override
-  String get appUpdateRequiredOpenStore => 'Update now';
+  String get appUpdateRequiredOpenStore => 'ယခုအပ်ဒိတ်လုပ်ပါ';
 
   @override
-  String get appUpdateRequiredCheckAgain => 'Check again';
+  String get appUpdateRequiredCheckAgain => 'ထပ်စစ်ကြည့်ပါ';
 
   @override
   String get updateObjectName => 'အရာဝတ်ထုအမည်များကိုပြောင်းလဲပါ';
@@ -4677,7 +4774,7 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
       'EHW+ Cloud တွင် သင့်ဒေတာကို သင့်EHW+ အကောင့်ဖြင့် သိမ်းဆည်းပေးသည်။ Google Drive မလိုဘဲ သင့်စက်ပစ္စည်းများအားလုံးတွင် အသုံးပြုနိုင်သည်။ EHW+ ဖြင့် လော့ဂ်အင်အသုံးပြုပါက အကောင်းဆုံးဖြစ်သည်။';
 
   @override
-  String get syncNoSubscription => 'No subscription';
+  String get syncNoSubscription => 'စာရင်းသွင်းခြင်းမရှိပါ';
 
   @override
   String get syncProviderGoogleDetails =>
@@ -5440,33 +5537,34 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
 
   @override
   String wearReadingBelowPrevious(String reading, String previous) {
-    return 'Your reading ($reading) is below the latest reading on your phone ($previous). Please check both readings.';
+    return 'သင့်ဖတ်ချက် ($reading) သည် ဖုန်းပေါ်ရှိ နောက်ဆုံးဖတ်ချက် ($previous) ထက် နိမ့်နေပါသည်။ ကျေးဇူးပြု၍ ဖတ်ချက်နှစ်ခုလုံးကို စစ်ဆေးပါ။';
   }
 
   @override
   String wearReadingAbovePrevious(String reading, String previous) {
-    return 'Your reading ($reading) is above the latest reading on your phone ($previous) although this meter counts backwards. Please check both readings.';
+    return 'သင့်ဖတ်ချက် ($reading) သည် ဖုန်းပေါ်ရှိ နောက်ဆုံးဖတ်ချက် ($previous) ထက် မြင့်နေပါသည်၊ သို့သော် ဤမီတာသည် နောက်ပြန်တွက်နေပါသည်။ ကျေးဇူးပြု၍ ဖတ်ချက်နှစ်ခုလုံးကို စစ်ဆေးပါ။';
   }
 
   @override
   String wearReadingDateConflict(String readingDate, String previousDate) {
-    return 'Your reading ($readingDate) is not newer than the latest reading on your phone ($previousDate). Please check both readings.';
+    return 'သင့်ဖတ်ချက် ($readingDate) သည် ဖုန်းပေါ်ရှိ နောက်ဆုံးဖတ်ချက် ($previousDate) ထက် အသစ်မဟုတ်ပါ။ ဖတ်ချက်နှစ်ခုလုံးကို စစ်ဆေးပါ။';
   }
 
   @override
   String get wearReadingConfigurationChanged =>
-      'The meter configuration has changed. Please check this reading in EHW+ on your phone.';
+      'မီတာ ဖွဲ့စည်းပုံ ပြောင်းလဲသွားပါပြီ။ ကျေးဇူးပြု၍ သင့်ဖုန်းရှိ EHW+ တွင် ဤဖတ်ချက်ကို စစ်ဆေးပါ။';
 
   @override
-  String get wearDiscardReading => 'Discard reading';
+  String get wearDiscardReading => 'ဖတ်ခြင်းကို ပယ်ဖျက်ပါ';
 
   @override
   String get wearDiscardReadingConfirmation =>
-      'Discard this entry and any pending transmission? Readings already saved on your phone will be kept.';
+      'ဤမှတ်တမ်းနှင့် မပို့သေးသော ပို့ဆောင်မှုများအားလုံးကို ဖျက်ပစ်မည်လား။ ဖုန်းပေါ်တွင် ယခင်က သိမ်းဆည်းထားပြီးသား ဖတ်ချက်များကို ဆက်လက်သိမ်းဆည်းထားမည်။';
 
   @override
-  String get wearDiscardUpdatePhone => 'Update EHW+ on your phone to discard a saved reading.';
+  String get wearDiscardUpdatePhone =>
+      'သင့်ဖုန်းရှိ EHW+ ကို အပ်ဒိတ်လုပ်ပြီး သိမ်းဆည်းထားသော တိုင်းတာချက်တစ်ခုကို ဖျက်ပါ။';
 
   @override
-  String get wearDiscardPending => 'Discarding reading. The request will sync when your phone is connected.';
+  String get wearDiscardPending => 'ဖတ်ခြင်းကို ပယ်ချလိုက်သည်။ တောင်းဆိုချက်ကို ဖုန်းချိတ်ဆက်သည့်အခါ ညှိနှိုင်းမည်။';
 }

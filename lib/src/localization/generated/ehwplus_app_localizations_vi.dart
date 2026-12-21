@@ -395,14 +395,14 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
   String get logShareFailed => 'Không thể chia sẻ các bản ghi. Vui lòng thử lại.';
 
   @override
-  String get logShareMail => 'Send by email';
+  String get logShareMail => 'Gửi qua email';
 
   @override
-  String get logShareOther => 'Share another way';
+  String get logShareOther => 'Hãy chia sẻ theo một cách khác';
 
   @override
   String get logMailFailed =>
-      'Email with an attachment is unavailable or could not be opened. You can share the logs another way.';
+      'Thư điện tử có tệp đính kèm hiện không khả dụng hoặc không thể mở được. Quý vị có thể chia sẻ các bản ghi theo cách khác.';
 
   @override
   String get commonUpdateNow => 'Cập nhật ngay bây giờ';
@@ -641,7 +641,7 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
 
   @override
   String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
-    return 'Your household electricity consumption $ofRange amounts to $consumption kWh per year.';
+    return 'Lượng điện tiêu thụ của hộ gia đình quý vị $ofRange là $consumption kWh mỗi năm.';
   }
 
   @override
@@ -707,7 +707,7 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
     Object totalConsumption,
     Object yearlyConsumption,
   ) {
-    return 'Your household electricity consumption $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/year ≈ $monthlyConsumption kWh/month) is $consumptionLevel.';
+    return 'Mức tiêu thụ điện của hộ gia đình quý vị là $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/năm ≈ $monthlyConsumption kWh/tháng), tương ứng với mức $consumptionLevel.';
   }
 
   @override
@@ -818,72 +818,73 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
   }
 
   @override
-  String get contractPaymentAdd => 'Add payment';
+  String get contractPaymentAdd => 'Thêm phương thức thanh toán';
 
   @override
-  String get contractPaymentAmount => 'Amount';
+  String get contractPaymentAmount => 'Số tiền';
 
   @override
   String contractPaymentChangeCount(int count) {
-    return 'Advance payments affected in the list: $count';
+    return 'Số khoản thanh toán tạm ứng bị ảnh hưởng trong danh sách: $count';
   }
 
   @override
-  String get contractPaymentDelete => 'Delete this payment?';
+  String get contractPaymentDelete => 'Xóa khoản thanh toán này?';
 
   @override
-  String get contractPaymentFinalInvoice => 'Final invoice';
+  String get contractPaymentFinalInvoice => 'Hóa đơn cuối cùng';
 
   @override
   String contractPaymentFromDate(String date) {
-    return 'From $date';
+    return 'Từ ngày $date';
   }
 
   @override
-  String get contractPaymentOther => 'Other payment';
+  String get contractPaymentOther => 'Các hình thức thanh toán khác';
 
   @override
-  String get contractPaymentPaid => 'Paid';
+  String get contractPaymentPaid => 'Đã thanh toán';
 
   @override
-  String get contractPaymentPlan => 'Payment schedule';
+  String get contractPaymentPlan => 'Lịch thanh toán';
 
   @override
-  String get contractPaymentPlanDelete => 'Delete payment schedule';
+  String get contractPaymentPlanDelete => 'Xóa lịch thanh toán';
 
   @override
   String get contractPaymentPlanDeleteConfirmation =>
-      'All advance payments for this contract will be deleted. Other payments and the final invoice will be kept.';
+      'Tất cả các khoản thanh toán tạm ứng liên quan đến hợp đồng này sẽ bị hủy bỏ. Các khoản thanh toán khác và hóa đơn cuối cùng sẽ được giữ lại.';
 
   @override
-  String get contractPaymentRhythm => 'Frequency';
+  String get contractPaymentRhythm => 'Tần số';
 
   @override
-  String get contractPaymentRefundInput => 'Enter a negative amount for a refund.';
+  String get contractPaymentRefundInput => 'Vui lòng nhập số tiền âm để được hoàn tiền.';
 
   @override
-  String get contractPaymentSaveFailed => 'The payment changes could not be saved.';
+  String get contractPaymentSaveFailed => 'Không thể lưu các thay đổi về phương thức thanh toán.';
 
   @override
-  String get contractPaymentTotal => 'Total payments';
+  String get contractPaymentTotal => 'Tổng số tiền thanh toán';
 
   @override
-  String get contractPaymentWholePeriod => 'Entire contract period';
+  String get contractPaymentWholePeriod => 'Toàn bộ thời hạn hợp đồng';
 
   @override
-  String get contractPaymentWholePeriodHint => 'Also changes advance payments already made.';
+  String get contractPaymentWholePeriodHint =>
+      'Ngoài ra, những thay đổi này cũng ảnh hưởng đến các khoản thanh toán tạm ứng đã được thực hiện.';
 
   @override
-  String get contractPaymentsNeedStart => 'Enter the contract start date to manage payments.';
+  String get contractPaymentsNeedStart => 'Vui lòng nhập ngày bắt đầu hợp đồng để quản lý các khoản thanh toán.';
 
   @override
-  String get contractPaymentsPaid => 'Payments made';
+  String get contractPaymentsPaid => 'Các khoản thanh toán đã thực hiện';
 
   @override
-  String get contractPaymentsPlanned => 'Upcoming payments';
+  String get contractPaymentsPlanned => 'Các khoản thanh toán sắp tới';
 
   @override
-  String get contractPaymentsTitle => 'Past and upcoming payments';
+  String get contractPaymentsTitle => 'Các khoản thanh toán đã thực hiện và sắp tới';
 
   @override
   String get contractStart => 'Ngày bắt đầu hợp đồng';
@@ -937,7 +938,7 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
   String get corresponds => 'tương ứng';
 
   @override
-  String get costOverviewPaymentAllocation => 'Prorated payments';
+  String get costOverviewPaymentAllocation => 'Các khoản thanh toán được tính theo tỷ lệ';
 
   @override
   String get costOverviewAdvancePaymentsBar => 'Các khoản thanh toán trước đã thực hiện';
@@ -952,15 +953,15 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => 'Tổng quan về tiết kiệm';
 
   @override
-  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+  String get costSummaryPvSavings => 'Khoản tiết kiệm chi phí điện dự kiến';
 
   @override
   String get costSummaryPvSavingsWithFeedInExplanation =>
-      'The estimated electricity cost savings are based on the assumption that, apart from the electricity fed into the grid, all of the solar electricity generated was used by the household. The savings are calculated based on the feed-in tariff and the standard electricity contract.';
+      'Số tiền tiết kiệm được từ chi phí điện được ước tính dựa trên giả định rằng, ngoại trừ lượng điện được bán vào lưới điện, toàn bộ lượng điện mặt trời được sản xuất đều được hộ gia đình sử dụng. Số tiền tiết kiệm này được tính toán dựa trên mức giá mua điện từ lưới và hợp đồng điện tiêu chuẩn.';
 
   @override
   String get costSummaryPvSavingsExplanation =>
-      'The estimated electricity cost savings are based on the assumption that all the solar power generated was used by the household. The savings are calculated based on the standard electricity contract.';
+      'Số tiền tiết kiệm được từ chi phí điện được ước tính dựa trên giả định rằng toàn bộ lượng điện mặt trời được sản xuất đều được hộ gia đình sử dụng. Số tiền tiết kiệm này được tính toán dựa trên hợp đồng điện tiêu chuẩn.';
 
   @override
   String get costSummaryYield => 'Giá thù lao/-giá cơ sở';
@@ -1125,34 +1126,35 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
   String get counterName => 'Tên quầy';
 
   @override
-  String get counterMove => 'Move counter';
+  String get counterMove => 'Đồng hồ đếm bước';
 
   @override
-  String get counterMoveAction => 'Move';
+  String get counterMoveAction => 'Di chuyển';
 
   @override
   String counterMoveConfirm(String source, String destination) {
-    return 'The counter and its readings will be moved from “$source” to “$destination”. Room and contract assignments do not move with it.';
+    return 'Bộ đếm và các chỉ số của nó sẽ được chuyển từ “$source” sang “$destination”. Việc phân bổ phòng và hợp đồng sẽ không được chuyển theo.';
   }
 
   @override
-  String get counterMoveDestination => 'Destination object';
+  String get counterMoveDestination => 'Đối tượng đích';
 
   @override
-  String get counterMoveFailed => 'The counter could not be moved. Check both objects and try again.';
+  String get counterMoveFailed =>
+      'Không thể di chuyển chiếc bàn đếm được. Vui lòng kiểm tra cả hai vật thể và thử lại.';
 
   @override
   String get counterMoveLinked =>
-      'Remove links to other counters, activities or object-specific smart meter services before moving this counter.';
+      'Vui lòng xóa các liên kết đến các đồng hồ đo khác, các hoạt động hoặc các dịch vụ đồng hồ thông minh dành riêng cho từng đối tượng trước khi di chuyển đồng hồ đo này.';
 
   @override
   String counterMoveSelectDestination(String source) {
-    return 'Choose where to move the counter from “$source”.';
+    return 'Vui lòng chọn vị trí để di chuyển bộ đếm từ “$source”.';
   }
 
   @override
   String counterMoveSuccess(String source, String destination) {
-    return 'The counter was moved from “$source” to “$destination”.';
+    return 'Bộ đếm đã được chuyển từ “$source” sang “$destination”.';
   }
 
   @override
@@ -1360,62 +1362,62 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
   String get electricityConsumption => 'Tiêu thụ điện năng';
 
   @override
-  String get electricityAutarkyTitle => 'Estimated energy self-sufficiency';
+  String get electricityAutarkyTitle => 'Mức tự cung tự cấp năng lượng ước tính';
 
   @override
-  String get electricityAutarkyBalanceTitle => 'Electricity balance';
+  String get electricityAutarkyBalanceTitle => 'Cân bằng điện';
 
   @override
-  String get electricityAutarkyHouseholdConsumption => 'Household use';
+  String get electricityAutarkyHouseholdConsumption => 'Sử dụng trong gia đình';
 
   @override
-  String get electricityAutarkyShareLabel => 'Self-sufficiency';
+  String get electricityAutarkyShareLabel => 'Tự túc';
 
   @override
   String get electricityAutarkyTrendExplanation =>
-      'Above zero, grid import and self-consumed solar power make up household electricity use. Below zero, the bars show electricity fed into the grid in kWh. Tap a household use bar to see its estimated self-sufficiency.';
+      'Phần nằm trên mức 0 thể hiện lượng điện tiêu thụ trong hộ gia đình, bao gồm cả điện nhập từ lưới điện và điện mặt trời tự tiêu thụ. Phần nằm dưới mức 0 thể hiện lượng điện được đưa vào lưới điện, tính bằng kWh. Vui lòng nhấn vào một thanh biểu diễn mức tiêu thụ điện của hộ gia đình để xem mức độ tự cung tự cấp ước tính của hộ đó.';
 
   @override
-  String get electricityAutarkyPvGeneration => 'Solar generation';
+  String get electricityAutarkyPvGeneration => 'Sản xuất điện từ năng lượng mặt trời';
 
   @override
-  String get electricityAutarkyGridExport => 'Grid export';
+  String get electricityAutarkyGridExport => 'Xuất dữ liệu dưới dạng bảng';
 
   @override
-  String get electricityAutarkyGridImport => 'Grid import';
+  String get electricityAutarkyGridImport => 'Nhập dữ liệu từ bảng';
 
   @override
-  String get electricityAutarkyGridImportCost => 'Grid import cost';
+  String get electricityAutarkyGridImportCost => 'Chi phí nhập khẩu từ lưới điện';
 
   @override
-  String get electricityAutarkyGridExportRevenue => 'Feed-in remuneration';
+  String get electricityAutarkyGridExportRevenue => 'Mức thù lao cho việc bán điện vào lưới';
 
   @override
   String get electricityAutarkyMissingReadings =>
-      'There are insufficient overlapping readings for the electricity meters included in this period.';
+      'Số lần đọc chỉ số trùng lặp của các đồng hồ điện trong giai đoạn này là chưa đủ.';
 
   @override
   String get electricityAutarkyInvalidBalance =>
-      'The electricity values do not balance. Check the readings for generation, grid export, and grid import.';
+      'Các chỉ số điện năng không cân bằng. Vui lòng kiểm tra các số liệu về sản lượng điện, lượng điện xuất ra lưới và lượng điện nhập vào lưới.';
 
   @override
   String get electricityAutarkyZeroConsumption =>
-      'Self-sufficiency cannot be calculated when total consumption is 0 kWh.';
+      'Không thể tính toán mức tự cung tự cấp khi tổng mức tiêu thụ là 0 kWh.';
 
   @override
   String get electricityAutarkyStorageAssumption =>
-      'The estimate uses the days covered by all included meters. It does not account separately for battery losses or changes in charge level.';
+      'Con số ước tính này dựa trên số ngày được ghi nhận bởi tất cả các đồng hồ đo được tính vào. Con số này không tính riêng đến mức hao hụt pin hay sự thay đổi mức sạc.';
 
   @override
   String get electricityAutarkyNoFeedInAssumption =>
-      'With no feed-in meter included, the estimate assumes 0 kWh fed into the grid.';
+      'Do không có đồng hồ đo điện bán lại đi kèm, ước tính này giả định lượng điện bán lại vào lưới điện là 0 kWh.';
 
   @override
   String get electricityGenerated => 'Điện được tạo ra';
 
   @override
   String electricityGridImportSavings(Object percentage) {
-    return 'With your own generation, you draw about $percentage less electricity from the grid than a comparable average household. Using the electricity you generate helps reduce your carbon footprint and save on electricity costs.';
+    return 'Nhờ tự sản xuất điện, quý vị sẽ tiêu thụ ít điện từ lưới điện hơn khoảng $percentage so với một hộ gia đình trung bình tương đương. Việc sử dụng điện do chính quý vị sản xuất sẽ giúp giảm lượng khí thải carbon và tiết kiệm chi phí điện.';
   }
 
   @override
@@ -1492,6 +1494,103 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
 
   @override
   String get exportOptionReadingsTitle => 'Đọc giá trị';
+
+  @override
+  String get exportPdfWhatToExport => 'Tệp PDF nên bao gồm những nội dung gì?';
+
+  @override
+  String get exportPdfStatistics => 'Thống kê';
+
+  @override
+  String get exportPdfStatisticsSubtitle => 'Một bản tổng quan hàng tháng ngắn gọn về mức tiêu thụ và chi phí.';
+
+  @override
+  String get exportPdfStatisticsBillingNotice =>
+      'Lưu ý: Báo cáo này chỉ mang tính chất tham khảo và không phù hợp để sử dụng cho mục đích thanh toán. Công ty EHW+ Services GmbH không chịu trách nhiệm về tính chính xác của các kết quả tính toán.';
+
+  @override
+  String get exportPdfOriginalData => 'Dữ liệu gốc';
+
+  @override
+  String get exportPdfOriginalDataSubtitle => 'Các chỉ số đồng hồ đã được ghi lại hoặc các mục ghi nhận mức tiêu thụ.';
+
+  @override
+  String get exportPdfStatisticsScope => 'Nên hiển thị những số liệu thống kê nào?';
+
+  @override
+  String get exportPdfTotalStatistics => 'Thống kê tổng quan';
+
+  @override
+  String get exportPdfIndividualCounters => 'Các đồng hồ đo riêng lẻ';
+
+  @override
+  String get exportPdfSelectCounters => 'Chọn đồng hồ đo';
+
+  @override
+  String get exportPdfSelectedPeriod => 'Kỳ';
+
+  @override
+  String get exportPdfWhichPeriod => 'Thời kỳ nào?';
+
+  @override
+  String get exportPdfLastQuarter => 'Quý vừa qua';
+
+  @override
+  String get exportPdfCurrentYear => 'Năm hiện tại';
+
+  @override
+  String get exportPdfAllTime => 'Tất cả các thời kỳ';
+
+  @override
+  String get exportPdfSubmittedReadingsOnly => 'Chỉ các kết quả đo được gửi đến nhà cung cấp dịch vụ';
+
+  @override
+  String get exportPdfNoData => 'Không có dữ liệu nào cho khoảng thời gian đã chọn.';
+
+  @override
+  String get exportPdfCreatedWith => 'Được tạo bằng EHW+';
+
+  @override
+  String get exportPdfTotal => 'Tổng cộng';
+
+  @override
+  String get exportPdfPeriodTotal => 'Tổng cộng trong kỳ';
+
+  @override
+  String get exportPdfEnergy => 'Năng lượng';
+
+  @override
+  String get exportPdfHeating => 'Hệ thống sưởi';
+
+  @override
+  String get exportPdfWater => 'Nước';
+
+  @override
+  String get exportPdfVariableCosts => 'Chi phí tính theo mức sử dụng';
+
+  @override
+  String get exportPdfVariableYield => 'Thu nhập dựa trên mức độ sử dụng';
+
+  @override
+  String get exportPdfFixedCosts => 'Chi phí cố định';
+
+  @override
+  String get exportPdfFixedAmount => 'Số tiền cố định';
+
+  @override
+  String get exportPdfTariffDetails => 'Chi tiết về biểu giá';
+
+  @override
+  String get exportPdfWasteWaterPrice => 'Giá xử lý nước thải';
+
+  @override
+  String get exportPdfStormwaterFee => 'Phí thoát nước mưa';
+
+  @override
+  String get exportPdfWithoutFactor => 'Không có yếu tố';
+
+  @override
+  String get exportPdfWithFactor => 'Với hệ số';
 
   @override
   String get exportTabHowToExport => 'Bạn muốn xuất dữ liệu như thế nào?';
@@ -1808,13 +1907,13 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
 
   @override
   String get homeAssistantImportFromConfirmation =>
-      'The consumption history for this meter will be rebuilt from Home Assistant using the selected start time. Existing values before this time will be removed.';
+      'Lịch sử tiêu thụ của đồng hồ đo này sẽ được tái tạo từ Home Assistant dựa trên thời gian bắt đầu đã chọn. Các giá trị hiện có trước thời điểm này sẽ bị xóa.';
 
   @override
-  String get homeAssistantImportFrom => 'Use values from';
+  String get homeAssistantImportFrom => 'Sử dụng các giá trị từ';
 
   @override
-  String get homeAssistantImportAllHistory => 'All available history';
+  String get homeAssistantImportAllHistory => 'Toàn bộ lịch sử có sẵn';
 
   @override
   String get homeAssistantLinkSensor => 'Cảm biến liên kết';
@@ -2807,46 +2906,46 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
   }
 
   @override
-  String get purchasesSettingsTitle => 'Purchases';
+  String get purchasesSettingsTitle => 'Các giao dịch mua hàng';
 
   @override
-  String get purchasesOnDevice => 'Available on this device';
+  String get purchasesOnDevice => 'Có sẵn trên thiết bị này';
 
   @override
-  String get purchasesCloudDownloaded => 'Downloaded from EHW+ Cloud';
+  String get purchasesCloudDownloaded => 'Đã tải xuống từ đám mây EHW+';
 
   @override
-  String get purchasesCloudNotLoaded => 'Not downloaded yet';
+  String get purchasesCloudNotLoaded => 'Chưa được tải xuống';
 
   @override
-  String get purchasesCloudUploaded => 'Uploaded to EHW+ Cloud';
+  String get purchasesCloudUploaded => 'Đã tải lên đám mây EHW+';
 
   @override
-  String get purchasesCloudUploadFailed => 'Upload failed';
+  String get purchasesCloudUploadFailed => 'Không tải lên được';
 
   @override
-  String get purchasesCloudSignInHint => 'Back up purchases across devices';
+  String get purchasesCloudSignInHint => 'Sao lưu các giao dịch mua hàng trên các thiết bị';
 
   @override
-  String get purchasesOnDeviceShort => 'On device';
+  String get purchasesOnDeviceShort => 'Trên thiết bị';
 
   @override
-  String get purchasesCloudDownloadedShort => 'Downloaded';
+  String get purchasesCloudDownloadedShort => 'Đã tải xuống';
 
   @override
-  String get purchasesCloudUploadedShort => 'Uploaded';
+  String get purchasesCloudUploadedShort => 'Đã tải lên';
 
   @override
   String get purchasesUpgrade => 'Nâng cấp';
 
   @override
-  String get purchasesDebugCheckout => 'Select checkout for debugging';
+  String get purchasesDebugCheckout => 'Chọn “Thanh toán” để gỡ lỗi';
 
   @override
-  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+  String get purchasesDebugCheckoutAutomatic => 'Tự động';
 
   @override
-  String get purchasesDebugCheckoutStripe => 'Stripe';
+  String get purchasesDebugCheckoutStripe => 'Dải sọc';
 
   @override
   String get purchasesWebLegalNote =>
@@ -3067,11 +3166,11 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
   String get settingColor => 'Màu sắc';
 
   @override
-  String get settingCounterColor => 'Color for this counter';
+  String get settingCounterColor => 'Màu sắc cho quầy này';
 
   @override
   String get settingCounterColorDescription =>
-      'If you do not like the default colour for this counter, you can assign a different colour.';
+      'Nếu quý vị không ưng ý với màu mặc định của bộ đếm này, quý vị có thể chỉ định một màu khác.';
 
   @override
   String get settingCounterTypeColor => 'Màu sắc cho loại quầy này';
@@ -3124,7 +3223,7 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Hiển thị bản đồ nhiệt';
 
   @override
-  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+  String get settingShowOutdoorTemperature => 'Sử dụng nhiệt độ ngoài trời';
 
   @override
   String get settingShowPreliminaryCurve => 'Hiển thị đường cong sơ bộ';
@@ -4029,16 +4128,16 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
   }
 
   @override
-  String get appUpdateRequiredTitle => 'Update required';
+  String get appUpdateRequiredTitle => 'Cần cập nhật';
 
   @override
-  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+  String get appUpdateRequiredMessage => 'Vui lòng cập nhật ứng dụng EHW+ để tiếp tục sử dụng ứng dụng này.';
 
   @override
-  String get appUpdateRequiredOpenStore => 'Update now';
+  String get appUpdateRequiredOpenStore => 'Cập nhật ngay bây giờ';
 
   @override
-  String get appUpdateRequiredCheckAgain => 'Check again';
+  String get appUpdateRequiredCheckAgain => 'Xin vui lòng kiểm tra lại';
 
   @override
   String get updateObjectName => 'Thay đổi tên đối tượng';
@@ -4673,7 +4772,7 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
       'Lưu trữ dữ liệu của quý vị trên đám mây EHW+ thông qua tài khoản EHW+ của quý vị. Hoạt động đồng bộ trên tất cả các thiết bị của quý vị mà không cần Google Drive. Sẽ hiệu quả nhất nếu quý vị đăng nhập bằng EHW+.';
 
   @override
-  String get syncNoSubscription => 'No subscription';
+  String get syncNoSubscription => 'Không cần đăng ký';
 
   @override
   String get syncProviderGoogleDetails =>
@@ -5444,33 +5543,35 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
 
   @override
   String wearReadingBelowPrevious(String reading, String previous) {
-    return 'Your reading ($reading) is below the latest reading on your phone ($previous). Please check both readings.';
+    return 'Giá trị đo được của quý vị ($reading) thấp hơn giá trị đo được gần đây nhất trên điện thoại của quý vị ($previous). Xin vui lòng kiểm tra cả hai giá trị đo được.';
   }
 
   @override
   String wearReadingAbovePrevious(String reading, String previous) {
-    return 'Your reading ($reading) is above the latest reading on your phone ($previous) although this meter counts backwards. Please check both readings.';
+    return 'Chỉ số hiện tại của quý vị ($reading) cao hơn chỉ số gần nhất trên điện thoại của quý vị ($previous), mặc dù đồng hồ này hoạt động theo cơ chế đếm ngược. Kính mong quý vị kiểm tra cả hai chỉ số.';
   }
 
   @override
   String wearReadingDateConflict(String readingDate, String previousDate) {
-    return 'Your reading ($readingDate) is not newer than the latest reading on your phone ($previousDate). Please check both readings.';
+    return 'Giá trị đo của quý vị ($readingDate) không mới hơn giá trị đo gần đây nhất trên điện thoại của quý vị ($previousDate). Xin vui lòng kiểm tra cả hai giá trị đo.';
   }
 
   @override
   String get wearReadingConfigurationChanged =>
-      'The meter configuration has changed. Please check this reading in EHW+ on your phone.';
+      'Cài đặt đồng hồ đã thay đổi. Kính mong quý vị kiểm tra chỉ số này trong ứng dụng EHW+ trên điện thoại của quý vị.';
 
   @override
-  String get wearDiscardReading => 'Discard reading';
+  String get wearDiscardReading => 'Bỏ qua phần đọc';
 
   @override
   String get wearDiscardReadingConfirmation =>
-      'Discard this entry and any pending transmission? Readings already saved on your phone will be kept.';
+      'Quý vị có muốn xóa mục này cùng với mọi dữ liệu đang chờ truyền đi không? Các kết quả đo đã được lưu trên điện thoại của quý vị sẽ vẫn được giữ nguyên.';
 
   @override
-  String get wearDiscardUpdatePhone => 'Update EHW+ on your phone to discard a saved reading.';
+  String get wearDiscardUpdatePhone =>
+      'Vui lòng cập nhật ứng dụng EHW+ trên điện thoại của quý vị để xóa kết quả đo đã lưu.';
 
   @override
-  String get wearDiscardPending => 'Discarding reading. The request will sync when your phone is connected.';
+  String get wearDiscardPending =>
+      'Bỏ qua thông báo đã đọc. Yêu cầu sẽ được đồng bộ hóa khi điện thoại của quý vị được kết nối.';
 }

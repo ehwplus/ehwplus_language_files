@@ -392,14 +392,14 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
   String get logShareFailed => 'Lokitiedostoja ei voitu jakaa. Yritä uudelleen.';
 
   @override
-  String get logShareMail => 'Send by email';
+  String get logShareMail => 'Lähetä sähköpostilla';
 
   @override
-  String get logShareOther => 'Share another way';
+  String get logShareOther => 'Jaa toisella tavalla';
 
   @override
   String get logMailFailed =>
-      'Email with an attachment is unavailable or could not be opened. You can share the logs another way.';
+      'Liitetiedostolla varustettua sähköpostiviestiä ei ole käytettävissä tai sitä ei voitu avata. Voit jakaa lokit jollain muulla tavalla.';
 
   @override
   String get commonUpdateNow => 'Päivitä nyt';
@@ -637,7 +637,7 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
 
   @override
   String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
-    return 'Your household electricity consumption $ofRange amounts to $consumption kWh per year.';
+    return 'Kotitaloutesi sähkönkulutus $ofRange on $consumption kWh vuodessa.';
   }
 
   @override
@@ -703,7 +703,7 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
     Object totalConsumption,
     Object yearlyConsumption,
   ) {
-    return 'Your household electricity consumption $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/year ≈ $monthlyConsumption kWh/month) is $consumptionLevel.';
+    return 'Kotitaloutesi sähkönkulutus $ofRange ($totalConsumption kWh ≈ $yearlyConsumption kWh/vuosi ≈ $monthlyConsumption kWh/kuukausi) on $consumptionLevel.';
   }
 
   @override
@@ -814,72 +814,72 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
   }
 
   @override
-  String get contractPaymentAdd => 'Add payment';
+  String get contractPaymentAdd => 'Lisää maksu';
 
   @override
-  String get contractPaymentAmount => 'Amount';
+  String get contractPaymentAmount => 'Määrä';
 
   @override
   String contractPaymentChangeCount(int count) {
-    return 'Advance payments affected in the list: $count';
+    return 'Luettelossa mainitut ennakkomaksut: $count';
   }
 
   @override
-  String get contractPaymentDelete => 'Delete this payment?';
+  String get contractPaymentDelete => 'Haluatko poistaa tämän maksun?';
 
   @override
-  String get contractPaymentFinalInvoice => 'Final invoice';
+  String get contractPaymentFinalInvoice => 'Lopullinen lasku';
 
   @override
   String contractPaymentFromDate(String date) {
-    return 'From $date';
+    return '$date alkaen';
   }
 
   @override
-  String get contractPaymentOther => 'Other payment';
+  String get contractPaymentOther => 'Muu maksutapa';
 
   @override
-  String get contractPaymentPaid => 'Paid';
+  String get contractPaymentPaid => 'Maksettu';
 
   @override
-  String get contractPaymentPlan => 'Payment schedule';
+  String get contractPaymentPlan => 'Maksuaikataulu';
 
   @override
-  String get contractPaymentPlanDelete => 'Delete payment schedule';
+  String get contractPaymentPlanDelete => 'Poista maksuaikataulu';
 
   @override
   String get contractPaymentPlanDeleteConfirmation =>
-      'All advance payments for this contract will be deleted. Other payments and the final invoice will be kept.';
+      'Kaikki tämän sopimuksen ennakkomaksut poistetaan. Muut maksut ja loppulaskut säilytetään.';
 
   @override
-  String get contractPaymentRhythm => 'Frequency';
+  String get contractPaymentRhythm => 'Taajuus';
 
   @override
-  String get contractPaymentRefundInput => 'Enter a negative amount for a refund.';
+  String get contractPaymentRefundInput => 'Syötä negatiivinen summa hyvitystä varten.';
 
   @override
-  String get contractPaymentSaveFailed => 'The payment changes could not be saved.';
+  String get contractPaymentSaveFailed => 'Maksutietoja ei voitu tallentaa.';
 
   @override
-  String get contractPaymentTotal => 'Total payments';
+  String get contractPaymentTotal => 'Maksujen kokonaismäärä';
 
   @override
-  String get contractPaymentWholePeriod => 'Entire contract period';
+  String get contractPaymentWholePeriod => 'Koko sopimuskauden ajan';
 
   @override
-  String get contractPaymentWholePeriodHint => 'Also changes advance payments already made.';
+  String get contractPaymentWholePeriodHint => 'Muutokset koskevat myös jo suoritettuja ennakkomaksuja.';
 
   @override
-  String get contractPaymentsNeedStart => 'Enter the contract start date to manage payments.';
+  String get contractPaymentsNeedStart => 'Syötä sopimuksen alkamispäivä maksujen hallinnointia varten.';
 
   @override
-  String get contractPaymentsPaid => 'Payments made';
+  String get contractPaymentsPaid => 'Suoritetut maksut';
 
   @override
-  String get contractPaymentsPlanned => 'Upcoming payments';
+  String get contractPaymentsPlanned => 'Tulevat maksut';
 
   @override
-  String get contractPaymentsTitle => 'Past and upcoming payments';
+  String get contractPaymentsTitle => 'Maksut, jotka on jo suoritettu ja jotka ovat vielä suoritettavina';
 
   @override
   String get contractStart => 'Sopimuksen alkupäivä';
@@ -933,7 +933,7 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
   String get corresponds => 'vastaa';
 
   @override
-  String get costOverviewPaymentAllocation => 'Prorated payments';
+  String get costOverviewPaymentAllocation => 'Aikakauden mukaan jaetut maksut';
 
   @override
   String get costOverviewAdvancePaymentsBar => 'Maksetut ennakot';
@@ -948,15 +948,15 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
   String get costSummarySolarThermalSavings => 'Säästöjen yhteenveto';
 
   @override
-  String get costSummaryPvSavings => 'Estimated electricity cost savings';
+  String get costSummaryPvSavings => 'Arvioidut sähkökustannussäästöt';
 
   @override
   String get costSummaryPvSavingsWithFeedInExplanation =>
-      'The estimated electricity cost savings are based on the assumption that, apart from the electricity fed into the grid, all of the solar electricity generated was used by the household. The savings are calculated based on the feed-in tariff and the standard electricity contract.';
+      'Arvioidut sähkökustannussäästöt perustuvat oletukseen, että verkkoon syötettyä sähköä lukuun ottamatta kaikki tuotettu aurinkosähkö käytettiin kotitaloudessa. Säästöt on laskettu syöttötariffin ja vakiomuotoisen sähkösopimuksen perusteella.';
 
   @override
   String get costSummaryPvSavingsExplanation =>
-      'The estimated electricity cost savings are based on the assumption that all the solar power generated was used by the household. The savings are calculated based on the standard electricity contract.';
+      'Arvioidut sähkönkustannussäästöt perustuvat oletukseen, että kotitalous käytti kaiken tuotetun aurinkosähkön. Säästöt on laskettu vakio-sähkösopimuksen perusteella.';
 
   @override
   String get costSummaryYield => 'Palkkahinta/perushinta';
@@ -1121,34 +1121,34 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
   String get counterName => 'Laskun nimi';
 
   @override
-  String get counterMove => 'Move counter';
+  String get counterMove => 'Siirtojen laskuri';
 
   @override
-  String get counterMoveAction => 'Move';
+  String get counterMoveAction => 'Siirrä';
 
   @override
   String counterMoveConfirm(String source, String destination) {
-    return 'The counter and its readings will be moved from “$source” to “$destination”. Room and contract assignments do not move with it.';
+    return 'Laskuri ja sen lukemat siirretään kohteesta ”$source” kohteeseen ”$destination”. Huone- ja sopimustiedot eivät siirry mukana.';
   }
 
   @override
-  String get counterMoveDestination => 'Destination object';
+  String get counterMoveDestination => 'Kohdeobjekti';
 
   @override
-  String get counterMoveFailed => 'The counter could not be moved. Check both objects and try again.';
+  String get counterMoveFailed => 'Laskuria ei voitu siirtää. Tarkista molemmat kohteet ja yritä uudelleen.';
 
   @override
   String get counterMoveLinked =>
-      'Remove links to other counters, activities or object-specific smart meter services before moving this counter.';
+      'Poista linkit muihin mittareihin, toimintoihin tai laittekohtaisiin älymittaripalveluihin ennen tämän mittarin siirtämistä.';
 
   @override
   String counterMoveSelectDestination(String source) {
-    return 'Choose where to move the counter from “$source”.';
+    return 'Valitse, mistä ”$source”-kohdasta laskuri siirretään.';
   }
 
   @override
   String counterMoveSuccess(String source, String destination) {
-    return 'The counter was moved from “$source” to “$destination”.';
+    return 'Laskuri siirrettiin kohdasta ”$source” kohtaan ”$destination”.';
   }
 
   @override
@@ -1355,62 +1355,61 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
   String get electricityConsumption => 'Virrankulutus';
 
   @override
-  String get electricityAutarkyTitle => 'Estimated energy self-sufficiency';
+  String get electricityAutarkyTitle => 'Arvioitu energiaomavaraisuus';
 
   @override
-  String get electricityAutarkyBalanceTitle => 'Electricity balance';
+  String get electricityAutarkyBalanceTitle => 'Sähkön tasapaino';
 
   @override
-  String get electricityAutarkyHouseholdConsumption => 'Household use';
+  String get electricityAutarkyHouseholdConsumption => 'Kotikäyttö';
 
   @override
-  String get electricityAutarkyShareLabel => 'Self-sufficiency';
+  String get electricityAutarkyShareLabel => 'Omavaraisuus';
 
   @override
   String get electricityAutarkyTrendExplanation =>
-      'Above zero, grid import and self-consumed solar power make up household electricity use. Below zero, the bars show electricity fed into the grid in kWh. Tap a household use bar to see its estimated self-sufficiency.';
+      'Nollan yläpuolella kotitalouksien sähkönkulutuksesta koostuu verkosta ostettu sähkö ja itse kulutettu aurinkosähkö. Nollan alapuolella pylväät kuvaavat verkkoon syötettyä sähköä kilowattitunteina (kWh). Napauta kotitalouden kulutuspylvästä nähdäksesi sen arvioidun omavaraisuusasteen.';
 
   @override
-  String get electricityAutarkyPvGeneration => 'Solar generation';
+  String get electricityAutarkyPvGeneration => 'Aurinkosähkön tuotanto';
 
   @override
-  String get electricityAutarkyGridExport => 'Grid export';
+  String get electricityAutarkyGridExport => 'Taulukon vienti';
 
   @override
-  String get electricityAutarkyGridImport => 'Grid import';
+  String get electricityAutarkyGridImport => 'Taulukon tuonti';
 
   @override
-  String get electricityAutarkyGridImportCost => 'Grid import cost';
+  String get electricityAutarkyGridImportCost => 'Sähköverkon tuontikustannukset';
 
   @override
-  String get electricityAutarkyGridExportRevenue => 'Feed-in remuneration';
+  String get electricityAutarkyGridExportRevenue => 'Syöttökorvaus';
 
   @override
   String get electricityAutarkyMissingReadings =>
-      'There are insufficient overlapping readings for the electricity meters included in this period.';
+      'Tälle ajanjaksolle sisältyvien sähkömittareiden lukemia ei ole riittävästi, jotta ne voisivat täsmätä keskenään.';
 
   @override
   String get electricityAutarkyInvalidBalance =>
-      'The electricity values do not balance. Check the readings for generation, grid export, and grid import.';
+      'Sähköarvot eivät täsmää. Tarkista tuotannon, verkkoon syötetyn sähkön ja verkosta otetun sähkön lukemat.';
 
   @override
-  String get electricityAutarkyZeroConsumption =>
-      'Self-sufficiency cannot be calculated when total consumption is 0 kWh.';
+  String get electricityAutarkyZeroConsumption => 'Omavaraisuutta ei voida laskea, kun kokonaiskulutus on 0 kWh.';
 
   @override
   String get electricityAutarkyStorageAssumption =>
-      'The estimate uses the days covered by all included meters. It does not account separately for battery losses or changes in charge level.';
+      'Arviossa käytetään kaikkien mukana olevien mittareiden kattamia päiviä. Siinä ei oteta erikseen huomioon akkujen tyhjenemistä tai lataustason muutoksia.';
 
   @override
   String get electricityAutarkyNoFeedInAssumption =>
-      'With no feed-in meter included, the estimate assumes 0 kWh fed into the grid.';
+      'Koska syöttömittaria ei ole mukana, arviossa oletetaan, että verkkoon syötetään 0 kWh.';
 
   @override
   String get electricityGenerated => 'Tuotettu sähkö';
 
   @override
   String electricityGridImportSavings(Object percentage) {
-    return 'With your own generation, you draw about $percentage less electricity from the grid than a comparable average household. Using the electricity you generate helps reduce your carbon footprint and save on electricity costs.';
+    return 'Oman sähköntuotantosi ansiosta otat verkosta noin $percentage vähemmän sähköä kuin vastaava keskimääräinen kotitalous. Itse tuottamasi sähkön käyttö auttaa pienentämään hiilijalanjälkeäsi ja säästämään sähkökustannuksissa.';
   }
 
   @override
@@ -1487,6 +1486,103 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
 
   @override
   String get exportOptionReadingsTitle => 'Arvojen lukeminen';
+
+  @override
+  String get exportPdfWhatToExport => 'Mitä PDF-tiedoston tulisi sisältää?';
+
+  @override
+  String get exportPdfStatistics => 'Tilastot';
+
+  @override
+  String get exportPdfStatisticsSubtitle => 'Tiivis kuukausittainen katsaus kulutukseen ja kustannuksiin.';
+
+  @override
+  String get exportPdfStatisticsBillingNotice =>
+      'Huomautus: Tämä raportti on tarkoitettu vain tiedoksi, eikä sitä voi käyttää laskutukseen. EHW+ Services GmbH ei ole vastuussa laskelmien oikeellisuudesta.';
+
+  @override
+  String get exportPdfOriginalData => 'Alkuperäiset tiedot';
+
+  @override
+  String get exportPdfOriginalDataSubtitle => 'Kirjatut mittarilukemat tai kulutustiedot.';
+
+  @override
+  String get exportPdfStatisticsScope => 'Mitkä tilastotiedot tulisi näyttää?';
+
+  @override
+  String get exportPdfTotalStatistics => 'Yleiset tilastotiedot';
+
+  @override
+  String get exportPdfIndividualCounters => 'Yksittäiset mittarit';
+
+  @override
+  String get exportPdfSelectCounters => 'Valitse mittarit';
+
+  @override
+  String get exportPdfSelectedPeriod => 'Kausi';
+
+  @override
+  String get exportPdfWhichPeriod => 'Mikä ajanjakso?';
+
+  @override
+  String get exportPdfLastQuarter => 'Viimeinen vuosineljännes';
+
+  @override
+  String get exportPdfCurrentYear => 'Kuluvan vuoden';
+
+  @override
+  String get exportPdfAllTime => 'Kaikkien aikojen';
+
+  @override
+  String get exportPdfSubmittedReadingsOnly => 'Ainoastaan palveluntarjoajalle toimitetut lukemat';
+
+  @override
+  String get exportPdfNoData => 'Valitulta ajanjaksolta ei ole saatavilla tietoja.';
+
+  @override
+  String get exportPdfCreatedWith => 'Luotu EHW+:lla';
+
+  @override
+  String get exportPdfTotal => 'Yhteensä';
+
+  @override
+  String get exportPdfPeriodTotal => 'Kauden yhteissumma';
+
+  @override
+  String get exportPdfEnergy => 'Energia';
+
+  @override
+  String get exportPdfHeating => 'Lämmitys';
+
+  @override
+  String get exportPdfWater => 'Vesi';
+
+  @override
+  String get exportPdfVariableCosts => 'Käyttöön perustuvat kustannukset';
+
+  @override
+  String get exportPdfVariableYield => 'Käyttöön perustuvat tulot';
+
+  @override
+  String get exportPdfFixedCosts => 'Kiinteät kustannukset';
+
+  @override
+  String get exportPdfFixedAmount => 'Kiinteä summa';
+
+  @override
+  String get exportPdfTariffDetails => 'Hintatiedot';
+
+  @override
+  String get exportPdfWasteWaterPrice => 'Jäteveden hinta';
+
+  @override
+  String get exportPdfStormwaterFee => 'Sadevesimaksu';
+
+  @override
+  String get exportPdfWithoutFactor => 'Ilman tekijää';
+
+  @override
+  String get exportPdfWithFactor => 'Kerroin';
 
   @override
   String get exportTabHowToExport => 'Miten haluat viedä tiedot?';
@@ -1803,13 +1899,13 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
 
   @override
   String get homeAssistantImportFromConfirmation =>
-      'The consumption history for this meter will be rebuilt from Home Assistant using the selected start time. Existing values before this time will be removed.';
+      'Tämän mittarin kulutushistoria luodaan uudelleen Home Assistantista valitun aloitusajan perusteella. Ennen tätä ajankohtaa tallennetut arvot poistetaan.';
 
   @override
-  String get homeAssistantImportFrom => 'Use values from';
+  String get homeAssistantImportFrom => 'Käytä arvoja kohdasta';
 
   @override
-  String get homeAssistantImportAllHistory => 'All available history';
+  String get homeAssistantImportAllHistory => 'Kaikki saatavilla oleva historia';
 
   @override
   String get homeAssistantLinkSensor => 'Linkkianturi';
@@ -2798,46 +2894,46 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
   }
 
   @override
-  String get purchasesSettingsTitle => 'Purchases';
+  String get purchasesSettingsTitle => 'Ostot';
 
   @override
-  String get purchasesOnDevice => 'Available on this device';
+  String get purchasesOnDevice => 'Saatavilla tällä laitteella';
 
   @override
-  String get purchasesCloudDownloaded => 'Downloaded from EHW+ Cloud';
+  String get purchasesCloudDownloaded => 'Ladattu EHW+-pilvestä';
 
   @override
-  String get purchasesCloudNotLoaded => 'Not downloaded yet';
+  String get purchasesCloudNotLoaded => 'Ei vielä ladattu';
 
   @override
-  String get purchasesCloudUploaded => 'Uploaded to EHW+ Cloud';
+  String get purchasesCloudUploaded => 'Lähetetty EHW+-pilvipalveluun';
 
   @override
-  String get purchasesCloudUploadFailed => 'Upload failed';
+  String get purchasesCloudUploadFailed => 'Lataaminen epäonnistui';
 
   @override
-  String get purchasesCloudSignInHint => 'Back up purchases across devices';
+  String get purchasesCloudSignInHint => 'Varmuuskopioi ostokset kaikilla laitteilla';
 
   @override
-  String get purchasesOnDeviceShort => 'On device';
+  String get purchasesOnDeviceShort => 'Laitteessa';
 
   @override
-  String get purchasesCloudDownloadedShort => 'Downloaded';
+  String get purchasesCloudDownloadedShort => 'Ladattu';
 
   @override
-  String get purchasesCloudUploadedShort => 'Uploaded';
+  String get purchasesCloudUploadedShort => 'Lähetetty';
 
   @override
   String get purchasesUpgrade => 'Päivitä';
 
   @override
-  String get purchasesDebugCheckout => 'Select checkout for debugging';
+  String get purchasesDebugCheckout => 'Valitse ”Checkout” vianmääritystä varten';
 
   @override
-  String get purchasesDebugCheckoutAutomatic => 'Automatic';
+  String get purchasesDebugCheckoutAutomatic => 'Automaattinen';
 
   @override
-  String get purchasesDebugCheckoutStripe => 'Stripe';
+  String get purchasesDebugCheckoutStripe => 'Raita';
 
   @override
   String get purchasesWebLegalNote =>
@@ -3064,11 +3160,11 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
   String get settingColor => 'Väri';
 
   @override
-  String get settingCounterColor => 'Color for this counter';
+  String get settingCounterColor => 'Tämän laskurin väri';
 
   @override
   String get settingCounterColorDescription =>
-      'If you do not like the default colour for this counter, you can assign a different colour.';
+      'Jos tämän laskurin oletusväri ei miellytä sinua, voit valita sille toisen värin.';
 
   @override
   String get settingCounterTypeColor => 'Väri tälle laskurityypille';
@@ -3121,7 +3217,7 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Näytä lämpökartta';
 
   @override
-  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+  String get settingShowOutdoorTemperature => 'Käytä ulkolämpötilaa';
 
   @override
   String get settingShowPreliminaryCurve => 'Näytä alustava käyrä';
@@ -4028,16 +4124,16 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
   }
 
   @override
-  String get appUpdateRequiredTitle => 'Update required';
+  String get appUpdateRequiredTitle => 'Päivitys vaaditaan';
 
   @override
-  String get appUpdateRequiredMessage => 'Update EHW+ to continue using the app.';
+  String get appUpdateRequiredMessage => 'Päivitä EHW+, jotta voit jatkaa sovelluksen käyttöä.';
 
   @override
-  String get appUpdateRequiredOpenStore => 'Update now';
+  String get appUpdateRequiredOpenStore => 'Päivitä nyt';
 
   @override
-  String get appUpdateRequiredCheckAgain => 'Check again';
+  String get appUpdateRequiredCheckAgain => 'Tarkista uudelleen';
 
   @override
   String get updateObjectName => 'Muuta objektien nimiä';
@@ -4665,7 +4761,7 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
       'Tallentaa tietosi EHW+-pilvipalveluun EHW+-tilisi kautta. Toimii kaikilla laitteillasi ilman Google Drive-sivustoa. Toimii parhaiten, jos kirjaudut sisään osoitteessa EHW+.';
 
   @override
-  String get syncNoSubscription => 'No subscription';
+  String get syncNoSubscription => 'Ei tilausta';
 
   @override
   String get syncProviderGoogleDetails =>
@@ -5422,33 +5518,33 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
 
   @override
   String wearReadingBelowPrevious(String reading, String previous) {
-    return 'Your reading ($reading) is below the latest reading on your phone ($previous). Please check both readings.';
+    return 'Mittaustuloksesi ($reading) on pienempi kuin puhelimesi viimeisin mittaustulos ($previous). Tarkista molemmat mittaustulokset.';
   }
 
   @override
   String wearReadingAbovePrevious(String reading, String previous) {
-    return 'Your reading ($reading) is above the latest reading on your phone ($previous) although this meter counts backwards. Please check both readings.';
+    return 'Lukemasi arvo ($reading) on suurempi kuin puhelimessasi näkyvä viimeisin lukema ($previous), vaikka tämä mittari laskee taaksepäin. Tarkista molemmat lukemat.';
   }
 
   @override
   String wearReadingDateConflict(String readingDate, String previousDate) {
-    return 'Your reading ($readingDate) is not newer than the latest reading on your phone ($previousDate). Please check both readings.';
+    return 'Mittaustuloksesi ($readingDate) ei ole tuoreempi kuin puhelimesi viimeisin mittaustulos ($previousDate). Tarkista molemmat mittaustulokset.';
   }
 
   @override
   String get wearReadingConfigurationChanged =>
-      'The meter configuration has changed. Please check this reading in EHW+ on your phone.';
+      'Mittarin asetukset ovat muuttuneet. Tarkista tämä lukema puhelimesi EHW+-sovelluksesta.';
 
   @override
-  String get wearDiscardReading => 'Discard reading';
+  String get wearDiscardReading => 'Hylkää lukeminen';
 
   @override
   String get wearDiscardReadingConfirmation =>
-      'Discard this entry and any pending transmission? Readings already saved on your phone will be kept.';
+      'Haluatko poistaa tämän merkinnän ja kaikki lähetettäväksi odottavat tiedot? Puhelimeesi jo tallennetut lukemat säilyvät.';
 
   @override
-  String get wearDiscardUpdatePhone => 'Update EHW+ on your phone to discard a saved reading.';
+  String get wearDiscardUpdatePhone => 'Päivitä EHW+-sovellus puhelimellasi, jotta voit poistaa tallennetun lukeman.';
 
   @override
-  String get wearDiscardPending => 'Discarding reading. The request will sync when your phone is connected.';
+  String get wearDiscardPending => 'Lukemisen hylkääminen. Pyyntö synkronoidaan, kun puhelimesi on kytketty verkkoon.';
 }

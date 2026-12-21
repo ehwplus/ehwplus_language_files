@@ -1490,6 +1490,103 @@ class EhwplusAppLocalizationsEn extends EhwplusAppLocalizations {
   String get exportOptionReadingsTitle => 'Reading values';
 
   @override
+  String get exportPdfWhatToExport => 'What should the PDF contain?';
+
+  @override
+  String get exportPdfStatistics => 'Statistics';
+
+  @override
+  String get exportPdfStatisticsSubtitle => 'A compact monthly overview of consumption and costs.';
+
+  @override
+  String get exportPdfStatisticsBillingNotice =>
+      'Note: This report is for information only and is not suitable for billing. EHW+ Services GmbH is not liable for the accuracy of the calculations.';
+
+  @override
+  String get exportPdfOriginalData => 'Original data';
+
+  @override
+  String get exportPdfOriginalDataSubtitle => 'Recorded meter readings or consumption entries.';
+
+  @override
+  String get exportPdfStatisticsScope => 'Which statistics should be shown?';
+
+  @override
+  String get exportPdfTotalStatistics => 'Overall statistics';
+
+  @override
+  String get exportPdfIndividualCounters => 'Individual meters';
+
+  @override
+  String get exportPdfSelectCounters => 'Select meters';
+
+  @override
+  String get exportPdfSelectedPeriod => 'Period';
+
+  @override
+  String get exportPdfWhichPeriod => 'Which period?';
+
+  @override
+  String get exportPdfLastQuarter => 'Last quarter';
+
+  @override
+  String get exportPdfCurrentYear => 'Current year';
+
+  @override
+  String get exportPdfAllTime => 'All time';
+
+  @override
+  String get exportPdfSubmittedReadingsOnly => 'Only readings submitted to the provider';
+
+  @override
+  String get exportPdfNoData => 'No data is available for the selected period.';
+
+  @override
+  String get exportPdfCreatedWith => 'Created with EHW+';
+
+  @override
+  String get exportPdfTotal => 'Total';
+
+  @override
+  String get exportPdfPeriodTotal => 'Period total';
+
+  @override
+  String get exportPdfEnergy => 'Energy';
+
+  @override
+  String get exportPdfHeating => 'Heating';
+
+  @override
+  String get exportPdfWater => 'Water';
+
+  @override
+  String get exportPdfVariableCosts => 'Usage-based costs';
+
+  @override
+  String get exportPdfVariableYield => 'Usage-based earnings';
+
+  @override
+  String get exportPdfFixedCosts => 'Fixed costs';
+
+  @override
+  String get exportPdfFixedAmount => 'Fixed amount';
+
+  @override
+  String get exportPdfTariffDetails => 'Tariff details';
+
+  @override
+  String get exportPdfWasteWaterPrice => 'Waste water price';
+
+  @override
+  String get exportPdfStormwaterFee => 'Stormwater fee';
+
+  @override
+  String get exportPdfWithoutFactor => 'Without factor';
+
+  @override
+  String get exportPdfWithFactor => 'With factor';
+
+  @override
   String get exportTabHowToExport => 'How would you like to export the data?';
 
   @override
@@ -2067,7 +2164,7 @@ class EhwplusAppLocalizationsEn extends EhwplusAppLocalizations {
   String get importExplanation => 'You already made counter readings and want to insert them?';
 
   @override
-  String get importExport => 'Backup/Restore';
+  String get importExport => 'Import/Export';
 
   @override
   String get importNewOrExistingCounter => 'Add to new or existing counter?';
