@@ -5591,6 +5591,12 @@ abstract class EhwplusAppLocalizations {
   /// **'Show heatmap'**
   String get settingShowHeatmap;
 
+  /// No description provided for @settingShowOutdoorTemperature.
+  ///
+  /// In en, this message translates to:
+  /// **'Use outdoor temperature'**
+  String get settingShowOutdoorTemperature;
+
   /// No description provided for @settingShowPreliminaryCurve.
   ///
   /// In en, this message translates to:

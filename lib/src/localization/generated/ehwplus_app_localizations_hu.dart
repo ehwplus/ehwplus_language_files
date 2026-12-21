@@ -3130,6 +3130,9 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Hőtérkép megjelenítése';
 
   @override
+  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+
+  @override
   String get settingShowPreliminaryCurve => 'Előzetes görbe megjelenítése';
 
   @override

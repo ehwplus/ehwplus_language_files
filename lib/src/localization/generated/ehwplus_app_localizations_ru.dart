@@ -3140,6 +3140,9 @@ class EhwplusAppLocalizationsRu extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Показать тепловую карту';
 
   @override
+  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+
+  @override
   String get settingShowPreliminaryCurve => 'Показать предварительную кривую';
 
   @override

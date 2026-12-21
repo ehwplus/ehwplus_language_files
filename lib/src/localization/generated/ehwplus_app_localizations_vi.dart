@@ -3124,6 +3124,9 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Hiển thị bản đồ nhiệt';
 
   @override
+  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+
+  @override
   String get settingShowPreliminaryCurve => 'Hiển thị đường cong sơ bộ';
 
   @override

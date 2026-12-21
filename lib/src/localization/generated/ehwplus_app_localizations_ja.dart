@@ -3058,6 +3058,9 @@ class EhwplusAppLocalizationsJa extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'ヒートマップを表示する';
 
   @override
+  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+
+  @override
   String get settingShowPreliminaryCurve => '予備曲線を表示';
 
   @override

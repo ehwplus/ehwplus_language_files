@@ -3132,6 +3132,9 @@ class EhwplusAppLocalizationsIt extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Mostra heatmap';
 
   @override
+  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+
+  @override
   String get settingShowPreliminaryCurve => 'Mostra curva preliminare';
 
   @override

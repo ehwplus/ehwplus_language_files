@@ -3036,6 +3036,9 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   String get settingShowHeatmap => '显示热图';
 
   @override
+  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+
+  @override
   String get settingShowPreliminaryCurve => '显示初步曲线';
 
   @override

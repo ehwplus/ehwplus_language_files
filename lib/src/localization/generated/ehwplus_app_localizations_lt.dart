@@ -3125,6 +3125,9 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Rodyti šilumos žemėlapį';
 
   @override
+  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+
+  @override
   String get settingShowPreliminaryCurve => 'Rodyti preliminarią kreivę';
 
   @override

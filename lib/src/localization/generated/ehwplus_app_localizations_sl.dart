@@ -3122,6 +3122,9 @@ class EhwplusAppLocalizationsSl extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Prikaži toplotni zemljevid';
 
   @override
+  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+
+  @override
   String get settingShowPreliminaryCurve => 'Prikaži predhodno krivuljo';
 
   @override

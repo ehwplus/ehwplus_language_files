@@ -1047,6 +1047,7 @@
   "settingObjectTypeHouse": "Haus",
   "settingShowCounterReadingsChart": "Zählerstände-Chart anzeigen",
   "settingShowHeatmap": "Heatmap anzeigen",
+  "settingShowOutdoorTemperature": "Außentemperatur verwenden",
   "settingShowPreliminaryCurve": "Kurve für Vorzeitraum anzeigen",
   "settingUiColorPalette": "Farbpalette",
   "settingUiMode": "Darstellung",

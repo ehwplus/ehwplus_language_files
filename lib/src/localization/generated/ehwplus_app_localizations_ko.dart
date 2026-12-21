@@ -3059,6 +3059,9 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get settingShowHeatmap => '히트맵 표시';
 
   @override
+  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+
+  @override
   String get settingShowPreliminaryCurve => '예상 곡선 표시';
 
   @override

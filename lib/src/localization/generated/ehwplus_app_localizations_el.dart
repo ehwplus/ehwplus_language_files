@@ -3143,6 +3143,9 @@ class EhwplusAppLocalizationsEl extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Εμφάνιση χάρτη θερμότητας';
 
   @override
+  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+
+  @override
   String get settingShowPreliminaryCurve => 'Εμφάνιση προκαταρκτικής καμπύλης';
 
   @override

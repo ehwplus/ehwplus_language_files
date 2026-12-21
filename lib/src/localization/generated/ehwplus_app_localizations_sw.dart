@@ -3116,6 +3116,9 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Onyesha Heatmap';
 
   @override
+  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+
+  @override
   String get settingShowPreliminaryCurve => 'Onyesha Curve ya awali';
 
   @override

@@ -1454,6 +1454,7 @@
   "settingObjectTypeHouse": "House",
   "settingShowCounterReadingsChart": "Show meter reading chart",
   "settingShowHeatmap": "Show heatmap",
+  "settingShowOutdoorTemperature": "Use outdoor temperature",
   "settingShowPreliminaryCurve": "Show preliminary curve",
   "settingUiColorPalette": "Color palette",
   "settingUiMode": "User interface",

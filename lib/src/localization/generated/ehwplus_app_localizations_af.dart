@@ -3122,6 +3122,9 @@ class EhwplusAppLocalizationsAf extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Wys hittekaart';
 
   @override
+  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+
+  @override
   String get settingShowPreliminaryCurve => 'Wys voorlopige kurwe';
 
   @override

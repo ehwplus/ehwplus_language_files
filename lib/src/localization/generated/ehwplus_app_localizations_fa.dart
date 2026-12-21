@@ -3108,6 +3108,9 @@ class EhwplusAppLocalizationsFa extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'نمایش نقشه حرارتی';
 
   @override
+  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+
+  @override
   String get settingShowPreliminaryCurve => 'نمایش منحنی اولیه';
 
   @override

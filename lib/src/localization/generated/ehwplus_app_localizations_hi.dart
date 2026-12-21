@@ -3118,6 +3118,9 @@ class EhwplusAppLocalizationsHi extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'हीटमैप दिखाएँ';
 
   @override
+  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+
+  @override
   String get settingShowPreliminaryCurve => 'प्रारंभिक वक्र दिखाएँ';
 
   @override

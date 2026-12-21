@@ -3114,6 +3114,9 @@ class EhwplusAppLocalizationsSv extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Visa värmekarta';
 
   @override
+  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+
+  @override
   String get settingShowPreliminaryCurve => 'Visa preliminär kurva';
 
   @override

@@ -3128,6 +3128,9 @@ class EhwplusAppLocalizationsId extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Tampilkan peta panas';
 
   @override
+  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+
+  @override
   String get settingShowPreliminaryCurve => 'Tampilkan kurva awal';
 
   @override

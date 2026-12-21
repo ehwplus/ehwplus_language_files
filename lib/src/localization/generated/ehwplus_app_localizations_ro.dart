@@ -3131,6 +3131,9 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
   String get settingShowHeatmap => 'Afișați harta termică';
 
   @override
+  String get settingShowOutdoorTemperature => 'Use outdoor temperature';
+
+  @override
   String get settingShowPreliminaryCurve => 'Afișați curba preliminară';
 
   @override
