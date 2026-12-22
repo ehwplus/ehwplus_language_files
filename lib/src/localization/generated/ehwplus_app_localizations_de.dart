@@ -2243,6 +2243,16 @@ class EhwplusAppLocalizationsDe extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Datenpunkte auf den Linien von Diagrammen anzeigen';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Die Sicherung konnte nicht gespeichert werden. Wählen Sie einen beschreibbaren Ordner und erlauben Sie den Zugriff.';
+
+  @override
+  String get localBackupFolderSelect => 'Sicherungsordner auswählen';
+
+  @override
+  String get localBackupTitle => 'Lokale Sicherung automatisch speichern';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Sollen die Objekte und Fotos im lokalen Ordner \"$folder\" bei jeder Änderung gespeichert werden.';
   }

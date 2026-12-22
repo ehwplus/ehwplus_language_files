@@ -2247,6 +2247,16 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Hiển thị các điểm (tròn) trên các đường của biểu đồ';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Không thể lưu vào thư mục sao lưu. Vui lòng chọn một thư mục có quyền ghi và cấp quyền truy cập.';
+
+  @override
+  String get localBackupFolderSelect => 'Chọn thư mục sao lưu';
+
+  @override
+  String get localBackupTitle => 'Tự động lưu các bản sao lưu cục bộ';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Các đối tượng và ảnh có nên được lưu vào thư mục \"$folder\" cục bộ sau mỗi lần thay đổi không?';
   }

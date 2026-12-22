@@ -2239,6 +2239,16 @@ class EhwplusAppLocalizationsSl extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Pokažite (krožne) lise na črtah grafikonov';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Shranjevanje v mapo za varnostne kopije ni uspelo. Izberite mapo, v katero je mogoče zapisovati, in dodelite dostop.';
+
+  @override
+  String get localBackupFolderSelect => 'Izberite mapo za varnostno kopijo';
+
+  @override
+  String get localBackupTitle => 'Samodejno shranjevanje lokalnih varnostnih kopij';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Ali naj se predmeti in fotografije ob vsaki spremembi shranijo v lokalno mapo \"$folder\"?';
   }

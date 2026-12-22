@@ -4085,6 +4085,24 @@ abstract class EhwplusAppLocalizations {
   /// **'Show (circular) spots on the lines of charts'**
   String get lineChartAppearanceSettingsShowSpots;
 
+  /// No description provided for @localBackupFolderAccessError.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t save to the backup folder. Select a writable folder and grant access.'**
+  String get localBackupFolderAccessError;
+
+  /// No description provided for @localBackupFolderSelect.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose backup folder'**
+  String get localBackupFolderSelect;
+
+  /// No description provided for @localBackupTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Save local backups automatically'**
+  String get localBackupTitle;
+
   /// No description provided for @localWriteSubtitle.
   ///
   /// In en, this message translates to:

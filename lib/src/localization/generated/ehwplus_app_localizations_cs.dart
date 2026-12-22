@@ -2237,6 +2237,16 @@ class EhwplusAppLocalizationsCs extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Zobrazit (kruhové) skvrny na řádcích grafů';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Nepodařilo se uložit do záložní složky. Vyberte složku s právy k zápisu a udělejte k ní přístup.';
+
+  @override
+  String get localBackupFolderSelect => 'Vyberte složku pro zálohu';
+
+  @override
+  String get localBackupTitle => 'Automaticky ukládat lokální zálohy';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Mají být objekty a fotografie při každé změně uloženy do místní složky „$folder“?';
   }

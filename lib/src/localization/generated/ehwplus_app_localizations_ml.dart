@@ -2249,6 +2249,16 @@ class EhwplusAppLocalizationsMl extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'ചാർട്ടുകളുടെ വരികളിൽ (വൃത്താകൃതിയിലുള്ള) പാടുകൾ കാണിക്കുക';
 
   @override
+  String get localBackupFolderAccessError =>
+      'ബാക്കപ്പ് ഫോൾഡറിലേക്ക് സേവ് ചെയ്യാൻ കഴിഞ്ഞില്ല. എഴുതാൻ സാധിക്കുന്ന ഒരു ഫോൾഡർ തിരഞ്ഞെടുത്ത് അതിലേക്ക് പ്രവേശനം നൽകുക.';
+
+  @override
+  String get localBackupFolderSelect => 'ബാക്കപ്പ് ഫോൾഡർ തിരഞ്ഞെടുക്കുക';
+
+  @override
+  String get localBackupTitle => 'പ്രാദേശിക ബാക്കപ്പുകൾ സ്വയമേവ സേവ് ചെയ്യുക';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'ഓരോ മാറ്റത്തിലും ഒബ്‌ജക്റ്റുകളും ഫോട്ടോകളും ലോക്കൽ \"$folder\" ഫോൾഡറിൽ സേവ് ചെയ്യണമോ?';
   }

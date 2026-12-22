@@ -2193,6 +2193,15 @@ class EhwplusAppLocalizationsJa extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'チャートの線上に（円形の）スポットを表示します';
 
   @override
+  String get localBackupFolderAccessError => 'バックアップフォルダに保存できませんでした。書き込み可能なフォルダを選択し、アクセス権を付与してください。';
+
+  @override
+  String get localBackupFolderSelect => 'バックアップフォルダを選択してください';
+
+  @override
+  String get localBackupTitle => 'ローカルバックアップを自動的に保存する';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return '変更するたびに、オブジェクトと写真をローカルの「$folder」フォルダーに保存する必要がありますか?';
   }

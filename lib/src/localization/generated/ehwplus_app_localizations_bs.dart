@@ -2245,6 +2245,16 @@ class EhwplusAppLocalizationsBs extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Prikažite (kružne) tačke na linijama grafikona';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Nije moguće sačuvati u mapu za rezervne kopije. Odaberite mapu u koju se može pisati i dodijelite joj pristup.';
+
+  @override
+  String get localBackupFolderSelect => 'Odaberite mapu za sigurnosnu kopiju';
+
+  @override
+  String get localBackupTitle => 'Automatski spremite lokalne sigurnosne kopije';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Da li objekte i fotografije treba čuvati u lokalnom \"$folder\" folderu sa svakom promjenom?';
   }

@@ -2247,6 +2247,16 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => '(Kör alakú) foltok megjelenítése a diagramok vonalain';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Nem sikerült menteni a biztonsági mentési mappába. Válasszon ki egy írható mappát, és adjon hozzáférési jogosultságot.';
+
+  @override
+  String get localBackupFolderSelect => 'Válassza ki a biztonsági mentés mappáját';
+
+  @override
+  String get localBackupTitle => 'A helyi biztonsági másolatok automatikus mentése';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Az objektumokat és fényképeket minden változtatás után el kell menteni a helyi „$folder” mappába?';
   }

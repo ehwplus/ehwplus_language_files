@@ -2240,6 +2240,16 @@ class EhwplusAppLocalizationsHi extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'चार्ट की तर्ज पर (गोलाकार) स्थान दिखाएँ';
 
   @override
+  String get localBackupFolderAccessError =>
+      'बैकअप फ़ोल्डर में सहेज नहीं सके। लिखने योग्य फ़ोल्डर चुनें और पहुँच प्रदान करें।';
+
+  @override
+  String get localBackupFolderSelect => 'बैकअप फ़ोल्डर चुनें';
+
+  @override
+  String get localBackupTitle => 'स्थानीय बैकअप स्वचालित रूप से सहेजें';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'क्या प्रत्येक परिवर्तन के साथ वस्तुओं और तस्वीरों को स्थानीय \"$folder\" फ़ोल्डर में सहेजा जाना चाहिए?';
   }

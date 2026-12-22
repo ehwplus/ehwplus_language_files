@@ -2239,6 +2239,16 @@ class EhwplusAppLocalizationsNb extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Vis (sirkulære) flekker på linjene i diagrammer';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Det var ikke mulig å lagre i sikkerhetskopimappen. Velg en mappe som kan skrives til, og gi tilgang.';
+
+  @override
+  String get localBackupFolderSelect => 'Velg sikkerhetskopimappe';
+
+  @override
+  String get localBackupTitle => 'Lagre lokale sikkerhetskopier automatisk';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Skal objektene og bildene lagres i den lokale \"$folder\"-mappen ved hver endring?';
   }

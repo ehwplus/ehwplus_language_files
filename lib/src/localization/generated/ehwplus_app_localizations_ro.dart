@@ -2247,6 +2247,16 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Arată pete (circulare) pe liniile graficelor';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Nu s-a putut salva în folderul de rezervă. Selectați un folder în care se poate scrie și acordați drepturi de acces.';
+
+  @override
+  String get localBackupFolderSelect => 'Alegeți folderul de rezervă';
+
+  @override
+  String get localBackupTitle => 'Salvați automat copiile de rezervă locale';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Ar trebui ca obiectele și fotografiile să fie salvate în folderul local „$folder” la fiecare modificare?';
   }

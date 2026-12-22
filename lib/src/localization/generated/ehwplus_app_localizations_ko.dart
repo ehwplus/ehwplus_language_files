@@ -2194,6 +2194,15 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => '차트 선 위에 (원형) 점 표시';
 
   @override
+  String get localBackupFolderAccessError => '백업 폴더에 저장할 수 없습니다. 쓰기 권한이 있는 폴더를 선택하고 액세스 권한을 부여하십시오.';
+
+  @override
+  String get localBackupFolderSelect => '백업 폴더 선택';
+
+  @override
+  String get localBackupTitle => '로컬 백업을 자동으로 저장';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return '변경 시마다 객체와 사진을 로컬 \"$folder\" 폴더에 저장하시겠습니까?';
   }

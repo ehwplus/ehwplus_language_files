@@ -2246,6 +2246,16 @@ class EhwplusAppLocalizationsId extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Menampilkan titik-titik (melingkar) pada garis grafik';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Tidak dapat menyimpan ke folder cadangan. Pilih folder yang dapat ditulis dan berikan izin akses.';
+
+  @override
+  String get localBackupFolderSelect => 'Pilih folder cadangan';
+
+  @override
+  String get localBackupTitle => 'Simpan cadangan lokal secara otomatis';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Apakah objek dan foto harus disimpan di folder lokal \"$folder\" setiap kali ada perubahan?';
   }

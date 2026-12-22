@@ -2248,6 +2248,16 @@ class EhwplusAppLocalizationsPl extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Wyświetlanie (okrągłych) punktów na liniach wykresów';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Nie udało się zapisać plików w folderze kopii zapasowej. Proszę wybrać folder z uprawnieniami do zapisu i przyznać odpowiednie uprawnienia.';
+
+  @override
+  String get localBackupFolderSelect => 'Proszę wybrać folder kopii zapasowej';
+
+  @override
+  String get localBackupTitle => 'Automatyczne zapisywanie lokalnych kopii zapasowych';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Czy obiekty i zdjęcia powinny być zapisywane w lokalnym folderze „$folder” przy każdej zmianie?';
   }

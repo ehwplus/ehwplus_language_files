@@ -2239,6 +2239,16 @@ class EhwplusAppLocalizationsHr extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Pokažite (kružne) točke na linijama karte';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Nije moguće spremiti u mapu za sigurnosnu kopiju. Odaberite mapu u koju se može pisati i dodijelite joj pristup.';
+
+  @override
+  String get localBackupFolderSelect => 'Odaberite mapu za sigurnosnu kopiju';
+
+  @override
+  String get localBackupTitle => 'Automatski spremite lokalne sigurnosne kopije';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Trebaju li objekti i fotografije biti spremljeni u lokalnu mapu \"$folder\" sa svakom promjenom?';
   }

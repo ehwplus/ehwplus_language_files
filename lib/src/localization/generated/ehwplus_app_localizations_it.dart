@@ -2249,6 +2249,16 @@ class EhwplusAppLocalizationsIt extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Mostrare i punti di dati sulle linee dei grafici';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Impossibile salvare nella cartella di backup. Selezioni una cartella in cui è possibile scrivere e conceda i diritti di accesso.';
+
+  @override
+  String get localBackupFolderSelect => 'Selezionare la cartella di backup';
+
+  @override
+  String get localBackupTitle => 'Salvare automaticamente i backup locali';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Gli oggetti e le foto devono essere salvati nella cartella locale \"$folder\" a ogni modifica?';
   }

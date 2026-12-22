@@ -2241,6 +2241,16 @@ class EhwplusAppLocalizationsEt extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Näita joonte punktidel rõngaid';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Salvestamine varunduskausta ei õnnestunud. Valige kirjutatav kaust ja andke sellele juurdepääsuõigus.';
+
+  @override
+  String get localBackupFolderSelect => 'Vali varunduskaust';
+
+  @override
+  String get localBackupTitle => 'Salvesta kohalikud varukoopiad automaatselt';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Kas objektid ja fotod tuleks iga muudatusega salvestada kohalikku kausta \"$folder\"?';
   }

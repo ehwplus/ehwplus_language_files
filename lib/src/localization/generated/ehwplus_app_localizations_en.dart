@@ -2237,6 +2237,16 @@ class EhwplusAppLocalizationsEn extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Show (circular) spots on the lines of charts';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Couldn\'t save to the backup folder. Select a writable folder and grant access.';
+
+  @override
+  String get localBackupFolderSelect => 'Choose backup folder';
+
+  @override
+  String get localBackupTitle => 'Save local backups automatically';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Should the objects and photos be saved in the local \"$folder\" folder with each change?';
   }

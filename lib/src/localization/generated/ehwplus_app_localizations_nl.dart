@@ -2248,6 +2248,16 @@ class EhwplusAppLocalizationsNl extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Toon (ronde) punten op de lijnen van grafieken';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Het is niet gelukt om op te slaan in de back-upmap. Kies een map waarin u kunt schrijven en verleen toegang.';
+
+  @override
+  String get localBackupFolderSelect => 'Kies een back-upmap';
+
+  @override
+  String get localBackupTitle => 'Lokale back-ups automatisch opslaan';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Moeten de objecten en foto\'s worden opgeslagen in de lokale \"$folder\" map bij elke wijziging?';
   }

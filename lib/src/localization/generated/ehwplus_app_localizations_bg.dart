@@ -2249,6 +2249,16 @@ class EhwplusAppLocalizationsBg extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Показване на (кръгли) точки на линиите на графиките';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Не е възможно да се запише в папката за архивиране. Изберете папка, в която може да се записва, и предоставете достъп.';
+
+  @override
+  String get localBackupFolderSelect => 'Изберете папка за архивиране';
+
+  @override
+  String get localBackupTitle => 'Автоматично запазване на локални резервни копия';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Трябва ли обектите и снимките да се запазват в локалната папка \"$folder\" при всяка промяна?';
   }

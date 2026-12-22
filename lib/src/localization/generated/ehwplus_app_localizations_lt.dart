@@ -2242,6 +2242,16 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Rodyti (apvalias) dėmes diagramų linijose';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Nepavyko išsaugoti į atsarginės kopijos aplanką. Pasirinkite aplanką, į kurį galima rašyti, ir suteikite prieigos teises.';
+
+  @override
+  String get localBackupFolderSelect => 'Pasirinkite atsarginės kopijos aplanką';
+
+  @override
+  String get localBackupTitle => 'Automatiškai išsaugoti vietines atsargines kopijas';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Ar su kiekvienu pakeitimu objektai ir nuotraukos turi būti išsaugoti vietiniame „$folder“ aplanke?';
   }

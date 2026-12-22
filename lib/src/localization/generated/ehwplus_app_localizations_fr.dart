@@ -2259,6 +2259,16 @@ class EhwplusAppLocalizationsFr extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Afficher les points de données sur les lignes des graphiques';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Impossible d\'enregistrer dans le dossier de sauvegarde. Veuillez sélectionner un dossier accessible en écriture et accorder les droits d\'accès.';
+
+  @override
+  String get localBackupFolderSelect => 'Choisissez un dossier de sauvegarde';
+
+  @override
+  String get localBackupTitle => 'Enregistrer automatiquement les sauvegardes locales';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Les objets et les photos doivent-ils être enregistrés dans le dossier local \"$folder\" à chaque modification ?';
   }

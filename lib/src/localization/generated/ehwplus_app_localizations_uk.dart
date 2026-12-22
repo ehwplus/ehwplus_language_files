@@ -2247,6 +2247,16 @@ class EhwplusAppLocalizationsUk extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Покажіть (круглими) плямами на лініях діаграм';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Не вдалося зберегти файл у папці резервного копіювання. Виберіть папку з правом запису та надайте доступ.';
+
+  @override
+  String get localBackupFolderSelect => 'Виберіть папку для резервного копіювання';
+
+  @override
+  String get localBackupTitle => 'Автоматично зберігати локальні резервні копії';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Чи слід зберігати об’єкти та фотографії в локальній папці «$folder» після кожної зміни?';
   }

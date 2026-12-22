@@ -2230,6 +2230,16 @@ class EhwplusAppLocalizationsTh extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'แสดงจุด (วงกลม) บนเส้นของแผนภูมิ';
 
   @override
+  String get localBackupFolderAccessError =>
+      'ไม่สามารถบันทึกข้อมูลลงในโฟลเดอร์สำรองได้ โปรดเลือกโฟลเดอร์ที่สามารถเขียนข้อมูลได้และให้สิทธิ์การเข้าถึง';
+
+  @override
+  String get localBackupFolderSelect => 'เลือกโฟลเดอร์สำรอง';
+
+  @override
+  String get localBackupTitle => 'บันทึกข้อมูลสำรองในเครื่องโดยอัตโนมัติ';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'วัตถุและภาพถ่ายควรถูกบันทึกในโฟลเดอร์ \"$folder\" ในเครื่องเมื่อมีการเปลี่ยนแปลงแต่ละครั้งหรือไม่';
   }

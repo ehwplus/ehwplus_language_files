@@ -2236,6 +2236,16 @@ class EhwplusAppLocalizationsSv extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Visa (cirkulära) fläckar på linjerna i diagram';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Det gick inte att spara i säkerhetskopieringsmappen. Välj en mapp som går att skriva till och bevilja åtkomst.';
+
+  @override
+  String get localBackupFolderSelect => 'Välj säkerhetskopieringsmapp';
+
+  @override
+  String get localBackupTitle => 'Spara lokala säkerhetskopior automatiskt';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Ska objekten och fotona sparas i den lokala mappen \"$folder\" vid varje ändring?';
   }

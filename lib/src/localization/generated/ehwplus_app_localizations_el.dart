@@ -2254,6 +2254,16 @@ class EhwplusAppLocalizationsEl extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Εμφάνιση (κυκλικών) σημείων στις γραμμές των διαγραμμάτων';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Δεν ήταν δυνατή η αποθήκευση στον φάκελο αντιγράφων ασφαλείας. Επιλέξτε έναν φάκελο με δικαιώματα εγγραφής και παραχωρήστε πρόσβαση.';
+
+  @override
+  String get localBackupFolderSelect => 'Επιλέξτε φάκελο δημιουργίας αντιγράφων ασφαλείας';
+
+  @override
+  String get localBackupTitle => 'Αυτόματη αποθήκευση τοπικών αντιγράφων ασφαλείας';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Πρέπει τα αντικείμενα και οι φωτογραφίες να αποθηκεύονται στον τοπικό φάκελο «$folder» με κάθε αλλαγή;';
   }

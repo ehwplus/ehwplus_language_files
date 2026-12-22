@@ -2231,6 +2231,16 @@ class EhwplusAppLocalizationsAr extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'عرض النقاط (الدائرية) على خطوط المخططات';
 
   @override
+  String get localBackupFolderAccessError =>
+      'تعذر الحفظ في مجلد النسخ الاحتياطي. يرجى تحديد مجلد قابل للكتابة ومنح حقوق الوصول إليه.';
+
+  @override
+  String get localBackupFolderSelect => 'اختر مجلد النسخ الاحتياطي';
+
+  @override
+  String get localBackupTitle => 'حفظ النسخ الاحتياطية المحلية تلقائيًا';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'هل يجب حفظ الكائنات والصور في المجلد المحلي \"$folder\" مع كل تغيير؟';
   }

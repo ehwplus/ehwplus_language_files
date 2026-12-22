@@ -2233,6 +2233,16 @@ class EhwplusAppLocalizationsFa extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'نشان دادن نقاط (دایره ای) در خطوط نمودار';
 
   @override
+  String get localBackupFolderAccessError =>
+      'نمی‌توان فایل را در پوشهٔ پشتیبان ذخیره کرد. یک پوشهٔ قابل نوشتن انتخاب کرده و دسترسی را اعطا کنید.';
+
+  @override
+  String get localBackupFolderSelect => 'پوشه پشتیبان را انتخاب کنید';
+
+  @override
+  String get localBackupTitle => 'ذخیره خودکار نسخه‌های پشتیبان محلی';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'آیا با هر تغییر، اشیا و عکس ها باید در پوشه محلی \"$folder\" ذخیره شوند؟';
   }

@@ -2246,6 +2246,16 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'ဇယား၏လိုင်းများပေါ်တွင် (မြို့ပတ်ရထား) အစက်အပြောက်';
 
   @override
+  String get localBackupFolderAccessError =>
+      'backup ဖိုလ်ဒါသို့ သိမ်းဆည်း၍ မရနိုင်ပါ။ ရေးသားနိုင်သော ဖိုလ်ဒါတစ်ခုကို ရွေးပြီး ဝင်ခွင့်ပေးပါ။';
+
+  @override
+  String get localBackupFolderSelect => 'အရန်သိမ်းဖိုလ်ဒါကိုရွေးပါ';
+
+  @override
+  String get localBackupTitle => 'ဒေသခံကော်ပီများကို အလိုအလျောက် သိမ်းဆည်းပါ။';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'အရာဝတ်ထုများနှင့်ဓာတ်ပုံများသည်အပြောင်းအလဲတစ်ခုစီ၏ \"Phtoken0\" ဖိုင်တွဲတွင်သိမ်းဆည်းထားသင့်ပါသလား။';
   }

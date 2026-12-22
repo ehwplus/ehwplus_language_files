@@ -2237,6 +2237,16 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Näytä (pyöreät) pisteet kaavioiden viivoilla';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Tiedostoa ei voitu tallentaa varmuuskopiokansioon. Valitse kansio, johon voi kirjoittaa, ja myönnä käyttöoikeudet.';
+
+  @override
+  String get localBackupFolderSelect => 'Valitse varmuuskopiokansi';
+
+  @override
+  String get localBackupTitle => 'Tallenna paikalliset varmuuskopiot automaattisesti';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Pitäisikö objektit ja valokuvat tallentaa paikalliseen \"$folder\"-kansioon jokaisen muutoksen yhteydessä?';
   }

@@ -2170,6 +2170,15 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => '在图表线上显示（圆形）点';
 
   @override
+  String get localBackupFolderAccessError => '无法将文件保存到备份文件夹中。请选择一个可写入的文件夹并授予访问权限。';
+
+  @override
+  String get localBackupFolderSelect => '选择备份文件夹';
+
+  @override
+  String get localBackupTitle => '自动保存本地备份';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return '每次更改时是否应该将对象和照片保存在本地“$folder”文件夹中？';
   }

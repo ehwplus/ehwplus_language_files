@@ -2237,6 +2237,16 @@ class EhwplusAppLocalizationsDa extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Vis (cirkulære) pletter på linjerne i diagrammer';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Det var ikke muligt at gemme i sikkerhedskopieringsmappen. Vælg en mappe, der kan skrives til, og tildel adgang.';
+
+  @override
+  String get localBackupFolderSelect => 'Vælg sikkerhedskopieringsmappe';
+
+  @override
+  String get localBackupTitle => 'Gem lokale sikkerhedskopier automatisk';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Skal objekterne og billederne gemmes i den lokale \"$folder\"-mappe ved hver ændring?';
   }

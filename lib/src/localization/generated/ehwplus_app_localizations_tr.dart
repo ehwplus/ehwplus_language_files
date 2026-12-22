@@ -2242,6 +2242,16 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Grafik çizgilerinde (dairesel) noktaları göster';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Yedekleme klasörüne kaydedilemedi. Yazma izni olan bir klasör seçin ve erişim izni verin.';
+
+  @override
+  String get localBackupFolderSelect => 'Yedekleme klasörünü seçin';
+
+  @override
+  String get localBackupTitle => 'Yerel yedeklemeleri otomatik olarak kaydet';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Nesneler ve fotoğraflar her değişiklikte yerel \"$folder\" klasörüne mi kaydedilmeli?';
   }

@@ -2240,6 +2240,16 @@ class EhwplusAppLocalizationsAf extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Wys (sirkelvormige) kolle op die lyne van kaarte';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Kon nie na die rugsteunmap stoor nie. Kies \'n skryfbare map en verleen toegang.';
+
+  @override
+  String get localBackupFolderSelect => 'Kies rugsteunmap';
+
+  @override
+  String get localBackupTitle => 'Bewaar plaaslike rugsteun outomaties';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Moet die objekte en foto\'s in die plaaslike \"$folder\" vouer met elke verandering gestoor word?';
   }

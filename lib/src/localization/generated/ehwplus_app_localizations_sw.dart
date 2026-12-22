@@ -2235,6 +2235,16 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Onyesha (mviringo) matangazo kwenye mistari ya chati';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Haikuweza kuhifadhi kwenye folda ya nakala rudufu. Chagua folda inayoweza kuandikwa na utoe ruhusa ya kufikia.';
+
+  @override
+  String get localBackupFolderSelect => 'Chagua folda ya nakala rudufu';
+
+  @override
+  String get localBackupTitle => 'Hifadhi nakala za ndani kiotomatiki';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Je! Vitu na picha zinapaswa kuokolewa kwenye folda ya \"Phtoken0\" ya ndani na kila mabadiliko?';
   }

@@ -2240,6 +2240,16 @@ class EhwplusAppLocalizationsSr extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Покажите (кружне) тачке на линијама графикона';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Није могуће сачувати у фасциклу за резервну копију. Изаберите фасциклу у коју се може писати и омогућите приступ.';
+
+  @override
+  String get localBackupFolderSelect => 'Изаберите фасциклу за резервну копију';
+
+  @override
+  String get localBackupTitle => 'Аутоматски чувајте локалне резервне копије';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Да ли објекте и фотографије треба чувати у локалном фолдеру „ПХТОКЕН0“ са сваком променом?';
   }

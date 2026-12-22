@@ -2246,6 +2246,16 @@ class EhwplusAppLocalizationsPt extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => 'Mostrar pontos de dados nas linhas dos gráficos';
 
   @override
+  String get localBackupFolderAccessError =>
+      'Não foi possível guardar na pasta de cópia de segurança. Selecione uma pasta na qual seja possível gravar e conceda acesso.';
+
+  @override
+  String get localBackupFolderSelect => 'Escolha a pasta de cópia de segurança';
+
+  @override
+  String get localBackupTitle => 'Guardar automaticamente cópias de segurança locais';
+
+  @override
   String localWriteSubtitle(Object folder) {
     return 'Os objetos e fotos devem ser salvos na pasta local \"$folder\" a cada alteração?';
   }
