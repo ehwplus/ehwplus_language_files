@@ -2232,6 +2232,9 @@ class EhwplusAppLocalizationsRu extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Устаревший счетчик';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => 'последние 12 месяцев';
 
   @override

@@ -2146,6 +2146,9 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   String get isOutdatedCounter => '不再使用计数器';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => '过去 12 个月';
 
   @override

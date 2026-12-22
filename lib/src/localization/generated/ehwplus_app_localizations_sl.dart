@@ -2215,6 +2215,9 @@ class EhwplusAppLocalizationsSl extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Števec se ne uporablja več';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => 'Zadnjih 12 mesecev';
 
   @override

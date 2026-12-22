@@ -2222,6 +2222,9 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'ကောင်တာမရှိတော့ဘူး';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => 'ပြီးခဲ့သည့် 12 လ';
 
   @override

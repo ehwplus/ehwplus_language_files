@@ -2209,6 +2209,9 @@ class EhwplusAppLocalizationsFa extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'شمارنده دیگر استفاده نمی شود';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => '12 ماه گذشته';
 
   @override

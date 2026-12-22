@@ -2223,6 +2223,9 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Bộ đếm không còn được sử dụng';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => '12 tháng qua';
 
   @override

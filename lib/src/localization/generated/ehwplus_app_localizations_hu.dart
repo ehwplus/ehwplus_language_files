@@ -2223,6 +2223,9 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'A számlálót már nem használják';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => 'Az elmúlt 12 hónap';
 
   @override

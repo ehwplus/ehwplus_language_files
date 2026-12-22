@@ -2225,6 +2225,9 @@ class EhwplusAppLocalizationsIt extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Contatore obsoleto';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => 'Ultimi 12 mesi';
 
   @override

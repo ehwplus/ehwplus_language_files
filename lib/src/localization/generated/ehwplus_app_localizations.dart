@@ -4037,6 +4037,12 @@ abstract class EhwplusAppLocalizations {
   /// **'Counter is no longer used'**
   String get isOutdatedCounter;
 
+  /// No description provided for @last7Days.
+  ///
+  /// In en, this message translates to:
+  /// **'Last 7 days'**
+  String get last7Days;
+
   /// No description provided for @last12Months.
   ///
   /// In en, this message translates to:

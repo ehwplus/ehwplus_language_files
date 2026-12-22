@@ -2218,6 +2218,9 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Sayaç artık kullanılmıyor';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => 'Son 12 ay';
 
   @override

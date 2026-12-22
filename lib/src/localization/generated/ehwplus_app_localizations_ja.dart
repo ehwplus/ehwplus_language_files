@@ -2169,6 +2169,9 @@ class EhwplusAppLocalizationsJa extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'カウンターは使われなくなりました';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => '過去 12 か月';
 
   @override

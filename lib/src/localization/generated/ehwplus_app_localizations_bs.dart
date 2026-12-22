@@ -2221,6 +2221,9 @@ class EhwplusAppLocalizationsBs extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Brojač se više ne koristi';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => 'Poslednjih 12 meseci';
 
   @override

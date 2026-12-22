@@ -2170,6 +2170,9 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get isOutdatedCounter => '계량기가 더 이상 사용되지 않습니다';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => '최근 12개월';
 
   @override

@@ -2223,6 +2223,9 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Contorul nu mai este utilizat';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => 'Ultimele 12 luni';
 
   @override

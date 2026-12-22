@@ -2213,6 +2213,9 @@ class EhwplusAppLocalizationsCs extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Počítadlo se již nepoužívá';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => 'Posledních 12 měsíců';
 
   @override

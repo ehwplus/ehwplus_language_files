@@ -2230,6 +2230,9 @@ class EhwplusAppLocalizationsEl extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Ο μετρητής δεν χρησιμοποιείται πλέον';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => 'Τελευταίοι 12 μήνες';
 
   @override

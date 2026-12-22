@@ -767,6 +767,7 @@
   "involvedCounters": "Beteiligte Zähler",
   "isLastEntryAtFilteredList": "Ältester Wert in gefilterter Liste",
   "isOutdatedCounter": "Zähler wird nicht mehr verwendet",
+  "last7Days": "Letzte 7 Tage",
   "last12Months": "Letzte 12 Monate",
   "last12Weeks": "Letzte 12 Wochen",
   "last2Weeks": "Letzte 14 Tage",

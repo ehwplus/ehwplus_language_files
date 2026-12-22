@@ -2223,6 +2223,9 @@ class EhwplusAppLocalizationsUk extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Лічильник більше не використовується';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => 'Останні 12 місяців';
 
   @override

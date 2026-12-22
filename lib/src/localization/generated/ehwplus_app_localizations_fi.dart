@@ -2213,6 +2213,9 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Laskuri ei ole enää käytössä';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => 'Viimeiset 12 kuukautta';
 
   @override

@@ -2212,6 +2212,9 @@ class EhwplusAppLocalizationsSv extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Räknaren används inte längre';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => 'Senaste 12 månaderna';
 
   @override

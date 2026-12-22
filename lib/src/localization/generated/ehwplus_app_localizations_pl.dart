@@ -2224,6 +2224,9 @@ class EhwplusAppLocalizationsPl extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Licznik nie jest już używany';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => 'Ostatnie 12 miesięcy';
 
   @override

@@ -2211,6 +2211,9 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Counter haitumiki tena';
 
   @override
+  String get last7Days => 'Last 7 days';
+
+  @override
   String get last12Months => 'Miezi 12 iliyopita';
 
   @override

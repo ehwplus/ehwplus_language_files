@@ -993,6 +993,7 @@
   "involvedCounters": "Counters involved",
   "isLastEntryAtFilteredList": "Oldest value in filtered list",
   "isOutdatedCounter": "Counter is no longer used",
+  "last7Days": "Last 7 days",
   "last12Months": "Last 12 months",
   "last12Weeks": "Last 12 weeks",
   "last2Weeks": "Last 14 days",
