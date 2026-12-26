@@ -1117,6 +1117,15 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Liên kết bộ đếm gần đây hơn';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'Việc phân công phòng sẽ giúp ích cho việc phân nhóm nhưng là tùy chọn.';
 
   @override

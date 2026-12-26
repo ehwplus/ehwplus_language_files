@@ -1112,6 +1112,15 @@ class EhwplusAppLocalizationsSv extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Länka nyare räknare';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'En rumsuppgift hjälper till med gruppering men är valfri.';
 
   @override

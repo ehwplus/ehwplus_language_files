@@ -1118,6 +1118,15 @@ class EhwplusAppLocalizationsId extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Tautkan penghitung yang lebih baru';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'Penugasan ruangan membantu pengelompokan, tetapi bersifat opsional.';
 
   @override

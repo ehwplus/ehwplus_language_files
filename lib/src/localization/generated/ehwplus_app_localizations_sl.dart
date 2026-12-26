@@ -1113,6 +1113,15 @@ class EhwplusAppLocalizationsSl extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Povežite novejši števec';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'Dodelitev sobe pomaga pri združevanju, vendar ni obvezna.';
 
   @override

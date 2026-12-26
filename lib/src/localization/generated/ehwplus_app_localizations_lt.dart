@@ -1115,6 +1115,15 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Susieti naujesnį skaitiklį';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'Kambario užduotis padeda grupuoti, bet yra neprivaloma.';
 
   @override

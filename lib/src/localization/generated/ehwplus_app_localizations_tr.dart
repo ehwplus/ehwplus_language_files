@@ -1117,6 +1117,15 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Daha yeni sayacı bağla';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'Oda ataması gruplandırmaya yardımcı olur ancak isteğe bağlıdır.';
 
   @override

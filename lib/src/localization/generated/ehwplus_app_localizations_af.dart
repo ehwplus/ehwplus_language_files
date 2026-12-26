@@ -1112,6 +1112,15 @@ class EhwplusAppLocalizationsAf extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Koppel meer onlangse teller';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => '\'n Kamer toekenning help met groepering maar is opsioneel.';
 
   @override

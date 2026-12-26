@@ -1113,6 +1113,15 @@ class EhwplusAppLocalizationsFa extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'لینک شمارنده جدیدتر';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'اختصاص اتاق به گروه بندی کمک می کند اما اختیاری است.';
 
   @override

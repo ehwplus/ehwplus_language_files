@@ -1116,6 +1116,15 @@ class EhwplusAppLocalizationsUk extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Посилання на новіший лічильник';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'Призначення кімнати допомагає з групуванням, але є необов’язковим.';
 
   @override

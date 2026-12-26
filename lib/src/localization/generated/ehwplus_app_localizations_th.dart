@@ -1110,6 +1110,15 @@ class EhwplusAppLocalizationsTh extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'เชื่อมโยงตัวนับล่าสุด';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'การกำหนดห้องช่วยในการจัดกลุ่มแต่เป็นทางเลือก';
 
   @override

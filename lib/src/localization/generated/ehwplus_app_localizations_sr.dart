@@ -1114,6 +1114,15 @@ class EhwplusAppLocalizationsSr extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Линк новијег бројача';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'Додељивање соба помаже при груписању, али је опционо.';
 
   @override

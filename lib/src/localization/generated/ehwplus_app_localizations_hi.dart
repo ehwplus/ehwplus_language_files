@@ -1115,6 +1115,15 @@ class EhwplusAppLocalizationsHi extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'अधिक नवीनतम काउंटर लिंक करें';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'एक कमरे का असाइनमेंट समूह बनाने में मदद करता है लेकिन यह वैकल्पिक है।';
 
   @override

@@ -1111,6 +1111,15 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Unganisha kaunta ya hivi karibuni';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'Mgawo wa chumba husaidia kwa kuweka vikundi lakini ni hiari.';
 
   @override

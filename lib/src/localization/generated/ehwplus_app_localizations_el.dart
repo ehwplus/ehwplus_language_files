@@ -1120,6 +1120,15 @@ class EhwplusAppLocalizationsEl extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Σύνδεσμος πιο πρόσφατου μετρητή';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'Η ανάθεση δωματίου βοηθά στην ομαδοποίηση, αλλά είναι προαιρετική.';
 
   @override

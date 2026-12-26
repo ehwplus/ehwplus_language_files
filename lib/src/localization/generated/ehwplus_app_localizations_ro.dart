@@ -1116,6 +1116,15 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Link contor mai recent';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'O repartizare pe camere ajută la grupare, dar este opțională.';
 
   @override

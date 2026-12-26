@@ -1117,6 +1117,15 @@ class EhwplusAppLocalizationsBg extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Свързване с по-нов брояч';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'Присвояването на стая помага за групиране, но е опционално.';
 
   @override

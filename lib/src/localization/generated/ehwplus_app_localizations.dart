@@ -2069,6 +2069,24 @@ abstract class EhwplusAppLocalizations {
   /// **'Link more recent counter'**
   String get counterLinkMoreRecent;
 
+  /// No description provided for @counterLinkOutdatedCounters.
+  ///
+  /// In en, this message translates to:
+  /// **'Link outdated counters'**
+  String get counterLinkOutdatedCounters;
+
+  /// No description provided for @counterLinkedOutdatedCounters.
+  ///
+  /// In en, this message translates to:
+  /// **'Linked outdated counters'**
+  String get counterLinkedOutdatedCounters;
+
+  /// No description provided for @counterSelectOutdatedCounters.
+  ///
+  /// In en, this message translates to:
+  /// **'Select outdated counters'**
+  String get counterSelectOutdatedCounters;
+
   /// No description provided for @counterMessageRoomOptional.
   ///
   /// In en, this message translates to:

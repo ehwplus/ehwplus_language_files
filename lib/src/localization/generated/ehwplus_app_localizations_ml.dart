@@ -1116,6 +1116,15 @@ class EhwplusAppLocalizationsMl extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'ഏറ്റവും പുതിയ കൗണ്ടർ ലിങ്ക് ചെയ്യുക';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'ഒരു മുറി നിയോഗനം ഗ്രൂപ്പിംഗിനെ സഹായിക്കുന്നു, പക്ഷേ ഐച്ഛികമാണ്.';
 
   @override

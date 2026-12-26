@@ -1114,6 +1114,15 @@ class EhwplusAppLocalizationsDe extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Neueren Zähler verknüpfen';
 
   @override
+  String get counterLinkOutdatedCounters => 'Veraltete Zähler verknüpfen';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Verknüpfte veraltete Zähler';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Veraltete Zähler auswählen';
+
+  @override
   String get counterMessageRoomOptional => 'Eine Raumzuordnung hilft bei der Gruppierung, ist aber optional.';
 
   @override

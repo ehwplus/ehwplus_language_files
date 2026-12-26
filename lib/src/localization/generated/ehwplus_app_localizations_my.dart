@@ -1117,6 +1117,15 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'လတ်တလောတရုတ်ကောင်တာ link';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'အခန်းတစ်ခန်းတာ 0 န်သည်အုပ်စုဖွဲ့ခြင်းနှင့်အတူကူညီသည်။';
 
   @override

@@ -1112,6 +1112,15 @@ class EhwplusAppLocalizationsNb extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Koble til nyere teller';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'En romtildeling hjelper med gruppering, men er valgfri.';
 
   @override

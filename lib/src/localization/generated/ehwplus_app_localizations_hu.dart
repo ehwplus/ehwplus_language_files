@@ -1116,6 +1116,15 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Link újabb számláló';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'A szobabeosztás segít a csoportosításban, de nem kötelező.';
 
   @override

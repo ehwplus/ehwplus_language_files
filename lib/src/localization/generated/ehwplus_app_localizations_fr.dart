@@ -1118,6 +1118,15 @@ class EhwplusAppLocalizationsFr extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Lier un compteur plus récent';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional =>
       'L\'attribution d\'une pièce aide à la classification mais n\'est pas obligatoire.';
 

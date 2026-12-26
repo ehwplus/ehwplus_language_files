@@ -1112,6 +1112,15 @@ class EhwplusAppLocalizationsCs extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Odkaz na novější počítadlo';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'Přiřazení místnosti pomáhá se seskupováním, ale je volitelné.';
 
   @override

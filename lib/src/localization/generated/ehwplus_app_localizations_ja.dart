@@ -1092,6 +1092,15 @@ class EhwplusAppLocalizationsJa extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'より最近のカウンターをリンクする';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => '部屋の割り当てはグループ化に役立ちますが、オプションです。';
 
   @override

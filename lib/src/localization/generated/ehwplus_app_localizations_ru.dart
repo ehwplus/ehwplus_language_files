@@ -1125,6 +1125,15 @@ class EhwplusAppLocalizationsRu extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Связать более новый счетчик';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'Привязка к комнате помогает группировать, но не обязательна.';
 
   @override

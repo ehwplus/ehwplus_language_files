@@ -1112,6 +1112,15 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Linkki uudempi laskuri';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'Huonetehtävä auttaa ryhmittelyssä, mutta on valinnainen.';
 
   @override

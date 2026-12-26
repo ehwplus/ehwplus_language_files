@@ -1094,6 +1094,15 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => '새 계량기와 연결';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => '방을 지정하면 그룹화에 도움이 되지만 필수는 아닙니다.';
 
   @override

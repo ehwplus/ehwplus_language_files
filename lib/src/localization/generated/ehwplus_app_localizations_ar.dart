@@ -1110,6 +1110,15 @@ class EhwplusAppLocalizationsAr extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'ربط عداد أحدث';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'تعيين الغرفة يساعد في التجميع ولكنه اختياري.';
 
   @override

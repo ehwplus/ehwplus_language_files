@@ -1116,6 +1116,15 @@ class EhwplusAppLocalizationsEt extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Seo uuema arvestiga';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => 'Ruumiga seostamine aitab rühmitada, kuid on vabatahtlik.';
 
   @override

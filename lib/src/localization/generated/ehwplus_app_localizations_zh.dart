@@ -1083,6 +1083,15 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => '链接更多最近的计数器';
 
   @override
+  String get counterLinkOutdatedCounters => 'Link outdated counters';
+
+  @override
+  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+
+  @override
+  String get counterSelectOutdatedCounters => 'Select outdated counters';
+
+  @override
   String get counterMessageRoomOptional => '房间分配有助于分组，但是可选的。';
 
   @override
