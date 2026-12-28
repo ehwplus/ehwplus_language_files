@@ -920,6 +920,25 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   String get costSummary => '费用汇总';
 
   @override
+  String get costSummaryDailyConsumption => '每日平均消耗量';
+
+  @override
+  String get costSummaryDailyGeneration => '日均发电量';
+
+  @override
+  String get costSummaryDailyFeedIn => '每日平均上网量';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '增加$percent';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit/天';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => '节余摘要';
 
   @override
@@ -1083,13 +1102,13 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => '链接更多最近的计数器';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => '链接过期的计数器';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => '关联的过时计数器';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => '选择过时的计数器';
 
   @override
   String get counterMessageRoomOptional => '房间分配有助于分组，但是可选的。';
@@ -2155,7 +2174,7 @@ class EhwplusAppLocalizationsZh extends EhwplusAppLocalizations {
   String get isOutdatedCounter => '不再使用计数器';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => '过去7天';
 
   @override
   String get last12Months => '过去 12 个月';

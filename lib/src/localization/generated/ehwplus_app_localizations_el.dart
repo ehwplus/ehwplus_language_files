@@ -953,6 +953,25 @@ class EhwplusAppLocalizationsEl extends EhwplusAppLocalizations {
   String get costSummary => 'Σύνοψη κόστους';
 
   @override
+  String get costSummaryDailyConsumption => 'Μέση κατανάλωση ανά ημέρα';
+
+  @override
+  String get costSummaryDailyGeneration => 'Μέση παραγωγή ανά ημέρα';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Μέση ημερήσια τροφοδοσία';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent% περισσότερο';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit/ημέρα';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Σύνοψη των αποταμιεύσεων';
 
   @override
@@ -1120,13 +1139,13 @@ class EhwplusAppLocalizationsEl extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Σύνδεσμος πιο πρόσφατου μετρητή';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'Σύνδεσμοι με παρωχημένους μετρητές';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'Συνδεδεμένοι παρωχημένοι μετρητές';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'Επιλογή παλαιών μετρητών';
 
   @override
   String get counterMessageRoomOptional => 'Η ανάθεση δωματίου βοηθά στην ομαδοποίηση, αλλά είναι προαιρετική.';
@@ -2239,7 +2258,7 @@ class EhwplusAppLocalizationsEl extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Ο μετρητής δεν χρησιμοποιείται πλέον';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'Τελευταίες 7 ημέρες';
 
   @override
   String get last12Months => 'Τελευταίοι 12 μήνες';

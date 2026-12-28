@@ -945,6 +945,25 @@ class EhwplusAppLocalizationsCs extends EhwplusAppLocalizations {
   String get costSummary => 'Přehled nákladů';
 
   @override
+  String get costSummaryDailyConsumption => 'Průměrná denní spotřeba';
+
+  @override
+  String get costSummaryDailyGeneration => 'Průměrná denní výroba';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Průměrný denní odběr';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return 'o $percent více';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit za den';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Přehled úspor';
 
   @override
@@ -1112,13 +1131,13 @@ class EhwplusAppLocalizationsCs extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Odkaz na novější počítadlo';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'Odkaz na zastaralé počítadlo';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'Propojené zastaralé počítadla';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'Vybrat zastaralé počítadla';
 
   @override
   String get counterMessageRoomOptional => 'Přiřazení místnosti pomáhá se seskupováním, ale je volitelné.';
@@ -2222,7 +2241,7 @@ class EhwplusAppLocalizationsCs extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Počítadlo se již nepoužívá';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'Posledních 7 dní';
 
   @override
   String get last12Months => 'Posledních 12 měsíců';

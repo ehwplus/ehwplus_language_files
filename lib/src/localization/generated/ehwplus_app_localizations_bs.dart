@@ -950,6 +950,25 @@ class EhwplusAppLocalizationsBs extends EhwplusAppLocalizations {
   String get costSummary => 'Sažetak troškova';
 
   @override
+  String get costSummaryDailyConsumption => 'Prosječna potrošnja po danu';
+
+  @override
+  String get costSummaryDailyGeneration => 'Prosječna proizvodnja po danu';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Prosječni unos po danu';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent više';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit/dan';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Sažetak ušteda';
 
   @override
@@ -1117,13 +1136,13 @@ class EhwplusAppLocalizationsBs extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Link novijeg brojača';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'Povezati zastarjele brojače';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'Povezani zastarjeli brojači';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'Odaberite zastarjele brojače';
 
   @override
   String get counterMessageRoomOptional => 'Dodjela soba pomaže pri grupisanju, ali nije obavezna.';
@@ -2230,7 +2249,7 @@ class EhwplusAppLocalizationsBs extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Brojač se više ne koristi';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'Posljednjih 7 dana';
 
   @override
   String get last12Months => 'Poslednjih 12 meseci';

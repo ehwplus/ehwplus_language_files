@@ -949,6 +949,25 @@ class EhwplusAppLocalizationsMl extends EhwplusAppLocalizations {
   String get costSummary => 'ചെലവ് സംഗ്രഹം';
 
   @override
+  String get costSummaryDailyConsumption => 'ദിവസേനയുള്ള ശരാശരി ഉപഭോഗം';
+
+  @override
+  String get costSummaryDailyGeneration => 'ദിവസേനയുള്ള ശരാശരി ഉത്പാദനം';
+
+  @override
+  String get costSummaryDailyFeedIn => 'ദിവസേനയുള്ള ശരാശരി ഇന്ധനസേവനം';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return 'കൂടുതൽ $percent';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit/ദിവസം';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'സമ്പാദ്യ സംഗ്രഹം';
 
   @override
@@ -1116,13 +1135,13 @@ class EhwplusAppLocalizationsMl extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'ഏറ്റവും പുതിയ കൗണ്ടർ ലിങ്ക് ചെയ്യുക';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'പഴഞ്ചനായ കൗണ്ടറുകൾ ലിങ്ക് ചെയ്യുക';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'ലിങ്ക് ചെയ്ത കാലഹരണപ്പെട്ട കൗണ്ടറുകൾ';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'കാലഹരണപ്പെട്ട കൗണ്ടറുകൾ തിരഞ്ഞെടുക്കുക';
 
   @override
   String get counterMessageRoomOptional => 'ഒരു മുറി നിയോഗനം ഗ്രൂപ്പിംഗിനെ സഹായിക്കുന്നു, പക്ഷേ ഐച്ഛികമാണ്.';
@@ -2234,7 +2253,7 @@ class EhwplusAppLocalizationsMl extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'കൗണ്ടർ ഇനി ഉപയോഗിക്കില്ല';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'കഴിഞ്ഞ 7 ദിവസം';
 
   @override
   String get last12Months => 'കഴിഞ്ഞ 12 മാസം';

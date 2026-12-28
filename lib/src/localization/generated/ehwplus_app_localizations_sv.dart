@@ -945,6 +945,25 @@ class EhwplusAppLocalizationsSv extends EhwplusAppLocalizations {
   String get costSummary => 'Kostnadssammanställning';
 
   @override
+  String get costSummaryDailyConsumption => 'Genomsnittlig förbrukning per dag';
+
+  @override
+  String get costSummaryDailyGeneration => 'Genomsnittlig produktion per dag';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Genomsnittlig inmatning per dag';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent mer';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit per dag';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Sammanfattning av besparingar';
 
   @override
@@ -1112,13 +1131,13 @@ class EhwplusAppLocalizationsSv extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Länka nyare räknare';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'Länk till föråldrade räknare';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'Länkade föråldrade räknare';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'Välj föråldrade räknare';
 
   @override
   String get counterMessageRoomOptional => 'En rumsuppgift hjälper till med gruppering men är valfri.';
@@ -2221,7 +2240,7 @@ class EhwplusAppLocalizationsSv extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Räknaren används inte längre';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'De senaste 7 dagarna';
 
   @override
   String get last12Months => 'Senaste 12 månaderna';

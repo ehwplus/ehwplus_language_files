@@ -926,6 +926,25 @@ class EhwplusAppLocalizationsJa extends EhwplusAppLocalizations {
   String get costSummary => 'コストの概要';
 
   @override
+  String get costSummaryDailyConsumption => '1日あたりの平均消費量';
+
+  @override
+  String get costSummaryDailyGeneration => '1日あたりの平均発電量';
+
+  @override
+  String get costSummaryDailyFeedIn => '1日あたりの平均売電量';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent増';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit／日';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => '貯蓄の概要';
 
   @override
@@ -1092,13 +1111,13 @@ class EhwplusAppLocalizationsJa extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'より最近のカウンターをリンクする';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => '古いカウンターへのリンク';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'リンクされた古いカウンター';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => '古いカウンターを選択してください';
 
   @override
   String get counterMessageRoomOptional => '部屋の割り当てはグループ化に役立ちますが、オプションです。';
@@ -2178,7 +2197,7 @@ class EhwplusAppLocalizationsJa extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'カウンターは使われなくなりました';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => '過去7日間';
 
   @override
   String get last12Months => '過去 12 か月';

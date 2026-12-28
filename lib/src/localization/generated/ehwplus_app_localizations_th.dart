@@ -943,6 +943,25 @@ class EhwplusAppLocalizationsTh extends EhwplusAppLocalizations {
   String get costSummary => 'สรุปค่าใช้จ่าย';
 
   @override
+  String get costSummaryDailyConsumption => 'ปริมาณการบริโภคเฉลี่ยต่อวัน';
+
+  @override
+  String get costSummaryDailyGeneration => 'ปริมาณการผลิตไฟฟ้าเฉลี่ยต่อวัน';
+
+  @override
+  String get costSummaryDailyFeedIn => 'ปริมาณการส่งไฟฟ้าเข้าระบบเฉลี่ยต่อวัน';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent% เพิ่มขึ้น';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit ต่อวัน';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'สรุปการออม';
 
   @override
@@ -1110,13 +1129,13 @@ class EhwplusAppLocalizationsTh extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'เชื่อมโยงตัวนับล่าสุด';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'ลิงก์ไปยังตัวนับที่ล้าสมัย';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'ตัวนับที่เชื่อมโยงกันและล้าสมัย';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'เลือกตัวนับที่ล้าสมัย';
 
   @override
   String get counterMessageRoomOptional => 'การกำหนดห้องช่วยในการจัดกลุ่มแต่เป็นทางเลือก';
@@ -2215,7 +2234,7 @@ class EhwplusAppLocalizationsTh extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'ไม่ใช้เคาน์เตอร์อีกต่อไป';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => '7 วันที่ผ่านมา';
 
   @override
   String get last12Months => '12 เดือนที่ผ่านมา';

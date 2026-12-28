@@ -403,6 +403,22 @@
   "costOverviewAdvancePaymentsBar": "Advance payments made",
   "costOverviewContractCostsBar": "Consumption-based costs + base fees for the contract period",
   "costSummary": "Cost summary",
+  "costSummaryDailyConsumption": "Average consumption per day",
+  "costSummaryDailyGeneration": "Average generation per day",
+  "costSummaryDailyFeedIn": "Average feed-in per day",
+  "costSummaryDailyMore": "{percent} more",
+  "@costSummaryDailyMore": {
+    "placeholders": {
+      "percent": {"type": "String"}
+    }
+  },
+  "costSummaryDailyValue": "{value} {unit}/day",
+  "@costSummaryDailyValue": {
+    "placeholders": {
+      "value": {"type": "String"},
+      "unit": {"type": "String"}
+    }
+  },
   "costSummarySolarThermalSavings": "Savings summary",
   "costSummaryPvSavings": "Estimated electricity cost savings",
   "costSummaryPvSavingsWithFeedInExplanation": "The estimated electricity cost savings are based on the assumption that, apart from the electricity fed into the grid, all of the solar electricity generated was used by the household. The savings are calculated based on the feed-in tariff and the standard electricity contract.",

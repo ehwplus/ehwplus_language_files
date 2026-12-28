@@ -949,6 +949,25 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
   String get costSummary => 'Rezumatul costurilor';
 
   @override
+  String get costSummaryDailyConsumption => 'Consumul mediu pe zi';
+
+  @override
+  String get costSummaryDailyGeneration => 'Producția medie pe zi';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Alimentare medie pe zi';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return 'cu $percent mai mult';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit pe zi';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Rezumatul economiilor';
 
   @override
@@ -1116,13 +1135,13 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Link contor mai recent';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'Linkuri către contoare învechite';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'Contori legați, învechiți';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'Selectați contoarele învechite';
 
   @override
   String get counterMessageRoomOptional => 'O repartizare pe camere ajută la grupare, dar este opțională.';
@@ -2232,7 +2251,7 @@ class EhwplusAppLocalizationsRo extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Contorul nu mai este utilizat';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'Ultimele 7 zile';
 
   @override
   String get last12Months => 'Ultimele 12 luni';

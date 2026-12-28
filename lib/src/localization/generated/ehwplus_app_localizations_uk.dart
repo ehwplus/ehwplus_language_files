@@ -949,6 +949,25 @@ class EhwplusAppLocalizationsUk extends EhwplusAppLocalizations {
   String get costSummary => 'Підсумок витрат';
 
   @override
+  String get costSummaryDailyConsumption => 'Середнє споживання на день';
+
+  @override
+  String get costSummaryDailyGeneration => 'Середній обсяг виробництва на день';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Середній обсяг подачі електроенергії на добу';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return 'на $percent більше';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit на день';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Підсумки заощаджень';
 
   @override
@@ -1116,13 +1135,13 @@ class EhwplusAppLocalizationsUk extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Посилання на новіший лічильник';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'Посилання на застарілі лічильники';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'Пов’язані застарілі лічильники';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'Вибрати застарілі лічильники';
 
   @override
   String get counterMessageRoomOptional => 'Призначення кімнати допомагає з групуванням, але є необов’язковим.';
@@ -2232,7 +2251,7 @@ class EhwplusAppLocalizationsUk extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Лічильник більше не використовується';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'Останні 7 днів';
 
   @override
   String get last12Months => 'Останні 12 місяців';

@@ -946,6 +946,25 @@ class EhwplusAppLocalizationsFa extends EhwplusAppLocalizations {
   String get costSummary => 'خلاصه هزینه';
 
   @override
+  String get costSummaryDailyConsumption => 'مصرف متوسط روزانه';
+
+  @override
+  String get costSummaryDailyGeneration => 'میانگین تولید در روز';
+
+  @override
+  String get costSummaryDailyFeedIn => 'میانگین ورودی روزانه';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent بیشتر';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit در روز';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'خلاصه پس‌انداز';
 
   @override
@@ -1113,13 +1132,13 @@ class EhwplusAppLocalizationsFa extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'لینک شمارنده جدیدتر';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'پیوند شمارنده‌های منسوخ';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'شمارنده‌های منسوخ‌شده لینک‌شده';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'مخاطبین منسوخ را انتخاب کنید';
 
   @override
   String get counterMessageRoomOptional => 'اختصاص اتاق به گروه بندی کمک می کند اما اختیاری است.';
@@ -2218,7 +2237,7 @@ class EhwplusAppLocalizationsFa extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'شمارنده دیگر استفاده نمی شود';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'آخرین ۷ روز';
 
   @override
   String get last12Months => '12 ماه گذشته';

@@ -943,6 +943,25 @@ class EhwplusAppLocalizationsAr extends EhwplusAppLocalizations {
   String get costSummary => 'ملخص التكاليف';
 
   @override
+  String get costSummaryDailyConsumption => 'متوسط الاستهلاك اليومي';
+
+  @override
+  String get costSummaryDailyGeneration => 'متوسط الإنتاج اليومي';
+
+  @override
+  String get costSummaryDailyFeedIn => 'متوسط كمية الكهرباء المُغذية للشبكة يوميًا';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent% زيادة';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit في اليوم';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'ملخص المدخرات';
 
   @override
@@ -1110,13 +1129,13 @@ class EhwplusAppLocalizationsAr extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'ربط عداد أحدث';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'ربط عدادات البيانات القديمة';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'عدادات مرتبطة قديمة';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'اختر العدادات القديمة';
 
   @override
   String get counterMessageRoomOptional => 'تعيين الغرفة يساعد في التجميع ولكنه اختياري.';
@@ -2216,7 +2235,7 @@ class EhwplusAppLocalizationsAr extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'العداد لم يعد مستخدماً';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'الأيام السبعة الماضية';
 
   @override
   String get last12Months => 'آخر 12 شهر';

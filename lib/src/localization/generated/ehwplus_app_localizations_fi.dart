@@ -945,6 +945,25 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
   String get costSummary => 'Kustannusten yhteenveto';
 
   @override
+  String get costSummaryDailyConsumption => 'Keskimääräinen kulutus päivässä';
+
+  @override
+  String get costSummaryDailyGeneration => 'Keskimääräinen tuotanto päivässä';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Keskimääräinen syöttömäärä päivässä';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent lisää';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit/päivä';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Säästöjen yhteenveto';
 
   @override
@@ -1112,13 +1131,13 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Linkki uudempi laskuri';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'Linkki vanhentuneisiin laskureihin';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'Linkitetyt vanhentuneet laskurit';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'Valitse vanhentuneet laskurit';
 
   @override
   String get counterMessageRoomOptional => 'Huonetehtävä auttaa ryhmittelyssä, mutta on valinnainen.';
@@ -2222,7 +2241,7 @@ class EhwplusAppLocalizationsFi extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Laskuri ei ole enää käytössä';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'Viimeiset 7 päivää';
 
   @override
   String get last12Months => 'Viimeiset 12 kuukautta';

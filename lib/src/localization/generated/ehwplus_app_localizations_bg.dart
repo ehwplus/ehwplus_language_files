@@ -950,6 +950,25 @@ class EhwplusAppLocalizationsBg extends EhwplusAppLocalizations {
   String get costSummary => 'Обобщение на разходите';
 
   @override
+  String get costSummaryDailyConsumption => 'Средна дневна консумация';
+
+  @override
+  String get costSummaryDailyGeneration => 'Средно дневно производство';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Средно дневно подаване на електроенергия';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return 'с $percent% повече';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit на ден';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Обобщение на спестяванията';
 
   @override
@@ -1117,13 +1136,13 @@ class EhwplusAppLocalizationsBg extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Свързване с по-нов брояч';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'Връзки към остарели броячи';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'Свързани остарели броячи';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'Изберете остарели броячи';
 
   @override
   String get counterMessageRoomOptional => 'Присвояването на стая помага за групиране, но е опционално.';
@@ -2234,7 +2253,7 @@ class EhwplusAppLocalizationsBg extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Броячът вече не се използва';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'Последните 7 дни';
 
   @override
   String get last12Months => 'Последните 12 месеца';

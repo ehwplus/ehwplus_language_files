@@ -946,6 +946,25 @@ class EhwplusAppLocalizationsEn extends EhwplusAppLocalizations {
   String get costSummary => 'Cost summary';
 
   @override
+  String get costSummaryDailyConsumption => 'Average consumption per day';
+
+  @override
+  String get costSummaryDailyGeneration => 'Average generation per day';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Average feed-in per day';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent more';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit/day';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Savings summary';
 
   @override

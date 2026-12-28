@@ -946,6 +946,25 @@ class EhwplusAppLocalizationsSl extends EhwplusAppLocalizations {
   String get costSummary => 'Povzetek stroškov';
 
   @override
+  String get costSummaryDailyConsumption => 'Povprečna poraba na dan';
+
+  @override
+  String get costSummaryDailyGeneration => 'Povprečna proizvodnja na dan';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Povprečni vnos na dan';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent več';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit na dan';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Povzetek prihrankov';
 
   @override
@@ -1113,13 +1132,13 @@ class EhwplusAppLocalizationsSl extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Povežite novejši števec';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'Povezava do zastarelih števcev';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'Povezani zastareli števci';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'Izberite zastarele števce';
 
   @override
   String get counterMessageRoomOptional => 'Dodelitev sobe pomaga pri združevanju, vendar ni obvezna.';
@@ -2224,7 +2243,7 @@ class EhwplusAppLocalizationsSl extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Števec se ne uporablja več';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'Zadnjih 7 dni';
 
   @override
   String get last12Months => 'Zadnjih 12 mesecev';

@@ -945,6 +945,25 @@ class EhwplusAppLocalizationsAf extends EhwplusAppLocalizations {
   String get costSummary => 'Koste opsomming';
 
   @override
+  String get costSummaryDailyConsumption => 'Gemiddelde verbruik per dag';
+
+  @override
+  String get costSummaryDailyGeneration => 'Gemiddelde generasie per dag';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Gemiddelde inset per dag';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent meer';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value$unit per dag';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Bespaaropsomming';
 
   @override
@@ -1112,13 +1131,13 @@ class EhwplusAppLocalizationsAf extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Koppel meer onlangse teller';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'Koppel verouderde tellers';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'Gekoppelde verouderde telers';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'Kies verouderde tellers';
 
   @override
   String get counterMessageRoomOptional => '\'n Kamer toekenning help met groepering maar is opsioneel.';
@@ -2225,7 +2244,7 @@ class EhwplusAppLocalizationsAf extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Teller word nie meer gebruik nie';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'Laaste 7 dae';
 
   @override
   String get last12Months => 'Laaste 12 maande';

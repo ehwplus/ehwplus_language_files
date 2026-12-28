@@ -948,6 +948,25 @@ class EhwplusAppLocalizationsHi extends EhwplusAppLocalizations {
   String get costSummary => 'लागत सारांश';
 
   @override
+  String get costSummaryDailyConsumption => 'प्रति दिन औसत खपत';
+
+  @override
+  String get costSummaryDailyGeneration => 'प्रति दिन औसत उत्पादन';
+
+  @override
+  String get costSummaryDailyFeedIn => 'प्रति दिन औसत फीड-इन';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent अधिक';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit/दिन';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'बचत सारांश';
 
   @override
@@ -1115,13 +1134,13 @@ class EhwplusAppLocalizationsHi extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'अधिक नवीनतम काउंटर लिंक करें';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'लिंक पुराने काउंटर';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'लिंक्ड पुराने काउंटर';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'अप्रचलित काउंटर चुनें';
 
   @override
   String get counterMessageRoomOptional => 'एक कमरे का असाइनमेंट समूह बनाने में मदद करता है लेकिन यह वैकल्पिक है।';
@@ -2225,7 +2244,7 @@ class EhwplusAppLocalizationsHi extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'काउंटर का अब उपयोग नहीं किया जाता';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'पिछले 7 दिन';
 
   @override
   String get last12Months => 'पिछले 12 महीने';

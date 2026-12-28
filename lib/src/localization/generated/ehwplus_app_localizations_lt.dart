@@ -948,6 +948,25 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get costSummary => 'Išlaidų suvestinė';
 
   @override
+  String get costSummaryDailyConsumption => 'Vidutinis suvartojimas per dieną';
+
+  @override
+  String get costSummaryDailyGeneration => 'Vidutinis elektros energijos pagaminimas per dieną';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Vidutinis elektros energijos tiekimas per dieną';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent daugiau';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit per dieną';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Taupymo suvestinė';
 
   @override
@@ -1115,13 +1134,13 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Susieti naujesnį skaitiklį';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'Nuoroda į pasenusius skaitiklius';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'Susieti pasenę skaitikliai';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'Pasirinkite pasenusius skaitiklius';
 
   @override
   String get counterMessageRoomOptional => 'Kambario užduotis padeda grupuoti, bet yra neprivaloma.';
@@ -2227,7 +2246,7 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Skaitiklis nebenaudojamas';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'Per pastarąsias 7 dienas';
 
   @override
   String get last12Months => 'Paskutiniai 12 mėnesių';

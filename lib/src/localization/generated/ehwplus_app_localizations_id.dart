@@ -951,6 +951,25 @@ class EhwplusAppLocalizationsId extends EhwplusAppLocalizations {
   String get costSummary => 'Ringkasan biaya';
 
   @override
+  String get costSummaryDailyConsumption => 'Konsumsi rata-rata per hari';
+
+  @override
+  String get costSummaryDailyGeneration => 'Rata-rata produksi per hari';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Rata-rata pasokan listrik per hari';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent% lebih';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit per hari';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Ringkasan tabungan';
 
   @override
@@ -1118,13 +1137,13 @@ class EhwplusAppLocalizationsId extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Tautkan penghitung yang lebih baru';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'Tautan ke penghitung yang sudah kedaluwarsa';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'Penghitung yang sudah usang dan saling terhubung';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'Pilih penghitung yang sudah usang';
 
   @override
   String get counterMessageRoomOptional => 'Penugasan ruangan membantu pengelompokan, tetapi bersifat opsional.';
@@ -2231,7 +2250,7 @@ class EhwplusAppLocalizationsId extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Penghitung tidak lagi digunakan';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => '7 hari terakhir';
 
   @override
   String get last12Months => '12 bulan terakhir';

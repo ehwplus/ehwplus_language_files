@@ -949,6 +949,25 @@ class EhwplusAppLocalizationsEt extends EhwplusAppLocalizations {
   String get costSummary => 'Kulude kokkuvõte';
 
   @override
+  String get costSummaryDailyConsumption => 'Keskmine tarbimine päevas';
+
+  @override
+  String get costSummaryDailyGeneration => 'Keskmine toodang päevas';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Keskmine päevane toodangu sisseost';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent rohkem';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit päevas';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Kokkuvõte säästudest';
 
   @override
@@ -1116,13 +1135,13 @@ class EhwplusAppLocalizationsEt extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Seo uuema arvestiga';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'Aegunud loendurite lingid';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'Seotud aegunud loendurid';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'Vali aegunud loendurid';
 
   @override
   String get counterMessageRoomOptional => 'Ruumiga seostamine aitab rühmitada, kuid on vabatahtlik.';
@@ -2226,7 +2245,7 @@ class EhwplusAppLocalizationsEt extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Arvestit enam ei kasutata';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'Viimased 7 päeva';
 
   @override
   String get last12Months => 'Viimased 12 kuud';

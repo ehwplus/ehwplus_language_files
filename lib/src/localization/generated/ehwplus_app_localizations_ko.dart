@@ -928,6 +928,25 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get costSummary => '비용 요약';
 
   @override
+  String get costSummaryDailyConsumption => '일일 평균 소비량';
+
+  @override
+  String get costSummaryDailyGeneration => '일일 평균 발전량';
+
+  @override
+  String get costSummaryDailyFeedIn => '일일 평균 전력 공급량';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent 더';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit/일';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => '절약 요약';
 
   @override
@@ -1094,13 +1113,13 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => '새 계량기와 연결';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => '링크가 오래된 카운터';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => '연결된 오래된 카운터';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => '사용되지 않는 카운터 선택';
 
   @override
   String get counterMessageRoomOptional => '방을 지정하면 그룹화에 도움이 되지만 필수는 아닙니다.';
@@ -2179,7 +2198,7 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get isOutdatedCounter => '계량기가 더 이상 사용되지 않습니다';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => '지난 7일';
 
   @override
   String get last12Months => '최근 12개월';

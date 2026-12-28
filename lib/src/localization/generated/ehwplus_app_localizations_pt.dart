@@ -945,6 +945,25 @@ class EhwplusAppLocalizationsPt extends EhwplusAppLocalizations {
   String get costSummary => 'Visão geral dos custos';
 
   @override
+  String get costSummaryDailyConsumption => 'Consumo médio por dia';
+
+  @override
+  String get costSummaryDailyGeneration => 'Produção média por dia';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Injeção média por dia';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent% a mais';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit por dia';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Resumo das poupanças';
 
   @override
@@ -1112,13 +1131,13 @@ class EhwplusAppLocalizationsPt extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Ligar contador mais recente';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'Ligar contadores desatualizados';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'Contadores desatualizados associados';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'Selecionar contadores desatualizados';
 
   @override
   String get counterMessageRoomOptional => 'A atribuição de salas ajuda na classificação, mas é opcional.';
@@ -2231,7 +2250,7 @@ class EhwplusAppLocalizationsPt extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Contador desatualizado';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'Últimos 7 dias';
 
   @override
   String get last12Months => 'Últimos 12 meses';

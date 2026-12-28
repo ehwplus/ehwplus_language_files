@@ -944,6 +944,25 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get costSummary => 'Muhtasari wa gharama';
 
   @override
+  String get costSummaryDailyConsumption => 'Matumizi ya wastani kwa siku';
+
+  @override
+  String get costSummaryDailyGeneration => 'Wastani wa uzalishaji kwa siku';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Wastani wa mchango kwa siku';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent zaidi';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit kwa siku';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Muhtasari wa akiba';
 
   @override
@@ -1111,13 +1130,13 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Unganisha kaunta ya hivi karibuni';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'Viunganishi vya kaunta zilizopitwa na wakati';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'Kaunta zilizounganishwa na zilizopitwa na wakati';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'Chagua kaunta zilizopitwa na wakati';
 
   @override
   String get counterMessageRoomOptional => 'Mgawo wa chumba husaidia kwa kuweka vikundi lakini ni hiari.';
@@ -2220,7 +2239,7 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Counter haitumiki tena';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'Siku 7 zilizopita';
 
   @override
   String get last12Months => 'Miezi 12 iliyopita';

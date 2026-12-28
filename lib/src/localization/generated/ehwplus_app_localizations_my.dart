@@ -950,6 +950,25 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   String get costSummary => 'ကုန်ကျစရိတ်အကျဉ်းချုပ်';
 
   @override
+  String get costSummaryDailyConsumption => 'တစ်နေ့လျှင် ပျမ်းမျှစားသုံးမှု';
+
+  @override
+  String get costSummaryDailyGeneration => 'တစ်ရက်လျှင် ပျမ်းမျှ ထုတ်လုပ်မှု';
+
+  @override
+  String get costSummaryDailyFeedIn => 'တစ်နေ့လျှင် ပျမ်းမျှ ထည့်သွင်းမှု';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percentပို';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit/နေ့';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'စုဆောင်းငွေ အကျဉ်းချုပ်';
 
   @override
@@ -1117,13 +1136,13 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'လတ်တလောတရုတ်ကောင်တာ link';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'လင့်ခ်ဟောင်းကျသွားသော ကောင်တာများ';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'ချိတ်ဆက်ထားသော သက်တမ်းကုန်ကိန်းများ';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'အသက်အိုသွားသော ကောင်တာများကို ရွေးချယ်ပါ။';
 
   @override
   String get counterMessageRoomOptional => 'အခန်းတစ်ခန်းတာ 0 န်သည်အုပ်စုဖွဲ့ခြင်းနှင့်အတူကူညီသည်။';
@@ -2231,7 +2250,7 @@ class EhwplusAppLocalizationsMy extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'ကောင်တာမရှိတော့ဘူး';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'ပြီးခဲ့သည့် ၇ ရက်';
 
   @override
   String get last12Months => 'ပြီးခဲ့သည့် 12 လ';

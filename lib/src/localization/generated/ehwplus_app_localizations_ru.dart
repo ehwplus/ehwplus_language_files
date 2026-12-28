@@ -958,6 +958,25 @@ class EhwplusAppLocalizationsRu extends EhwplusAppLocalizations {
   String get costSummary => 'Обзор расходов';
 
   @override
+  String get costSummaryDailyConsumption => 'Среднее суточное потребление';
+
+  @override
+  String get costSummaryDailyGeneration => 'Средний объем выработки электроэнергии в день';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Средний объем подачи в сеть в день';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return 'на $percent';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit в день';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Сводка по экономии';
 
   @override
@@ -1125,13 +1144,13 @@ class EhwplusAppLocalizationsRu extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Связать более новый счетчик';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'Ссылки на устаревшие счетчики';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'Связанные устаревшие счетчики';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'Выберите устаревшие счетчики';
 
   @override
   String get counterMessageRoomOptional => 'Привязка к комнате помогает группировать, но не обязательна.';
@@ -2241,7 +2260,7 @@ class EhwplusAppLocalizationsRu extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Устаревший счетчик';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'За последние 7 дней';
 
   @override
   String get last12Months => 'последние 12 месяцев';

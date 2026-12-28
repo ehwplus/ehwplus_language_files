@@ -950,6 +950,25 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get costSummary => 'Maliyet özeti';
 
   @override
+  String get costSummaryDailyConsumption => 'Günlük ortalama tüketim';
+
+  @override
+  String get costSummaryDailyGeneration => 'Günlük ortalama üretim';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Günlük ortalama besleme miktarı';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent daha fazla';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit/gün';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Tasarruf özeti';
 
   @override
@@ -1117,13 +1136,13 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Daha yeni sayacı bağla';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'Güncelliğini yitirmiş sayaçlara bağlantı';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'Bağlantılı, güncelliğini yitirmiş sayaçlar';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'Eski sayaçları seçin';
 
   @override
   String get counterMessageRoomOptional => 'Oda ataması gruplandırmaya yardımcı olur ancak isteğe bağlıdır.';
@@ -2227,7 +2246,7 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Sayaç artık kullanılmıyor';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'Son 7 gün';
 
   @override
   String get last12Months => 'Son 12 ay';

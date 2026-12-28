@@ -1757,6 +1757,36 @@ abstract class EhwplusAppLocalizations {
   /// **'Cost summary'**
   String get costSummary;
 
+  /// No description provided for @costSummaryDailyConsumption.
+  ///
+  /// In en, this message translates to:
+  /// **'Average consumption per day'**
+  String get costSummaryDailyConsumption;
+
+  /// No description provided for @costSummaryDailyGeneration.
+  ///
+  /// In en, this message translates to:
+  /// **'Average generation per day'**
+  String get costSummaryDailyGeneration;
+
+  /// No description provided for @costSummaryDailyFeedIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Average feed-in per day'**
+  String get costSummaryDailyFeedIn;
+
+  /// No description provided for @costSummaryDailyMore.
+  ///
+  /// In en, this message translates to:
+  /// **'{percent} more'**
+  String costSummaryDailyMore(String percent);
+
+  /// No description provided for @costSummaryDailyValue.
+  ///
+  /// In en, this message translates to:
+  /// **'{value} {unit}/day'**
+  String costSummaryDailyValue(String value, String unit);
+
   /// No description provided for @costSummarySolarThermalSavings.
   ///
   /// In en, this message translates to:

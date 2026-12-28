@@ -949,6 +949,25 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get costSummary => 'Költségek összefoglalása';
 
   @override
+  String get costSummaryDailyConsumption => 'Napi átlagos fogyasztás';
+
+  @override
+  String get costSummaryDailyGeneration => 'Napi átlagos termelés';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Napi átlagos betáplált mennyiség';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return '$percent-kal több';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit/nap';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Megtakarítások összefoglalása';
 
   @override
@@ -1116,13 +1135,13 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Link újabb számláló';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'Elavult számlálók linkjei';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'Összekapcsolt, elavult számlálók';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'Elavult számlálók kiválasztása';
 
   @override
   String get counterMessageRoomOptional => 'A szobabeosztás segít a csoportosításban, de nem kötelező.';
@@ -2232,7 +2251,7 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'A számlálót már nem használják';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'Az elmúlt 7 nap';
 
   @override
   String get last12Months => 'Az elmúlt 12 hónap';

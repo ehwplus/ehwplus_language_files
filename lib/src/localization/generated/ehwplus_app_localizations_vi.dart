@@ -950,6 +950,25 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
   String get costSummary => 'Tóm tắt chi phí';
 
   @override
+  String get costSummaryDailyConsumption => 'Mức tiêu thụ trung bình mỗi ngày';
+
+  @override
+  String get costSummaryDailyGeneration => 'Sản lượng trung bình mỗi ngày';
+
+  @override
+  String get costSummaryDailyFeedIn => 'Lượng điện bán vào lưới trung bình mỗi ngày';
+
+  @override
+  String costSummaryDailyMore(String percent) {
+    return 'tăng thêm $percent';
+  }
+
+  @override
+  String costSummaryDailyValue(String value, String unit) {
+    return '$value $unit mỗi ngày';
+  }
+
+  @override
   String get costSummarySolarThermalSavings => 'Tổng quan về tiết kiệm';
 
   @override
@@ -1117,13 +1136,13 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Liên kết bộ đếm gần đây hơn';
 
   @override
-  String get counterLinkOutdatedCounters => 'Link outdated counters';
+  String get counterLinkOutdatedCounters => 'Liên kết đến các bộ đếm đã lỗi thời';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Linked outdated counters';
+  String get counterLinkedOutdatedCounters => 'Các bộ đếm đã lỗi thời được liên kết';
 
   @override
-  String get counterSelectOutdatedCounters => 'Select outdated counters';
+  String get counterSelectOutdatedCounters => 'Chọn các bộ đếm đã lỗi thời';
 
   @override
   String get counterMessageRoomOptional => 'Việc phân công phòng sẽ giúp ích cho việc phân nhóm nhưng là tùy chọn.';
@@ -2232,7 +2251,7 @@ class EhwplusAppLocalizationsVi extends EhwplusAppLocalizations {
   String get isOutdatedCounter => 'Bộ đếm không còn được sử dụng';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => '7 ngày qua';
 
   @override
   String get last12Months => '12 tháng qua';
