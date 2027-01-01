@@ -15,7 +15,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get accountBenefit1 => 'Patikimesnis pirkinių atpažinimas';
 
   @override
-  String get accountBenefit2 => 'Prieiga prie visų įsigytų plėtinių keliuose įrenginiuose';
+  String get accountBenefit2 =>
+      'Prieiga prie visų įsigytų plėtinių keliuose įrenginiuose';
 
   @override
   String get accountButtonSetup => 'Nustatykite EHW+ vartotojo abonementą';
@@ -32,13 +33,15 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get accountFaqQ1 => 'Kas yra EHW+ vartotojo abonementas?';
 
   @override
-  String get accountFaqQ2 => 'Ar vis tiek turėsiu prieigą prie savo pirkinių be EHW+ vartotojo paskyros?';
+  String get accountFaqQ2 =>
+      'Ar vis tiek turėsiu prieigą prie savo pirkinių be EHW+ vartotojo paskyros?';
 
   @override
   String get accountFaqTitle => 'Dažniausiai užduodami klausimai:';
 
   @override
-  String get accountThankYouForPurchase => 'Ačiū! Ar norite apsaugoti pirkinį savo EHW+ vartotojo paskyroje dabar?';
+  String get accountThankYouForPurchase =>
+      'Ačiū! Ar norite apsaugoti pirkinį savo EHW+ vartotojo paskyroje dabar?';
 
   @override
   String get accountUpdateInfo => 'Naujiena: EHW+ vartotojo paskyra';
@@ -102,7 +105,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get activityWashTemperature => 'Temperatūra';
 
   @override
-  String get activityWithEnergyConsumption => 'Energijos suvartojimas matuojamas tik veiklai';
+  String get activityWithEnergyConsumption =>
+      'Energijos suvartojimas matuojamas tik veiklai';
 
   @override
   String get addActivity => 'Pridėti veiklą';
@@ -142,7 +146,10 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get advancePaymentDueDayOptionEndOfMonth => 'Mėnesio pabaiga';
 
   @override
-  String advancePaymentRecommendationMonthly(String recommendedAmount, String currentAmount) {
+  String advancePaymentRecommendationMonthly(
+    String recommendedAmount,
+    String currentAmount,
+  ) {
     return 'Rekomenduojamas mėnesinis išankstinis mokėjimas: $recommendedAmount vietoj $currentAmount';
   }
 
@@ -157,20 +164,29 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String advancePaymentRecurringDueEndOfMonthWithAmount(String amount, String cadence) {
+  String advancePaymentRecurringDueEndOfMonthWithAmount(
+    String amount,
+    String cadence,
+  ) {
     return '„$amount“ avanso suma turi būti sumokėta paskutinę mėnesio dieną, $cadence.';
   }
 
   @override
-  String advancePaymentRecurringDueWithAmount(String amount, int day, String cadence) {
+  String advancePaymentRecurringDueWithAmount(
+    String amount,
+    int day,
+    String cadence,
+  ) {
     return '„$amount“ avanso suma turi būti sumokėta kiekvieno mėnesio $day dieną, $cadence.';
   }
 
   @override
-  String get ammeterConsumptionByDevices => 'Elektros energijos suvartojimas pagal prietaisus';
+  String get ammeterConsumptionByDevices =>
+      'Elektros energijos suvartojimas pagal prietaisus';
 
   @override
-  String get ammeterConsumptionByRooms => 'Elektros energijos suvartojimas pagal kambarius';
+  String get ammeterConsumptionByRooms =>
+      'Elektros energijos suvartojimas pagal kambarius';
 
   @override
   String get appBarExpandedMode => 'Programų juosta su fono paveikslėliu';
@@ -235,7 +251,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Vidutiniškai kiekvienas Vokietijos gyventojas per dieną namuose sunaudoja 127 litrus geriamojo vandens. Mėlyna linija žymi šaltą vandenį (60%), raudona linija karštą vandenį (40%), ekstrapoliuota į laikotarpio dienų skaičių ir žmonių skaičių.';
 
   @override
-  String get chartHorizontalLines => 'Brūkšninės linijos skirtos pateikti atsiliepimą apie jūsų suvartojimą.';
+  String get chartHorizontalLines =>
+      'Brūkšninės linijos skirtos pateikti atsiliepimą apie jūsų suvartojimą.';
 
   @override
   String get chooseActivity => 'Pasirinkite veiklą';
@@ -265,16 +282,19 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Atsiliepimai pateikiami automatiškai, kai naudojatės numatymo paslauga ir sutinkate su optimizavimu.';
 
   @override
-  String get cometConsentScreenFeedbackTitle => 'Goethe universitetui reikia jūsų atsiliepimų:';
+  String get cometConsentScreenFeedbackTitle =>
+      'Goethe universitetui reikia jūsų atsiliepimų:';
 
   @override
-  String get cometConsentScreenHeader => 'Naujiena: geresnės vartojimo prognozės';
+  String get cometConsentScreenHeader =>
+      'Naujiena: geresnės vartojimo prognozės';
 
   @override
   String get cometConsentScreenHowItWorksTitle => 'Kaip tai veikia?';
 
   @override
-  String get cometConsentScreenOfflineDescription => 'Jūsų įrenginyje bus apskaičiuota supaprastinta vietinė prognozė.';
+  String get cometConsentScreenOfflineDescription =>
+      'Jūsų įrenginyje bus apskaičiuota supaprastinta vietinė prognozė.';
 
   @override
   String get cometConsentScreenOfflineDescriptionTitle => 'Be interneto ryšio:';
@@ -290,7 +310,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get cometConsentScreenToggleLabel => 'Naudokite prognozių paslaugą';
 
   @override
-  String get cometSettingsIsPredictionsApiEnabled => 'Naudokite Gėtės instituto COMET Forecast API';
+  String get cometSettingsIsPredictionsApiEnabled =>
+      'Naudokite Gėtės instituto COMET Forecast API';
 
   @override
   String get comment => 'Bote';
@@ -347,7 +368,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get commonLoginCanceled => 'Prisijungimas nebuvo užbaigtas.';
 
   @override
-  String get commonLoginBrowserError => 'Naršyklė negalėjo užbaigti prisijungimo.';
+  String get commonLoginBrowserError =>
+      'Naršyklė negalėjo užbaigti prisijungimo.';
 
   @override
   String get commonLoginWithBrowser => 'Pabandykite kitaip';
@@ -389,7 +411,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get commonShare => 'Bendrinti';
 
   @override
-  String get logShareFailed => 'Nepavyko pasidalinti žurnalų. Prašome bandyti dar kartą.';
+  String get logShareFailed =>
+      'Nepavyko pasidalinti žurnalų. Prašome bandyti dar kartą.';
 
   @override
   String get logShareMail => 'Siųsti el. paštu';
@@ -402,13 +425,30 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'El. laiškas su priedu yra nepasiekiamas arba jo nepavyko atidaryti. Žurnalus galite perduoti kitu būdu.';
 
   @override
+  String get logDownload => 'Atsisiųsti žurnalus';
+
+  @override
+  String get logOpenMail => 'Atidaryti el. laiško juodraštį';
+
+  @override
+  String logWebMailHelp(String fileName, String recipient) {
+    return 'Atsisiųskite $fileName, tada atidarykite el. laiško juodraštį, skirtą $recipient, ir pridėkite šį failą.';
+  }
+
+  @override
+  String get logWebMailFailed => 'Nepavyko atidaryti el. laiško juodraščio.';
+
+  @override
   String get commonUpdateNow => 'Atnaujinkite dabar';
 
   @override
   String get commonUserLogin => 'Vartotojo prisijungimas';
 
   @override
-  String commonUserLoginDescriptionLoggedInNotSubmittedPurchases(int notSubmitted, int total) {
+  String commonUserLoginDescriptionLoggedInNotSubmittedPurchases(
+    int notSubmitted,
+    int total,
+  ) {
     return 'Naudojate EHW+ paskyrą. $notSubmitted iš $total įsigytų produktų nepavyko išsaugoti EHW+ serveryje. Tikimės greitai išspręsti problemą.';
   }
 
@@ -428,8 +468,10 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Naudojate EHW+ paskyrą. $count įsigytos prekės buvo išsaugotos EHW+ serveryje.',
-      one: 'Naudojate EHW+ paskyrą. $count įsigytas produktas buvo išsaugotas EHW+ serveryje.',
+      other:
+          'Naudojate EHW+ paskyrą. $count įsigytos prekės buvo išsaugotos EHW+ serveryje.',
+      one:
+          'Naudojate EHW+ paskyrą. $count įsigytas produktas buvo išsaugotas EHW+ serveryje.',
       zero:
           'Naudojate EHW+ paskyrą. Jei ateityje įsigysite produktų, jie bus sinchronizuojami visuose jūsų įrenginiuose.',
     );
@@ -466,7 +508,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       '„TransnetBW“ teikiama paslauga „StromGedacht“ teikia informaciją apie tinklo stabilumą ir rekomendacijas, kada geriausia naudoti elektros energiją. Kadangi energijos perėjimas perdavimo tinklui tampa vis sunkesnis, pietvakarių Vokietijoje dalyvauja namų ūkiai. Norint gauti informaciją apie savo buvimo vietą, jūsų pašto kodas, jei įvedėte čia, programėlėje, persiunčiamas į TransnetBW StromGedacht API. Jokie kiti duomenys neperduodami ar susieti.';
 
   @override
-  String get consent13StromGedachtTitle => 'Tinklo stabilumo pranešimai iš StromGedacht';
+  String get consent13StromGedachtTitle =>
+      'Tinklo stabilumo pranešimai iš StromGedacht';
 
   @override
   String get consent1Hello => 'Sveiki';
@@ -475,7 +518,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get consent2ThankYou => 'Dėkojame, kad naudojatės EHW+!';
 
   @override
-  String get consent3Video => 'Ar norėtumėte pažiūrėti trumpą pristatomąjį vaizdo įrašą?';
+  String get consent3Video =>
+      'Ar norėtumėte pažiūrėti trumpą pristatomąjį vaizdo įrašą?';
 
   @override
   String get consent4BeforeYouCanContinue => 'Prieš pradėdami tęsti';
@@ -488,7 +532,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get consent5ErrorReportingTitle => 'Pranešimai apie klaidas';
 
   @override
-  String get consent6ContractPricesPerUnitTitle => 'Elektros/vanduo/dujų kainos';
+  String get consent6ContractPricesPerUnitTitle =>
+      'Elektros/vanduo/dujų kainos';
 
   @override
   String get consent7ContractPricesPerUnit =>
@@ -501,7 +546,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get consumption => 'Vartojimas';
 
   @override
-  String get consumptionCacheDebugViewCacheCleared => 'Talpykla sėkmingai išvalyta';
+  String get consumptionCacheDebugViewCacheCleared =>
+      'Talpykla sėkmingai išvalyta';
 
   @override
   String get consumptionCacheDebugViewClear => 'Išvalyti';
@@ -523,34 +569,39 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get consumptionCacheDebugViewTitle => 'Suvartojimo talpykla';
 
   @override
-  String get consumptionCacheManagementClearCacheAndSynchronizeButton => 'Išvalyti ir sinchronizuoti';
+  String get consumptionCacheManagementClearCacheAndSynchronizeButton =>
+      'Išvalyti ir sinchronizuoti';
 
   @override
   String get consumptionCacheManagementClearCacheButton => 'Išvalyti talpyklą';
 
   @override
-  String get consumptionCacheManagementClearedSuccessfully => 'Talpykla sėkmingai išvalyta';
+  String get consumptionCacheManagementClearedSuccessfully =>
+      'Talpykla sėkmingai išvalyta';
 
   @override
   String get consumptionCacheManagementConfirmClearCacheAndSyncMessage =>
       'Visi talpykloje saugomi duomenys bus ištrinti ir iš naujo atsisiųsti iš serverio. Tai gali užtrukti šiek tiek laiko.';
 
   @override
-  String get consumptionCacheManagementConfirmClearCacheAndSyncTitle => 'Išvalyti talpyklą ir sinchronizuoti?';
+  String get consumptionCacheManagementConfirmClearCacheAndSyncTitle =>
+      'Išvalyti talpyklą ir sinchronizuoti?';
 
   @override
   String get consumptionCacheManagementConfirmClearCacheMessage =>
       'Visi talpykloje saugomi vartojimo duomenys bus visam laikui ištrinti. Vėliau galėsite sinchronizuoti.';
 
   @override
-  String get consumptionCacheManagementConfirmClearCacheTitle => 'Išvalyti talpyklą?';
+  String get consumptionCacheManagementConfirmClearCacheTitle =>
+      'Išvalyti talpyklą?';
 
   @override
   String get consumptionCacheToggleButtonDescription =>
       'Suvartojimo talpyklos kešavimas ir naudojimas iš naujo, kai reikia';
 
   @override
-  String get consumptionCacheToggleButtonTitle => 'Naudoti suvartojimo talpyklą';
+  String get consumptionCacheToggleButtonTitle =>
+      'Naudoti suvartojimo talpyklą';
 
   @override
   String get consumptionHeatmap => 'Vartojimo šilumos žemėlapis';
@@ -572,12 +623,18 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
 
   @override
   String consumptionPersonLabel(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'žmonės', one: 'asmuo');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'žmonės',
+      one: 'asmuo',
+    );
     return '$_temp0';
   }
 
   @override
-  String get consumptionWaterColdEqual => 'Šaltas vanduo: maždaug toks pat, kaip vidutiniame namų ūkyje.';
+  String get consumptionWaterColdEqual =>
+      'Šaltas vanduo: maždaug toks pat, kaip vidutiniame namų ūkyje.';
 
   @override
   String consumptionWaterColdLess(Object percentage) {
@@ -590,27 +647,49 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String consumptionWaterDailyMonthlyPerPerson(Object dailyLiters, Object monthlyCubicMeters, Object unitName) {
+  String consumptionWaterDailyMonthlyPerPerson(
+    Object dailyLiters,
+    Object monthlyCubicMeters,
+    Object unitName,
+  ) {
     return 'Vienam žmogui visi suvartoja apie $dailyLiters litrų per dieną (≈ $monthlyCubicMeters $unitName per mėnesį).';
   }
 
   @override
-  String consumptionWaterDailyMonthlySingle(Object dailyLiters, Object monthlyCubicMeters, Object unitName) {
+  String consumptionWaterDailyMonthlySingle(
+    Object dailyLiters,
+    Object monthlyCubicMeters,
+    Object unitName,
+  ) {
     return 'Jūs vartojate apie $dailyLiters litrų per dieną (≈ $monthlyCubicMeters $unitName per mėnesį).';
   }
 
   @override
-  String consumptionWaterOverallEqual(Object householdSize, Object ofRange, Object personLabel) {
+  String consumptionWaterOverallEqual(
+    Object householdSize,
+    Object ofRange,
+    Object personLabel,
+  ) {
     return 'Jūsų vandens suvartojimas $ofRange atitinka vidutinį namų ūkį su $householdSize $personLabel.';
   }
 
   @override
-  String consumptionWaterOverallLess(Object householdSize, Object ofRange, Object percentage, Object personLabel) {
+  String consumptionWaterOverallLess(
+    Object householdSize,
+    Object ofRange,
+    Object percentage,
+    Object personLabel,
+  ) {
     return 'Jūsų vandens suvartojimas $ofRange yra $percentage mažesnis nei vidutinis namų ūkis su $householdSize $personLabel.';
   }
 
   @override
-  String consumptionWaterOverallMore(Object householdSize, Object ofRange, Object percentage, Object personLabel) {
+  String consumptionWaterOverallMore(
+    Object householdSize,
+    Object ofRange,
+    Object percentage,
+    Object personLabel,
+  ) {
     return 'Jūsų vandens suvartojimas $ofRange yra $percentage didesnis nei vidutiniame namų ūkyje su $householdSize $personLabel.';
   }
 
@@ -620,7 +699,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String get consumptionWaterWarmEqual => 'Karštas vanduo: maždaug tiek pat, kiek vidutiniame namų ūkyje.';
+  String get consumptionWaterWarmEqual =>
+      'Karštas vanduo: maždaug tiek pat, kiek vidutiniame namų ūkyje.';
 
   @override
   String consumptionWaterWarmLess(Object percentage) {
@@ -638,7 +718,10 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
+  String consumptionYearlyHouseholdElectricity(
+    Object consumption,
+    Object ofRange,
+  ) {
     return 'Jūsų namų ūkio elektros energijos suvartojimas $ofRange sudaro $consumption kWh per metus.';
   }
 
@@ -646,12 +729,19 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get consumptionYearlyDetailedAboutSame => 'maždaug toks pat kaip';
 
   @override
-  String consumptionYearlyDetailedAverageHousehold(Object householdSize, Object personLabel) {
+  String consumptionYearlyDetailedAverageHousehold(
+    Object householdSize,
+    Object personLabel,
+  ) {
     return 'vidutinis namų ūkis su $householdSize $personLabel';
   }
 
   @override
-  String consumptionYearlyDetailedComparisonEqual(Object householdSize, Object personLabel, Object verbSuffix) {
+  String consumptionYearlyDetailedComparisonEqual(
+    Object householdSize,
+    Object personLabel,
+    Object verbSuffix,
+  ) {
     return 'Jūs vartojate$verbSuffix maždaug toks pat kaip vidutinis namų ūkis su $householdSize $personLabel.';
   }
 
@@ -773,7 +863,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get contractCopyDialogOptionYes => 'Taip';
 
   @override
-  String get contractCopyDialogTitle => 'Ar norite padaryti šios sutarties kopiją?';
+  String get contractCopyDialogTitle =>
+      'Ar norite padaryti šios sutarties kopiją?';
 
   @override
   String get contractCopyDialogWhen => 'Kada pradedama taikyti nauja sutartis?';
@@ -857,22 +948,27 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get contractPaymentRhythm => 'Dažnis';
 
   @override
-  String get contractPaymentRefundInput => 'Norėdami gauti grąžinamą sumą, įveskite neigiamą sumą.';
+  String get contractPaymentRefundInput =>
+      'Norėdami gauti grąžinamą sumą, įveskite neigiamą sumą.';
 
   @override
-  String get contractPaymentSaveFailed => 'Mokėjimo pakeitimų nepavyko išsaugoti.';
+  String get contractPaymentSaveFailed =>
+      'Mokėjimo pakeitimų nepavyko išsaugoti.';
 
   @override
   String get contractPaymentTotal => 'Bendra mokėjimų suma';
 
   @override
-  String get contractPaymentWholePeriod => 'Visas sutarties galiojimo laikotarpis';
+  String get contractPaymentWholePeriod =>
+      'Visas sutarties galiojimo laikotarpis';
 
   @override
-  String get contractPaymentWholePeriodHint => 'Be to, keičiami jau atlikti išankstiniai mokėjimai.';
+  String get contractPaymentWholePeriodHint =>
+      'Be to, keičiami jau atlikti išankstiniai mokėjimai.';
 
   @override
-  String get contractPaymentsNeedStart => 'Įveskite sutarties pradžios datą, kad galėtumėte tvarkyti mokėjimus.';
+  String get contractPaymentsNeedStart =>
+      'Įveskite sutarties pradžios datą, kad galėtumėte tvarkyti mokėjimus.';
 
   @override
   String get contractPaymentsPaid => 'Atlikti mokėjimai';
@@ -923,7 +1019,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get consumptionPointIdentifier => 'Vartojimo taško identifikatorius';
 
   @override
-  String get consumptionPointIdentifierMissing => 'Asmens tapatybės duomenys nesaugomi';
+  String get consumptionPointIdentifierMissing =>
+      'Asmens tapatybės duomenys nesaugomi';
 
   @override
   String get consumptionPointType => 'Vartojimo taško tipas';
@@ -935,7 +1032,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get corresponds => 'atitinka';
 
   @override
-  String get costOverviewPaymentAllocation => 'Proporcingai paskirstyti mokėjimai';
+  String get costOverviewPaymentAllocation =>
+      'Proporcingai paskirstyti mokėjimai';
 
   @override
   String get costOverviewAdvancePaymentsBar => 'Atlikti išankstiniai mokėjimai';
@@ -951,10 +1049,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get costSummaryDailyConsumption => 'Vidutinis suvartojimas per dieną';
 
   @override
-  String get costSummaryDailyGeneration => 'Vidutinis elektros energijos pagaminimas per dieną';
+  String get costSummaryDailyGeneration =>
+      'Vidutinis elektros energijos pagaminimas per dieną';
 
   @override
-  String get costSummaryDailyFeedIn => 'Vidutinis elektros energijos tiekimas per dieną';
+  String get costSummaryDailyFeedIn =>
+      'Vidutinis elektros energijos tiekimas per dieną';
 
   @override
   String costSummaryDailyMore(String percent) {
@@ -1031,13 +1131,16 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get counterColdWater => 'Šalto vandens skaitiklis';
 
   @override
-  String get counterConsiderForTotalConsumptions => 'Atsižvelkite į bendrą suvartojimą';
+  String get counterConsiderForTotalConsumptions =>
+      'Atsižvelkite į bendrą suvartojimą';
 
   @override
-  String get counterConsiderForTotalElectricity => 'Atsižvelkite į bendrą elektros suvartojimą';
+  String get counterConsiderForTotalElectricity =>
+      'Atsižvelkite į bendrą elektros suvartojimą';
 
   @override
-  String get counterConsiderForTotalWater => 'Atsižvelkite į bendrą vandens suvartojimą';
+  String get counterConsiderForTotalWater =>
+      'Atsižvelkite į bendrą vandens suvartojimą';
 
   @override
   String get counterContractCurrentlyUsed => 'Šiuo metu naudojama sutartis';
@@ -1059,7 +1162,10 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Ar vertė mažėja naudojant (lygio indikatorius ir t. t.) ar didėja naudojant (degiklio valandos, alyvos skaitiklis ir pan.), ar kiekviena rodmenų reikšmė nepriklauso (sąnaudos / išeiga)?';
 
   @override
-  String counterDirectionNone(String consumptionElectricity, String consumptionSolar) {
+  String counterDirectionNone(
+    String consumptionElectricity,
+    String consumptionSolar,
+  ) {
     return '$consumptionElectricity/$consumptionSolar';
   }
 
@@ -1140,10 +1246,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get counterLinkedOutdatedCounters => 'Susieti pasenę skaitikliai';
 
   @override
-  String get counterSelectOutdatedCounters => 'Pasirinkite pasenusius skaitiklius';
+  String get counterSelectOutdatedCounters =>
+      'Pasirinkite pasenusius skaitiklius';
 
   @override
-  String get counterMessageRoomOptional => 'Kambario užduotis padeda grupuoti, bet yra neprivaloma.';
+  String get counterMessageRoomOptional =>
+      'Kambario užduotis padeda grupuoti, bet yra neprivaloma.';
 
   @override
   String get counterMeterId => 'Skaitiklio ID';
@@ -1166,7 +1274,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get counterMoveDestination => 'Paskirties objektas';
 
   @override
-  String get counterMoveFailed => 'Skaitiklio nepavyko perkelti. Patikrinkite abu objektus ir pabandykite dar kartą.';
+  String get counterMoveFailed =>
+      'Skaitiklio nepavyko perkelti. Patikrinkite abu objektus ir pabandykite dar kartą.';
 
   @override
   String get counterMoveLinked =>
@@ -1211,7 +1320,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get counterProportionateConsumption => 'Proporcingas vartojimas';
 
   @override
-  String get counterPvFeedInCounter => 'Atsinaujinanti energija (saulės energija ir šiluma su PV / saulės sistemomis)';
+  String get counterPvFeedInCounter =>
+      'Atsinaujinanti energija (saulės energija ir šiluma su PV / saulės sistemomis)';
 
   @override
   String get counterPvFeedInCounterExplanation =>
@@ -1221,19 +1331,23 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get counterQrCode => 'QR kodas / brūkšninis kodas';
 
   @override
-  String get counterQrCodeInvalid => 'Prašome nuskaityti QR kodą arba brūkšninį kodą!';
+  String get counterQrCodeInvalid =>
+      'Prašome nuskaityti QR kodą arba brūkšninį kodą!';
 
   @override
-  String get counterQrCodeNotFound => 'Šiam QR kodui / brūkšniniam kodui nerastas atitinkamas skaitiklis!';
+  String get counterQrCodeNotFound =>
+      'Šiam QR kodui / brūkšniniam kodui nerastas atitinkamas skaitiklis!';
 
   @override
-  String get counterQrCodeNotStored => 'QR kodas ar brūkšninis kodas nebuvo išsaugotas';
+  String get counterQrCodeNotStored =>
+      'QR kodas ar brūkšninis kodas nebuvo išsaugotas';
 
   @override
   String get counterQrCodeScan => 'Nuskaitykite QR kodą / brūkšninį kodą';
 
   @override
-  String get counterQrCodeScanHint => 'Nuskaitykite su skaitikliu susietą QR kodą arba brūkšninį kodą!';
+  String get counterQrCodeScanHint =>
+      'Nuskaitykite su skaitikliu susietą QR kodą arba brūkšninį kodą!';
 
   @override
   String get counterQrCodeScanTitle => 'Nuskaitykite QR kodą / brūkšninį kodą';
@@ -1279,7 +1393,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get counterWarmWater => 'Šilto vandens skaitiklis';
 
   @override
-  String get counterWarmWaterPlusColdWater => 'Išskyrus gėlo vandens ir nuotekų išlaidas';
+  String get counterWarmWaterPlusColdWater =>
+      'Išskyrus gėlo vandens ir nuotekų išlaidas';
 
   @override
   String get counterWater => 'Vandens skaitikliai';
@@ -1342,7 +1457,10 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String driveSyncStatusLocalHasLatestWithCloud(String cloudDate, String localDate) {
+  String driveSyncStatusLocalHasLatestWithCloud(
+    String cloudDate,
+    String localDate,
+  ) {
     return 'Šiame įrenginyje iš $localDate išsaugotas failas yra naujesnis nei failas debesyje iš $cloudDate';
   }
 
@@ -1355,7 +1473,10 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String driveSyncStatusRemoteHasLatestWithLocal(String cloudDate, String localDate) {
+  String driveSyncStatusRemoteHasLatestWithLocal(
+    String cloudDate,
+    String localDate,
+  ) {
     return 'Debesyje esantis failas iš $cloudDate yra naujesnis nei vietinis failas iš $localDate';
   }
 
@@ -1402,7 +1523,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Kai rodiklis yra virš nulio, namų ūkio elektros energijos suvartojimą sudaro iš tinklo importuota ir pačių suvartota saulės energija. Kai rodiklis yra žemiau nulio, stulpeliai rodo į tinklą tiekiamą elektros energiją kilovatvalandėmis (kWh). Bakstelėkite namų ūkio suvartojimo stulpelį, kad pamatytumėte jo apskaičiuotą savarankiškumo lygį.';
 
   @override
-  String get electricityAutarkyPvGeneration => 'Elektros gamyba iš saulės energijos';
+  String get electricityAutarkyPvGeneration =>
+      'Elektros gamyba iš saulės energijos';
 
   @override
   String get electricityAutarkyGridExport => 'Eksportavimas į lentelę';
@@ -1414,7 +1536,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get electricityAutarkyGridImportCost => 'Tinklo importo kaina';
 
   @override
-  String get electricityAutarkyGridExportRevenue => 'Atlygis už tiekiamą elektros energiją';
+  String get electricityAutarkyGridExportRevenue =>
+      'Atlygis už tiekiamą elektros energiją';
 
   @override
   String get electricityAutarkyMissingReadings =>
@@ -1445,7 +1568,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String get enableCounterViewsMerging => 'Apibendrinti elektros skaitiklius, turinčius tą patį skaitiklio numerį';
+  String get enableCounterViewsMerging =>
+      'Apibendrinti elektros skaitiklius, turinčius tą patį skaitiklio numerį';
 
   @override
   String get enterComment => 'Įveskite pastabą';
@@ -1474,7 +1598,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get existingPhoto => 'Pridėkite esamą nuotrauką';
 
   @override
-  String get existingPhotoOfMeterReading => 'Ar norėtumėte pridėti esamą skaitiklio rodmenų nuotrauką?';
+  String get existingPhotoOfMeterReading =>
+      'Ar norėtumėte pridėti esamą skaitiklio rodmenų nuotrauką?';
 
   @override
   String get explanationManageMoreThanOneObject =>
@@ -1484,7 +1609,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get export => 'Eksportuoti';
 
   @override
-  String get exportExplanation => 'Kurį esamą objektą norite eksportuoti, pavyzdžiui, perkelti jį į naują įrenginį?';
+  String get exportExplanation =>
+      'Kurį esamą objektą norite eksportuoti, pavyzdžiui, perkelti jį į naują įrenginį?';
 
   @override
   String exportObjectDescription(
@@ -1497,7 +1623,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String get exportOptionConsumptionsSubtitle => 'Vartojimo vertė kiekvienai dienai nuo pirmojo skaitymo.';
+  String get exportOptionConsumptionsSubtitle =>
+      'Vartojimo vertė kiekvienai dienai nuo pirmojo skaitymo.';
 
   @override
   String get exportOptionConsumptionsTitle => 'Kasdienis vartojimas';
@@ -1527,7 +1654,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get exportPdfStatistics => 'Statistika';
 
   @override
-  String get exportPdfStatisticsSubtitle => 'Trumpas mėnesio suvartojimo ir išlaidų apžvalga.';
+  String get exportPdfStatisticsSubtitle =>
+      'Trumpas mėnesio suvartojimo ir išlaidų apžvalga.';
 
   @override
   String get exportPdfStatisticsBillingNotice =>
@@ -1537,10 +1665,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get exportPdfOriginalData => 'Pirminiai duomenys';
 
   @override
-  String get exportPdfOriginalDataSubtitle => 'Užregistruoti skaitiklių rodmenys arba suvartojimo duomenys.';
+  String get exportPdfOriginalDataSubtitle =>
+      'Užregistruoti skaitiklių rodmenys arba suvartojimo duomenys.';
 
   @override
-  String get exportPdfStatisticsScope => 'Kokius statistinius duomenis reikėtų pateikti?';
+  String get exportPdfStatisticsScope =>
+      'Kokius statistinius duomenis reikėtų pateikti?';
 
   @override
   String get exportPdfTotalStatistics => 'Bendrieji statistiniai duomenys';
@@ -1567,7 +1697,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get exportPdfAllTime => 'Visų laikų';
 
   @override
-  String get exportPdfSubmittedReadingsOnly => 'Tik paslaugų teikėjui pateikti matavimų duomenys';
+  String get exportPdfSubmittedReadingsOnly =>
+      'Tik paslaugų teikėjui pateikti matavimų duomenys';
 
   @override
   String get exportPdfNoData => 'Nėra duomenų apie pasirinktą laikotarpį.';
@@ -1594,7 +1725,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get exportPdfVariableCosts => 'Išlaidos, priklausančios nuo naudojimo';
 
   @override
-  String get exportPdfVariableYield => 'Pajamos, priklausančios nuo naudojimo apimties';
+  String get exportPdfVariableYield =>
+      'Pajamos, priklausančios nuo naudojimo apimties';
 
   @override
   String get exportPdfFixedCosts => 'Fiksuotos išlaidos';
@@ -1626,13 +1758,18 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String get exportTabHowToExportOptionShare => 'Bendrinkite su kitomis programomis';
+  String get exportTabHowToExportOptionShare =>
+      'Bendrinkite su kitomis programomis';
 
   @override
-  String get exportTabSnackBarSaveResultMessageError => 'Išsaugant duomenis įvyko klaida';
+  String get exportTabSnackBarSaveResultMessageError =>
+      'Išsaugant duomenis įvyko klaida';
 
   @override
-  String exportTabSnackBarSaveResultMessageSuccess(Object fileName, Object folder) {
+  String exportTabSnackBarSaveResultMessageSuccess(
+    Object fileName,
+    Object folder,
+  ) {
     return 'Duomenys sėkmingai išsaugoti kaip $fileName aplanke $folder';
   }
 
@@ -1640,7 +1777,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get exportWhere => 'Kokiu formatu reikia eksportuoti objektą?';
 
   @override
-  String get exportWhichValuesShouldBeExported => 'Kokias vertes reikėtų eksportuoti?';
+  String get exportWhichValuesShouldBeExported =>
+      'Kokias vertes reikėtų eksportuoti?';
 
   @override
   String get faqAboutDeveloperBody1 =>
@@ -1651,7 +1789,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Daugiau nei 26 % visų CO2 emisijų Vokietijoje sukelia privatūs namų ūkiai. Jei kiekvienas galės nors šiek tiek sumažinti suvartojimą, bus pasiekta daug. Labai ačiū už jūsų indėlį!';
 
   @override
-  String get faqAboutDeveloperBody3 => 'Laukiame pasiūlymų, kaip patobulinti programėlę.';
+  String get faqAboutDeveloperBody3 =>
+      'Laukiame pasiūlymų, kaip patobulinti programėlę.';
 
   @override
   String get faqAboutDeveloperBody4 =>
@@ -1675,7 +1814,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Prisijunkite prie savo \"EHW+\" paskyros ir peržiūrėkite bei balsuokite už funkcijų pasiūlymus.';
 
   @override
-  String get featureVotingOnlyOnGerman => 'Funkcijų apklausa nėra išversta į kitas kalbas.';
+  String get featureVotingOnlyOnGerman =>
+      'Funkcijų apklausa nėra išversta į kitas kalbas.';
 
   @override
   String get featureVotingUnderConstruction =>
@@ -1715,10 +1855,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get goetheDataDonationApproveButton => 'Patvirtinti';
 
   @override
-  String get goetheDataDonationAudienceGovernmentalInstitution => 'Vyriausybinė institucija';
+  String get goetheDataDonationAudienceGovernmentalInstitution =>
+      'Vyriausybinė institucija';
 
   @override
-  String get goetheDataDonationAudienceNonprofitOrganization => 'Ne pelno siekianti organizacija';
+  String get goetheDataDonationAudienceNonprofitOrganization =>
+      'Ne pelno siekianti organizacija';
 
   @override
   String get goetheDataDonationAudienceOther => 'Kita';
@@ -1727,13 +1869,16 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get goetheDataDonationAudiencePrivateCompany => 'Privati įmonė';
 
   @override
-  String get goetheDataDonationAudiencePrivateResearchInstitute => 'Privatus mokslinių tyrimų institutas';
+  String get goetheDataDonationAudiencePrivateResearchInstitute =>
+      'Privatus mokslinių tyrimų institutas';
 
   @override
-  String get goetheDataDonationAudienceQuestion => 'Kas gali teikti duomenų prašymus?';
+  String get goetheDataDonationAudienceQuestion =>
+      'Kas gali teikti duomenų prašymus?';
 
   @override
-  String get goetheDataDonationAudienceResearchInstitute => 'Mokslinių tyrimų institutas';
+  String get goetheDataDonationAudienceResearchInstitute =>
+      'Mokslinių tyrimų institutas';
 
   @override
   String get goetheDataDonationAudienceUniversity => 'Universitetas';
@@ -1742,7 +1887,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get goetheDataDonationBackHome => 'Grįžti namo';
 
   @override
-  String get goetheDataDonationBannerPending => 'Pateikta naujų duomenų užklausų.';
+  String get goetheDataDonationBannerPending =>
+      'Pateikta naujų duomenų užklausų.';
 
   @override
   String get goetheDataDonationCreatedAtLabel => 'Sukurta';
@@ -1751,7 +1897,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get goetheDataDonationDatasetDescriptionLabel => 'Prašomi duomenys';
 
   @override
-  String get goetheDataDonationDisabled => 'Duomenų užklausos šiuo metu neteikiamos.';
+  String get goetheDataDonationDisabled =>
+      'Duomenų užklausos šiuo metu neteikiamos.';
 
   @override
   String get goetheDataDonationExplanation =>
@@ -1777,7 +1924,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get goetheDataDonationPurposeMarketResearch => 'Rinkos tyrimai';
 
   @override
-  String get goetheDataDonationPurposePersonalizedMarketing => 'Personalizuota rinkodara';
+  String get goetheDataDonationPurposePersonalizedMarketing =>
+      'Personalizuota rinkodara';
 
   @override
   String get goetheDataDonationPurposeProductDevelopment => 'Produkto kūrimas';
@@ -1789,7 +1937,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get goetheDataDonationPurposeResearch => 'Moksliniai tyrimai';
 
   @override
-  String get goetheDataDonationReceiveQuestion => 'Ar norite gauti duomenų užklausas?';
+  String get goetheDataDonationReceiveQuestion =>
+      'Ar norite gauti duomenų užklausas?';
 
   @override
   String get goetheDataDonationReceiveToggle => 'Gauti duomenų užklausas';
@@ -1801,44 +1950,54 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get goetheDataDonationRequestFallbackTitle => 'Duomenų užklausa';
 
   @override
-  String get goetheDataDonationRequestsApprovedEmpty => 'Patvirtintų duomenų prašymų nėra.';
+  String get goetheDataDonationRequestsApprovedEmpty =>
+      'Patvirtintų duomenų prašymų nėra.';
 
   @override
-  String get goetheDataDonationRequestsApprovedTitle => 'Patvirtintos duomenų užklausos';
+  String get goetheDataDonationRequestsApprovedTitle =>
+      'Patvirtintos duomenų užklausos';
 
   @override
-  String get goetheDataDonationRequestsEmpty => 'Šiuo metu duomenų užklausų nėra.';
+  String get goetheDataDonationRequestsEmpty =>
+      'Šiuo metu duomenų užklausų nėra.';
 
   @override
   String get goetheDataDonationRequestsEnableHint =>
       'Pirmiausia nustatymuose įjunkite duomenų užklausas, kad galėtumėte peržiūrėti ir tvarkyti užklausas.';
 
   @override
-  String get goetheDataDonationRequestsLoadError => 'Duomenų užklausų nepavyko įkelti.';
+  String get goetheDataDonationRequestsLoadError =>
+      'Duomenų užklausų nepavyko įkelti.';
 
   @override
   String get goetheDataDonationRequestsOpenSettings => 'Atidaryti nustatymus';
 
   @override
-  String get goetheDataDonationRequestsPendingEmpty => 'Neišnagrinėtų duomenų prašymų nėra.';
+  String get goetheDataDonationRequestsPendingEmpty =>
+      'Neišnagrinėtų duomenų prašymų nėra.';
 
   @override
-  String get goetheDataDonationRequestsPendingTitle => 'Neišnagrinėti duomenų prašymai';
+  String get goetheDataDonationRequestsPendingTitle =>
+      'Neišnagrinėti duomenų prašymai';
 
   @override
-  String get goetheDataDonationRequestsRejectedEmpty => 'Atmestų duomenų užklausų nėra.';
+  String get goetheDataDonationRequestsRejectedEmpty =>
+      'Atmestų duomenų užklausų nėra.';
 
   @override
-  String get goetheDataDonationRequestsRejectedTitle => 'Atmestos duomenų užklausos';
+  String get goetheDataDonationRequestsRejectedTitle =>
+      'Atmestos duomenų užklausos';
 
   @override
   String get goetheDataDonationRequestsTitle => 'Duomenų užklausos';
 
   @override
-  String get goetheDataDonationResetDecisionButton => 'Pažymėti kaip laukiančius';
+  String get goetheDataDonationResetDecisionButton =>
+      'Pažymėti kaip laukiančius';
 
   @override
-  String get goetheDataDonationSettingsSubtitle => 'Tvarkykite Goethe\'s mokslinių tyrimų duomenų užklausas';
+  String get goetheDataDonationSettingsSubtitle =>
+      'Tvarkykite Goethe\'s mokslinių tyrimų duomenų užklausas';
 
   @override
   String get goetheDataDonationSettingsTitle => 'Duomenų užklausos';
@@ -1852,12 +2011,17 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String goetheDataDonationUploadFailed(Object completed, Object total, Object failed) {
+  String goetheDataDonationUploadFailed(
+    Object completed,
+    Object total,
+    Object failed,
+  ) {
     return 'Įkelta $completed iš $total duomenų užklausų, $failed nepavyko.';
   }
 
   @override
-  String get goetheDataDonationUploadPreparing => 'Parengti duomenų užklausas įkėlimui.';
+  String get goetheDataDonationUploadPreparing =>
+      'Parengti duomenų užklausas įkėlimui.';
 
   @override
   String goetheDataDonationUploadProgress(Object current, Object total) {
@@ -1902,7 +2066,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get homeAssistantAccessTokenLabel => 'Ilgalaikis prieigos simbolis';
 
   @override
-  String get homeAssistantAccessTokenRequired => 'Įveskite ilgalaikį prieigos simbolį.';
+  String get homeAssistantAccessTokenRequired =>
+      'Įveskite ilgalaikį prieigos simbolį.';
 
   @override
   String get homeAssistantConfigureNow => 'Nustatykite dabar';
@@ -1918,7 +2083,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String get homeAssistantConnectionSuccessful => 'Ryšys su \"Home Assistant\" sėkmingai užmegztas.';
+  String get homeAssistantConnectionSuccessful =>
+      'Ryšys su \"Home Assistant\" sėkmingai užmegztas.';
 
   @override
   String get homeAssistantDefaultActivityLabel => 'Numatytoji veikla';
@@ -1928,7 +2094,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Pasirinkite \"Home Assistant\" vartojimo jutiklius, kurie turėtų sukurti ir atnaujinti dabartinio EHW+ objekto skaitiklius.';
 
   @override
-  String get homeAssistantHistoricalConsumptionsTitle => 'Istorinis EHW+ suvartojimas';
+  String get homeAssistantHistoricalConsumptionsTitle =>
+      'Istorinis EHW+ suvartojimas';
 
   @override
   String get homeAssistantImportFromConfirmation =>
@@ -1959,13 +2126,16 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get homeAssistantLiveMeasurementVoltage => 'Įtampa';
 
   @override
-  String get homeAssistantLiveMeasurementsConnecting => 'Prisijungimas prie \"Home Assistant\"...';
+  String get homeAssistantLiveMeasurementsConnecting =>
+      'Prisijungimas prie \"Home Assistant\"...';
 
   @override
-  String get homeAssistantLiveMeasurementsError => 'Nepavyko įkelti \"Home Assistant\" tiesioginių duomenų.';
+  String get homeAssistantLiveMeasurementsError =>
+      'Nepavyko įkelti \"Home Assistant\" tiesioginių duomenų.';
 
   @override
-  String get homeAssistantLiveMeasurementsNoData => 'Šio jutiklio tiesioginių verčių neaptikta.';
+  String get homeAssistantLiveMeasurementsNoData =>
+      'Šio jutiklio tiesioginių verčių neaptikta.';
 
   @override
   String get homeAssistantUnsupportedSensors => 'Nepalaikomi jutikliai';
@@ -1975,57 +2145,70 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Šiuo metu šių jutiklių negalima naudoti istoriniams „EHW+“ suvartojimo duomenims gauti. Išskleiskite jutiklio informaciją, kad įkeltumėte jo diagnostinius duomenis, ir atsiųskite ataskaitą „EHW+“ techninės pagalbos tarnybai.';
 
   @override
-  String get homeAssistantUnsupportedState => 'Nėra tinkamo skaitmeninio būvio (pavyzdžiui, nėra arba nežinomas).';
+  String get homeAssistantUnsupportedState =>
+      'Nėra tinkamo skaitmeninio būvio (pavyzdžiui, nėra arba nežinomas).';
 
   @override
-  String get homeAssistantUnsupportedUnit => 'Ši vienetų matavimo sistema netaikoma vartojimo importui.';
+  String get homeAssistantUnsupportedUnit =>
+      'Ši vienetų matavimo sistema netaikoma vartojimo importui.';
 
   @override
-  String get homeAssistantUnsupportedDeviceClass => 'EHW+ tipo skaitikliui negalima priskirti jutiklio tipo.';
+  String get homeAssistantUnsupportedDeviceClass =>
+      'EHW+ tipo skaitikliui negalima priskirti jutiklio tipo.';
 
   @override
-  String get homeAssistantUnsupportedStateClass => 'Valstijos klasė arba skaitiklio rodmenų formatas nepalaikomas.';
+  String get homeAssistantUnsupportedStateClass =>
+      'Valstijos klasė arba skaitiklio rodmenų formatas nepalaikomas.';
 
   @override
   String get homeAssistantUnsupportedLiveValue =>
       'Realiųjų arba momentinių verčių negalima importuoti kaip istorinių suvartojimo duomenų.';
 
   @override
-  String get homeAssistantUnsupportedHistory => 'Anamnezėje nebuvo nustatyta jokių tinkamų teigiamų vartojimo atvejų.';
+  String get homeAssistantUnsupportedHistory =>
+      'Anamnezėje nebuvo nustatyta jokių tinkamų teigiamų vartojimo atvejų.';
 
   @override
   String get homeAssistantDiagnosticsDescription =>
       'Ataskaitoje gali būti pateikti jutiklių rodmenys, vardai, įrenginių identifikatoriai ir istorija. Prieš kopijuodami ar dalindamiesi duomenimis, galite juos peržiūrėti žemiau.';
 
   @override
-  String get homeAssistantDiagnosticsEnvironment => '„EHW+“ ir „Home Assistant“ versijos';
+  String get homeAssistantDiagnosticsEnvironment =>
+      '„EHW+“ ir „Home Assistant“ versijos';
 
   @override
-  String get homeAssistantDiagnosticsDiscoveryState => 'Nurodykite, kada buvo aptikti jutikliai';
+  String get homeAssistantDiagnosticsDiscoveryState =>
+      'Nurodykite, kada buvo aptikti jutikliai';
 
   @override
-  String get homeAssistantDiagnosticsState => 'Dabartinė būsena ir visi atributai';
+  String get homeAssistantDiagnosticsState =>
+      'Dabartinė būsena ir visi atributai';
 
   @override
-  String get homeAssistantDiagnosticsEntity => 'Duomenų subjekto ir integracijos duomenys';
+  String get homeAssistantDiagnosticsEntity =>
+      'Duomenų subjekto ir integracijos duomenys';
 
   @override
   String get homeAssistantDiagnosticsDevice => 'Įrenginio duomenys';
 
   @override
-  String get homeAssistantDiagnosticsHistory => 'Istorijos pavyzdys (48 valandos, iki 200 įrašų)';
+  String get homeAssistantDiagnosticsHistory =>
+      'Istorijos pavyzdys (48 valandos, iki 200 įrašų)';
 
   @override
-  String get homeAssistantDiagnosticsStatistics => 'Statistika pagal valandas (7 dienos)';
+  String get homeAssistantDiagnosticsStatistics =>
+      'Statistika pagal valandas (7 dienos)';
 
   @override
   String get homeAssistantDiagnosticsCopy => 'Kopijuoti jutiklio ataskaitą';
 
   @override
-  String get homeAssistantDiagnosticsReload => 'Atnaujinti diagnostinius duomenis';
+  String get homeAssistantDiagnosticsReload =>
+      'Atnaujinti diagnostinius duomenis';
 
   @override
-  String get homeAssistantDiagnosticsLoadFailed => 'Nepavyko įkelti. Kiti duomenys ataskaitoje tebėra prieinami.';
+  String get homeAssistantDiagnosticsLoadFailed =>
+      'Nepavyko įkelti. Kiti duomenys ataskaitoje tebėra prieinami.';
 
   @override
   String get homeAssistantDiagnosticsNotAvailable => 'Duomenų nėra.';
@@ -2069,13 +2252,15 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String get homeAssistantSensorNotFound => 'Nerasta paskutinio paieškos metu. Nuoroda vis dar išsaugota.';
+  String get homeAssistantSensorNotFound =>
+      'Nerasta paskutinio paieškos metu. Nuoroda vis dar išsaugota.';
 
   @override
   String get homeAssistantNoAdditionalSensors => 'Papildomų jutiklių nėra.';
 
   @override
-  String get homeAssistantSensorActionFailed => 'Nepavyko pakeisti jutiklio nuorodos. Prašome bandyti dar kartą.';
+  String get homeAssistantSensorActionFailed =>
+      'Nepavyko pakeisti jutiklio nuorodos. Prašome bandyti dar kartą.';
 
   @override
   String get homeAssistantSensorImportFailed =>
@@ -2144,13 +2329,15 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get homeAssistantUnlink => 'Atsieti';
 
   @override
-  String get homeAssistantUrlInvalid => 'Įveskite galiojantį \"Home Assistant\" URL adresą.';
+  String get homeAssistantUrlInvalid =>
+      'Įveskite galiojantį \"Home Assistant\" URL adresą.';
 
   @override
   String get homeAssistantUrlLabel => '\"Home Assistant\" URL';
 
   @override
-  String get homeAssistantUrlRequired => 'Įveskite \"Home Assistant\" URL adresą.';
+  String get homeAssistantUrlRequired =>
+      'Įveskite \"Home Assistant\" URL adresą.';
 
   @override
   String get houseName => 'Namo pavadinimas';
@@ -2176,8 +2363,10 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       columns,
       locale: localeName,
-      other: 'Buvo naudojami tik pirmieji du stulpeliai, $columns stulpeliai buvo ignoruojami.',
-      one: 'Buvo naudojami tik pirmieji du stulpeliai. Trečiasis stulpelis buvo ignoruojamas.',
+      other:
+          'Buvo naudojami tik pirmieji du stulpeliai, $columns stulpeliai buvo ignoruojami.',
+      one:
+          'Buvo naudojami tik pirmieji du stulpeliai. Trečiasis stulpelis buvo ignoruojamas.',
     );
     return '$_temp0';
   }
@@ -2194,13 +2383,15 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String get importExplanation => 'Jau atlikote skaitiklio rodmenis ir norite juos įterpti?';
+  String get importExplanation =>
+      'Jau atlikote skaitiklio rodmenis ir norite juos įterpti?';
 
   @override
   String get importExport => 'Atsarginė kopija / atkūrimas';
 
   @override
-  String get importNewOrExistingCounter => 'Pridėti prie naujo ar esamo skaitiklio?';
+  String get importNewOrExistingCounter =>
+      'Pridėti prie naujo ar esamo skaitiklio?';
 
   @override
   String get importNotPossible => 'Importuoti negalima';
@@ -2228,7 +2419,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get importTheObject => 'Importuoti objektą';
 
   @override
-  String get importWhichCounterForCsv => 'Kuris skaitiklis turėtų būti naudojamas?';
+  String get importWhichCounterForCsv =>
+      'Kuris skaitiklis turėtų būti naudojamas?';
 
   @override
   String get imprintTitle => 'Įspaudas';
@@ -2240,7 +2432,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get involvedCounters => 'Dalyvauja skaitikliai';
 
   @override
-  String get isLastEntryAtFilteredList => 'Seniausia reikšmė filtruotame sąraše';
+  String get isLastEntryAtFilteredList =>
+      'Seniausia reikšmė filtruotame sąraše';
 
   @override
   String get isOutdatedCounter => 'Skaitiklis nebenaudojamas';
@@ -2270,17 +2463,20 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettings => 'Linijinių diagramų išvaizda';
 
   @override
-  String get lineChartAppearanceSettingsShowSpots => 'Rodyti (apvalias) dėmes diagramų linijose';
+  String get lineChartAppearanceSettingsShowSpots =>
+      'Rodyti (apvalias) dėmes diagramų linijose';
 
   @override
   String get localBackupFolderAccessError =>
       'Nepavyko išsaugoti į atsarginės kopijos aplanką. Pasirinkite aplanką, į kurį galima rašyti, ir suteikite prieigos teises.';
 
   @override
-  String get localBackupFolderSelect => 'Pasirinkite atsarginės kopijos aplanką';
+  String get localBackupFolderSelect =>
+      'Pasirinkite atsarginės kopijos aplanką';
 
   @override
-  String get localBackupTitle => 'Automatiškai išsaugoti vietines atsargines kopijas';
+  String get localBackupTitle =>
+      'Automatiškai išsaugoti vietines atsargines kopijas';
 
   @override
   String localWriteSubtitle(Object folder) {
@@ -2291,10 +2487,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get localWriteTitle => 'Išsaugokite vietiniame atsisiuntimo aplanke';
 
   @override
-  String get manageMoreThanOneObjectStep1 => 'Tvarkykite daugiau nei vieną objektą – 1 veiksmas';
+  String get manageMoreThanOneObjectStep1 =>
+      'Tvarkykite daugiau nei vieną objektą – 1 veiksmas';
 
   @override
-  String get manageMoreThanOneObjectStep2 => 'Valdykite daugiau nei vieną objektą – 2 veiksmas';
+  String get manageMoreThanOneObjectStep2 =>
+      'Valdykite daugiau nei vieną objektą – 2 veiksmas';
 
   @override
   String get marketLocationId => 'Rinkos vietos ID';
@@ -2317,10 +2515,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get messageNoCounters => 'Dar nesukūrėte skaitiklio.';
 
   @override
-  String get messageNoConsumptionPoints => 'Kol kas nebuvo sukurta jokių suvartojimo taškų.';
+  String get messageNoConsumptionPoints =>
+      'Kol kas nebuvo sukurta jokių suvartojimo taškų.';
 
   @override
-  String get messageNoRooms => 'Kambarių dar nėra.Kambariai pagalbiniai grupiniai matuokliai.';
+  String get messageNoRooms =>
+      'Kambarių dar nėra.Kambariai pagalbiniai grupiniai matuokliai.';
 
   @override
   String get messageNotEnoughData => 'Nepakanka duomenų diagramai rodyti';
@@ -2346,10 +2546,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String get meterReplacementCreateNew => 'Sukurti vėlesnius to paties tipo skaitiklius';
+  String get meterReplacementCreateNew =>
+      'Sukurti vėlesnius to paties tipo skaitiklius';
 
   @override
-  String get meterReplacementDescription => 'Ar šis skaitiklis yra pasenęs ir ar jis buvo pakeistas nauju skaitikliu?';
+  String get meterReplacementDescription =>
+      'Ar šis skaitiklis yra pasenęs ir ar jis buvo pakeistas nauju skaitikliu?';
 
   @override
   String monthEnd(Object month) {
@@ -2372,7 +2574,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get newPhoto => 'Padarykite naują nuotrauką';
 
   @override
-  String get newPhotoOfMeterReading => 'Ar norėtumėte nufotografuoti skaitiklio rodmenis?';
+  String get newPhotoOfMeterReading =>
+      'Ar norėtumėte nufotografuoti skaitiklio rodmenis?';
 
   @override
   String get newReading => 'Įveskite dabartinį rodmenį';
@@ -2387,7 +2590,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get notificationsEmpty => 'Jokių pranešimų';
 
   @override
-  String get notificationsSmartMeterAlertFallback => 'Turite naują išmaniojo skaitiklio įspėjimą.';
+  String get notificationsSmartMeterAlertFallback =>
+      'Turite naują išmaniojo skaitiklio įspėjimą.';
 
   @override
   String numCounters(int count) {
@@ -2415,7 +2619,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
 
   @override
   String numberOfDetails(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count detalės', one: '1 detalė');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count detalės',
+      one: '1 detalė',
+    );
     return '$_temp0';
   }
 
@@ -2547,7 +2756,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get pricePerUnitWaterWarm => 'Karšto vandens šildymo išlaidos';
 
   @override
-  String get priceSubmissionAgreement => 'Sutinku su elektros/dujų/vandens kainų už vienetą perdavimu į EHW+ serverį';
+  String get priceSubmissionAgreement =>
+      'Sutinku su elektros/dujų/vandens kainų už vienetą perdavimu į EHW+ serverį';
 
   @override
   String privacyBlock1Text(String contact) {
@@ -2632,13 +2842,16 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get powerfoxConnectButton => 'Prisijunkite prie „Powerfox“';
 
   @override
-  String get powerfoxDeviceConnectFailed => 'Nepavyko prijungti „Powerfox“ įrenginio.';
+  String get powerfoxDeviceConnectFailed =>
+      'Nepavyko prijungti „Powerfox“ įrenginio.';
 
   @override
-  String get powerfoxSessionExpired => 'Jūsų „Powerfox“ sesija baigėsi. Prašome prisijungti iš naujo.';
+  String get powerfoxSessionExpired =>
+      'Jūsų „Powerfox“ sesija baigėsi. Prašome prisijungti iš naujo.';
 
   @override
-  String get powerfoxSubscriptionRequired => '„Powerfox“ integracijai reikalinga galiojanti „EHW+“ prenumerata.';
+  String get powerfoxSubscriptionRequired =>
+      '„Powerfox“ integracijai reikalinga galiojanti „EHW+“ prenumerata.';
 
   @override
   String get powerfoxDeviceConnected => 'Prijungtas „Powerfox“ įrenginys';
@@ -2665,13 +2878,16 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get powerfoxNoDevicesFound => '„Powerfox“ įrenginių nerasta';
 
   @override
-  String get powerfoxNoFlowShopHint => 'Dar neturite „Flow“? Apsilankykite „Powerfox“ parduotuvėje.';
+  String get powerfoxNoFlowShopHint =>
+      'Dar neturite „Flow“? Apsilankykite „Powerfox“ parduotuvėje.';
 
   @override
-  String get powerfoxNoPoweroptiShopHint => 'Dar neturite „PowerOpti“? Apsilankykite „Powerfox“ parduotuvėje.';
+  String get powerfoxNoPoweroptiShopHint =>
+      'Dar neturite „PowerOpti“? Apsilankykite „Powerfox“ parduotuvėje.';
 
   @override
-  String get poweroptiUpdateNoticeTitle => 'Nauja funkcija: „PowerOpti“ sujungimas su „EHW+“';
+  String get poweroptiUpdateNoticeTitle =>
+      'Nauja funkcija: „PowerOpti“ sujungimas su „EHW+“';
 
   @override
   String get poweroptiUpdateNoticeMessage =>
@@ -2698,22 +2914,26 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get powerfoxSurveyAlmostDone => 'Jau beveik pasiekėme tikslą';
 
   @override
-  String get powerfoxSurveyDigitalMeterQuestion => 'Ar turite skaitmeninį elektros skaitiklį?';
+  String get powerfoxSurveyDigitalMeterQuestion =>
+      'Ar turite skaitmeninį elektros skaitiklį?';
 
   @override
-  String get powerfoxSurveyDigitalMeterDescription => 'Tiesiog palieskite jūsų namuose įrengtą skaitiklį.';
+  String get powerfoxSurveyDigitalMeterDescription =>
+      'Tiesiog palieskite jūsų namuose įrengtą skaitiklį.';
 
   @override
   String get powerfoxSurveyDigitalOptionTitle => 'Taip, skaitmeninis';
 
   @override
-  String get powerfoxSurveyDigitalOptionDescription => 'Elektroninis ekranas su skaitmenimis';
+  String get powerfoxSurveyDigitalOptionDescription =>
+      'Elektroninis ekranas su skaitmenimis';
 
   @override
   String get powerfoxSurveyAnalogOptionTitle => 'Ne, analoginis';
 
   @override
-  String get powerfoxSurveyAnalogOptionDescription => 'Mechaninis skaitiklis su besisukančiu disku';
+  String get powerfoxSurveyAnalogOptionDescription =>
+      'Mechaninis skaitiklis su besisukančiu disku';
 
   @override
   String get powerfoxSurveyDigitalMeterTip =>
@@ -2731,34 +2951,41 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get powerfoxSurveyAutomaticOptionTitle => 'Taip, automatiškai';
 
   @override
-  String get powerfoxSurveyAutomaticOptionDescription => 'Parodyk man, kaip tai veikia';
+  String get powerfoxSurveyAutomaticOptionDescription =>
+      'Parodyk man, kaip tai veikia';
 
   @override
   String get powerfoxSurveyManualOptionTitle => 'Ne, ačiū';
 
   @override
-  String get powerfoxSurveyManualOptionDescription => 'Aš ir toliau juos skaitysiu rankiniu būdu';
+  String get powerfoxSurveyManualOptionDescription =>
+      'Aš ir toliau juos skaitysiu rankiniu būdu';
 
   @override
-  String get powerfoxSurveyBenefitNoMonthlyReading => 'Nebereikės kas mėnesį skaityti skaitiklių rodmenų';
+  String get powerfoxSurveyBenefitNoMonthlyReading =>
+      'Nebereikės kas mėnesį skaityti skaitiklių rodmenų';
 
   @override
-  String get powerfoxSurveyBenefitNoTypos => 'Matuoklių rodmenyse nėra spausdinimo klaidų';
+  String get powerfoxSurveyBenefitNoTypos =>
+      'Matuoklių rodmenyse nėra spausdinimo klaidų';
 
   @override
-  String get powerfoxSurveyBenefitCurrentConsumption => 'EHW+ sistemoje suvartojimo duomenys visada atnaujinami';
+  String get powerfoxSurveyBenefitCurrentConsumption =>
+      'EHW+ sistemoje suvartojimo duomenys visada atnaujinami';
 
   @override
   String get powerfoxOfferDiscountBadge => '5 €\nNUOLAIDA';
 
   @override
-  String get powerfoxOfferCompatibility => 'Tinka jūsų skaitmeniniam matuokliui';
+  String get powerfoxOfferCompatibility =>
+      'Tinka jūsų skaitmeniniam matuokliui';
 
   @override
   String get powerfoxOfferEyebrow => 'Išskirtinis pasiūlymas „EHW+“ klientams';
 
   @override
-  String get powerfoxOfferTitle => 'Jums daugiau niekada nereikės tikrinti skaitiklio rodmenų.';
+  String get powerfoxOfferTitle =>
+      'Jums daugiau niekada nereikės tikrinti skaitiklio rodmenų.';
 
   @override
   String get powerfoxOfferDescription =>
@@ -2774,7 +3001,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get powerfoxOfferStepReadings => '3. Duomenys patenka į „EHW+“';
 
   @override
-  String get powerfoxOfferCodeTitle => 'Jūsų kodas, suteikiantis 5 eurų nuolaidą';
+  String get powerfoxOfferCodeTitle =>
+      'Jūsų kodas, suteikiantis 5 eurų nuolaidą';
 
   @override
   String get powerfoxOfferDiscountCode => 'EHW5';
@@ -2786,7 +3014,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get powerfoxOfferCodeCopied => 'Nukopijuota';
 
   @override
-  String get powerfoxOfferShopAction => 'Sutaupykite 5 € „Powerfox“ parduotuvėje';
+  String get powerfoxOfferShopAction =>
+      'Sutaupykite 5 € „Powerfox“ parduotuvėje';
 
   @override
   String get powerfoxOfferLater => 'Gal vėliau';
@@ -2812,13 +3041,16 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get updateNoticeDebugReset => 'Atstatyti pranešimus apie atnaujinimus';
 
   @override
-  String get updateNoticeDebugResetDone => 'Atnaujinimų pranešimai buvo ištrinti.';
+  String get updateNoticeDebugResetDone =>
+      'Atnaujinimų pranešimai buvo ištrinti.';
 
   @override
-  String get powerfoxReadingsLoadFailed => 'Nepavyko įkelti „Powerfox“ rodmenų.';
+  String get powerfoxReadingsLoadFailed =>
+      'Nepavyko įkelti „Powerfox“ rodmenų.';
 
   @override
-  String get powerfoxRefreshDevicesTooltip => 'Atnaujinti „Powerfox“ įrenginius';
+  String get powerfoxRefreshDevicesTooltip =>
+      'Atnaujinti „Powerfox“ įrenginius';
 
   @override
   String get powerfoxRememberSession => 'Likti prisijungus šiuo įrenginiu';
@@ -2832,7 +3064,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get powerfoxSignedOut => 'Atsijungta iš „Powerfox“';
 
   @override
-  String get powerfoxLoginDidNotComplete => '„Powerfox“ prisijungimas nebuvo užbaigtas. Prašome bandyti dar kartą.';
+  String get powerfoxLoginDidNotComplete =>
+      '„Powerfox“ prisijungimas nebuvo užbaigtas. Prašome bandyti dar kartą.';
 
   @override
   String get powerfoxUnlink => 'Atšaukti susiejimą';
@@ -2860,7 +3093,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Įveskite kiek norite butų/namų/objektų skaitiklių rodmenis (o ne tik vieno objekto)';
 
   @override
-  String get purchasesExtensionMultipleObjectsTitlePart => 'Kelių objektų valdymas';
+  String get purchasesExtensionMultipleObjectsTitlePart =>
+      'Kelių objektų valdymas';
 
   @override
   String get purchasesExtensionStatisticsDescription =>
@@ -2874,7 +3108,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Planuojami tolesni pratęsimai. Dalyvaukite funkcijų apklausoje ir išsakykite savo nuomonę.';
 
   @override
-  String get purchasesExtensionsSubtitle => 'Pirkite vieną kartą, naudokite visam laikui (be prenumeratos)';
+  String get purchasesExtensionsSubtitle =>
+      'Pirkite vieną kartą, naudokite visam laikui (be prenumeratos)';
 
   @override
   String get purchasesExtensionsTitle => 'Pavieniai plėtiniai';
@@ -2922,7 +3157,10 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String purchasesSubscribePremiumMonthlyWithNewPrice(String price, String priceNew) {
+  String purchasesSubscribePremiumMonthlyWithNewPrice(
+    String price,
+    String priceNew,
+  ) {
     return 'Mėnesio atšaukiama prenumerata lojalumo kaina $price per mėnesį vietoj $priceNew';
   }
 
@@ -2936,7 +3174,10 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String purchasesSubscribePremiumYearlyWithNewPrice(String price, String priceNew) {
+  String purchasesSubscribePremiumYearlyWithNewPrice(
+    String price,
+    String priceNew,
+  ) {
     return 'Metinė atšaukiama prenumerata lojalumo kaina $price per metus vietoj $priceNew';
   }
 
@@ -2959,7 +3200,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get purchasesCloudUploadFailed => 'Įkėlimas nepavyko';
 
   @override
-  String get purchasesCloudSignInHint => 'Pirkimų atsarginės kopijos visuose įrenginiuose';
+  String get purchasesCloudSignInHint =>
+      'Pirkimų atsarginės kopijos visuose įrenginiuose';
 
   @override
   String get purchasesOnDeviceShort => 'Įrenginyje';
@@ -2994,7 +3236,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get purchasesWhyBuyTitle => 'Kodėl turėčiau ką nors nusipirkti?';
 
   @override
-  String get purchasesYourPurchases => 'Turite prieigą prie šių aukščiausios kokybės paketų:';
+  String get purchasesYourPurchases =>
+      'Turite prieigą prie šių aukščiausios kokybės paketų:';
 
   @override
   String get reading => 'Skaitiklio skaitymas';
@@ -3009,10 +3252,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get readingPrefill => 'Automatinio užpildymo skaitiklio rodmuo';
 
   @override
-  String get readingPrefillDescription => 'Iš anksto užpildykite skaitiklio rodmenis pagal ankstesnius įrašus';
+  String get readingPrefillDescription =>
+      'Iš anksto užpildykite skaitiklio rodmenis pagal ankstesnius įrašus';
 
   @override
-  String get readingPrefillDisableForAllCounters => 'Išjungti visų skaitiklių automatinį pildymą';
+  String get readingPrefillDisableForAllCounters =>
+      'Išjungti visų skaitiklių automatinį pildymą';
 
   @override
   String get readingPrefillDisabled => 'Automatinis pildymas išjungtas';
@@ -3021,7 +3266,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get readingPrefillDisabledToast => 'Automatinis pildymas išjungtas';
 
   @override
-  String get readingPrefillEnableForAllCounters => 'Įgalinti visų skaitiklių automatinį pildymą';
+  String get readingPrefillEnableForAllCounters =>
+      'Įgalinti visų skaitiklių automatinį pildymą';
 
   @override
   String readingReminder(int count) {
@@ -3078,7 +3324,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get reallyDeleteCounter => 'Ar tikrai norite ištrinti skaitiklį?';
 
   @override
-  String get reallyDeleteCounterLink => 'Ar tikrai norite ištrinti nuorodą tarp skaitiklių?';
+  String get reallyDeleteCounterLink =>
+      'Ar tikrai norite ištrinti nuorodą tarp skaitiklių?';
 
   @override
   String get reallyDeleteDetail => 'Tikrai ištrinti šią informaciją?';
@@ -3087,7 +3334,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get reallyDeleteObject => 'Ar tikrai norite ištrinti objektą?';
 
   @override
-  String get reallyDeletePhoto => 'Ar tikrai norite ištrinti skaitiklio rodmenų nuotrauką?';
+  String get reallyDeletePhoto =>
+      'Ar tikrai norite ištrinti skaitiklio rodmenų nuotrauką?';
 
   @override
   String get reallyDeleteValue => 'Ar tikrai norite ištrinti šią vertę?';
@@ -3102,7 +3350,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get reminderTime => 'Priminimo laikas';
 
   @override
-  String get reminderWeekdayExplanation => 'Yra priminimas skaityti ne dažniau kaip kartą per dieną.';
+  String get reminderWeekdayExplanation =>
+      'Yra priminimas skaityti ne dažniau kaip kartą per dieną.';
 
   @override
   String get reminderWeekdayExplanationSeasonal =>
@@ -3118,13 +3367,15 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get resetActivities => 'Iš naujo nustatykite visas veiklas';
 
   @override
-  String get residualConsumptionEstimated => 'Apskaičiuotas likutinis suvartojimas';
+  String get residualConsumptionEstimated =>
+      'Apskaičiuotas likutinis suvartojimas';
 
   @override
   String get residualGenerationEstimated => 'Apskaičiuota likutinė generacija';
 
   @override
-  String get restoreDeletedCounter => 'Ar norėtumėte atkurti šį ištrintą matuoklį?';
+  String get restoreDeletedCounter =>
+      'Ar norėtumėte atkurti šį ištrintą matuoklį?';
 
   @override
   String get room => 'Kambarys';
@@ -3200,7 +3451,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String get selectedAtAppStart => 'Paleidžiant programą pasirenkamas aukščiausias objektas';
+  String get selectedAtAppStart =>
+      'Paleidžiant programą pasirenkamas aukščiausias objektas';
 
   @override
   String get settingColor => 'Spalva';
@@ -3229,7 +3481,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get settingHouseholdSize => 'Namų ūkio dydis';
 
   @override
-  String get settingHouseholdSizeDescription => 'Jūsų namų ūkio žmonių skaičius.';
+  String get settingHouseholdSizeDescription =>
+      'Jūsų namų ūkio žmonių skaičius.';
 
   @override
   String get settingLanguageMode => 'Kalba';
@@ -3257,7 +3510,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get settingObjectTypeHouse => 'Namas';
 
   @override
-  String get settingShowCounterReadingsChart => 'Rodyti skaitiklio rodmenų diagramą';
+  String get settingShowCounterReadingsChart =>
+      'Rodyti skaitiklio rodmenų diagramą';
 
   @override
   String get settingShowHeatmap => 'Rodyti šilumos žemėlapį';
@@ -3296,6 +3550,14 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get settingYearlyResetOn => 'įjungta';
 
   @override
+  String get automaticVolumeConversion =>
+      'Automatiškai perjungti tarp litrų ir kubinių metrų';
+
+  @override
+  String get automaticVolumeConversionObjectScope =>
+      'Tai taikoma visam šiam namui.';
+
+  @override
   String get settings => 'Nustatymai';
 
   @override
@@ -3305,10 +3567,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get settingsOther => 'Kiti nustatymai';
 
   @override
-  String get settingsShowStromGedacht => 'Ar turėtų būti rodomi StromGedacht patarimai apie elektros tinklą?';
+  String get settingsShowStromGedacht =>
+      'Ar turėtų būti rodomi StromGedacht patarimai apie elektros tinklą?';
 
   @override
-  String get settingsShowTabNewsDetailed => 'Ar turėtų būti matomas skirtukas Naujienos / patarimai?';
+  String get settingsShowTabNewsDetailed =>
+      'Ar turėtų būti matomas skirtukas Naujienos / patarimai?';
 
   @override
   String get showAllYears => 'Rodyti visus metus';
@@ -3333,20 +3597,24 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get smartMeterCountersTitle => 'Radijo vandens skaitikliai';
 
   @override
-  String get smartMeterErrorNoData => 'Deja, nėra duomenų, kuriuos programa galėtų rodyti.';
+  String get smartMeterErrorNoData =>
+      'Deja, nėra duomenų, kuriuos programa galėtų rodyti.';
 
   @override
-  String get smartMeterMisconfiguredWidgetCardButton => 'Nustatykite išmanųjį skaitiklį';
+  String get smartMeterMisconfiguredWidgetCardButton =>
+      'Nustatykite išmanųjį skaitiklį';
 
   @override
-  String get smartMeterMisconfiguredWidgetCardTitle => 'Teisingai nustatykite išmanųjį skaitiklį.';
+  String get smartMeterMisconfiguredWidgetCardTitle =>
+      'Teisingai nustatykite išmanųjį skaitiklį.';
 
   @override
   String get smartMeterNotificationAuthenticationRequired =>
       'Norėdami gauti pranešimus apie netikėtą suvartojimą, turite būti prisijungę.';
 
   @override
-  String get smartMeterObtainDataAutomatically => 'Gaukite duomenis automatiškai';
+  String get smartMeterObtainDataAutomatically =>
+      'Gaukite duomenis automatiškai';
 
   @override
   String get smartMeterProviderPowerfox => 'Powerfox';
@@ -3358,19 +3626,23 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get smartMeterProviderUndefined => 'Nenustatyta';
 
   @override
-  String get smartMeterReadingsSyncFailed => 'Nepavyko sinchronizuoti išmaniojo skaitiklio';
+  String get smartMeterReadingsSyncFailed =>
+      'Nepavyko sinchronizuoti išmaniojo skaitiklio';
 
   @override
   String get smartMeterServiceProvider => 'Paslaugų teikėjas';
 
   @override
-  String get smartMeterSettingsScreenSyncButton => 'Sinchronizuoti suvartojimo duomenis';
+  String get smartMeterSettingsScreenSyncButton =>
+      'Sinchronizuoti suvartojimo duomenis';
 
   @override
   String get smartMeterSettingsScreenSyncingDialogError => 'Klaida';
 
   @override
-  String smartMeterSettingsScreenSyncingDialogErrorMessage(Object errorMessage) {
+  String smartMeterSettingsScreenSyncingDialogErrorMessage(
+    Object errorMessage,
+  ) {
     return 'Sinchronizuojant įvyko ši klaida: $errorMessage';
   }
 
@@ -3381,7 +3653,9 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get smartMeterSettingsScreenSyncingDialogHeader => 'Sinchronizuojama';
 
   @override
-  String smartMeterSettingsScreenSyncingDialogProgress(Object progressInPercent) {
+  String smartMeterSettingsScreenSyncingDialogProgress(
+    Object progressInPercent,
+  ) {
     return 'Pažanga: $progressInPercent %';
   }
 
@@ -3412,7 +3686,9 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String smartmeterInfocodeBannerTextInfocodeRohrbruchPoolVorhanden(Object smartmeterId) {
+  String smartmeterInfocodeBannerTextInfocodeRohrbruchPoolVorhanden(
+    Object smartmeterId,
+  ) {
     return 'Jūsų vandens skaitiklis $smartmeterId aptiko neįprastai didelį vandens suvartojimą, o tai gali reikšti vamzdžio plyšimą arba baseino prisipildymą. Patikrinkite, ar jūsų buityje nėra didelių nuotėkių ar lūžių.';
   }
 
@@ -3460,7 +3736,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Sutinku, kad mano pašto kodas (jei nurodytas) būtų perduotas TransnetBW, kad būtų galima gauti StromGedacht pranešimus.';
 
   @override
-  String get subscribeToSmartMeterInfocodeEvents => 'Norėčiau būti pranešta apie netikėtą vartojimą';
+  String get subscribeToSmartMeterInfocodeEvents =>
+      'Norėčiau būti pranešta apie netikėtą vartojimą';
 
   @override
   String get supplementaryPayment => 'Papildomas mokėjimas';
@@ -3475,7 +3752,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get supportGivePraise => 'Pagirkite';
 
   @override
-  String get supportGivePraiseLong => 'Ar jums patinka programa? Ačiū! Skleiskite žinią!';
+  String get supportGivePraiseLong =>
+      'Ar jums patinka programa? Ačiū! Skleiskite žinią!';
 
   @override
   String supportGivePraiseRating(String store) {
@@ -3490,7 +3768,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get supportMakeSuggestion => 'Pasiūlykit ką nors';
 
   @override
-  String get supportMakeSuggestionLong => 'Programa veikia iš naudotojų pasiūlymų. Ar turite pasiūlymą?';
+  String get supportMakeSuggestionLong =>
+      'Programa veikia iš naudotojų pasiūlymų. Ar turite pasiūlymą?';
 
   @override
   String get supportQuestion => 'Užduokite klausimą';
@@ -3499,10 +3778,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get supportQuestionBox => 'Kaip galiu tau padėti?';
 
   @override
-  String get supportQuestionLong => 'Kaip tai veikia? Ar tai apskritai įmanoma? Štai atsakymai.';
+  String get supportQuestionLong =>
+      'Kaip tai veikia? Ar tai apskritai įmanoma? Štai atsakymai.';
 
   @override
-  String get supportQuestionNotFound => 'Jūsų klausimas nebuvo atsakytas? mielai padėčiau.';
+  String get supportQuestionNotFound =>
+      'Jūsų klausimas nebuvo atsakytas? mielai padėčiau.';
 
   @override
   String get supportRecommend =>
@@ -3512,17 +3793,20 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get supportReportBug => 'Pranešti apie klaidą el. paštu';
 
   @override
-  String get supportReportBugAffectedPages => 'Kuriuose puslapiuose atsiranda klaida? (jei taikoma)';
+  String get supportReportBugAffectedPages =>
+      'Kuriuose puslapiuose atsiranda klaida? (jei taikoma)';
 
   @override
   String get supportReportBugLong =>
       'Puiki programėlė! Bet žinoma, viskas gali suklysti. Jei pranešate apie klaidas, patobulinsite programą.';
 
   @override
-  String get supportReportBugScreenshotsPlease => 'Paštu pridėkite ekrano kopiją, pageidautina su klaidos žymėjimu.';
+  String get supportReportBugScreenshotsPlease =>
+      'Paštu pridėkite ekrano kopiją, pageidautina su klaidos žymėjimu.';
 
   @override
-  String get supportReportBugTextIs => 'Prašome trumpai apibūdinti dabartinį neteisingą elgesį, t. y. pačią klaidą.';
+  String get supportReportBugTextIs =>
+      'Prašome trumpai apibūdinti dabartinį neteisingą elgesį, t. y. pačią klaidą.';
 
   @override
   String get supportReportBugTextShould =>
@@ -3550,10 +3834,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Po pakeitimo jūsų duomenys automatiškai įkeliami į „Google“ diską. Naujesni duomenys iš debesies perrašo vietinius duomenis tik spustelėjus objektą. Naudojama ši Google paskyra:';
 
   @override
-  String get syncObjectIsLocked => 'Objekto duomenys atnaujinami ir per šį laiką jų redaguoti negalima.';
+  String get syncObjectIsLocked =>
+      'Objekto duomenys atnaujinami ir per šį laiką jų redaguoti negalima.';
 
   @override
-  String get syncShareWithOthersNotInWeb => 'Suteikti prieigą šiuo metu galima tik naudojant programą.';
+  String get syncShareWithOthersNotInWeb =>
+      'Suteikti prieigą šiuo metu galima tik naudojant programą.';
 
   @override
   String get syncShareWithOthersSubtitle =>
@@ -3563,13 +3849,16 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get syncShareWithOthersTitle => 'Bendrinti su kitais?';
 
   @override
-  String get syncStatusFailedLong => 'Nepavyko sinchronizuoti, redaguojate patys';
+  String get syncStatusFailedLong =>
+      'Nepavyko sinchronizuoti, redaguojate patys';
 
   @override
-  String get syncStatusFailedLongNoAutoSync => 'Nepavyko sinchronizuoti, redaguojate patys';
+  String get syncStatusFailedLongNoAutoSync =>
+      'Nepavyko sinchronizuoti, redaguojate patys';
 
   @override
-  String get syncStatusSyncRemoteHasLatest => 'Debesyje esantis failas yra naujesnis nei vietinis failas';
+  String get syncStatusSyncRemoteHasLatest =>
+      'Debesyje esantis failas yra naujesnis nei vietinis failas';
 
   @override
   String get syncWithGoogleDriveDescription =>
@@ -3591,13 +3880,16 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get taxRate => 'Mokesčio tarifas';
 
   @override
-  String get teaserPurchaseRenewableEnergies => 'Atsinaujinančios energijos skaitikliai reikalauja Premium.';
+  String get teaserPurchaseRenewableEnergies =>
+      'Atsinaujinančios energijos skaitikliai reikalauja Premium.';
 
   @override
-  String get teaserPurchaseVirtualCounter => 'Pridėkite virtualius skaitiklius naudodami „Premium“.';
+  String get teaserPurchaseVirtualCounter =>
+      'Pridėkite virtualius skaitiklius naudodami „Premium“.';
 
   @override
-  String get teaserPurchaseWaterExtractionCounter => 'Atrakinkite vandens ištraukimo skaitiklius naudodami Premium.';
+  String get teaserPurchaseWaterExtractionCounter =>
+      'Atrakinkite vandens ištraukimo skaitiklius naudodami Premium.';
 
   @override
   String termsOfUsageBlock1(String contact) {
@@ -3605,7 +3897,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String get termsOfUsageBlock1Title => 'Bendrosios programėlės naudojimo sąlygos';
+  String get termsOfUsageBlock1Title =>
+      'Bendrosios programėlės naudojimo sąlygos';
 
   @override
   String get termsOfUsageBlock2 =>
@@ -3653,7 +3946,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get tibberAccessToken => 'Prieigos prieigos raktas';
 
   @override
-  String get tibberActionSaveAuthorizationSettings => 'Išsaugokite autorizacijos nustatymus';
+  String get tibberActionSaveAuthorizationSettings =>
+      'Išsaugokite autorizacijos nustatymus';
 
   @override
   String get tibberBasicAuth => 'Pagrindinis Auth';
@@ -3675,13 +3969,15 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Stebėkite savo suvartojimą realiu laiku ir atraskite paslėptus energijos nešiklius.';
 
   @override
-  String get tibberConsentScreenBenefit1Title => 'Peržiūrėkite savo elektros energijos suvartojimą';
+  String get tibberConsentScreenBenefit1Title =>
+      'Peržiūrėkite savo elektros energijos suvartojimą';
 
   @override
   String get tibberConsentScreenConfigureLaterButton => 'Nustatykite vėliau';
 
   @override
-  String get tibberConsentScreenConfigureNowButton => 'Dabar nustatykite „Tibber Pulse“.';
+  String get tibberConsentScreenConfigureNowButton =>
+      'Dabar nustatykite „Tibber Pulse“.';
 
   @override
   String get tibberConsentScreenDescription =>
@@ -3692,16 +3988,20 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Valandinis suvartojimas nuo kovo 1 d. bus anonimizuotas ir įtrauktas į Goethe tyrimą.';
 
   @override
-  String get tibberConsentScreenGoetheStudyBenefit1Title => 'Ar norėtumėte dalyvauti Goethe tyrime?';
+  String get tibberConsentScreenGoetheStudyBenefit1Title =>
+      'Ar norėtumėte dalyvauti Goethe tyrime?';
 
   @override
-  String get tibberConsentScreenGoetheStudyParticipationConsentToggle => 'Taip, aš noriu dalyvauti Goethe\'s tyrime';
+  String get tibberConsentScreenGoetheStudyParticipationConsentToggle =>
+      'Taip, aš noriu dalyvauti Goethe\'s tyrime';
 
   @override
-  String get tibberConsentScreenGoetheStudySectionHeader => 'Dalyvavimas tyrimo projekte';
+  String get tibberConsentScreenGoetheStudySectionHeader =>
+      'Dalyvavimas tyrimo projekte';
 
   @override
-  String get tibberConsentScreenHeader => 'Nauja funkcija: „Tibber Pulse“ suvartojimo duomenys';
+  String get tibberConsentScreenHeader =>
+      'Nauja funkcija: „Tibber Pulse“ suvartojimo duomenys';
 
   @override
   String get tibberConsentScreenStoreLink => 'Visit Tibber Store';
@@ -3717,12 +4017,18 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String tibberConsumptionEntryViewTimeSpan24Hours(Object date, Object startTime) {
+  String tibberConsumptionEntryViewTimeSpan24Hours(
+    Object date,
+    Object startTime,
+  ) {
     return '24 valandos nuo $startTime per $date';
   }
 
   @override
-  String tibberConsumptionEntryViewTimeSpanDefault(Object endDate, Object startTime) {
+  String tibberConsumptionEntryViewTimeSpanDefault(
+    Object endDate,
+    Object startTime,
+  ) {
     return 'Nuo: $startTime iki $endDate';
   }
 
@@ -3737,7 +4043,10 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String tibberConsumptionEntryViewTimeSpanOneHour(Object date, Object startTime) {
+  String tibberConsumptionEntryViewTimeSpanOneHour(
+    Object date,
+    Object startTime,
+  ) {
     return 'Viena valanda nuo $startTime per $date';
   }
 
@@ -3755,7 +4064,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get tibberEnterAccessToken => 'Įveskite prieigos raktą';
 
   @override
-  String get tibberErrorAccessTokenInvalid => 'Panašu, kad prieigos raktas netinkamas';
+  String get tibberErrorAccessTokenInvalid =>
+      'Panašu, kad prieigos raktas netinkamas';
 
   @override
   String get tibberErrorConnectivityShowCacheInstead =>
@@ -3773,7 +4083,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Viršytas Tibber API greičio limitas. Prieš bandydami dar kartą palaukite bent 5 minutes.';
 
   @override
-  String get tibberErrorSmartMeterMisconfigured => 'Panašu, kad išmanusis skaitiklis sukonfigūruotas netinkamai.';
+  String get tibberErrorSmartMeterMisconfigured =>
+      'Panašu, kad išmanusis skaitiklis sukonfigūruotas netinkamai.';
 
   @override
   String tibberErrorUndefined(Object error) {
@@ -3793,25 +4104,31 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Šiuose namuose nepalaikomi tiesioginiai matavimai arba istoriniai suvartojimo duomenys. Pasirinkite kitą namą.';
 
   @override
-  String get tibberLiveMeasurementCounterCardViewFooter => 'Tiesioginis matavimas';
+  String get tibberLiveMeasurementCounterCardViewFooter =>
+      'Tiesioginis matavimas';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedConsumption => 'Bendras suvartojimas (nuo vidurnakčio)';
+  String get tibberLiveMeasurementWidgetAccumulatedConsumption =>
+      'Bendras suvartojimas (nuo vidurnakčio)';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedConsumptionLastHour => 'Vartojimas (paskutinė valanda)';
+  String get tibberLiveMeasurementWidgetAccumulatedConsumptionLastHour =>
+      'Vartojimas (paskutinė valanda)';
 
   @override
   String get tibberLiveMeasurementWidgetAccumulatedCost => 'Sukauptos išlaidos';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedProduction => 'Visa produkcija (nuo vidurnakčio)';
+  String get tibberLiveMeasurementWidgetAccumulatedProduction =>
+      'Visa produkcija (nuo vidurnakčio)';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedProductionLastHour => 'Gamyba (praėjusią valandą)';
+  String get tibberLiveMeasurementWidgetAccumulatedProductionLastHour =>
+      'Gamyba (praėjusią valandą)';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedReward => 'Sukauptas atlygis';
+  String get tibberLiveMeasurementWidgetAccumulatedReward =>
+      'Sukauptas atlygis';
 
   @override
   String get tibberLiveMeasurementWidgetAveragePower => 'Vidutinė galia';
@@ -3826,10 +4143,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get tibberLiveMeasurementWidgetCurrentL3 => 'Dabartinė (L3)';
 
   @override
-  String get tibberLiveMeasurementWidgetLastMeterConsumption => 'Skaitiklio rodmenys (sunaudojimas)';
+  String get tibberLiveMeasurementWidgetLastMeterConsumption =>
+      'Skaitiklio rodmenys (sunaudojimas)';
 
   @override
-  String get tibberLiveMeasurementWidgetLastMeterProduction => 'Skaitiklio rodmenys (gamyba)';
+  String get tibberLiveMeasurementWidgetLastMeterProduction =>
+      'Skaitiklio rodmenys (gamyba)';
 
   @override
   String get tibberLiveMeasurementWidgetMaxPower => 'Maksimali galia';
@@ -3873,20 +4192,24 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get tibberLiveMeasurementWidgetVoltagePhase3 => 'Įtampa (3 fazė)';
 
   @override
-  String get tibberLiveMeasurementsWidgetConnecting => 'Prisijungiama prie Tibber Pulse...';
+  String get tibberLiveMeasurementsWidgetConnecting =>
+      'Prisijungiama prie Tibber Pulse...';
 
   @override
   String get tibberLiveMeasurementsWidgetError =>
       'Prisijungiant prie „Tibber Pulse“ įvyko klaida. Patikrinkite prieigos raktą ir interneto ryšį.';
 
   @override
-  String get tibberLiveMeasurementsWidgetNotSupported => 'Tiesioginiai matavimai šiame namuose nepalaikomi.';
+  String get tibberLiveMeasurementsWidgetNotSupported =>
+      'Tiesioginiai matavimai šiame namuose nepalaikomi.';
 
   @override
-  String get tibberMessageAccessTokenUpdated => 'Prieigos prieigos raktas sėkmingai atnaujintas';
+  String get tibberMessageAccessTokenUpdated =>
+      'Prieigos prieigos raktas sėkmingai atnaujintas';
 
   @override
-  String get tibberStatusWidgetTibberSubscriptionStatus => '„Tibber“ prenumeratos būsena';
+  String get tibberStatusWidgetTibberSubscriptionStatus =>
+      '„Tibber“ prenumeratos būsena';
 
   @override
   String get tibberStatusWidgetTitle => 'Talpyklos valdymas';
@@ -3901,7 +4224,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get tibberSubscriptionStatusLoading => 'įkeliama...';
 
   @override
-  String get tibberWhereIsMyAccessToken => 'Kur galiu rasti savo „prieigos prieigos raktą“?';
+  String get tibberWhereIsMyAccessToken =>
+      'Kur galiu rasti savo „prieigos prieigos raktą“?';
 
   @override
   String get timeBefore => 'Prieš';
@@ -4079,7 +4403,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
 
   @override
   String unitHoursLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'Valandos (h)', one: 'Valanda');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Valandos (h)',
+      one: 'Valanda',
+    );
     return '$_temp0';
   }
 
@@ -4102,7 +4431,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
 
   @override
   String unitKgLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'Kilogramai (kg)', one: 'Kilogramas (kg)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Kilogramai (kg)',
+      one: 'Kilogramas (kg)',
+    );
     return '$_temp0';
   }
 
@@ -4114,7 +4448,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
 
   @override
   String unitLitersLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'Litrai (ℓ)', one: 'Litras (ℓ)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Litrai (ℓ)',
+      one: 'Litras (ℓ)',
+    );
     return '$_temp0';
   }
 
@@ -4146,7 +4485,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
 
   @override
   String unitNoneFormatted(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'vienetų', one: 'vienetas');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'vienetų',
+      one: 'vienetas',
+    );
     return '$_temp0';
   }
 
@@ -4182,7 +4526,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get appUpdateRequiredTitle => 'Reikia atnaujinti';
 
   @override
-  String get appUpdateRequiredMessage => 'Atnaujinkite EHW+, kad galėtumėte toliau naudotis programa.';
+  String get appUpdateRequiredMessage =>
+      'Atnaujinkite EHW+, kad galėtumėte toliau naudotis programa.';
 
   @override
   String get appUpdateRequiredOpenStore => 'Atnaujinkite dabar';
@@ -4201,7 +4546,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get useDismissibleSettings => 'Ištrinkite braukdami gestu';
 
   @override
-  String get useDismissibleSettingsDetailed => 'Skaitiklius, sutartis ir kt. galima ištrinti braukiant į šoną';
+  String get useDismissibleSettingsDetailed =>
+      'Skaitiklius, sutartis ir kt. galima ištrinti braukiant į šoną';
 
   @override
   String get usedForPaymentsRepayments => 'Bazinė kaina ir premija';
@@ -4228,7 +4574,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get virtualCounterMasterCounter => 'Meistras matuoklis';
 
   @override
-  String get virtualCounterMasterCounterAttach => 'Pasirinkite pagrindinį matuoklį';
+  String get virtualCounterMasterCounterAttach =>
+      'Pasirinkite pagrindinį matuoklį';
 
   @override
   String get virtualCounterMasterCounterDescription =>
@@ -4277,7 +4624,10 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
 
   @override
   String warningReadingBiggerThanOldValue(String isOilCounter) {
-    String _temp0 = intl.Intl.selectLogic(isOilCounter, {'true': ' Ar papildėte baką?', 'other': ''});
+    String _temp0 = intl.Intl.selectLogic(isOilCounter, {
+      'true': ' Ar papildėte baką?',
+      'other': '',
+    });
     return 'Nauja vertė yra didesnė nei ankstesnis skaitiklio rodmuo.$_temp0';
   }
 
@@ -4286,20 +4636,30 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Nauja vertė yra didesnė nei ankstesnis skaitiklio rodmuo. Ar užpildėte baką?';
 
   @override
-  String warningReadingOutdatedForYearlyResetCounter(String deviceTypeName, String lastYear, String roomNamePart) {
+  String warningReadingOutdatedForYearlyResetCounter(
+    String deviceTypeName,
+    String lastYear,
+    String roomNamePart,
+  ) {
     return 'Nėra galutinio $lastYear metų $deviceTypeName $roomNamePart skaitiklio rodmens. Tai būtina norint teisingai apskaičiuoti bendrą metinį suvartojimą.';
   }
 
   @override
-  String warningReadingOutdatedFrequency(String deviceTypeName, String outdatedSinceText, String whenNotifyDateText) {
+  String warningReadingOutdatedFrequency(
+    String deviceTypeName,
+    String outdatedSinceText,
+    String whenNotifyDateText,
+  ) {
     return 'Naujausi $deviceTypeName skaitiklio duomenys yra pasenę $outdatedSinceText. $whenNotifyDateText';
   }
 
   @override
-  String get warningReadingSeemsTooBig => 'Nauja vertė yra gana didelė. Ar teisingai skaitote?';
+  String get warningReadingSeemsTooBig =>
+      'Nauja vertė yra gana didelė. Ar teisingai skaitote?';
 
   @override
-  String get warningReadingSeemsTooSmall => 'Nauja vertė yra gana maža. Ar perskaityta teisingai?';
+  String get warningReadingSeemsTooSmall =>
+      'Nauja vertė yra gana maža. Ar perskaityta teisingai?';
 
   @override
   String get warningReadingSmallerThanOldValue2 =>
@@ -4316,7 +4676,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get waterConsumption => 'Vandens suvartojimas';
 
   @override
-  String get waterExtractionMinimumLevelLower => 'Išskaitymas vyksta, nes suvartojimas yra mažesnis už ribą.';
+  String get waterExtractionMinimumLevelLower =>
+      'Išskaitymas vyksta, nes suvartojimas yra mažesnis už ribą.';
 
   @override
   String waterMeterEventsInformation(num count, String waterSupplier) {
@@ -4347,7 +4708,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Sukurkite \"EHW+\" paskyrą arba prisijunkite, kad galėtumėte tęsti.';
 
   @override
-  String get waterSupplierHint => 'Jūsų vietinis vandens tiekėjas, pvz., Stadtwerke Musterstadt';
+  String get waterSupplierHint =>
+      'Jūsų vietinis vandens tiekėjas, pvz., Stadtwerke Musterstadt';
 
   @override
   String get waterSupplierReauthenticationRequired =>
@@ -4362,10 +4724,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Jūsų prašymas suteikti prieigą buvo patvirtintas. Dabar užbaigite nustatymus!';
 
   @override
-  String get watersupplierAccessRequestDenied => 'Jūsų prieigos užklausa buvo atmesta. Galite ištrinti šį matuoklį.';
+  String get watersupplierAccessRequestDenied =>
+      'Jūsų prieigos užklausa buvo atmesta. Galite ištrinti šį matuoklį.';
 
   @override
-  String get watersupplierAccessRequestPending => 'Jūsų prieigos prašymas vis dar nagrinėjamas. Būkite kantrūs.';
+  String get watersupplierAccessRequestPending =>
+      'Jūsų prieigos prašymas vis dar nagrinėjamas. Būkite kantrūs.';
 
   @override
   String get watersupplierAccessRequestPostponed =>
@@ -4376,10 +4740,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Ar esate vandens tiekėjo aptarnaujamoje teritorijoje esančio nekilnojamojo turto savininkas ir norėtumėte turėti prieigą prie radijo skaitiklių rodmenų?';
 
   @override
-  String get watersupplierAccessRequestQ2 => 'Ar jau paprašėte prieigos? Tada turite sukurti EHW+ vartotojo paskyrą.';
+  String get watersupplierAccessRequestQ2 =>
+      'Ar jau paprašėte prieigos? Tada turite sukurti EHW+ vartotojo paskyrą.';
 
   @override
-  String get watersupplierAccessRequestQ3 => 'Ar jau paprašėte prieigos ir gavote QR kodą?';
+  String get watersupplierAccessRequestQ3 =>
+      'Ar jau paprašėte prieigos ir gavote QR kodą?';
 
   @override
   String get watersupplierAccessRequestQ4 =>
@@ -4394,7 +4760,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Tu nepraleisi! Dar kartą įveskite tris paskutinius skaitiklio ID skaitmenis!';
 
   @override
-  String get watersupplierMeterIdValidationStep => 'Mes tikriname jūsų skaitiklio ID.';
+  String get watersupplierMeterIdValidationStep =>
+      'Mes tikriname jūsų skaitiklio ID.';
 
   @override
   String get watersupplierNoAccess => 'Nebeturite leidimo gauti duomenų.';
@@ -4407,17 +4774,20 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get watersupplierOpenReminderSettings => 'Atidarykite nustatymus';
 
   @override
-  String get watersupplierRadioMeterDefaultName => 'Radijo šalto vandens skaitiklis';
+  String get watersupplierRadioMeterDefaultName =>
+      'Radijo šalto vandens skaitiklis';
 
   @override
   String get watersupplierScanQrCodeApprovalInProgress =>
       'Dabar autorizuojame jūsų paskyrą, kad ateityje galėtumėte pasiekti radijo skaitiklio rodmenis.';
 
   @override
-  String get watersupplierScanQrCodeCommand => 'Nuskaitykite kairįjį QR kodą (aktyvinimo kodą)!';
+  String get watersupplierScanQrCodeCommand =>
+      'Nuskaitykite kairįjį QR kodą (aktyvinimo kodą)!';
 
   @override
-  String get watersupplierScanQrCodeOffboardingSuccessful => 'Prieiga prie radijo vandens skaitiklio buvo atšaukta.';
+  String get watersupplierScanQrCodeOffboardingSuccessful =>
+      'Prieiga prie radijo vandens skaitiklio buvo atšaukta.';
 
   @override
   String get watersupplierScanQrCodeScanSuccessful =>
@@ -4435,7 +4805,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Taip! Jūsų radijo vandens skaitiklis „Cold Water“ tipo sėkmingai pridėtas. Jį galite rasti tarp kitų skaitiklių.';
 
   @override
-  String get watersupplierScanQrCodeValidation => 'Aptiktas QR kodas, patvirtinkime jį.';
+  String get watersupplierScanQrCodeValidation =>
+      'Aptiktas QR kodas, patvirtinkime jį.';
 
   @override
   String get watersupplierScanQrCodeValidationFailed =>
@@ -4450,13 +4821,16 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Vietoj aktyvinimo kodo nuskaitėte atšaukimo kodą. Bandykite dar kartą!';
 
   @override
-  String get watersupplierScanRevokeQrCodeCommand => 'Nuskaitykite tinkamą QR kodą (atšaukkite kodą)!';
+  String get watersupplierScanRevokeQrCodeCommand =>
+      'Nuskaitykite tinkamą QR kodą (atšaukkite kodą)!';
 
   @override
-  String get watersupplierUnlinkRadioMeterButtonDelete => 'Ištrinti radijo matuoklį';
+  String get watersupplierUnlinkRadioMeterButtonDelete =>
+      'Ištrinti radijo matuoklį';
 
   @override
-  String get watersupplierUnlinkRadioMeterButtonRevoke => 'Nuskaitykite atšaukimo kodą';
+  String get watersupplierUnlinkRadioMeterButtonRevoke =>
+      'Nuskaitykite atšaukimo kodą';
 
   @override
   String get watersupplierUnlinkRadioMeterDescription1 =>
@@ -4467,10 +4841,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Ar nebenorite prieiti prie radijo skaitiklio duomenų? Atkreipkite dėmesį: kai atšaukimo kodas nuskaitomas, aktyvinimo kodas tampa negaliojantis. Bet kuri vartotojo paskyra, kuri naudojo aktyvinimo kodą, neteks prieigos.';
 
   @override
-  String get watersupplierUnlinkRadioMeterFailure => 'Radijo matuoklio nepavyko ištrinti. Prašome pabandyti vėliau.';
+  String get watersupplierUnlinkRadioMeterFailure =>
+      'Radijo matuoklio nepavyko ištrinti. Prašome pabandyti vėliau.';
 
   @override
-  String get watersupplierUnlinkRadioMeterTitle => 'Nutraukti radijo skaitiklio prieigą';
+  String get watersupplierUnlinkRadioMeterTitle =>
+      'Nutraukti radijo skaitiklio prieigą';
 
   @override
   String get watersupplierUnlinkRadioMeterAccessRequestDescription =>
@@ -4487,7 +4863,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'WV skaitiklio numerį rasite savo radijo vandens skaitiklio dangčio vidinėje pusėje, sveikinimo laiške arba metinėje ataskaitoje.';
 
   @override
-  String get accessRequestFlowMissingAccountData => 'Jūsų paskyroje nėra nurodyto el. pašto adreso.';
+  String get accessRequestFlowMissingAccountData =>
+      'Jūsų paskyroje nėra nurodyto el. pašto adreso.';
 
   @override
   String get accessRequestFlowMissingInput =>
@@ -4504,7 +4881,11 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String accessRequestFlowDigitRangeInput(String value, int minDigits, int maxDigits) {
+  String accessRequestFlowDigitRangeInput(
+    String value,
+    int minDigits,
+    int maxDigits,
+  ) {
     return 'Įveskite „$value“ su „$minDigits“ iki „$maxDigits“ skaitmenų.';
   }
 
@@ -4522,7 +4903,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Įveskite bent 7 skaitmenų skaitiklio numerį ir savo kliento numerį.';
 
   @override
-  String get accessRequestFlowRegularMeterIdWarning => 'Įveskite bent 7 skaitmenų skaitiklio numerį.';
+  String get accessRequestFlowRegularMeterIdWarning =>
+      'Įveskite bent 7 skaitmenų skaitiklio numerį.';
 
   @override
   String get accessRequestFlowSuccess => 'Prieigos prašymas sukurtas.';
@@ -4537,16 +4919,19 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Šie skaitikliai yra patvirtinti jūsų sąskaitai. Trūkstamus skaitiklius galima vėl pridėti prie šio objekto.';
 
   @override
-  String get accessRequestFlowAuthorizedMetersEmpty => 'Jūsų sąskaitoje nerasta jokių patvirtintų skaitiklių.';
+  String get accessRequestFlowAuthorizedMetersEmpty =>
+      'Jūsų sąskaitoje nerasta jokių patvirtintų skaitiklių.';
 
   @override
-  String get accessRequestFlowAuthorizedMetersLoadFailed => 'Nepavyko įkelti patvirtintų skaitiklių.';
+  String get accessRequestFlowAuthorizedMetersLoadFailed =>
+      'Nepavyko įkelti patvirtintų skaitiklių.';
 
   @override
   String get accessRequestFlowAuthorizedMetersRestore => 'Atkurti skaitiklį';
 
   @override
-  String get accessRequestFlowAuthorizedMetersRestoreFailed => 'Matuoklio atkurti nepavyko.';
+  String get accessRequestFlowAuthorizedMetersRestoreFailed =>
+      'Matuoklio atkurti nepavyko.';
 
   @override
   String get accessRequestFlowAuthorizedMetersStatusAdded => 'Pridėta';
@@ -4555,14 +4940,16 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get accessRequestFlowAuthorizedMetersStatusMissing => 'Neįtraukta';
 
   @override
-  String get accessRequestFlowAuthorizedMetersStepButton => 'Patikrinkite skaitiklius';
+  String get accessRequestFlowAuthorizedMetersStepButton =>
+      'Patikrinkite skaitiklius';
 
   @override
   String get accessRequestFlowAuthorizedMetersStepDescription =>
       'Patikrinkite, prie kokių skaitiklių jūsų paskyra turi prieigą, ir pridėkite trūkstamus skaitiklius atgal prie šio objekto.';
 
   @override
-  String get accessRequestFlowAuthorizedMetersStepTitle => 'Patikrinkite skaitiklius';
+  String get accessRequestFlowAuthorizedMetersStepTitle =>
+      'Patikrinkite skaitiklius';
 
   @override
   String get accessRequestFlowAuthorizedMetersTitle => 'Metrai';
@@ -4599,7 +4986,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String get zipCodeValidationOnlyNumbers => 'Galiojantį pašto kodą sudaro tik skaičiai';
+  String get zipCodeValidationOnlyNumbers =>
+      'Galiojantį pašto kodą sudaro tik skaičiai';
 
   @override
   String get changelogEmpty => 'Išleidimo pastabų nėra.';
@@ -4632,16 +5020,19 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'EHW+ Ši programa sinchronizuoja jūsų objektus naudodama debesų technologiją. Prisijunkite, pasirinkite iki 2 objektų ir čia tvarkykite jų būseną bei sujungimus.';
 
   @override
-  String get ehwPlusSyncUseAsPrimary => 'Sinchronizavimui naudokite „EHW+“ debesį';
+  String get ehwPlusSyncUseAsPrimary =>
+      'Sinchronizavimui naudokite „EHW+“ debesį';
 
   @override
   String get ehwPlusSyncIsPrimary => 'EHW+ „Cloud“ – tai jūsų sinchronizacija.';
 
   @override
-  String get ehwPlusSyncActivated => 'EHW+ „Cloud“ dabar yra jūsų sinchronizavimo priemonė.';
+  String get ehwPlusSyncActivated =>
+      'EHW+ „Cloud“ dabar yra jūsų sinchronizavimo priemonė.';
 
   @override
-  String get ehwPlusSyncActivateFailed => 'Nepavyko įjungti „EHW+“ sinchronizavimo su debesimi.';
+  String get ehwPlusSyncActivateFailed =>
+      'Nepavyko įjungti „EHW+“ sinchronizavimo su debesimi.';
 
   @override
   String get ehwPlusSyncHubIntro =>
@@ -4671,16 +5062,19 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Pasirinkite vieną iš aukščiau pateiktų objektų, kad galėtumėte peržiūrėti debesies būklę, istoriją ir susijungimus.';
 
   @override
-  String get ehwPlusSyncCloudStatusLoading => 'Įkeliama „EHW+“ debesies būsena…';
+  String get ehwPlusSyncCloudStatusLoading =>
+      'Įkeliama „EHW+“ debesies būsena…';
 
   @override
   String get ehwPlusSyncCloudStatusMissing => 'Debesyje dar nėra kopijos.';
 
   @override
-  String get ehwPlusSyncCloudStatusUnavailable => 'Nepavyko įkelti „EHW+“ debesies būsenos.';
+  String get ehwPlusSyncCloudStatusUnavailable =>
+      'Nepavyko įkelti „EHW+“ debesies būsenos.';
 
   @override
-  String get ehwPlusSyncSyncingSelection => 'Sinchronizuojamas šis objektas su „EHW+“ debesimi…';
+  String get ehwPlusSyncSyncingSelection =>
+      'Sinchronizuojamas šis objektas su „EHW+“ debesimi…';
 
   @override
   String get ehwPlusSyncConflictsHeader => 'Konfliktai';
@@ -4746,28 +5140,33 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String get ehwPlusSyncOutcomeDropLocal => 'Pašalinkite šį elementą, kad jis atitiktų debesį.';
+  String get ehwPlusSyncOutcomeDropLocal =>
+      'Pašalinkite šį elementą, kad jis atitiktų debesį.';
 
   @override
   String get ehwPlusSyncStatusCreated => 'Sukurta debesyje';
 
   @override
-  String get ehwPlusSyncStatusFastForward => 'Įkeltas (greitasis peržiūros režimas)';
+  String get ehwPlusSyncStatusFastForward =>
+      'Įkeltas (greitasis peržiūros režimas)';
 
   @override
-  String get ehwPlusSyncStatusUpdateRequired => 'Serveryje yra naujesni duomenys';
+  String get ehwPlusSyncStatusUpdateRequired =>
+      'Serveryje yra naujesni duomenys';
 
   @override
   String get ehwPlusSyncStatusMerged => 'Sujungta su serveriu';
 
   @override
-  String get ehwPlusSyncStatusConflict => 'Konfliktas — sprendimas pateikiamas žemiau';
+  String get ehwPlusSyncStatusConflict =>
+      'Konfliktas — sprendimas pateikiamas žemiau';
 
   @override
   String get syncProviderActive => '„Active Sync“ paslaugų teikėjas';
 
   @override
-  String get syncProviderNoneActive => 'Sinchronizavimas nepasirinktas. Pasirinkite vieną iš žemiau pateiktų metodų.';
+  String get syncProviderNoneActive =>
+      'Sinchronizavimas nepasirinktas. Pasirinkite vieną iš žemiau pateiktų metodų.';
 
   @override
   String get syncTurnOff => 'Išjungti sinchronizavimą';
@@ -4805,7 +5204,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get syncProviderSegmentEhwPlusShort => 'Debesis';
 
   @override
-  String get syncProviderNoneSummary => 'Jūsų duomenys bus saugomi tik šiame įrenginyje ir nebus sinchronizuojami.';
+  String get syncProviderNoneSummary =>
+      'Jūsų duomenys bus saugomi tik šiame įrenginyje ir nebus sinchronizuojami.';
 
   @override
   String get syncUseProvider => 'Naudoti sinchronizavimui';
@@ -4847,10 +5247,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Prisijunkite per „Google“, kad galėtumėte naudotis „Google Drive Sync“. Norėdami prisijungti, atidarykite žemiau pateiktą nuorodą Google Drive.';
 
   @override
-  String get syncErrorNetwork => 'Nėra ryšio. Patikrinkite tinklą ir pabandykite dar kartą.';
+  String get syncErrorNetwork =>
+      'Nėra ryšio. Patikrinkite tinklą ir pabandykite dar kartą.';
 
   @override
-  String get syncErrorSessionExpired => 'Jūsų „EHW+“ sesija pasibaigė. Prisijunkite dar kartą ir pabandykite iš naujo.';
+  String get syncErrorSessionExpired =>
+      'Jūsų „EHW+“ sesija pasibaigė. Prisijunkite dar kartą ir pabandykite iš naujo.';
 
   @override
   String get syncErrorAccessDenied =>
@@ -4861,23 +5263,27 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Šis namas šiuo metu yra per didelis, kad būtų galima jį sinchronizuoti. Bandykite vėliau arba susisiekite su pagalbos tarnyba.';
 
   @override
-  String get syncErrorServiceUnavailable => 'EHW+ „Cloud“ šiuo metu neveikia. Praėjus akimirkai pabandykite dar kartą.';
+  String get syncErrorServiceUnavailable =>
+      'EHW+ „Cloud“ šiuo metu neveikia. Praėjus akimirkai pabandykite dar kartą.';
 
   @override
   String get syncErrorNotReady =>
       'Sinchronizavimas su debesimi dar nėra parengtas. Palaukite akimirką ir pabandykite dar kartą.';
 
   @override
-  String get syncErrorUnknown => 'Sinchronizavimas nepavyko. Prašome bandyti dar kartą.';
+  String get syncErrorUnknown =>
+      'Sinchronizavimas nepavyko. Prašome bandyti dar kartą.';
 
   @override
   String get syncTurnedOff => 'Sinchronizavimas su debesimi yra išjungtas.';
 
   @override
-  String get syncTurnOffFailed => 'Nepavyko išjungti sinchronizavimo. Bandykite dar kartą.';
+  String get syncTurnOffFailed =>
+      'Nepavyko išjungti sinchronizavimo. Bandykite dar kartą.';
 
   @override
-  String get syncNoHomesYet => 'Kol kas nėra namų, kuriuos būtų galima sinchronizuoti.';
+  String get syncNoHomesYet =>
+      'Kol kas nėra namų, kuriuos būtų galima sinchronizuoti.';
 
   @override
   String get syncAllNow => 'Sinchronizuoti viską';
@@ -4925,20 +5331,23 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get ehwPlusSyncDiffPanelTitle => 'Šis įrenginys ir debesija';
 
   @override
-  String get ehwPlusSyncDiffPanelEmpty => 'Paskutinio sinchronizavimo metu laukų nesutapimų nebuvo.';
+  String get ehwPlusSyncDiffPanelEmpty =>
+      'Paskutinio sinchronizavimo metu laukų nesutapimų nebuvo.';
 
   @override
   String get ehwPlusSyncRemoveFromCloud => 'Pašalinti iš debesies';
 
   @override
-  String get ehwPlusSyncRemoveFromCloudConfirmTitle => 'Ar pašalinti šį objektą iš „EHW+“ debesies?';
+  String get ehwPlusSyncRemoveFromCloudConfirmTitle =>
+      'Ar pašalinti šį objektą iš „EHW+“ debesies?';
 
   @override
   String get ehwPlusSyncRemoveFromCloudConfirmBody =>
       'Kopija „EHW+“ serveriuose bus ištrinta. Duomenys šiame įrenginyje bus išsaugoti. Vėliau galėsite vėl pasirinkti šį objektą, kad įkeltumėte naują kopiją.';
 
   @override
-  String get ehwPlusSyncRemovedFromCloud => 'Šis objektas buvo pašalintas iš „EHW+“ debesies.';
+  String get ehwPlusSyncRemovedFromCloud =>
+      'Šis objektas buvo pašalintas iš „EHW+“ debesies.';
 
   @override
   String get ehwPlusSyncPhotosSectionTitle => 'Sinchronizuoti vaizdai';
@@ -4961,7 +5370,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get ehwPlusSyncPhotosLoading => 'Įkeliamos nuotraukos…';
 
   @override
-  String get ehwPlusSyncPhotosUnavailable => 'Šiuo metu debesų vaizdai nėra prieinami.';
+  String get ehwPlusSyncPhotosUnavailable =>
+      'Šiuo metu debesų vaizdai nėra prieinami.';
 
   @override
   String get ehwPlusSyncPhotosUnassigned => 'Kitos nuotraukos';
@@ -4984,7 +5394,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get ehwPlusSyncHistoryLoading => 'Įkeliama istorija…';
 
   @override
-  String get ehwPlusSyncHistoryUnavailable => 'Šiuo metu sinchronizavimo istorija nėra prieinama.';
+  String get ehwPlusSyncHistoryUnavailable =>
+      'Šiuo metu sinchronizavimo istorija nėra prieinama.';
 
   @override
   String get ehwPlusSyncRestoreTitle => 'Atkurti šią versiją?';
@@ -5004,7 +5415,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String get ehwPlusSyncRestoreNoDiff => 'Ši momentinė kopija atitinka šio įrenginio turinį.';
+  String get ehwPlusSyncRestoreNoDiff =>
+      'Ši momentinė kopija atitinka šio įrenginio turinį.';
 
   @override
   String get ehwPlusSyncRestoreExplorerHint =>
@@ -5014,7 +5426,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get ehwPlusSyncRestoreOnlyLocal => 'Tik šiame įrenginyje';
 
   @override
-  String get ehwPlusSyncRestoreOnlySnapshot => 'Tik šioje momentinėje nuotraukoje';
+  String get ehwPlusSyncRestoreOnlySnapshot =>
+      'Tik šioje momentinėje nuotraukoje';
 
   @override
   String get ehwPlusSyncRestoreWillUpdate => 'Bus pakeistas';
@@ -5029,7 +5442,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get ehwPlusSyncRestoreDeletedMeters => 'Pašalinti skaitikliai';
 
   @override
-  String get ehwPlusSyncRestoreConsumptionPoints => 'Prijungimai prie elektros tinklo';
+  String get ehwPlusSyncRestoreConsumptionPoints =>
+      'Prijungimai prie elektros tinklo';
 
   @override
   String ehwPlusSyncRestoreChangedCount(int count) {
@@ -5075,7 +5489,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get ehwPlusSyncRestoreConfirm => 'Atkurti ir sinchronizuoti';
 
   @override
-  String get ehwPlusSyncRestoreFailed => 'Nepavyko atkurti tos istorijos versijos.';
+  String get ehwPlusSyncRestoreFailed =>
+      'Nepavyko atkurti tos istorijos versijos.';
 
   @override
   String get ehwPlusSyncRestoreApiMissing =>
@@ -5086,10 +5501,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Palaukite, kol bus užbaigtas dabartinis sinchronizavimas, tada pabandykite dar kartą.';
 
   @override
-  String get ehwPlusSyncPhotoUploadStarted => 'Fone pradėtas skaitiklio nuotraukos įkėlimas.';
+  String get ehwPlusSyncPhotoUploadStarted =>
+      'Fone pradėtas skaitiklio nuotraukos įkėlimas.';
 
   @override
-  String get ehwPlusSyncPhotoUploadSucceeded => 'Į „EHW+“ debesį įkeltos skaitiklių nuotraukos.';
+  String get ehwPlusSyncPhotoUploadSucceeded =>
+      'Į „EHW+“ debesį įkeltos skaitiklių nuotraukos.';
 
   @override
   String get ehwPlusSyncPhotoUploadFailed =>
@@ -5104,10 +5521,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Nuotraukos negalėjo būti perkeltos į „EHW+“ debesį. Jūsų skaitymo pažanga išsaugota šiame įrenginyje.';
 
   @override
-  String get ehwPlusSyncStatePhotosPending => 'Duomenų sinchronizavimas · nuotraukų įkėlimas';
+  String get ehwPlusSyncStatePhotosPending =>
+      'Duomenų sinchronizavimas · nuotraukų įkėlimas';
 
   @override
-  String get ehwPlusSyncStatePhotosFailed => 'Duomenys išsaugoti · nuotraukos nesinchronizuotos';
+  String get ehwPlusSyncStatePhotosFailed =>
+      'Duomenys išsaugoti · nuotraukos nesinchronizuotos';
 
   @override
   String ehwPlusSyncRestoreListSummary(int localCount, int cloudCount) {
@@ -5133,7 +5552,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get ehwPlusSyncDiffFieldLastUpdated => 'Paskutinis atnaujinimas';
 
   @override
-  String get stripeCheckoutComingSoonTitle => 'Netrukus bus galima pirkti internetu';
+  String get stripeCheckoutComingSoonTitle =>
+      'Netrukus bus galima pirkti internetu';
 
   @override
   String get stripeCheckoutComingSoonDescription =>
@@ -5150,7 +5570,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Išsamūs duomenys ir sinchronizavimas visuose jūsų įrenginiuose. Kas mėnesį arba kasmet.';
 
   @override
-  String get stripeCheckoutFeatureWeather => 'Oras ir šildymas: lauko temperatūra ir suvartojimas viename grafike.';
+  String get stripeCheckoutFeatureWeather =>
+      'Oras ir šildymas: lauko temperatūra ir suvartojimas viename grafike.';
 
   @override
   String get stripeCheckoutFeatureStatistics =>
@@ -5227,7 +5648,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get stripeCheckoutPurchaseMethodTitle => 'Kaip norėtumėte sumokėti?';
 
   @override
-  String get stripeCheckoutPurchaseMethodDescription => 'Pasirinkite jums tinkamą pirkimo būdą.';
+  String get stripeCheckoutPurchaseMethodDescription =>
+      'Pasirinkite jums tinkamą pirkimo būdą.';
 
   @override
   String get stripeCheckoutPayDirectly => 'Apmokėkite tiesiogiai per „EHW+“';
@@ -5237,10 +5659,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       '„EHW+“ klientų portale galite saugiai atsiskaityti ir valdyti savo prenumeratą.';
 
   @override
-  String get stripeCheckoutGooglePlayDescription => 'Pirkimas ir valdymas per „Google“ paskyrą.';
+  String get stripeCheckoutGooglePlayDescription =>
+      'Pirkimas ir valdymas per „Google“ paskyrą.';
 
   @override
-  String get stripeCheckoutAppStoreDescription => 'Pirkimas ir valdymas per jūsų „Apple“ paskyrą.';
+  String get stripeCheckoutAppStoreDescription =>
+      'Pirkimas ir valdymas per jūsų „Apple“ paskyrą.';
 
   @override
   String get stripeCheckoutPayDirectlyButton => 'Sumokėkite tiesiogiai';
@@ -5249,10 +5673,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get stripeCheckoutContinueInStore => 'Tęsti pirkimą parduotuvėje';
 
   @override
-  String get stripeCheckoutFailed => 'Nepavyko pradėti atsiskaitymo. Prašome pabandyti vėliau.';
+  String get stripeCheckoutFailed =>
+      'Nepavyko pradėti atsiskaitymo. Prašome pabandyti vėliau.';
 
   @override
-  String get stripePortalFailed => 'Nepavyko atidaryti klientų portalo. Prašome pabandyti vėliau.';
+  String get stripePortalFailed =>
+      'Nepavyko atidaryti klientų portalo. Prašome pabandyti vėliau.';
 
   @override
   String stripeSubscriptionUpdated(Object interval, Object date) {
@@ -5260,7 +5686,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String get stripeSubscriptionProviderGoogle => 'Prenumeruota per „Google Play“';
+  String get stripeSubscriptionProviderGoogle =>
+      'Prenumeruota per „Google Play“';
 
   @override
   String get stripeSubscriptionProviderApple => 'Prenumeruota per „App Store“';
@@ -5275,7 +5702,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get stripePurchaseProviderApple => 'Įsigyta „App Store“';
 
   @override
-  String get stripePurchaseProviderGoogle => 'Įsigyta „Play Store“ parduotuvėje';
+  String get stripePurchaseProviderGoogle =>
+      'Įsigyta „Play Store“ parduotuvėje';
 
   @override
   String get stripePurchaseProviderDirect => 'Įsigyta naudojant „EHW+“';
@@ -5284,7 +5712,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get stripePurchaseProviderUnknown => 'Įsigyta';
 
   @override
-  String get ehwPlusSyncTrainingAgreementTitle => 'Ar naudoti debesų duomenis vaizdų atpažinimo mokymui?';
+  String get ehwPlusSyncTrainingAgreementTitle =>
+      'Ar naudoti debesų duomenis vaizdų atpažinimo mokymui?';
 
   @override
   String get ehwPlusSyncTrainingAgreementBody =>
@@ -5294,10 +5723,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get ehwPlusSyncTrainingAgreementDecline => 'Įjungti be leidimo';
 
   @override
-  String get ehwPlusSyncTrainingAgreementConfirm => 'Suteikite leidimą ir įjunkite';
+  String get ehwPlusSyncTrainingAgreementConfirm =>
+      'Suteikite leidimą ir įjunkite';
 
   @override
-  String get ehwPlusSyncAiTrainingConsentLabel => 'Leisti naudoti skaitiklių nuotraukas dirbtinio intelekto mokymui';
+  String get ehwPlusSyncAiTrainingConsentLabel =>
+      'Leisti naudoti skaitiklių nuotraukas dirbtinio intelekto mokymui';
 
   @override
   String get ehwPlusSyncAiTrainingConsentHint =>
@@ -5340,7 +5771,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get wearStatistics => 'Statistika';
 
   @override
-  String get wearStatisticsEmpty => 'Atidarykite „EHW+“ savo telefone, kad perkeltumėte statistinius duomenis.';
+  String get wearStatisticsEmpty =>
+      'Atidarykite „EHW+“ savo telefone, kad perkeltumėte statistinius duomenis.';
 
   @override
   String get wearStatisticsPeriod => 'Laikotarpis';
@@ -5373,13 +5805,15 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get wearStatisticsEstimates => 'Įskaitant prognozes';
 
   @override
-  String get wearStatisticsUsageCosts => 'Naudojimo išlaidos neapima bazinių mokesčių.';
+  String get wearStatisticsUsageCosts =>
+      'Naudojimo išlaidos neapima bazinių mokesčių.';
 
   @override
   String get wearStatisticsNoValues => 'Duomenų apie šį laikotarpį nėra.';
 
   @override
-  String get wearStatisticsPending => 'Statistika atnaujinama jūsų telefone po to, kai duomenys yra perkelti.';
+  String get wearStatisticsPending =>
+      'Statistika atnaujinama jūsų telefone po to, kai duomenys yra perkelti.';
 
   @override
   String get wearCounterTypeElectricity => 'Elektros skaitiklis';
@@ -5388,10 +5822,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get wearCounterTypeAmmeter => 'Elektros energijos matavimo prietaisas';
 
   @override
-  String get wearCounterTypeElectricityBack => 'Elektros energijos tiekimo skaitiklis (saulės fotoelektrinė sistema)';
+  String get wearCounterTypeElectricityBack =>
+      'Elektros energijos tiekimo skaitiklis (saulės fotoelektrinė sistema)';
 
   @override
-  String get wearCounterTypeElectricityGenerated => 'Elektros energijos gamybos skaitiklis';
+  String get wearCounterTypeElectricityGenerated =>
+      'Elektros energijos gamybos skaitiklis';
 
   @override
   String get wearCounterTypeWallbox => '„Wallbox“';
@@ -5421,7 +5857,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get wearCounterTypeWaterCold => 'Šalto vandens skaitiklis';
 
   @override
-  String get wearCounterTypeWaterExtraction => 'Vandens paėmimo matuoklis (sodui)';
+  String get wearCounterTypeWaterExtraction =>
+      'Vandens paėmimo matuoklis (sodui)';
 
   @override
   String get wearCounterTypeWaterWarm => 'Šilto vandens skaitiklis';
@@ -5489,7 +5926,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   }
 
   @override
-  String get wearWarning => 'Šis rodmuo skiriasi nuo numatytos tendencijos. Prašome patikrinti vertę ir matuoklį.';
+  String get wearWarning =>
+      'Šis rodmuo skiriasi nuo numatytos tendencijos. Prašome patikrinti vertę ir matuoklį.';
 
   @override
   String get wearSavedLocal => 'Išsaugota stebėjimo sąraše';
@@ -5506,7 +5944,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Nėra duomenų apie nekilnojamąjį turtą arba skaitiklį. Patikrinkite „EHW+“ savo telefone.';
 
   @override
-  String get wearInvalid => 'Nepavyko importuoti skaitymo duomenų. Prašome ištaisyti.';
+  String get wearInvalid =>
+      'Nepavyko importuoti skaitymo duomenų. Prašome ištaisyti.';
 
   @override
   String wearSummary(String read, String skipped) {
@@ -5543,7 +5982,8 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get temperatureHeatmapTitle => 'Lauko temperatūra';
 
   @override
-  String get temperatureHeatmapUnavailable => 'Šiuo metu temperatūros duomenų nėra.';
+  String get temperatureHeatmapUnavailable =>
+      'Šiuo metu temperatūros duomenų nėra.';
 
   @override
   String get temperatureHeatmapRetry => 'Pabandykite dar kartą';
@@ -5572,10 +6012,12 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
   String get homeWidgetObject => 'Nekilnojamasis turtas';
 
   @override
-  String get homeWidgetChooseObject => 'Redaguodami šį valdiklį, pasirinkite objektą.';
+  String get homeWidgetChooseObject =>
+      'Redaguodami šį valdiklį, pasirinkite objektą.';
 
   @override
-  String get homeWidgetDescription => 'Pasirinkite skaitiklį ir įrašykite rodmenį programoje „EHW+“.';
+  String get homeWidgetDescription =>
+      'Pasirinkite skaitiklį ir įrašykite rodmenį programoje „EHW+“.';
 
   @override
   String get homeWidgetPreviousMeter => 'Ankstesnis skaitiklis';
@@ -5614,5 +6056,6 @@ class EhwplusAppLocalizationsLt extends EhwplusAppLocalizations {
       'Atnaujinkite EHW+ programą savo telefone, kad ištrintumėte išsaugotą matavimo rezultatą.';
 
   @override
-  String get wearDiscardPending => 'Skaitymo atmetimas. Prašymas bus sinchronizuotas, kai telefonas bus prijungtas.';
+  String get wearDiscardPending =>
+      'Skaitymo atmetimas. Prašymas bus sinchronizuotas, kai telefonas bus prijungtas.';
 }

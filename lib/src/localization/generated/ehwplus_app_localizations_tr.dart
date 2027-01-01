@@ -15,7 +15,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get accountBenefit1 => 'Daha güvenilir satın alma tanıma';
 
   @override
-  String get accountBenefit2 => 'Birden fazla cihazda satın alınan tüm genişletmelere erişim';
+  String get accountBenefit2 =>
+      'Birden fazla cihazda satın alınan tüm genişletmelere erişim';
 
   @override
   String get accountButtonSetup => 'EHW+ kullanıcı hesabını kurun';
@@ -32,7 +33,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get accountFaqQ1 => 'EHW+ kullanıcı hesabı nedir?';
 
   @override
-  String get accountFaqQ2 => 'EHW+ kullanıcı hesabım olmadan da satın alımlarıma erişebilecek miyim?';
+  String get accountFaqQ2 =>
+      'EHW+ kullanıcı hesabım olmadan da satın alımlarıma erişebilecek miyim?';
 
   @override
   String get accountFaqTitle => 'Sıkça Sorulan Sorular:';
@@ -52,7 +54,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Sayaç okumalarını soğuk su sayaçları ve elektrik sayaçlarıyla yıkama gibi faaliyetlerle ilişkilendirin.';
 
   @override
-  String get activitiesTimelineEmpty => 'Henüz hiçbir faaliyet kaydedilmemiştir.';
+  String get activitiesTimelineEmpty =>
+      'Henüz hiçbir faaliyet kaydedilmemiştir.';
 
   @override
   String get activitiesTimelineTab => 'Zaman Çizelgesi';
@@ -103,7 +106,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get activityWashTemperature => 'Sıcaklık';
 
   @override
-  String get activityWithEnergyConsumption => 'Güç tüketimi yalnızca etkinlik için ölçülür';
+  String get activityWithEnergyConsumption =>
+      'Güç tüketimi yalnızca etkinlik için ölçülür';
 
   @override
   String get addActivity => 'Etkinlik ekle';
@@ -143,7 +147,10 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get advancePaymentDueDayOptionEndOfMonth => 'Ay sonu';
 
   @override
-  String advancePaymentRecommendationMonthly(String recommendedAmount, String currentAmount) {
+  String advancePaymentRecommendationMonthly(
+    String recommendedAmount,
+    String currentAmount,
+  ) {
     return 'Önerilen aylık ön ödeme: $currentAmount yerine $recommendedAmount';
   }
 
@@ -158,12 +165,19 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String advancePaymentRecurringDueEndOfMonthWithAmount(String amount, String cadence) {
+  String advancePaymentRecurringDueEndOfMonthWithAmount(
+    String amount,
+    String cadence,
+  ) {
     return '$amount\'ın peşin ödeme tutarı, $cadence adresinde belirtilen ayın son günü ödenmelidir.';
   }
 
   @override
-  String advancePaymentRecurringDueWithAmount(String amount, int day, String cadence) {
+  String advancePaymentRecurringDueWithAmount(
+    String amount,
+    int day,
+    String cadence,
+  ) {
     return '$amount\'ın peşinat tutarı, $cadence adresindeki ayın $day. günü ödenmelidir.';
   }
 
@@ -249,14 +263,16 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get coldWater => 'Soğuk su';
 
   @override
-  String get cometConsentScreenAcceptButton => 'Geri bildirimde bulunmak istiyorum';
+  String get cometConsentScreenAcceptButton =>
+      'Geri bildirimde bulunmak istiyorum';
 
   @override
   String get cometConsentScreenDataCanBeUsedForTraining =>
       'Veriler gelecekteki tahminleri optimize etmek için kullanılabilir';
 
   @override
-  String get cometConsentScreenDeclineButton => 'Geri bildirimde bulunmak istemiyorum';
+  String get cometConsentScreenDeclineButton =>
+      'Geri bildirimde bulunmak istemiyorum';
 
   @override
   String get cometConsentScreenFeedbackDescription =>
@@ -267,7 +283,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Tahmin hizmetini kullandığınızda ve optimizasyonu kabul ettiğinizde geri bildirim otomatik olarak sağlanır.';
 
   @override
-  String get cometConsentScreenFeedbackTitle => 'Goethe Üniversitesi\'nin geri bildiriminize ihtiyacı var:';
+  String get cometConsentScreenFeedbackTitle =>
+      'Goethe Üniversitesi\'nin geri bildiriminize ihtiyacı var:';
 
   @override
   String get cometConsentScreenHeader => 'Yeni: Daha iyi tüketim tahminleri';
@@ -276,23 +293,27 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get cometConsentScreenHowItWorksTitle => 'Nasıl çalışır?';
 
   @override
-  String get cometConsentScreenOfflineDescription => 'Cihazınızda basitleştirilmiş bir yerel tahmin hesaplanacaktır.';
+  String get cometConsentScreenOfflineDescription =>
+      'Cihazınızda basitleştirilmiş bir yerel tahmin hesaplanacaktır.';
 
   @override
-  String get cometConsentScreenOfflineDescriptionTitle => 'İnternet bağlantısı olmadan:';
+  String get cometConsentScreenOfflineDescriptionTitle =>
+      'İnternet bağlantısı olmadan:';
 
   @override
   String get cometConsentScreenOnlineDescription =>
       'Tüketim verileriniz, bireysel bir tahminin oluşturulacağı ve uygulamada görüntüleneceği Goethe Üniversitesi Frankfurt\'a gönderilecek.';
 
   @override
-  String get cometConsentScreenOnlineDescriptionTitle => 'İnternet bağlantısıyla:';
+  String get cometConsentScreenOnlineDescriptionTitle =>
+      'İnternet bağlantısıyla:';
 
   @override
   String get cometConsentScreenToggleLabel => 'Tahmin hizmetini kullan';
 
   @override
-  String get cometSettingsIsPredictionsApiEnabled => 'Goethe Enstitüsü\'nün COMET Tahmin API\'sini kullanın';
+  String get cometSettingsIsPredictionsApiEnabled =>
+      'Goethe Enstitüsü\'nün COMET Tahmin API\'sini kullanın';
 
   @override
   String get comment => 'Bote';
@@ -349,7 +370,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get commonLoginCanceled => 'Giriş işlemi tamamlanmadı.';
 
   @override
-  String get commonLoginBrowserError => 'Tarayıcı oturum açma işlemini tamamlayamadı.';
+  String get commonLoginBrowserError =>
+      'Tarayıcı oturum açma işlemini tamamlayamadı.';
 
   @override
   String get commonLoginWithBrowser => 'Başka bir yol deneyin';
@@ -391,7 +413,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get commonShare => 'Paylaşmak';
 
   @override
-  String get logShareFailed => 'Günlükler paylaşılamadı. Lütfen tekrar deneyin.';
+  String get logShareFailed =>
+      'Günlükler paylaşılamadı. Lütfen tekrar deneyin.';
 
   @override
   String get logShareMail => 'E-posta ile gönder';
@@ -404,13 +427,30 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Ek içeren e-posta kullanılamıyor veya açılamadı. Günlükleri başka bir yolla paylaşabilirsiniz.';
 
   @override
+  String get logDownload => 'Günlükleri indir';
+
+  @override
+  String get logOpenMail => 'E-posta taslağını aç';
+
+  @override
+  String logWebMailHelp(String fileName, String recipient) {
+    return '$fileName dosyasını indirin, ardından $recipient adresine göndereceğiniz e-posta taslağını açın ve dosyayı ekleyin.';
+  }
+
+  @override
+  String get logWebMailFailed => 'E-posta taslağı açılamadı.';
+
+  @override
   String get commonUpdateNow => 'Şimdi güncelle';
 
   @override
   String get commonUserLogin => 'Kullanıcı girişi';
 
   @override
-  String commonUserLoginDescriptionLoggedInNotSubmittedPurchases(int notSubmitted, int total) {
+  String commonUserLoginDescriptionLoggedInNotSubmittedPurchases(
+    int notSubmitted,
+    int total,
+  ) {
     return 'EHW+ hesabını kullanıyorsunuz. $total satın alınan ürünlerden $notSubmitted\'ı EHW+ sunucusuna kaydedilemedi. Sorunu yakında çözmeyi umuyoruz.';
   }
 
@@ -419,7 +459,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count satın alımları EHW+ hesabı aracılığıyla senkronize edildi.',
+      other:
+          '$count satın alımları EHW+ hesabı aracılığıyla senkronize edildi.',
       one: 'Bir satın alma işlemi EHW+ hesabı aracılığıyla senkronize edildi.',
     );
     return '$_temp0';
@@ -430,8 +471,10 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'EHW+ hesabını kullanıyorsunuz. PHTOken0 satın alınan ürünler EHW+ sunucusuna kaydedildi.',
-      one: 'EHW+ hesabını kullanıyorsunuz. PHTOken0 satın alınan ürün EHW+ sunucusuna kaydedildi.',
+      other:
+          'EHW+ hesabını kullanıyorsunuz. PHTOken0 satın alınan ürünler EHW+ sunucusuna kaydedildi.',
+      one:
+          'EHW+ hesabını kullanıyorsunuz. PHTOken0 satın alınan ürün EHW+ sunucusuna kaydedildi.',
       zero:
           'EHW+ hesabını kullanıyorsunuz. Gelecekte ürün satın alırsanız, bunlar tüm cihazlarınızda senkronize edilecektir.',
     );
@@ -468,7 +511,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'TransnetBW tarafından sağlanan bir hizmet olan StromGedacht, şebeke istikrarı hakkında bilgi veriyor ve elektriğin ne zaman tercihli olarak kullanılması gerektiğine dair öneriler sunuyor. Enerji geçişi iletim şebekesi için giderek daha zorlu hale gelirken, Güneybatı Almanya\'daki haneler de sürece dahil oluyor. Konumunuzla ilgili bilgi almak için, uygulamaya buraya girilmişse posta kodunuz TransnetBW StromGedacht API\'sine iletilir. Başka hiçbir veri aktarılmaz veya bağlanmaz.';
 
   @override
-  String get consent13StromGedachtTitle => 'StromGedacht\'tan şebeke kararlılığı bildirimleri';
+  String get consent13StromGedachtTitle =>
+      'StromGedacht\'tan şebeke kararlılığı bildirimleri';
 
   @override
   String get consent1Hello => 'Merhaba';
@@ -503,7 +547,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get consumption => 'Tüketim';
 
   @override
-  String get consumptionCacheDebugViewCacheCleared => 'Önbellek başarıyla temizlendi';
+  String get consumptionCacheDebugViewCacheCleared =>
+      'Önbellek başarıyla temizlendi';
 
   @override
   String get consumptionCacheDebugViewClear => 'Temizle';
@@ -525,13 +570,15 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get consumptionCacheDebugViewTitle => 'Tüketim Önbelleği';
 
   @override
-  String get consumptionCacheManagementClearCacheAndSynchronizeButton => 'Temizle ve senkronize et';
+  String get consumptionCacheManagementClearCacheAndSynchronizeButton =>
+      'Temizle ve senkronize et';
 
   @override
   String get consumptionCacheManagementClearCacheButton => 'Önbelleği temizle';
 
   @override
-  String get consumptionCacheManagementClearedSuccessfully => 'Önbellek başarıyla temizlendi';
+  String get consumptionCacheManagementClearedSuccessfully =>
+      'Önbellek başarıyla temizlendi';
 
   @override
   String get consumptionCacheManagementConfirmClearCacheAndSyncMessage =>
@@ -546,7 +593,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Önbelleğe alınan tüm tüketim verileri kalıcı olarak silinecektir. Daha sonra senkronize edebilirsiniz.';
 
   @override
-  String get consumptionCacheManagementConfirmClearCacheTitle => 'Önbellek temizlensin mi?';
+  String get consumptionCacheManagementConfirmClearCacheTitle =>
+      'Önbellek temizlensin mi?';
 
   @override
   String get consumptionCacheToggleButtonDescription =>
@@ -567,19 +615,26 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String get consumptionIsNotExclusive => 'Tüketim bu aktiviteye özel değilse uyarı olarak gösterilecektir.';
+  String get consumptionIsNotExclusive =>
+      'Tüketim bu aktiviteye özel değilse uyarı olarak gösterilecektir.';
 
   @override
   String get consumptionIsNotExclusiveTitle => 'Tüketim özel midir?';
 
   @override
   String consumptionPersonLabel(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'insanlar', one: 'kişi');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'insanlar',
+      one: 'kişi',
+    );
     return '$_temp0';
   }
 
   @override
-  String get consumptionWaterColdEqual => 'Soğuk su: Ortalama evdekiyle hemen hemen aynı.';
+  String get consumptionWaterColdEqual =>
+      'Soğuk su: Ortalama evdekiyle hemen hemen aynı.';
 
   @override
   String consumptionWaterColdLess(Object percentage) {
@@ -592,27 +647,49 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String consumptionWaterDailyMonthlyPerPerson(Object dailyLiters, Object monthlyCubicMeters, Object unitName) {
+  String consumptionWaterDailyMonthlyPerPerson(
+    Object dailyLiters,
+    Object monthlyCubicMeters,
+    Object unitName,
+  ) {
     return 'Kişi başı herkes tüketiyor günde yaklaşık $dailyLiters litre (≈ $monthlyCubicMeters $unitName ayda).';
   }
 
   @override
-  String consumptionWaterDailyMonthlySingle(Object dailyLiters, Object monthlyCubicMeters, Object unitName) {
+  String consumptionWaterDailyMonthlySingle(
+    Object dailyLiters,
+    Object monthlyCubicMeters,
+    Object unitName,
+  ) {
     return 'Tüketiyorsun günde yaklaşık $dailyLiters litre (≈ $monthlyCubicMeters $unitName ayda).';
   }
 
   @override
-  String consumptionWaterOverallEqual(Object householdSize, Object ofRange, Object personLabel) {
+  String consumptionWaterOverallEqual(
+    Object householdSize,
+    Object ofRange,
+    Object personLabel,
+  ) {
     return '$ofRange su tüketiminiz, $householdSize $personLabel ile ortalama bir evin tüketimine denktir.';
   }
 
   @override
-  String consumptionWaterOverallLess(Object householdSize, Object ofRange, Object percentage, Object personLabel) {
+  String consumptionWaterOverallLess(
+    Object householdSize,
+    Object ofRange,
+    Object percentage,
+    Object personLabel,
+  ) {
     return '$ofRange su tüketiminiz, $householdSize $personLabel\'e sahip ortalama bir evinkinden $percentage daha düşüktür.';
   }
 
   @override
-  String consumptionWaterOverallMore(Object householdSize, Object ofRange, Object percentage, Object personLabel) {
+  String consumptionWaterOverallMore(
+    Object householdSize,
+    Object ofRange,
+    Object percentage,
+    Object personLabel,
+  ) {
     return '$ofRange su tüketiminiz, $householdSize $personLabel\'e sahip ortalama bir evinkinden $percentage daha yüksektir.';
   }
 
@@ -622,7 +699,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String get consumptionWaterWarmEqual => 'Sıcak su: Ortalama evdekiyle hemen hemen aynı.';
+  String get consumptionWaterWarmEqual =>
+      'Sıcak su: Ortalama evdekiyle hemen hemen aynı.';
 
   @override
   String consumptionWaterWarmLess(Object percentage) {
@@ -640,7 +718,10 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
+  String consumptionYearlyHouseholdElectricity(
+    Object consumption,
+    Object ofRange,
+  ) {
     return 'Evinizin elektrik tüketimi $ofRange, yılda $consumption kWh\'dir.';
   }
 
@@ -648,12 +729,19 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get consumptionYearlyDetailedAboutSame => 'yaklaşık olarak aynı';
 
   @override
-  String consumptionYearlyDetailedAverageHousehold(Object householdSize, Object personLabel) {
+  String consumptionYearlyDetailedAverageHousehold(
+    Object householdSize,
+    Object personLabel,
+  ) {
     return '$householdSize $personLabel olan ortalama bir hane';
   }
 
   @override
-  String consumptionYearlyDetailedComparisonEqual(Object householdSize, Object personLabel, Object verbSuffix) {
+  String consumptionYearlyDetailedComparisonEqual(
+    Object householdSize,
+    Object personLabel,
+    Object verbSuffix,
+  ) {
     return '$verbSuffix tüketiyorsunuz yaklaşık olarak aynı $householdSize $personLabel olan ortalama bir hane.';
   }
 
@@ -719,7 +807,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get consumptionYearlyDetailedLevel0 => 'süper düşük.';
 
   @override
-  String get consumptionYearlyDetailedLevel1 => 'gerçekten görülmesi gereken bir şey.';
+  String get consumptionYearlyDetailedLevel1 =>
+      'gerçekten görülmesi gereken bir şey.';
 
   @override
   String consumptionYearlyDetailedLevel1Suffix(String nextToOptimal) {
@@ -759,7 +848,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get contactTitle => 'Temsil edilen:';
 
   @override
-  String get continueAcceptPart1 => 'EHW+ uygulamasını kullanarak şunu kabul etmiş olursunuz:';
+  String get continueAcceptPart1 =>
+      'EHW+ uygulamasını kullanarak şunu kabul etmiş olursunuz:';
 
   @override
   String get continueAcceptPart2 =>
@@ -775,7 +865,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get contractCopyDialogOptionYes => 'Evet';
 
   @override
-  String get contractCopyDialogTitle => 'Bu sözleşmenin bir kopyasını çıkarmak ister misiniz?';
+  String get contractCopyDialogTitle =>
+      'Bu sözleşmenin bir kopyasını çıkarmak ister misiniz?';
 
   @override
   String get contractCopyDialogWhen => 'Yeni sözleşme ne zaman başlıyor?';
@@ -859,7 +950,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get contractPaymentRhythm => 'Frekans';
 
   @override
-  String get contractPaymentRefundInput => 'Geri ödeme için negatif bir tutar girin.';
+  String get contractPaymentRefundInput =>
+      'Geri ödeme için negatif bir tutar girin.';
 
   @override
   String get contractPaymentSaveFailed => 'Ödeme değişiklikleri kaydedilemedi.';
@@ -875,7 +967,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Ayrıca, halihazırda yapılmış olan peşin ödemelerde de değişiklikler yapılmaktadır.';
 
   @override
-  String get contractPaymentsNeedStart => 'Ödemeleri yönetmek için sözleşmenin başlangıç tarihini girin.';
+  String get contractPaymentsNeedStart =>
+      'Ödemeleri yönetmek için sözleşmenin başlangıç tarihini girin.';
 
   @override
   String get contractPaymentsPaid => 'Yapılan ödemeler';
@@ -926,7 +1019,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get consumptionPointIdentifier => 'Tüketim noktası kimliği';
 
   @override
-  String get consumptionPointIdentifierMissing => 'Kimlik bilgisi kaydedilmemiştir';
+  String get consumptionPointIdentifierMissing =>
+      'Kimlik bilgisi kaydedilmemiştir';
 
   @override
   String get consumptionPointType => 'Tüketim noktası türü';
@@ -944,7 +1038,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get costOverviewAdvancePaymentsBar => 'Yapılan avans ödemeleri';
 
   @override
-  String get costOverviewContractCostsBar => 'Tüketim bazlı maliyetler + sözleşme dönemi için baz ücretler';
+  String get costOverviewContractCostsBar =>
+      'Tüketim bazlı maliyetler + sözleşme dönemi için baz ücretler';
 
   @override
   String get costSummary => 'Maliyet özeti';
@@ -1033,13 +1128,16 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get counterColdWater => 'Soğuk su sayacı';
 
   @override
-  String get counterConsiderForTotalConsumptions => 'Toplam tüketimleri göz önünde bulundurun';
+  String get counterConsiderForTotalConsumptions =>
+      'Toplam tüketimleri göz önünde bulundurun';
 
   @override
-  String get counterConsiderForTotalElectricity => 'Toplam elektrik tüketimini dikkate alın';
+  String get counterConsiderForTotalElectricity =>
+      'Toplam elektrik tüketimini dikkate alın';
 
   @override
-  String get counterConsiderForTotalWater => 'Toplam su tüketimini dikkate alın';
+  String get counterConsiderForTotalWater =>
+      'Toplam su tüketimini dikkate alın';
 
   @override
   String get counterContractCurrentlyUsed => 'Şu anda kullanılan sözleşme';
@@ -1061,7 +1159,10 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Değer kullanımla birlikte mi azalıyor (seviye göstergesi vb.), yoksa değer kullanımla mı artıyor (brülör saatleri, yağ ölçer vb.) veya her okuma değeri bağımsız mı (tüketim/verim)?';
 
   @override
-  String counterDirectionNone(String consumptionElectricity, String consumptionSolar) {
+  String counterDirectionNone(
+    String consumptionElectricity,
+    String consumptionSolar,
+  ) {
     return '$consumptionElectricity/$consumptionSolar';
   }
 
@@ -1136,16 +1237,19 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Daha yeni sayacı bağla';
 
   @override
-  String get counterLinkOutdatedCounters => 'Güncelliğini yitirmiş sayaçlara bağlantı';
+  String get counterLinkOutdatedCounters =>
+      'Güncelliğini yitirmiş sayaçlara bağlantı';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Bağlantılı, güncelliğini yitirmiş sayaçlar';
+  String get counterLinkedOutdatedCounters =>
+      'Bağlantılı, güncelliğini yitirmiş sayaçlar';
 
   @override
   String get counterSelectOutdatedCounters => 'Eski sayaçları seçin';
 
   @override
-  String get counterMessageRoomOptional => 'Oda ataması gruplandırmaya yardımcı olur ancak isteğe bağlıdır.';
+  String get counterMessageRoomOptional =>
+      'Oda ataması gruplandırmaya yardımcı olur ancak isteğe bağlıdır.';
 
   @override
   String get counterMeterId => 'Sayaç Kimliği';
@@ -1168,7 +1272,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get counterMoveDestination => 'Hedef nesne';
 
   @override
-  String get counterMoveFailed => 'Sayaç hareket ettirilemedi. Her iki nesneyi de kontrol edin ve tekrar deneyin.';
+  String get counterMoveFailed =>
+      'Sayaç hareket ettirilemedi. Her iki nesneyi de kontrol edin ve tekrar deneyin.';
 
   @override
   String get counterMoveLinked =>
@@ -1213,7 +1318,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get counterProportionateConsumption => 'Orantılı tüketim';
 
   @override
-  String get counterPvFeedInCounter => 'Yenilenebilir enerjiler (güneş enerjisi ve PV/güneş sistemleriyle ısıtma)';
+  String get counterPvFeedInCounter =>
+      'Yenilenebilir enerjiler (güneş enerjisi ve PV/güneş sistemleriyle ısıtma)';
 
   @override
   String get counterPvFeedInCounterExplanation =>
@@ -1226,7 +1332,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get counterQrCodeInvalid => 'Lütfen bir QR kodu veya barkodu tarayın!';
 
   @override
-  String get counterQrCodeNotFound => 'Bu QR kodu/barkod için eşleşen bir sayaç bulunamadı!';
+  String get counterQrCodeNotFound =>
+      'Bu QR kodu/barkod için eşleşen bir sayaç bulunamadı!';
 
   @override
   String get counterQrCodeNotStored => 'QR kodu/barkod kaydedilmemiştir';
@@ -1235,7 +1342,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get counterQrCodeScan => 'QR kodunu/barkodu tarayın';
 
   @override
-  String get counterQrCodeScanHint => 'Sayaçla ilişkili QR kodunu/barkodu tarayın!';
+  String get counterQrCodeScanHint =>
+      'Sayaçla ilişkili QR kodunu/barkodu tarayın!';
 
   @override
   String get counterQrCodeScanTitle => 'QR kodunu/barkodu tarayın';
@@ -1281,7 +1389,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get counterWarmWater => 'Sıcak su sayacı';
 
   @override
-  String get counterWarmWaterPlusColdWater => 'Tatlı su ve atık su maliyetleri hariç';
+  String get counterWarmWaterPlusColdWater =>
+      'Tatlı su ve atık su maliyetleri hariç';
 
   @override
   String get counterWater => 'Su sayaçları';
@@ -1344,7 +1453,10 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String driveSyncStatusLocalHasLatestWithCloud(String cloudDate, String localDate) {
+  String driveSyncStatusLocalHasLatestWithCloud(
+    String cloudDate,
+    String localDate,
+  ) {
     return 'Bu cihaza $localDate\'dan kaydedilen dosya, $cloudDate\'den buluttaki dosyadan daha güncel';
   }
 
@@ -1357,7 +1469,10 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String driveSyncStatusRemoteHasLatestWithLocal(String cloudDate, String localDate) {
+  String driveSyncStatusRemoteHasLatestWithLocal(
+    String cloudDate,
+    String localDate,
+  ) {
     return '$cloudDate\'ın buluttaki dosyası, $localDate\'in yerel dosyasından daha güncel';
   }
 
@@ -1388,7 +1503,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get electricityConsumption => 'Güç tüketimi';
 
   @override
-  String get electricityAutarkyTitle => 'Tahmini enerji kendi kendine yeterliliği';
+  String get electricityAutarkyTitle =>
+      'Tahmini enerji kendi kendine yeterliliği';
 
   @override
   String get electricityAutarkyBalanceTitle => 'Elektrik dengesi';
@@ -1447,7 +1563,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String get enableCounterViewsMerging => 'Aynı sayaç numarasına sahip elektrik sayaçlarını özetleyin';
+  String get enableCounterViewsMerging =>
+      'Aynı sayaç numarasına sahip elektrik sayaçlarını özetleyin';
 
   @override
   String get enterComment => 'Bir not girin';
@@ -1465,7 +1582,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get errorNoInternet => 'Ağ yok';
 
   @override
-  String get errorReportingAgreement => 'Teknik hata raporlarının EHW+ Services GmbH\'ye iletilmesini kabul ediyorum.';
+  String get errorReportingAgreement =>
+      'Teknik hata raporlarının EHW+ Services GmbH\'ye iletilmesini kabul ediyorum.';
 
   @override
   String get euDisputeResolution =>
@@ -1475,7 +1593,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get existingPhoto => 'Mevcut fotoğrafı ekle';
 
   @override
-  String get existingPhotoOfMeterReading => 'Sayaç okumasının mevcut bir fotoğrafını eklemek ister misiniz?';
+  String get existingPhotoOfMeterReading =>
+      'Sayaç okumasının mevcut bir fotoğrafını eklemek ister misiniz?';
 
   @override
   String get explanationManageMoreThanOneObject =>
@@ -1499,7 +1618,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String get exportOptionConsumptionsSubtitle => 'İlk okumadan bu yana her gün için bir tüketim değeri.';
+  String get exportOptionConsumptionsSubtitle =>
+      'İlk okumadan bu yana her gün için bir tüketim değeri.';
 
   @override
   String get exportOptionConsumptionsTitle => 'Günlük tüketim';
@@ -1516,7 +1636,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get exportOptionPdf => 'PDF dosyası';
 
   @override
-  String get exportOptionReadingsSubtitle => 'Tipik olarak düzensiz aralıklarla sayaç okumaları veya tüketim.';
+  String get exportOptionReadingsSubtitle =>
+      'Tipik olarak düzensiz aralıklarla sayaç okumaları veya tüketim.';
 
   @override
   String get exportOptionReadingsTitle => 'Değerleri okuma';
@@ -1528,7 +1649,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get exportPdfStatistics => 'İstatistikler';
 
   @override
-  String get exportPdfStatisticsSubtitle => 'Tüketim ve maliyetlere ilişkin özet bir aylık genel bakış.';
+  String get exportPdfStatisticsSubtitle =>
+      'Tüketim ve maliyetlere ilişkin özet bir aylık genel bakış.';
 
   @override
   String get exportPdfStatisticsBillingNotice =>
@@ -1538,7 +1660,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get exportPdfOriginalData => 'Orijinal veriler';
 
   @override
-  String get exportPdfOriginalDataSubtitle => 'Kaydedilmiş sayaç okumaları veya tüketim kayıtları.';
+  String get exportPdfOriginalDataSubtitle =>
+      'Kaydedilmiş sayaç okumaları veya tüketim kayıtları.';
 
   @override
   String get exportPdfStatisticsScope => 'Hangi istatistikler gösterilmelidir?';
@@ -1568,7 +1691,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get exportPdfAllTime => 'Tüm zamanlar';
 
   @override
-  String get exportPdfSubmittedReadingsOnly => 'Yalnızca sağlayıcıya gönderilen ölçüm değerleri';
+  String get exportPdfSubmittedReadingsOnly =>
+      'Yalnızca sağlayıcıya gönderilen ölçüm değerleri';
 
   @override
   String get exportPdfNoData => 'Seçilen dönem için veri bulunmamaktadır.';
@@ -1630,10 +1754,14 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get exportTabHowToExportOptionShare => 'Diğer uygulamalarla paylaşın';
 
   @override
-  String get exportTabSnackBarSaveResultMessageError => 'Veriler kaydedilirken hata oluştu';
+  String get exportTabSnackBarSaveResultMessageError =>
+      'Veriler kaydedilirken hata oluştu';
 
   @override
-  String exportTabSnackBarSaveResultMessageSuccess(Object fileName, Object folder) {
+  String exportTabSnackBarSaveResultMessageSuccess(
+    Object fileName,
+    Object folder,
+  ) {
     return 'Veriler $folder klasörüne başarıyla $fileName olarak kaydedildi';
   }
 
@@ -1641,7 +1769,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get exportWhere => 'Nesne hangi formatta dışa aktarılmalıdır?';
 
   @override
-  String get exportWhichValuesShouldBeExported => 'Hangi değerler dışa aktarılmalıdır?';
+  String get exportWhichValuesShouldBeExported =>
+      'Hangi değerler dışa aktarılmalıdır?';
 
   @override
   String get faqAboutDeveloperBody1 =>
@@ -1677,7 +1806,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Özellik önerilerini görüntülemek ve oylamak için EHW+ hesabınızla giriş yapın.';
 
   @override
-  String get featureVotingOnlyOnGerman => 'Özellik anketi diğer dillere çevrilmemiştir.';
+  String get featureVotingOnlyOnGerman =>
+      'Özellik anketi diğer dillere çevrilmemiştir.';
 
   @override
   String get featureVotingUnderConstruction =>
@@ -1717,10 +1847,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get goetheDataDonationApproveButton => 'Onaylamak';
 
   @override
-  String get goetheDataDonationAudienceGovernmentalInstitution => 'Devlet kurumu';
+  String get goetheDataDonationAudienceGovernmentalInstitution =>
+      'Devlet kurumu';
 
   @override
-  String get goetheDataDonationAudienceNonprofitOrganization => 'Kar amacı gütmeyen kuruluş';
+  String get goetheDataDonationAudienceNonprofitOrganization =>
+      'Kar amacı gütmeyen kuruluş';
 
   @override
   String get goetheDataDonationAudienceOther => 'Diğer';
@@ -1729,13 +1861,16 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get goetheDataDonationAudiencePrivateCompany => 'Özel şirket';
 
   @override
-  String get goetheDataDonationAudiencePrivateResearchInstitute => 'Özel araştırma enstitüsü';
+  String get goetheDataDonationAudiencePrivateResearchInstitute =>
+      'Özel araştırma enstitüsü';
 
   @override
-  String get goetheDataDonationAudienceQuestion => 'Veri taleplerini kimler iletebilir?';
+  String get goetheDataDonationAudienceQuestion =>
+      'Veri taleplerini kimler iletebilir?';
 
   @override
-  String get goetheDataDonationAudienceResearchInstitute => 'Araştırma Enstitüsü';
+  String get goetheDataDonationAudienceResearchInstitute =>
+      'Araştırma Enstitüsü';
 
   @override
   String get goetheDataDonationAudienceUniversity => 'Üniversite';
@@ -1750,10 +1885,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get goetheDataDonationCreatedAtLabel => 'Üzerinde oluşturuldu';
 
   @override
-  String get goetheDataDonationDatasetDescriptionLabel => 'Talep edilen veriler';
+  String get goetheDataDonationDatasetDescriptionLabel =>
+      'Talep edilen veriler';
 
   @override
-  String get goetheDataDonationDisabled => 'Veri taleplerine şu anda ulaşılamamaktadır.';
+  String get goetheDataDonationDisabled =>
+      'Veri taleplerine şu anda ulaşılamamaktadır.';
 
   @override
   String get goetheDataDonationExplanation =>
@@ -1779,7 +1916,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get goetheDataDonationPurposeMarketResearch => 'Pazar araştırması';
 
   @override
-  String get goetheDataDonationPurposePersonalizedMarketing => 'Kişiselleştirilmiş pazarlama';
+  String get goetheDataDonationPurposePersonalizedMarketing =>
+      'Kişiselleştirilmiş pazarlama';
 
   @override
   String get goetheDataDonationPurposeProductDevelopment => 'Ürün geliştirme';
@@ -1791,7 +1929,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get goetheDataDonationPurposeResearch => 'Araştırma';
 
   @override
-  String get goetheDataDonationReceiveQuestion => 'Veri taleplerini almak ister misiniz?';
+  String get goetheDataDonationReceiveQuestion =>
+      'Veri taleplerini almak ister misiniz?';
 
   @override
   String get goetheDataDonationReceiveToggle => 'Veri taleplerini alma';
@@ -1803,44 +1942,54 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get goetheDataDonationRequestFallbackTitle => 'Veri talebi';
 
   @override
-  String get goetheDataDonationRequestsApprovedEmpty => 'Onaylanmış veri talebi yok.';
+  String get goetheDataDonationRequestsApprovedEmpty =>
+      'Onaylanmış veri talebi yok.';
 
   @override
-  String get goetheDataDonationRequestsApprovedTitle => 'Onaylanmış veri talepleri';
+  String get goetheDataDonationRequestsApprovedTitle =>
+      'Onaylanmış veri talepleri';
 
   @override
-  String get goetheDataDonationRequestsEmpty => 'Şu anda herhangi bir veri talebi bulunmamaktadır.';
+  String get goetheDataDonationRequestsEmpty =>
+      'Şu anda herhangi bir veri talebi bulunmamaktadır.';
 
   @override
   String get goetheDataDonationRequestsEnableHint =>
       'Talepleri görüntülemek ve yönetmek için önce ayarlardan veri taleplerini etkinleştirin.';
 
   @override
-  String get goetheDataDonationRequestsLoadError => 'Veri istekleri yüklenemedi.';
+  String get goetheDataDonationRequestsLoadError =>
+      'Veri istekleri yüklenemedi.';
 
   @override
   String get goetheDataDonationRequestsOpenSettings => 'Açık ayarlar';
 
   @override
-  String get goetheDataDonationRequestsPendingEmpty => 'Bekleyen veri talebi yok.';
+  String get goetheDataDonationRequestsPendingEmpty =>
+      'Bekleyen veri talebi yok.';
 
   @override
-  String get goetheDataDonationRequestsPendingTitle => 'Bekleyen veri talepleri';
+  String get goetheDataDonationRequestsPendingTitle =>
+      'Bekleyen veri talepleri';
 
   @override
-  String get goetheDataDonationRequestsRejectedEmpty => 'Reddedilen veri talebi yok.';
+  String get goetheDataDonationRequestsRejectedEmpty =>
+      'Reddedilen veri talebi yok.';
 
   @override
-  String get goetheDataDonationRequestsRejectedTitle => 'Reddedilen veri talepleri';
+  String get goetheDataDonationRequestsRejectedTitle =>
+      'Reddedilen veri talepleri';
 
   @override
   String get goetheDataDonationRequestsTitle => 'Veri talepleri';
 
   @override
-  String get goetheDataDonationResetDecisionButton => 'Beklemede olarak işaretle';
+  String get goetheDataDonationResetDecisionButton =>
+      'Beklemede olarak işaretle';
 
   @override
-  String get goetheDataDonationSettingsSubtitle => 'Goethe araştırma veri taleplerini yönetin';
+  String get goetheDataDonationSettingsSubtitle =>
+      'Goethe araştırma veri taleplerini yönetin';
 
   @override
   String get goetheDataDonationSettingsTitle => 'Veri talepleri';
@@ -1854,12 +2003,17 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String goetheDataDonationUploadFailed(Object completed, Object total, Object failed) {
+  String goetheDataDonationUploadFailed(
+    Object completed,
+    Object total,
+    Object failed,
+  ) {
     return '$total adresindeki veri taleplerinin $completed adresine yüklenmesi sırasında, $failed adresinde hata oluştu.';
   }
 
   @override
-  String get goetheDataDonationUploadPreparing => 'Yükleme için veri taleplerinin hazırlanması.';
+  String get goetheDataDonationUploadPreparing =>
+      'Yükleme için veri taleplerinin hazırlanması.';
 
   @override
   String goetheDataDonationUploadProgress(Object current, Object total) {
@@ -1904,7 +2058,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get homeAssistantAccessTokenLabel => 'Uzun ömürlü erişim belirteci';
 
   @override
-  String get homeAssistantAccessTokenRequired => 'Lütfen uzun ömürlü bir erişim belirteci girin.';
+  String get homeAssistantAccessTokenRequired =>
+      'Lütfen uzun ömürlü bir erişim belirteci girin.';
 
   @override
   String get homeAssistantConfigureNow => 'Şimdi kurun';
@@ -1920,7 +2075,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String get homeAssistantConnectionSuccessful => 'Ev Asistanına bağlantı başarılı oldu.';
+  String get homeAssistantConnectionSuccessful =>
+      'Ev Asistanına bağlantı başarılı oldu.';
 
   @override
   String get homeAssistantDefaultActivityLabel => 'Varsayılan etkinlik';
@@ -1930,7 +2086,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Geçerli EHW+ nesnesinde sayaç oluşturması ve güncellemesi gereken Ev Yardımcısı tüketim sensörlerini seçin.';
 
   @override
-  String get homeAssistantHistoricalConsumptionsTitle => 'Tarihsel EHW+ tüketimleri';
+  String get homeAssistantHistoricalConsumptionsTitle =>
+      'Tarihsel EHW+ tüketimleri';
 
   @override
   String get homeAssistantImportFromConfirmation =>
@@ -1961,13 +2118,16 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get homeAssistantLiveMeasurementVoltage => 'Gerilim';
 
   @override
-  String get homeAssistantLiveMeasurementsConnecting => 'Ev Asistanına Bağlanıyor...';
+  String get homeAssistantLiveMeasurementsConnecting =>
+      'Ev Asistanına Bağlanıyor...';
 
   @override
-  String get homeAssistantLiveMeasurementsError => 'Home Assistant canlı verileri yüklenemedi.';
+  String get homeAssistantLiveMeasurementsError =>
+      'Home Assistant canlı verileri yüklenemedi.';
 
   @override
-  String get homeAssistantLiveMeasurementsNoData => 'Bu sensör için hiçbir canlı değer tespit edilmedi.';
+  String get homeAssistantLiveMeasurementsNoData =>
+      'Bu sensör için hiçbir canlı değer tespit edilmedi.';
 
   @override
   String get homeAssistantUnsupportedSensors => 'Desteklenmeyen sensörler';
@@ -1981,60 +2141,72 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Kullanılabilir bir sayısal durum yok (örneğin, kullanılamıyor veya bilinmiyor).';
 
   @override
-  String get homeAssistantUnsupportedUnit => 'Bu birim, tüketim amaçlı ithalatlar için desteklenmemektedir.';
+  String get homeAssistantUnsupportedUnit =>
+      'Bu birim, tüketim amaçlı ithalatlar için desteklenmemektedir.';
 
   @override
-  String get homeAssistantUnsupportedDeviceClass => 'EHW+ sayaç tipine sensör tipi atanamaz.';
+  String get homeAssistantUnsupportedDeviceClass =>
+      'EHW+ sayaç tipine sensör tipi atanamaz.';
 
   @override
-  String get homeAssistantUnsupportedStateClass => 'Belirtilen sınıf veya sayaç okuma biçimi desteklenmemektedir.';
+  String get homeAssistantUnsupportedStateClass =>
+      'Belirtilen sınıf veya sayaç okuma biçimi desteklenmemektedir.';
 
   @override
   String get homeAssistantUnsupportedLiveValue =>
       'Canlı veya anlık değerler, geçmiş tüketim verisi olarak içe aktarılamaz.';
 
   @override
-  String get homeAssistantUnsupportedHistory => 'Öyküde uygun bir pozitif bulgu saptanmadı.';
+  String get homeAssistantUnsupportedHistory =>
+      'Öyküde uygun bir pozitif bulgu saptanmadı.';
 
   @override
   String get homeAssistantDiagnosticsDescription =>
       'Rapor, sensör okumalarını, isimleri, cihaz kimliklerini ve geçmiş verileri içerebilir. Verileri kopyalamadan veya paylaşmadan önce aşağıda yer alan bilgileri inceleyebilirsiniz.';
 
   @override
-  String get homeAssistantDiagnosticsEnvironment => 'EHW+ ve Home Assistant sürümleri';
+  String get homeAssistantDiagnosticsEnvironment =>
+      'EHW+ ve Home Assistant sürümleri';
 
   @override
-  String get homeAssistantDiagnosticsDiscoveryState => 'Sensörlerin ne zaman keşfedildiğini belirtin';
+  String get homeAssistantDiagnosticsDiscoveryState =>
+      'Sensörlerin ne zaman keşfedildiğini belirtin';
 
   @override
   String get homeAssistantDiagnosticsState => 'Mevcut durum ve tüm özellikler';
 
   @override
-  String get homeAssistantDiagnosticsEntity => 'Varlık ve entegrasyon ayrıntıları';
+  String get homeAssistantDiagnosticsEntity =>
+      'Varlık ve entegrasyon ayrıntıları';
 
   @override
   String get homeAssistantDiagnosticsDevice => 'Cihaz ayrıntıları';
 
   @override
-  String get homeAssistantDiagnosticsHistory => 'Geçmiş örneği (48 saat, en fazla 200 kayıt)';
+  String get homeAssistantDiagnosticsHistory =>
+      'Geçmiş örneği (48 saat, en fazla 200 kayıt)';
 
   @override
-  String get homeAssistantDiagnosticsStatistics => 'Saatlik istatistikler (7 gün)';
+  String get homeAssistantDiagnosticsStatistics =>
+      'Saatlik istatistikler (7 gün)';
 
   @override
   String get homeAssistantDiagnosticsCopy => 'Sensör raporunu kopyala';
 
   @override
-  String get homeAssistantDiagnosticsReload => 'Teşhis verilerini yeniden yükle';
+  String get homeAssistantDiagnosticsReload =>
+      'Teşhis verilerini yeniden yükle';
 
   @override
-  String get homeAssistantDiagnosticsLoadFailed => 'Yüklenemedi. Rapordaki diğer veriler hâlâ erişilebilir durumda.';
+  String get homeAssistantDiagnosticsLoadFailed =>
+      'Yüklenemedi. Rapordaki diğer veriler hâlâ erişilebilir durumda.';
 
   @override
   String get homeAssistantDiagnosticsNotAvailable => 'Veriler mevcut değil.';
 
   @override
-  String get homeAssistantDiagnosticsShareFailed => 'Rapor paylaşılamadı. Bunun yerine raporu kopyalayabilirsiniz.';
+  String get homeAssistantDiagnosticsShareFailed =>
+      'Rapor paylaşılamadı. Bunun yerine raporu kopyalayabilirsiniz.';
 
   @override
   String get homeAssistantRefreshSensors => 'Sensörleri yenileme';
@@ -2071,13 +2243,15 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String get homeAssistantSensorNotFound => 'Son aramada bulunamadı. Bağlantı hâlâ kaydedilmiş durumda.';
+  String get homeAssistantSensorNotFound =>
+      'Son aramada bulunamadı. Bağlantı hâlâ kaydedilmiş durumda.';
 
   @override
   String get homeAssistantNoAdditionalSensors => 'Ek sensör bulunmamaktadır.';
 
   @override
-  String get homeAssistantSensorActionFailed => 'Sensör bağlantısı değiştirilemedi. Lütfen tekrar deneyin.';
+  String get homeAssistantSensorActionFailed =>
+      'Sensör bağlantısı değiştirilemedi. Lütfen tekrar deneyin.';
 
   @override
   String get homeAssistantSensorImportFailed =>
@@ -2099,7 +2273,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get homeAssistantNoDefaultActivity => 'Varsayılan etkinlik yok';
 
   @override
-  String get homeAssistantNoPushCounters => 'Bu nesnede Home Assistant\'a gönderilebilecek herhangi bir sayaç yoktur.';
+  String get homeAssistantNoPushCounters =>
+      'Bu nesnede Home Assistant\'a gönderilebilecek herhangi bir sayaç yoktur.';
 
   @override
   String get homeAssistantNoSensors => 'Uygun tüketim sensörü bulunamamıştır.';
@@ -2129,7 +2304,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get homeAssistantSettingsTitle => 'Ev Asistanı';
 
   @override
-  String get homeAssistantSubscriptionRequired => 'Home Assistant senkronizasyonu için aktif bir abonelik gereklidir.';
+  String get homeAssistantSubscriptionRequired =>
+      'Home Assistant senkronizasyonu için aktif bir abonelik gereklidir.';
 
   @override
   String get homeAssistantTitle => 'Ev Asistanı';
@@ -2144,7 +2320,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get homeAssistantUnlink => 'Bağlantıyı Kaldır';
 
   @override
-  String get homeAssistantUrlInvalid => 'Lütfen geçerli bir Home Assistant URL\'si girin.';
+  String get homeAssistantUrlInvalid =>
+      'Lütfen geçerli bir Home Assistant URL\'si girin.';
 
   @override
   String get homeAssistantUrlLabel => 'Ev Asistanı URL\'si';
@@ -2176,7 +2353,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       columns,
       locale: localeName,
-      other: 'Yalnızca ilk iki sütun kullanıldı, $columns sütunları dikkate alınmadı.',
+      other:
+          'Yalnızca ilk iki sütun kullanıldı, $columns sütunları dikkate alınmadı.',
       one: 'Yalnızca ilk iki sütun kullanıldı. Üçüncü sütun göz ardı edildi.',
     );
     return '$_temp0';
@@ -2194,13 +2372,15 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String get importExplanation => 'Zaten karşı okumalar yaptınız ve bunları eklemek mi istiyorsunuz?';
+  String get importExplanation =>
+      'Zaten karşı okumalar yaptınız ve bunları eklemek mi istiyorsunuz?';
 
   @override
   String get importExport => 'Yedekleme/Geri Yükleme';
 
   @override
-  String get importNewOrExistingCounter => 'Yeni veya mevcut sayaca eklensin mi?';
+  String get importNewOrExistingCounter =>
+      'Yeni veya mevcut sayaca eklensin mi?';
 
   @override
   String get importNotPossible => 'İçe aktarma mümkün değil';
@@ -2270,7 +2450,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettings => 'Çizgi grafiklerin görünümü';
 
   @override
-  String get lineChartAppearanceSettingsShowSpots => 'Grafik çizgilerinde (dairesel) noktaları göster';
+  String get lineChartAppearanceSettingsShowSpots =>
+      'Grafik çizgilerinde (dairesel) noktaları göster';
 
   @override
   String get localBackupFolderAccessError =>
@@ -2291,10 +2472,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get localWriteTitle => 'Yerel indirme klasörüne kaydedin';
 
   @override
-  String get manageMoreThanOneObjectStep1 => 'Birden fazla nesneyi yönetme - 1. Adım';
+  String get manageMoreThanOneObjectStep1 =>
+      'Birden fazla nesneyi yönetme - 1. Adım';
 
   @override
-  String get manageMoreThanOneObjectStep2 => 'Birden fazla nesneyi yönetme - 2. Adım';
+  String get manageMoreThanOneObjectStep2 =>
+      'Birden fazla nesneyi yönetme - 2. Adım';
 
   @override
   String get marketLocationId => 'Pazar konumu kimliği';
@@ -2317,13 +2500,16 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get messageNoCounters => 'Henüz bir sayaç oluşturmadınız.';
 
   @override
-  String get messageNoConsumptionPoints => 'Henüz hiçbir tüketim noktası oluşturulmamıştır.';
+  String get messageNoConsumptionPoints =>
+      'Henüz hiçbir tüketim noktası oluşturulmamıştır.';
 
   @override
-  String get messageNoRooms => 'Henüz oda yok. Odalar grup ölçümlerine yardımcı olur.';
+  String get messageNoRooms =>
+      'Henüz oda yok. Odalar grup ölçümlerine yardımcı olur.';
 
   @override
-  String get messageNotEnoughData => 'Grafiği görüntülemek için yeterli veri yok';
+  String get messageNotEnoughData =>
+      'Grafiği görüntülemek için yeterli veri yok';
 
   @override
   String get meterCardLastUpdatedLabel => 'Güncellendi';
@@ -2338,7 +2524,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get meterReadingsFilterAll => 'Tümünü göster';
 
   @override
-  String get meterReadingsFilterComments => 'Yalnızca yorum içeren girişleri göster';
+  String get meterReadingsFilterComments =>
+      'Yalnızca yorum içeren girişleri göster';
 
   @override
   String meterReadingsFilterSubmitted(String state) {
@@ -2346,10 +2533,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String get meterReplacementCreateNew => 'Aynı türde sonraki sayaçları oluşturun';
+  String get meterReplacementCreateNew =>
+      'Aynı türde sonraki sayaçları oluşturun';
 
   @override
-  String get meterReplacementDescription => 'Bu sayaç eski mi ve yeni bir sayaçla değiştirildi mi?';
+  String get meterReplacementDescription =>
+      'Bu sayaç eski mi ve yeni bir sayaçla değiştirildi mi?';
 
   @override
   String monthEnd(Object month) {
@@ -2372,7 +2561,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get newPhoto => 'Yeni bir fotoğraf çek';
 
   @override
-  String get newPhotoOfMeterReading => 'Sayaç okumasının fotoğrafını çekmek ister misiniz?';
+  String get newPhotoOfMeterReading =>
+      'Sayaç okumasının fotoğrafını çekmek ister misiniz?';
 
   @override
   String get newReading => 'Mevcut okumayı girin';
@@ -2387,7 +2577,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get notificationsEmpty => 'Bildirim yok';
 
   @override
-  String get notificationsSmartMeterAlertFallback => 'Yeni bir akıllı sayaç uyarınız var.';
+  String get notificationsSmartMeterAlertFallback =>
+      'Yeni bir akıllı sayaç uyarınız var.';
 
   @override
   String numCounters(int count) {
@@ -2415,7 +2606,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
 
   @override
   String numberOfDetails(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count ayrıntılar', one: '1 detay');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count ayrıntılar',
+      one: '1 detay',
+    );
     return '$_temp0';
   }
 
@@ -2636,10 +2832,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get powerfoxDeviceConnectFailed => 'Powerfox cihazına bağlanılamadı.';
 
   @override
-  String get powerfoxSessionExpired => 'Powerfox oturumunuzun süresi doldu. Lütfen tekrar oturum açın.';
+  String get powerfoxSessionExpired =>
+      'Powerfox oturumunuzun süresi doldu. Lütfen tekrar oturum açın.';
 
   @override
-  String get powerfoxSubscriptionRequired => 'Powerfox entegrasyonu için geçerli bir EHW+ aboneliği gereklidir.';
+  String get powerfoxSubscriptionRequired =>
+      'Powerfox entegrasyonu için geçerli bir EHW+ aboneliği gereklidir.';
 
   @override
   String get powerfoxDeviceConnected => 'Powerfox cihazı bağlandı';
@@ -2666,20 +2864,24 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get powerfoxNoDevicesFound => 'Powerfox cihazı bulunamadı';
 
   @override
-  String get powerfoxNoFlowShopHint => 'Henüz bir Flow\'unuz yok mu? Powerfox mağazasını ziyaret edin.';
+  String get powerfoxNoFlowShopHint =>
+      'Henüz bir Flow\'unuz yok mu? Powerfox mağazasını ziyaret edin.';
 
   @override
-  String get powerfoxNoPoweroptiShopHint => 'Henüz bir PowerOpti\'niz yok mu? Powerfox mağazasını ziyaret edin.';
+  String get powerfoxNoPoweroptiShopHint =>
+      'Henüz bir PowerOpti\'niz yok mu? Powerfox mağazasını ziyaret edin.';
 
   @override
-  String get poweroptiUpdateNoticeTitle => 'Yeni: PowerOpti\'yi EHW+ ile bağlayın';
+  String get poweroptiUpdateNoticeTitle =>
+      'Yeni: PowerOpti\'yi EHW+ ile bağlayın';
 
   @override
   String get poweroptiUpdateNoticeMessage =>
       'Powerfox’un PowerOpti cihazını kullanıyor musunuz? Bu cihazı EHW+ adresinden elektrik sayacınıza bağlayın. Böylece sayaç okumalarınız otomatik olarak içe aktarılacaktır.';
 
   @override
-  String get poweroptiUpdateNoticeShopHint => 'Henüz bir PowerOpti\'niz yok mu?';
+  String get poweroptiUpdateNoticeShopHint =>
+      'Henüz bir PowerOpti\'niz yok mu?';
 
   @override
   String get poweroptiUpdateNoticeConnect => 'POWEROPTI\'YE BAĞLAN';
@@ -2699,22 +2901,26 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get powerfoxSurveyAlmostDone => 'Neredeyse geldik';
 
   @override
-  String get powerfoxSurveyDigitalMeterQuestion => 'Dijital elektrik sayacınız var mı?';
+  String get powerfoxSurveyDigitalMeterQuestion =>
+      'Dijital elektrik sayacınız var mı?';
 
   @override
-  String get powerfoxSurveyDigitalMeterDescription => 'Evinizde kurulu olan sayaca dokunmanız yeterlidir.';
+  String get powerfoxSurveyDigitalMeterDescription =>
+      'Evinizde kurulu olan sayaca dokunmanız yeterlidir.';
 
   @override
   String get powerfoxSurveyDigitalOptionTitle => 'Evet, dijital';
 
   @override
-  String get powerfoxSurveyDigitalOptionDescription => 'Rakamlı elektronik ekran';
+  String get powerfoxSurveyDigitalOptionDescription =>
+      'Rakamlı elektronik ekran';
 
   @override
   String get powerfoxSurveyAnalogOptionTitle => 'Hayır, analog';
 
   @override
-  String get powerfoxSurveyAnalogOptionDescription => 'Dönen diskli mekanik sayaç';
+  String get powerfoxSurveyAnalogOptionDescription =>
+      'Dönen diskli mekanik sayaç';
 
   @override
   String get powerfoxSurveyDigitalMeterTip =>
@@ -2732,22 +2938,27 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get powerfoxSurveyAutomaticOptionTitle => 'Evet, otomatik olarak';
 
   @override
-  String get powerfoxSurveyAutomaticOptionDescription => 'Nasıl çalıştığını göster bana';
+  String get powerfoxSurveyAutomaticOptionDescription =>
+      'Nasıl çalıştığını göster bana';
 
   @override
   String get powerfoxSurveyManualOptionTitle => 'Hayır, teşekkürler';
 
   @override
-  String get powerfoxSurveyManualOptionDescription => 'Onları elle okumaya devam edeceğim';
+  String get powerfoxSurveyManualOptionDescription =>
+      'Onları elle okumaya devam edeceğim';
 
   @override
-  String get powerfoxSurveyBenefitNoMonthlyReading => 'Artık aylık sayaç okuma yok';
+  String get powerfoxSurveyBenefitNoMonthlyReading =>
+      'Artık aylık sayaç okuma yok';
 
   @override
-  String get powerfoxSurveyBenefitNoTypos => 'Sayaç okumalarında yazım hatası yok';
+  String get powerfoxSurveyBenefitNoTypos =>
+      'Sayaç okumalarında yazım hatası yok';
 
   @override
-  String get powerfoxSurveyBenefitCurrentConsumption => 'EHW+\'da tüketim verileri her zaman güncel';
+  String get powerfoxSurveyBenefitCurrentConsumption =>
+      'EHW+\'da tüketim verileri her zaman güncel';
 
   @override
   String get powerfoxOfferDiscountBadge => '5 €\nİNDİRİM';
@@ -2759,10 +2970,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get powerfoxOfferEyebrow => 'EHW+ müşterilerine özel';
 
   @override
-  String get powerfoxOfferTitle => 'Artık sayaçınızı bir daha okumak zorunda kalmayacaksınız.';
+  String get powerfoxOfferTitle =>
+      'Artık sayaçınızı bir daha okumak zorunda kalmayacaksınız.';
 
   @override
-  String get powerfoxOfferDescription => 'Powerfox Poweropti, sayaç okumalarınızı otomatik olarak EHW+’ya aktarır.';
+  String get powerfoxOfferDescription =>
+      'Powerfox Poweropti, sayaç okumalarınızı otomatik olarak EHW+’ya aktarır.';
 
   @override
   String get powerfoxOfferStepPlace => '1. Ölçere takın';
@@ -2786,13 +2999,15 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get powerfoxOfferCodeCopied => 'Kopyalandı';
 
   @override
-  String get powerfoxOfferShopAction => 'Powerfox mağazasında 5 € tasarruf edin';
+  String get powerfoxOfferShopAction =>
+      'Powerfox mağazasında 5 € tasarruf edin';
 
   @override
   String get powerfoxOfferLater => 'Belki daha sonra';
 
   @override
-  String get powerfoxSurveyConfirmationTitle => 'Cevabınız için teşekkür ederim!';
+  String get powerfoxSurveyConfirmationTitle =>
+      'Cevabınız için teşekkür ederim!';
 
   @override
   String get powerfoxSurveyConfirmationDescription =>
@@ -2812,7 +3027,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get updateNoticeDebugReset => 'Güncelleme bildirimlerini sıfırla';
 
   @override
-  String get updateNoticeDebugResetDone => 'Güncelleme bildirimleri sıfırlandı.';
+  String get updateNoticeDebugResetDone =>
+      'Güncelleme bildirimleri sıfırlandı.';
 
   @override
   String get powerfoxReadingsLoadFailed => 'Powerfox verileri yüklenemedi.';
@@ -2832,7 +3048,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get powerfoxSignedOut => 'Powerfox\'tan çıkış yapıldı';
 
   @override
-  String get powerfoxLoginDidNotComplete => 'Powerfox oturum açma işlemi tamamlanmadı. Lütfen tekrar deneyin.';
+  String get powerfoxLoginDidNotComplete =>
+      'Powerfox oturum açma işlemi tamamlanmadı. Lütfen tekrar deneyin.';
 
   @override
   String get powerfoxUnlink => 'Bağlantıyı kaldır';
@@ -2841,7 +3058,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get purchasesBuyNow => 'Şimdi al';
 
   @override
-  String get purchasesDisabledOnIOS => 'Uygulama içi satın almalar devre dışı bırakıldı';
+  String get purchasesDisabledOnIOS =>
+      'Uygulama içi satın almalar devre dışı bırakıldı';
 
   @override
   String get purchasesDisabledOnIOSDescription =>
@@ -2860,7 +3078,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'İstediğiniz sayıda daire/ev/nesnenin sayaç okumalarını girin (tek bir nesne yerine)';
 
   @override
-  String get purchasesExtensionMultipleObjectsTitlePart => 'Birden fazla nesneyi yönetme';
+  String get purchasesExtensionMultipleObjectsTitlePart =>
+      'Birden fazla nesneyi yönetme';
 
   @override
   String get purchasesExtensionStatisticsDescription =>
@@ -2874,7 +3093,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Daha fazla genişletme planlanıyor. Görüşünüzü belirtmek için özellik anketine katılın.';
 
   @override
-  String get purchasesExtensionsSubtitle => 'Bir kez satın alın, kalıcı olarak kullanın (abonelik yok)';
+  String get purchasesExtensionsSubtitle =>
+      'Bir kez satın alın, kalıcı olarak kullanın (abonelik yok)';
 
   @override
   String get purchasesExtensionsTitle => 'Tek uzantılar';
@@ -2922,7 +3142,10 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String purchasesSubscribePremiumMonthlyWithNewPrice(String price, String priceNew) {
+  String purchasesSubscribePremiumMonthlyWithNewPrice(
+    String price,
+    String priceNew,
+  ) {
     return '$priceNew yerine aylık $price sadakat fiyatıyla aylık iptal edilebilir abonelik';
   }
 
@@ -2936,7 +3159,10 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String purchasesSubscribePremiumYearlyWithNewPrice(String price, String priceNew) {
+  String purchasesSubscribePremiumYearlyWithNewPrice(
+    String price,
+    String priceNew,
+  ) {
     return '$priceNew yerine yıllık $price sadakat fiyatıyla yıllık iptal edilebilir abonelik';
   }
 
@@ -2959,7 +3185,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get purchasesCloudUploadFailed => 'Yükleme başarısız oldu';
 
   @override
-  String get purchasesCloudSignInHint => 'Cihazlar arasında satın alınanları yedekleyin';
+  String get purchasesCloudSignInHint =>
+      'Cihazlar arasında satın alınanları yedekleyin';
 
   @override
   String get purchasesOnDeviceShort => 'Cihaz üzerinde';
@@ -2974,7 +3201,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get purchasesUpgrade => 'Güncelleme';
 
   @override
-  String get purchasesDebugCheckout => 'Hata ayıklama için “Ödeme” seçeneğini seçin';
+  String get purchasesDebugCheckout =>
+      'Hata ayıklama için “Ödeme” seçeneğini seçin';
 
   @override
   String get purchasesDebugCheckoutAutomatic => 'Otomatik';
@@ -2994,7 +3222,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get purchasesWhyBuyTitle => 'Neden bir şey satın almalıyım?';
 
   @override
-  String get purchasesYourPurchases => 'Aşağıdaki premium paketlere erişebilirsiniz:';
+  String get purchasesYourPurchases =>
+      'Aşağıdaki premium paketlere erişebilirsiniz:';
 
   @override
   String get reading => 'Sayaç okuma';
@@ -3009,10 +3238,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get readingPrefill => 'Sayaç okumasını otomatik doldurma';
 
   @override
-  String get readingPrefillDescription => 'Önceki girişlere dayalı ön dolum sayaç okumaları';
+  String get readingPrefillDescription =>
+      'Önceki girişlere dayalı ön dolum sayaç okumaları';
 
   @override
-  String get readingPrefillDisableForAllCounters => 'Tüm sayaçlar için otomatik doldurmayı devre dışı bırak';
+  String get readingPrefillDisableForAllCounters =>
+      'Tüm sayaçlar için otomatik doldurmayı devre dışı bırak';
 
   @override
   String get readingPrefillDisabled => 'Otomatik doldurma devre dışı';
@@ -3021,7 +3252,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get readingPrefillDisabledToast => 'Otomatik doldurma devre dışı';
 
   @override
-  String get readingPrefillEnableForAllCounters => 'Tüm sayaçlar için otomatik doldurmayı etkinleştir';
+  String get readingPrefillEnableForAllCounters =>
+      'Tüm sayaçlar için otomatik doldurmayı etkinleştir';
 
   @override
   String readingReminder(int count) {
@@ -3075,19 +3307,23 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get reallyDeleteContract => 'Bu sözleşme gerçekten silinsin mi?';
 
   @override
-  String get reallyDeleteCounter => 'Sayacı silmek istediğinizden emin misiniz?';
+  String get reallyDeleteCounter =>
+      'Sayacı silmek istediğinizden emin misiniz?';
 
   @override
-  String get reallyDeleteCounterLink => 'Sayaçlar arasındaki bağlantıyı silmek istediğinizden emin misiniz?';
+  String get reallyDeleteCounterLink =>
+      'Sayaçlar arasındaki bağlantıyı silmek istediğinizden emin misiniz?';
 
   @override
   String get reallyDeleteDetail => 'Bu ayrıntı gerçekten silinsin mi?';
 
   @override
-  String get reallyDeleteObject => 'Nesneyi silmek istediğinizden emin misiniz?';
+  String get reallyDeleteObject =>
+      'Nesneyi silmek istediğinizden emin misiniz?';
 
   @override
-  String get reallyDeletePhoto => 'Sayaç okuma fotoğrafını silmek istediğinizden emin misiniz?';
+  String get reallyDeletePhoto =>
+      'Sayaç okuma fotoğrafını silmek istediğinizden emin misiniz?';
 
   @override
   String get reallyDeleteValue => 'Bu değeri gerçekten silmek istiyor musunuz?';
@@ -3102,7 +3338,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get reminderTime => 'Hatırlatma zamanı';
 
   @override
-  String get reminderWeekdayExplanation => 'Günde bir defadan fazla okuma yapılmasına dair bir hatırlatma vardır.';
+  String get reminderWeekdayExplanation =>
+      'Günde bir defadan fazla okuma yapılmasına dair bir hatırlatma vardır.';
 
   @override
   String get reminderWeekdayExplanationSeasonal =>
@@ -3124,7 +3361,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get residualGenerationEstimated => 'Artık üretim tahmini';
 
   @override
-  String get restoreDeletedCounter => 'Silinen bu sayacı geri yüklemek ister misiniz?';
+  String get restoreDeletedCounter =>
+      'Silinen bu sayacı geri yüklemek ister misiniz?';
 
   @override
   String get room => 'Oda';
@@ -3200,7 +3438,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String get selectedAtAppStart => 'Uygulama başlangıcında en üstteki nesne seçilir';
+  String get selectedAtAppStart =>
+      'Uygulama başlangıcında en üstteki nesne seçilir';
 
   @override
   String get settingColor => 'Renk';
@@ -3296,6 +3535,14 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get settingYearlyResetOn => 'Açık';
 
   @override
+  String get automaticVolumeConversion =>
+      'Litre ve metreküp birimleri arasında otomatik olarak geçiş yapın';
+
+  @override
+  String get automaticVolumeConversionObjectScope =>
+      'Bu kural evin tamamı için geçerlidir.';
+
+  @override
   String get settings => 'Ayarlar';
 
   @override
@@ -3305,10 +3552,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get settingsOther => 'Diğer ayarlar';
 
   @override
-  String get settingsShowStromGedacht => 'StromGedacht\'ın elektrik şebekesine ilişkin ipuçları görüntülenmeli mi?';
+  String get settingsShowStromGedacht =>
+      'StromGedacht\'ın elektrik şebekesine ilişkin ipuçları görüntülenmeli mi?';
 
   @override
-  String get settingsShowTabNewsDetailed => 'Haberler/İpuçları sekmesi görünür olmalı mı?';
+  String get settingsShowTabNewsDetailed =>
+      'Haberler/İpuçları sekmesi görünür olmalı mı?';
 
   @override
   String get showAllYears => 'Tüm yılları göster';
@@ -3333,13 +3582,15 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get smartMeterCountersTitle => 'Radyo su sayaçları';
 
   @override
-  String get smartMeterErrorNoData => 'Ne yazık ki uygulamanın görüntüleyebileceği hiçbir veri yok.';
+  String get smartMeterErrorNoData =>
+      'Ne yazık ki uygulamanın görüntüleyebileceği hiçbir veri yok.';
 
   @override
   String get smartMeterMisconfiguredWidgetCardButton => 'Akıllı sayacı ayarla';
 
   @override
-  String get smartMeterMisconfiguredWidgetCardTitle => 'Lütfen akıllı sayacınızı doğru şekilde kurun.';
+  String get smartMeterMisconfiguredWidgetCardTitle =>
+      'Lütfen akıllı sayacınızı doğru şekilde kurun.';
 
   @override
   String get smartMeterNotificationAuthenticationRequired =>
@@ -3358,19 +3609,23 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get smartMeterProviderUndefined => 'Ayarlanmadı';
 
   @override
-  String get smartMeterReadingsSyncFailed => 'Akıllı sayaç senkronizasyonu başarısız oldu';
+  String get smartMeterReadingsSyncFailed =>
+      'Akıllı sayaç senkronizasyonu başarısız oldu';
 
   @override
   String get smartMeterServiceProvider => 'Servis Sağlayıcı';
 
   @override
-  String get smartMeterSettingsScreenSyncButton => 'Tüketim verilerini senkronize edin';
+  String get smartMeterSettingsScreenSyncButton =>
+      'Tüketim verilerini senkronize edin';
 
   @override
   String get smartMeterSettingsScreenSyncingDialogError => 'Hata';
 
   @override
-  String smartMeterSettingsScreenSyncingDialogErrorMessage(Object errorMessage) {
+  String smartMeterSettingsScreenSyncingDialogErrorMessage(
+    Object errorMessage,
+  ) {
     return 'Senkronizasyon sırasında şu hata oluştu: $errorMessage';
   }
 
@@ -3378,10 +3633,13 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get smartMeterSettingsScreenSyncingDialogErrorOkButton => 'Tamam';
 
   @override
-  String get smartMeterSettingsScreenSyncingDialogHeader => 'Senkronizasyon devam ediyor';
+  String get smartMeterSettingsScreenSyncingDialogHeader =>
+      'Senkronizasyon devam ediyor';
 
   @override
-  String smartMeterSettingsScreenSyncingDialogProgress(Object progressInPercent) {
+  String smartMeterSettingsScreenSyncingDialogProgress(
+    Object progressInPercent,
+  ) {
     return 'İlerleme: $progressInPercent%';
   }
 
@@ -3412,7 +3670,9 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String smartmeterInfocodeBannerTextInfocodeRohrbruchPoolVorhanden(Object smartmeterId) {
+  String smartmeterInfocodeBannerTextInfocodeRohrbruchPoolVorhanden(
+    Object smartmeterId,
+  ) {
     return '$smartmeterId su sayacınız, bir borunun patladığını veya yüzme havuzunun dolduğunu gösterebilecek alışılmadık derecede yüksek su tüketimi tespit etti. Lütfen ev tesisatınızı büyük sızıntı veya kırılmalara karşı kontrol edin.';
   }
 
@@ -3460,7 +3720,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'StromGedacht bildirimlerini almak için posta kodumun (eğer sağlanmışsa) TransnetBW\'ye iletilmesini kabul ediyorum.';
 
   @override
-  String get subscribeToSmartMeterInfocodeEvents => 'Beklenmedik tüketimlerden haberdar olmak istiyorum';
+  String get subscribeToSmartMeterInfocodeEvents =>
+      'Beklenmedik tüketimlerden haberdar olmak istiyorum';
 
   @override
   String get supplementaryPayment => 'Ek ödeme';
@@ -3475,7 +3736,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get supportGivePraise => 'Övgü ver';
 
   @override
-  String get supportGivePraiseLong => 'Uygulamayı beğendin mi? Teşekkür ederim! Haberi yayın!';
+  String get supportGivePraiseLong =>
+      'Uygulamayı beğendin mi? Teşekkür ederim! Haberi yayın!';
 
   @override
   String supportGivePraiseRating(String store) {
@@ -3490,7 +3752,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get supportMakeSuggestion => 'Bir şey öner';
 
   @override
-  String get supportMakeSuggestionLong => 'Uygulama, kullanıcı önerileriyle varlığını sürdürüyor. Bir öneriniz var mı?';
+  String get supportMakeSuggestionLong =>
+      'Uygulama, kullanıcı önerileriyle varlığını sürdürüyor. Bir öneriniz var mı?';
 
   @override
   String get supportQuestion => 'Bir soru sor';
@@ -3499,10 +3762,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get supportQuestionBox => 'Size nasıl yardım edebilirim?';
 
   @override
-  String get supportQuestionLong => 'Nasıl çalışır? Hiç mümkün mü? İşte cevaplar.';
+  String get supportQuestionLong =>
+      'Nasıl çalışır? Hiç mümkün mü? İşte cevaplar.';
 
   @override
-  String get supportQuestionNotFound => 'Sorunuz yanıtlanmadı mı? Yardımcı olmaktan memnuniyet duyarım.';
+  String get supportQuestionNotFound =>
+      'Sorunuz yanıtlanmadı mı? Yardımcı olmaktan memnuniyet duyarım.';
 
   @override
   String get supportRecommend =>
@@ -3512,7 +3777,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get supportReportBug => 'Bir hatayı postayla bildirin';
 
   @override
-  String get supportReportBugAffectedPages => 'Hata hangi sayfalarda oluşuyor? (varsa)';
+  String get supportReportBugAffectedPages =>
+      'Hata hangi sayfalarda oluşuyor? (varsa)';
 
   @override
   String get supportReportBugLong =>
@@ -3523,7 +3789,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Lütfen postaya tercihen hatanın işaretini içeren bir ekran görüntüsü ekleyin.';
 
   @override
-  String get supportReportBugTextIs => 'Lütfen mevcut yanlış davranışı, yani hatanın kendisini kısaca açıklayın.';
+  String get supportReportBugTextIs =>
+      'Lütfen mevcut yanlış davranışı, yani hatanın kendisini kısaca açıklayın.';
 
   @override
   String get supportReportBugTextShould =>
@@ -3551,26 +3818,32 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Verileriniz bir değişiklik sonrasında otomatik olarak Google Drive\'a yüklenir. Buluttaki daha yeni veriler yalnızca nesneye tıkladığınızda yerel verilerin üzerine yazar. Aşağıdaki Google hesabı kullanılıyor:';
 
   @override
-  String get syncObjectIsLocked => 'Nesne verileri güncelleniyor ve bu süre zarfında düzenlenemez.';
+  String get syncObjectIsLocked =>
+      'Nesne verileri güncelleniyor ve bu süre zarfında düzenlenemez.';
 
   @override
-  String get syncShareWithOthersNotInWeb => 'Erişim izni vermek şu anda yalnızca uygulama aracılığıyla mümkündür.';
+  String get syncShareWithOthersNotInWeb =>
+      'Erişim izni vermek şu anda yalnızca uygulama aracılığıyla mümkündür.';
 
   @override
   String get syncShareWithOthersSubtitle =>
       'Sayaç okumalarını diğer Google kullanıcılarıyla birlikte girmek istiyorsanız EHW+\'ya Google Drive\'a tam erişim izni verilmesi gerekir.';
 
   @override
-  String get syncShareWithOthersTitle => 'Başkalarıyla paylaşmak ister misiniz?';
+  String get syncShareWithOthersTitle =>
+      'Başkalarıyla paylaşmak ister misiniz?';
 
   @override
-  String get syncStatusFailedLong => 'Senkronizasyon başarısız oldu; düzenlemenin sorumluluğu size aittir';
+  String get syncStatusFailedLong =>
+      'Senkronizasyon başarısız oldu; düzenlemenin sorumluluğu size aittir';
 
   @override
-  String get syncStatusFailedLongNoAutoSync => 'Senkronizasyon başarısız oldu; düzenlemenin sorumluluğu size aittir';
+  String get syncStatusFailedLongNoAutoSync =>
+      'Senkronizasyon başarısız oldu; düzenlemenin sorumluluğu size aittir';
 
   @override
-  String get syncStatusSyncRemoteHasLatest => 'Buluttaki dosya yerel dosyadan daha güncel';
+  String get syncStatusSyncRemoteHasLatest =>
+      'Buluttaki dosya yerel dosyadan daha güncel';
 
   @override
   String get syncWithGoogleDriveDescription =>
@@ -3592,13 +3865,16 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get taxRate => 'Vergi oranı';
 
   @override
-  String get teaserPurchaseRenewableEnergies => 'Yenilenebilir enerji sayaçları Premium gerektirir.';
+  String get teaserPurchaseRenewableEnergies =>
+      'Yenilenebilir enerji sayaçları Premium gerektirir.';
 
   @override
-  String get teaserPurchaseVirtualCounter => 'Premium ile sanal sayaçlar ekleyin.';
+  String get teaserPurchaseVirtualCounter =>
+      'Premium ile sanal sayaçlar ekleyin.';
 
   @override
-  String get teaserPurchaseWaterExtractionCounter => 'Premium ile su çıkarma sayaçlarının kilidini açın.';
+  String get teaserPurchaseWaterExtractionCounter =>
+      'Premium ile su çıkarma sayaçlarının kilidini açın.';
 
   @override
   String termsOfUsageBlock1(String contact) {
@@ -3606,7 +3882,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String get termsOfUsageBlock1Title => 'Uygulamanın kullanımına ilişkin genel kullanım şartları';
+  String get termsOfUsageBlock1Title =>
+      'Uygulamanın kullanımına ilişkin genel kullanım şartları';
 
   @override
   String get termsOfUsageBlock2 =>
@@ -3645,7 +3922,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get termsOfUsageBlock4Title => 'Kullanıcının sorumlulukları';
 
   @override
-  String get termsOfUsageTitle => 'Uygulamanın kullanımına ilişkin genel kullanım şartları';
+  String get termsOfUsageTitle =>
+      'Uygulamanın kullanımına ilişkin genel kullanım şartları';
 
   @override
   String get termsOfUsageTitleShort => 'Kullanım şartları';
@@ -3654,7 +3932,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get tibberAccessToken => 'Erişim Jetonu';
 
   @override
-  String get tibberActionSaveAuthorizationSettings => 'Yetkilendirme ayarlarını kaydet';
+  String get tibberActionSaveAuthorizationSettings =>
+      'Yetkilendirme ayarlarını kaydet';
 
   @override
   String get tibberBasicAuth => 'Temel Kimlik Doğrulaması';
@@ -3676,13 +3955,15 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Tüketiminizi gerçek zamanlı olarak takip edin ve gizli enerji tüketenleri ortaya çıkarın.';
 
   @override
-  String get tibberConsentScreenBenefit1Title => 'Elektrik Tüketiminizi Görüntüleyin';
+  String get tibberConsentScreenBenefit1Title =>
+      'Elektrik Tüketiminizi Görüntüleyin';
 
   @override
   String get tibberConsentScreenConfigureLaterButton => 'Daha Sonra Kur';
 
   @override
-  String get tibberConsentScreenConfigureNowButton => 'Tibber Pulse\'u şimdi kurun';
+  String get tibberConsentScreenConfigureNowButton =>
+      'Tibber Pulse\'u şimdi kurun';
 
   @override
   String get tibberConsentScreenDescription =>
@@ -3693,16 +3974,20 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       '1 Mart\'tan itibaren saatlik tüketiminiz anonimleştirilecek ve Goethe araştırmasına sunulacaktır.';
 
   @override
-  String get tibberConsentScreenGoetheStudyBenefit1Title => 'Goethe Çalışmasına katılmak ister misiniz?';
+  String get tibberConsentScreenGoetheStudyBenefit1Title =>
+      'Goethe Çalışmasına katılmak ister misiniz?';
 
   @override
-  String get tibberConsentScreenGoetheStudyParticipationConsentToggle => 'Evet, Goethe Çalışmasına katılmak istiyorum';
+  String get tibberConsentScreenGoetheStudyParticipationConsentToggle =>
+      'Evet, Goethe Çalışmasına katılmak istiyorum';
 
   @override
-  String get tibberConsentScreenGoetheStudySectionHeader => 'Araştırma Projesine katılım';
+  String get tibberConsentScreenGoetheStudySectionHeader =>
+      'Araştırma Projesine katılım';
 
   @override
-  String get tibberConsentScreenHeader => 'Yeni Özellik: Tibber Pulse\'tan Tüketim Verileri';
+  String get tibberConsentScreenHeader =>
+      'Yeni Özellik: Tibber Pulse\'tan Tüketim Verileri';
 
   @override
   String get tibberConsentScreenStoreLink => 'Tibber Store\'u ziyaret edin';
@@ -3718,12 +4003,18 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String tibberConsumptionEntryViewTimeSpan24Hours(Object date, Object startTime) {
+  String tibberConsumptionEntryViewTimeSpan24Hours(
+    Object date,
+    Object startTime,
+  ) {
     return '$date\'de $startTime\'dan 24 saat';
   }
 
   @override
-  String tibberConsumptionEntryViewTimeSpanDefault(Object endDate, Object startTime) {
+  String tibberConsumptionEntryViewTimeSpanDefault(
+    Object endDate,
+    Object startTime,
+  ) {
     return 'Gönderen: $startTime\'dan $endDate\'e';
   }
 
@@ -3738,7 +4029,10 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String tibberConsumptionEntryViewTimeSpanOneHour(Object date, Object startTime) {
+  String tibberConsumptionEntryViewTimeSpanOneHour(
+    Object date,
+    Object startTime,
+  ) {
     return '$date\'de $startTime\'dan bir saat';
   }
 
@@ -3756,7 +4050,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get tibberEnterAccessToken => 'Lütfen erişim belirtecini girin';
 
   @override
-  String get tibberErrorAccessTokenInvalid => 'Erişim belirtecinin geçersiz olduğu anlaşılıyor';
+  String get tibberErrorAccessTokenInvalid =>
+      'Erişim belirtecinin geçersiz olduğu anlaşılıyor';
 
   @override
   String get tibberErrorConnectivityShowCacheInstead =>
@@ -3774,7 +4069,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Tibber API hız limiti aşıldı. Tekrar denemeden önce lütfen en az 5 dakika bekleyin.';
 
   @override
-  String get tibberErrorSmartMeterMisconfigured => 'Akıllı ölçüm cihazınız yanlış yapılandırılmış gibi görünüyor.';
+  String get tibberErrorSmartMeterMisconfigured =>
+      'Akıllı ölçüm cihazınız yanlış yapılandırılmış gibi görünüyor.';
 
   @override
   String tibberErrorUndefined(Object error) {
@@ -3797,19 +4093,23 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get tibberLiveMeasurementCounterCardViewFooter => 'Canlı Ölçüm';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedConsumption => 'Toplam Tüketim (gece yarısından itibaren)';
+  String get tibberLiveMeasurementWidgetAccumulatedConsumption =>
+      'Toplam Tüketim (gece yarısından itibaren)';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedConsumptionLastHour => 'Tüketim (son saat)';
+  String get tibberLiveMeasurementWidgetAccumulatedConsumptionLastHour =>
+      'Tüketim (son saat)';
 
   @override
   String get tibberLiveMeasurementWidgetAccumulatedCost => 'Birikmiş Maliyet';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedProduction => 'Toplam Üretim (gece yarısından itibaren)';
+  String get tibberLiveMeasurementWidgetAccumulatedProduction =>
+      'Toplam Üretim (gece yarısından itibaren)';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedProductionLastHour => 'Üretim (son saat)';
+  String get tibberLiveMeasurementWidgetAccumulatedProductionLastHour =>
+      'Üretim (son saat)';
 
   @override
   String get tibberLiveMeasurementWidgetAccumulatedReward => 'Birikmiş Ödül';
@@ -3827,10 +4127,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get tibberLiveMeasurementWidgetCurrentL3 => 'Akım (L3)';
 
   @override
-  String get tibberLiveMeasurementWidgetLastMeterConsumption => 'Sayaç Okuma (Tüketim)';
+  String get tibberLiveMeasurementWidgetLastMeterConsumption =>
+      'Sayaç Okuma (Tüketim)';
 
   @override
-  String get tibberLiveMeasurementWidgetLastMeterProduction => 'Sayaç Okuma (Üretim)';
+  String get tibberLiveMeasurementWidgetLastMeterProduction =>
+      'Sayaç Okuma (Üretim)';
 
   @override
   String get tibberLiveMeasurementWidgetMaxPower => 'Maksimum Güç';
@@ -3874,20 +4176,24 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get tibberLiveMeasurementWidgetVoltagePhase3 => 'Gerilim (Faz 3)';
 
   @override
-  String get tibberLiveMeasurementsWidgetConnecting => 'Tibber Pulse\'a bağlanılıyor...';
+  String get tibberLiveMeasurementsWidgetConnecting =>
+      'Tibber Pulse\'a bağlanılıyor...';
 
   @override
   String get tibberLiveMeasurementsWidgetError =>
       'Tibber Pulse\'a bağlanırken bir hata oluştu. Lütfen erişim belirtecinizi ve internet bağlantınızı kontrol edin.';
 
   @override
-  String get tibberLiveMeasurementsWidgetNotSupported => 'Bu ev için canlı ölçümler desteklenmiyor.';
+  String get tibberLiveMeasurementsWidgetNotSupported =>
+      'Bu ev için canlı ölçümler desteklenmiyor.';
 
   @override
-  String get tibberMessageAccessTokenUpdated => 'Erişim jetonu başarıyla güncellendi';
+  String get tibberMessageAccessTokenUpdated =>
+      'Erişim jetonu başarıyla güncellendi';
 
   @override
-  String get tibberStatusWidgetTibberSubscriptionStatus => 'Tibber Abonelik Durumu';
+  String get tibberStatusWidgetTibberSubscriptionStatus =>
+      'Tibber Abonelik Durumu';
 
   @override
   String get tibberStatusWidgetTitle => 'Önbellek Yönetimi';
@@ -3902,7 +4208,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get tibberSubscriptionStatusLoading => 'yükleniyor...';
 
   @override
-  String get tibberWhereIsMyAccessToken => '\"Erişim jetonumu\" nerede bulabilirim?';
+  String get tibberWhereIsMyAccessToken =>
+      '\"Erişim jetonumu\" nerede bulabilirim?';
 
   @override
   String get timeBefore => 'Önce';
@@ -4046,7 +4353,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
 
   @override
   String unitCubicMetersLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'Metreküp (m³)', one: 'Metreküp (m³)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Metreküp (m³)',
+      one: 'Metreküp (m³)',
+    );
     return '$_temp0';
   }
 
@@ -4055,7 +4367,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
 
   @override
   String unitGJLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'Gigajoule (GJ)', one: 'Gigajoule (GJ)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Gigajoule (GJ)',
+      one: 'Gigajoule (GJ)',
+    );
     return '$_temp0';
   }
 
@@ -4070,7 +4387,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
 
   @override
   String unitHoursLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'Saat (saat)', one: 'Saat');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Saat (saat)',
+      one: 'Saat',
+    );
     return '$_temp0';
   }
 
@@ -4093,7 +4415,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
 
   @override
   String unitKgLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'Kilogram (kg)', one: 'Kilogram (kg)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Kilogram (kg)',
+      one: 'Kilogram (kg)',
+    );
     return '$_temp0';
   }
 
@@ -4105,7 +4432,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
 
   @override
   String unitLitersLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'Litre (ℓ)', one: 'Litre (ℓ)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Litre (ℓ)',
+      one: 'Litre (ℓ)',
+    );
     return '$_temp0';
   }
 
@@ -4137,7 +4469,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
 
   @override
   String unitNoneFormatted(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'birimler', one: 'birim');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'birimler',
+      one: 'birim',
+    );
     return '$_temp0';
   }
 
@@ -4152,7 +4489,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
 
   @override
   String unitSquareMetersLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'Metrekare (m²)', one: 'Metrekare (m²)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Metrekare (m²)',
+      one: 'Metrekare (m²)',
+    );
     return '$_temp0';
   }
 
@@ -4168,7 +4510,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get appUpdateRequiredTitle => 'Güncelleme gerekiyor';
 
   @override
-  String get appUpdateRequiredMessage => 'Uygulamayı kullanmaya devam etmek için EHW+’yı güncelleyin.';
+  String get appUpdateRequiredMessage =>
+      'Uygulamayı kullanmaya devam etmek için EHW+’yı güncelleyin.';
 
   @override
   String get appUpdateRequiredOpenStore => 'Şimdi güncelle';
@@ -4187,7 +4530,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get useDismissibleSettings => 'Kaydırma hareketiyle silme';
 
   @override
-  String get useDismissibleSettingsDetailed => 'Sayaçlar, sözleşmeler vb. yandan kaydırma hareketi ile silinebilir';
+  String get useDismissibleSettingsDetailed =>
+      'Sayaçlar, sözleşmeler vb. yandan kaydırma hareketi ile silinebilir';
 
   @override
   String get usedForPaymentsRepayments => 'Baz fiyat ve ikramiye';
@@ -4263,7 +4607,10 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
 
   @override
   String warningReadingBiggerThanOldValue(String isOilCounter) {
-    String _temp0 = intl.Intl.selectLogic(isOilCounter, {'true': ' Have you refilled the tank?', 'other': ''});
+    String _temp0 = intl.Intl.selectLogic(isOilCounter, {
+      'true': ' Have you refilled the tank?',
+      'other': '',
+    });
     return 'Yeni değer önceki sayaç okumasından daha yüksektir.$_temp0';
   }
 
@@ -4272,20 +4619,30 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Yeni değer önceki sayaç okumasından daha yüksektir. Tankı yeniden doldurdunuz mu?';
 
   @override
-  String warningReadingOutdatedForYearlyResetCounter(String deviceTypeName, String lastYear, String roomNamePart) {
+  String warningReadingOutdatedForYearlyResetCounter(
+    String deviceTypeName,
+    String lastYear,
+    String roomNamePart,
+  ) {
     return '$deviceTypeName $roomNamePart için $lastYear yılına ait son sayaç okuması eksik. Bu, toplam yıllık tüketimin doğru hesaplanması için gereklidir.';
   }
 
   @override
-  String warningReadingOutdatedFrequency(String deviceTypeName, String outdatedSinceText, String whenNotifyDateText) {
+  String warningReadingOutdatedFrequency(
+    String deviceTypeName,
+    String outdatedSinceText,
+    String whenNotifyDateText,
+  ) {
     return '$deviceTypeName için en son sayaç okuması $outdatedSinceText eskimiştir. $whenNotifyDateText';
   }
 
   @override
-  String get warningReadingSeemsTooBig => 'Yeni değer oldukça yüksek. Okuma doğru şekilde yapıldı mı?';
+  String get warningReadingSeemsTooBig =>
+      'Yeni değer oldukça yüksek. Okuma doğru şekilde yapıldı mı?';
 
   @override
-  String get warningReadingSeemsTooSmall => 'Yeni değer oldukça düşük. Doğru okundu mu?';
+  String get warningReadingSeemsTooSmall =>
+      'Yeni değer oldukça düşük. Doğru okundu mu?';
 
   @override
   String get warningReadingSmallerThanOldValue2 =>
@@ -4302,7 +4659,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get waterConsumption => 'Su tüketimi';
 
   @override
-  String get waterExtractionMinimumLevelLower => 'Tüketim eşikten düşük olduğu için kesinti yapılır.';
+  String get waterExtractionMinimumLevelLower =>
+      'Tüketim eşikten düşük olduğu için kesinti yapılır.';
 
   @override
   String waterMeterEventsInformation(num count, String waterSupplier) {
@@ -4333,7 +4691,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Devam edebilmek için lütfen bir EHW+ hesabı oluşturun veya oturum açın.';
 
   @override
-  String get waterSupplierHint => 'Yerel su tedarikçiniz, örneğin Stadtwerke Musterstadt';
+  String get waterSupplierHint =>
+      'Yerel su tedarikçiniz, örneğin Stadtwerke Musterstadt';
 
   @override
   String get waterSupplierReauthenticationRequired =>
@@ -4348,13 +4707,16 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Erişim talebiniz onaylandı. Hemen kurulum işlemini tamamlayın!';
 
   @override
-  String get watersupplierAccessRequestDenied => 'Erişim talebiniz reddedildi. Bu sayacı silebilirsiniz.';
+  String get watersupplierAccessRequestDenied =>
+      'Erişim talebiniz reddedildi. Bu sayacı silebilirsiniz.';
 
   @override
-  String get watersupplierAccessRequestPending => 'Erişim talebiniz hala işleme alınmaktadır. Lütfen sabırlı olun.';
+  String get watersupplierAccessRequestPending =>
+      'Erişim talebiniz hala işleme alınmaktadır. Lütfen sabırlı olun.';
 
   @override
-  String get watersupplierAccessRequestPostponed => 'Erişim talebiniz halen inceleniyor. Lütfen bekleyin.';
+  String get watersupplierAccessRequestPostponed =>
+      'Erişim talebiniz halen inceleniyor. Lütfen bekleyin.';
 
   @override
   String get watersupplierAccessRequestQ1 =>
@@ -4365,7 +4727,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Zaten erişim talebinde bulundunuz mu? Daha sonra bir EHW+ kullanıcı hesabı oluşturmanız gerekir.';
 
   @override
-  String get watersupplierAccessRequestQ3 => 'Zaten erişim talebinde bulundunuz ve QR kodunuzu aldınız mı?';
+  String get watersupplierAccessRequestQ3 =>
+      'Zaten erişim talebinde bulundunuz ve QR kodunuzu aldınız mı?';
 
   @override
   String get watersupplierAccessRequestQ4 =>
@@ -4380,7 +4743,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Geçemezsiniz! Lütfen sayaç numaranızın son üç rakamını tekrar girin!';
 
   @override
-  String get watersupplierMeterIdValidationStep => 'Sayaç kimliğinizi kontrol ediyoruz.';
+  String get watersupplierMeterIdValidationStep =>
+      'Sayaç kimliğinizi kontrol ediyoruz.';
 
   @override
   String get watersupplierNoAccess => 'Artık veri alma yetkiniz yok.';
@@ -4400,10 +4764,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Gelecekte radyo sayaç okumalarına erişebilmeniz için artık hesabınızı yetkilendiriyoruz.';
 
   @override
-  String get watersupplierScanQrCodeCommand => 'Sol QR kodunu (aktivasyon kodu) tarayın!';
+  String get watersupplierScanQrCodeCommand =>
+      'Sol QR kodunu (aktivasyon kodu) tarayın!';
 
   @override
-  String get watersupplierScanQrCodeOffboardingSuccessful => 'Radyo su sayacınıza erişim iptal edildi.';
+  String get watersupplierScanQrCodeOffboardingSuccessful =>
+      'Radyo su sayacınıza erişim iptal edildi.';
 
   @override
   String get watersupplierScanQrCodeScanSuccessful =>
@@ -4421,10 +4787,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Evet! \"Soğuk Su\" tipi radyo su sayacınız başarıyla eklendi. Diğer sayaçların arasında bulabilirsiniz.';
 
   @override
-  String get watersupplierScanQrCodeValidation => 'QR kodu algılandı, doğrulayalım.';
+  String get watersupplierScanQrCodeValidation =>
+      'QR kodu algılandı, doğrulayalım.';
 
   @override
-  String get watersupplierScanQrCodeValidationFailed => 'Üzgünüz, kod geçersiz. Tekrar denemek ister misin?';
+  String get watersupplierScanQrCodeValidationFailed =>
+      'Üzgünüz, kod geçersiz. Tekrar denemek ister misin?';
 
   @override
   String get watersupplierScanQrCodeValidationFailedOnboardingScanned =>
@@ -4435,13 +4803,16 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Aktivasyon kodu yerine iptal kodunu taradınız. Lütfen tekrar deneyin!';
 
   @override
-  String get watersupplierScanRevokeQrCodeCommand => 'Doğru QR kodunu tarayın (kodu iptal edin)!';
+  String get watersupplierScanRevokeQrCodeCommand =>
+      'Doğru QR kodunu tarayın (kodu iptal edin)!';
 
   @override
-  String get watersupplierUnlinkRadioMeterButtonDelete => 'Radyo ölçüm cihazını sil';
+  String get watersupplierUnlinkRadioMeterButtonDelete =>
+      'Radyo ölçüm cihazını sil';
 
   @override
-  String get watersupplierUnlinkRadioMeterButtonRevoke => 'İptal kodunu tarayın';
+  String get watersupplierUnlinkRadioMeterButtonRevoke =>
+      'İptal kodunu tarayın';
 
   @override
   String get watersupplierUnlinkRadioMeterDescription1 =>
@@ -4452,10 +4823,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Artık radyo ölçüm verilerinize erişmek istemiyor musunuz? Lütfen unutmayın: İptal kodu tarandıktan sonra aktivasyon kodu geçersiz hale gelir. Etkinleştirme kodunu kullanan tüm kullanıcı hesapları erişimi kaybedecektir.';
 
   @override
-  String get watersupplierUnlinkRadioMeterFailure => 'Radyo metre silinemedi. Lütfen daha sonra tekrar deneyin.';
+  String get watersupplierUnlinkRadioMeterFailure =>
+      'Radyo metre silinemedi. Lütfen daha sonra tekrar deneyin.';
 
   @override
-  String get watersupplierUnlinkRadioMeterTitle => 'Radyo Ölçer Erişimini Sonlandır';
+  String get watersupplierUnlinkRadioMeterTitle =>
+      'Radyo Ölçer Erişimini Sonlandır';
 
   @override
   String get watersupplierUnlinkRadioMeterAccessRequestDescription =>
@@ -4472,7 +4845,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'WV sayaç numarasını, radyo su sayacınızın kapağının iç kısmında, hoş geldiniz mektubunda veya yıllık hesap özetinde bulabilirsiniz.';
 
   @override
-  String get accessRequestFlowMissingAccountData => 'Hesabınızda bir e-posta adresi eksik.';
+  String get accessRequestFlowMissingAccountData =>
+      'Hesabınızda bir e-posta adresi eksik.';
 
   @override
   String get accessRequestFlowMissingInput =>
@@ -4489,7 +4863,11 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String accessRequestFlowDigitRangeInput(String value, int minDigits, int maxDigits) {
+  String accessRequestFlowDigitRangeInput(
+    String value,
+    int minDigits,
+    int maxDigits,
+  ) {
     return 'Lütfen $value adresine, $minDigits ile $maxDigits basamaklı bir şifre girin.';
   }
 
@@ -4507,7 +4885,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Lütfen en az 7 haneli sayaç numaranızı ve müşteri numaranızı girin.';
 
   @override
-  String get accessRequestFlowRegularMeterIdWarning => 'Lütfen en az 7 haneli bir sayaç numarası girin.';
+  String get accessRequestFlowRegularMeterIdWarning =>
+      'Lütfen en az 7 haneli bir sayaç numarası girin.';
 
   @override
   String get accessRequestFlowSuccess => 'Erişim talebi oluşturuldu.';
@@ -4522,16 +4901,19 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Bu sayaçlar hesabınız için onaylanmıştır. Eksik sayaçlar bu nesneye yeniden eklenebilir.';
 
   @override
-  String get accessRequestFlowAuthorizedMetersEmpty => 'Hesabınız için onaylanmış sayaç bulunamadı.';
+  String get accessRequestFlowAuthorizedMetersEmpty =>
+      'Hesabınız için onaylanmış sayaç bulunamadı.';
 
   @override
-  String get accessRequestFlowAuthorizedMetersLoadFailed => 'Onaylanmış sayaçlar yüklenemedi.';
+  String get accessRequestFlowAuthorizedMetersLoadFailed =>
+      'Onaylanmış sayaçlar yüklenemedi.';
 
   @override
   String get accessRequestFlowAuthorizedMetersRestore => 'Sayaç geri yükle';
 
   @override
-  String get accessRequestFlowAuthorizedMetersRestoreFailed => 'Sayaç yeniden devreye alınamadı.';
+  String get accessRequestFlowAuthorizedMetersRestoreFailed =>
+      'Sayaç yeniden devreye alınamadı.';
 
   @override
   String get accessRequestFlowAuthorizedMetersStatusAdded => 'Eklendi';
@@ -4540,14 +4922,16 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get accessRequestFlowAuthorizedMetersStatusMissing => 'Eklenmedi';
 
   @override
-  String get accessRequestFlowAuthorizedMetersStepButton => 'Sayaçları kontrol edin';
+  String get accessRequestFlowAuthorizedMetersStepButton =>
+      'Sayaçları kontrol edin';
 
   @override
   String get accessRequestFlowAuthorizedMetersStepDescription =>
       'Hesabınızın hangi sayaçlara erişebildiğini kontrol edin ve eksik sayaçları bu nesneye tekrar ekleyin.';
 
   @override
-  String get accessRequestFlowAuthorizedMetersStepTitle => 'Sayaçları kontrol edin';
+  String get accessRequestFlowAuthorizedMetersStepTitle =>
+      'Sayaçları kontrol edin';
 
   @override
   String get accessRequestFlowAuthorizedMetersTitle => 'Metre';
@@ -4584,7 +4968,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String get zipCodeValidationOnlyNumbers => 'Geçerli bir posta kodu yalnızca sayılardan oluşur';
+  String get zipCodeValidationOnlyNumbers =>
+      'Geçerli bir posta kodu yalnızca sayılardan oluşur';
 
   @override
   String get changelogEmpty => 'Herhangi bir sürüm notu bulunmamaktadır.';
@@ -4617,16 +5002,19 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'EHW+ Bu uygulama, nesnelerinizi senkronize tutmak için bulut teknolojisini kullanır. Oturum açın, en fazla 2 nesne seçin ve durumlarını ve birleştirme işlemlerini buradan yönetin.';
 
   @override
-  String get ehwPlusSyncUseAsPrimary => 'Senkronizasyon için EHW+ Cloud’u kullanın';
+  String get ehwPlusSyncUseAsPrimary =>
+      'Senkronizasyon için EHW+ Cloud’u kullanın';
 
   @override
   String get ehwPlusSyncIsPrimary => 'EHW+ Bulut, senin senkronizasyonun.';
 
   @override
-  String get ehwPlusSyncActivated => 'EHW+ Artık senkronizasyonunuz bulut üzerinden gerçekleşiyor.';
+  String get ehwPlusSyncActivated =>
+      'EHW+ Artık senkronizasyonunuz bulut üzerinden gerçekleşiyor.';
 
   @override
-  String get ehwPlusSyncActivateFailed => 'EHW+’ın bulut senkronizasyonu etkinleştirilemedi.';
+  String get ehwPlusSyncActivateFailed =>
+      'EHW+’ın bulut senkronizasyonu etkinleştirilemedi.';
 
   @override
   String get ehwPlusSyncHubIntro =>
@@ -4662,10 +5050,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get ehwPlusSyncCloudStatusMissing => 'Henüz bulutta bir kopyası yok.';
 
   @override
-  String get ehwPlusSyncCloudStatusUnavailable => 'EHW+’ın bulut durumu yüklenemedi.';
+  String get ehwPlusSyncCloudStatusUnavailable =>
+      'EHW+’ın bulut durumu yüklenemedi.';
 
   @override
-  String get ehwPlusSyncSyncingSelection => 'Bu nesneyi EHW+ Cloud ile senkronize ediliyor…';
+  String get ehwPlusSyncSyncingSelection =>
+      'Bu nesneyi EHW+ Cloud ile senkronize ediliyor…';
 
   @override
   String get ehwPlusSyncConflictsHeader => 'Çatışmalar';
@@ -4731,7 +5121,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String get ehwPlusSyncOutcomeDropLocal => 'Bulutla eşleşmesi için bu öğeyi kaldırın.';
+  String get ehwPlusSyncOutcomeDropLocal =>
+      'Bulutla eşleşmesi için bu öğeyi kaldırın.';
 
   @override
   String get ehwPlusSyncStatusCreated => 'Bulutta oluşturuldu';
@@ -4740,7 +5131,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get ehwPlusSyncStatusFastForward => 'Yüklendi (hızlı ileri sarma)';
 
   @override
-  String get ehwPlusSyncStatusUpdateRequired => 'Sunucuda daha güncel veriler var';
+  String get ehwPlusSyncStatusUpdateRequired =>
+      'Sunucuda daha güncel veriler var';
 
   @override
   String get ehwPlusSyncStatusMerged => 'Sunucuyla birleştirildi';
@@ -4752,7 +5144,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get syncProviderActive => 'Aktif senkronizasyon sağlayıcısı';
 
   @override
-  String get syncProviderNoneActive => 'Senkronizasyon seçilmedi. Aşağıdaki kullanılabilir yöntemlerden birini seçin.';
+  String get syncProviderNoneActive =>
+      'Senkronizasyon seçilmedi. Aşağıdaki kullanılabilir yöntemlerden birini seçin.';
 
   @override
   String get syncTurnOff => 'Senkronizasyonu kapat';
@@ -4769,7 +5162,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Bir yöntem seçin. Senkronizasyonu devre dışı bırakmak için “Senkronizasyon yok” seçeneğini seçin. Ayrıntılar için ve gerekirse oturum açmak için aşağıdaki yöntemlerden birini açın.';
 
   @override
-  String get syncProvidersSectionTitle => 'Kullanılabilir senkronizasyon yöntemleri';
+  String get syncProvidersSectionTitle =>
+      'Kullanılabilir senkronizasyon yöntemleri';
 
   @override
   String get syncProviderSegmentNone => 'Senkronizasyon yok';
@@ -4790,7 +5184,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get syncProviderSegmentEhwPlusShort => 'Bulut';
 
   @override
-  String get syncProviderNoneSummary => 'Verileriniz yalnızca bu cihazda kalacak ve senkronize edilmeyecektir.';
+  String get syncProviderNoneSummary =>
+      'Verileriniz yalnızca bu cihazda kalacak ve senkronize edilmeyecektir.';
 
   @override
   String get syncUseProvider => 'Senkronizasyon için kullanın';
@@ -4824,17 +5219,20 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get syncProviderNotSignedIn => 'Oturum açılmamış';
 
   @override
-  String get syncNeedsEhwPlusAccount => 'EHW+\'ı kullanmak için EHW+ hesabınızla oturum açın.';
+  String get syncNeedsEhwPlusAccount =>
+      'EHW+\'ı kullanmak için EHW+ hesabınızla oturum açın.';
 
   @override
   String get syncNeedsGoogleAccount =>
       'Google Drive Senkronizasyonunu kullanmak için Google ile oturum açın. Bağlanmak için aşağıdaki Google Drive adresini açın.';
 
   @override
-  String get syncErrorNetwork => 'Bağlantı yok. Ağ bağlantınızı kontrol edin ve tekrar deneyin.';
+  String get syncErrorNetwork =>
+      'Bağlantı yok. Ağ bağlantınızı kontrol edin ve tekrar deneyin.';
 
   @override
-  String get syncErrorSessionExpired => 'EHW+ oturumunuzun süresi doldu. Tekrar oturum açın ve işlemi yeniden deneyin.';
+  String get syncErrorSessionExpired =>
+      'EHW+ oturumunuzun süresi doldu. Tekrar oturum açın ve işlemi yeniden deneyin.';
 
   @override
   String get syncErrorAccessDenied =>
@@ -4849,16 +5247,19 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'EHW+ Cloud şu anda geçici olarak kullanılamıyor. Bir süre sonra tekrar deneyin.';
 
   @override
-  String get syncErrorNotReady => 'Bulut senkronizasyonu henüz hazır değil. Bir dakika bekleyin ve tekrar deneyin.';
+  String get syncErrorNotReady =>
+      'Bulut senkronizasyonu henüz hazır değil. Bir dakika bekleyin ve tekrar deneyin.';
 
   @override
-  String get syncErrorUnknown => 'Senkronizasyon başarısız oldu. Lütfen tekrar deneyin.';
+  String get syncErrorUnknown =>
+      'Senkronizasyon başarısız oldu. Lütfen tekrar deneyin.';
 
   @override
   String get syncTurnedOff => 'Bulut senkronizasyonu kapalıdır.';
 
   @override
-  String get syncTurnOffFailed => 'Senkronizasyon devre dışı bırakılamadı. Lütfen tekrar deneyin.';
+  String get syncTurnOffFailed =>
+      'Senkronizasyon devre dışı bırakılamadı. Lütfen tekrar deneyin.';
 
   @override
   String get syncNoHomesYet => 'Henüz senkronize edilecek ev yok.';
@@ -4884,7 +5285,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get ehwPlusSyncAutoSyncLabel => 'Bu nesneyi senkronize et';
 
   @override
-  String get ehwPlusSyncAutoSyncLimit => 'En fazla 2 nesneyi senkronize edebilirsiniz. Önce birini kapatın.';
+  String get ehwPlusSyncAutoSyncLimit =>
+      'En fazla 2 nesneyi senkronize edebilirsiniz. Önce birini kapatın.';
 
   @override
   String get ehwPlusSyncSideLocal => 'Bu cihaz';
@@ -4899,7 +5301,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get ehwPlusSyncStateOutOfSync => 'Senkronize değil';
 
   @override
-  String get ehwPlusSyncStateChecking => 'Senkronizasyon durumunu kontrol ediliyor…';
+  String get ehwPlusSyncStateChecking =>
+      'Senkronizasyon durumunu kontrol ediliyor…';
 
   @override
   String get ehwPlusSyncStateMissingCloud => 'Henüz bulutta değil';
@@ -4908,20 +5311,23 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get ehwPlusSyncDiffPanelTitle => 'Bu cihaz mı, yoksa bulut mu?';
 
   @override
-  String get ehwPlusSyncDiffPanelEmpty => 'Son senkronizasyonda herhangi bir alan çakışması yaşanmadı.';
+  String get ehwPlusSyncDiffPanelEmpty =>
+      'Son senkronizasyonda herhangi bir alan çakışması yaşanmadı.';
 
   @override
   String get ehwPlusSyncRemoveFromCloud => 'Buluttan kaldır';
 
   @override
-  String get ehwPlusSyncRemoveFromCloudConfirmTitle => 'Bu nesneyi EHW+ Cloud\'dan silmek mi istiyorsunuz?';
+  String get ehwPlusSyncRemoveFromCloudConfirmTitle =>
+      'Bu nesneyi EHW+ Cloud\'dan silmek mi istiyorsunuz?';
 
   @override
   String get ehwPlusSyncRemoveFromCloudConfirmBody =>
       'EHW+ sunucularındaki kopya silinecektir. Bu cihazdaki veriler korunacaktır. Daha sonra nesneyi tekrar seçerek yeni bir kopya yükleyebilirsiniz.';
 
   @override
-  String get ehwPlusSyncRemovedFromCloud => 'Bu nesneyi EHW+ Cloud\'dan kaldırdım.';
+  String get ehwPlusSyncRemovedFromCloud =>
+      'Bu nesneyi EHW+ Cloud\'dan kaldırdım.';
 
   @override
   String get ehwPlusSyncPhotosSectionTitle => 'Senkronize edilmiş görüntüler';
@@ -4944,7 +5350,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get ehwPlusSyncPhotosLoading => 'Görüntüler yükleniyor…';
 
   @override
-  String get ehwPlusSyncPhotosUnavailable => 'Bulut görüntüleri şu anda kullanılamıyor.';
+  String get ehwPlusSyncPhotosUnavailable =>
+      'Bulut görüntüleri şu anda kullanılamıyor.';
 
   @override
   String get ehwPlusSyncPhotosUnassigned => 'Diğer fotoğraflar';
@@ -4967,10 +5374,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get ehwPlusSyncHistoryLoading => 'Geçmişi yükleniyor…';
 
   @override
-  String get ehwPlusSyncHistoryUnavailable => 'Senkronizasyon geçmişi şu anda kullanılamıyor.';
+  String get ehwPlusSyncHistoryUnavailable =>
+      'Senkronizasyon geçmişi şu anda kullanılamıyor.';
 
   @override
-  String get ehwPlusSyncRestoreTitle => 'Bu sürümü geri yüklemek ister misiniz?';
+  String get ehwPlusSyncRestoreTitle =>
+      'Bu sürümü geri yüklemek ister misiniz?';
 
   @override
   String get ehwPlusSyncRestoreWarning =>
@@ -4987,7 +5396,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String get ehwPlusSyncRestoreNoDiff => 'Bu anlık görüntü, bu cihazda bulunanlarla uyumludur.';
+  String get ehwPlusSyncRestoreNoDiff =>
+      'Bu anlık görüntü, bu cihazda bulunanlarla uyumludur.';
 
   @override
   String get ehwPlusSyncRestoreExplorerHint =>
@@ -5065,16 +5475,20 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Geri yükleme işlemi için daha yeni bir EHW+ Bulut API’si gereklidir (geçmiş ayrıntıları henüz devreye alınmamıştır).';
 
   @override
-  String get ehwPlusSyncRestoreBusy => 'Mevcut senkronizasyonun tamamlanmasını bekleyin, ardından tekrar deneyin.';
+  String get ehwPlusSyncRestoreBusy =>
+      'Mevcut senkronizasyonun tamamlanmasını bekleyin, ardından tekrar deneyin.';
 
   @override
-  String get ehwPlusSyncPhotoUploadStarted => 'Arka planda sayaç fotoğrafı yükleme işlemi başladı.';
+  String get ehwPlusSyncPhotoUploadStarted =>
+      'Arka planda sayaç fotoğrafı yükleme işlemi başladı.';
 
   @override
-  String get ehwPlusSyncPhotoUploadSucceeded => 'EHW+ Bulutuna yüklenen sayaç fotoğrafları.';
+  String get ehwPlusSyncPhotoUploadSucceeded =>
+      'EHW+ Bulutuna yüklenen sayaç fotoğrafları.';
 
   @override
-  String get ehwPlusSyncPhotoUploadFailed => 'Sayaç fotoğrafları yüklenemedi. Okuma değeriniz bu cihaza kaydedildi.';
+  String get ehwPlusSyncPhotoUploadFailed =>
+      'Sayaç fotoğrafları yüklenemedi. Okuma değeriniz bu cihaza kaydedildi.';
 
   @override
   String get ehwPlusSyncPhotoUploadStorageFailed =>
@@ -5085,10 +5499,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Fotoğraflar EHW+ Cloud’a aktarılamadı. Okuma verileriniz bu cihaza kaydedildi.';
 
   @override
-  String get ehwPlusSyncStatePhotosPending => 'Veriler senkronize edildi · fotoğraflar yükleniyor';
+  String get ehwPlusSyncStatePhotosPending =>
+      'Veriler senkronize edildi · fotoğraflar yükleniyor';
 
   @override
-  String get ehwPlusSyncStatePhotosFailed => 'Veriler kaydedildi · fotoğraflar senkronize edilmedi';
+  String get ehwPlusSyncStatePhotosFailed =>
+      'Veriler kaydedildi · fotoğraflar senkronize edilmedi';
 
   @override
   String ehwPlusSyncRestoreListSummary(int localCount, int cloudCount) {
@@ -5114,7 +5530,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get ehwPlusSyncDiffFieldLastUpdated => 'Son güncelleme tarihi';
 
   @override
-  String get stripeCheckoutComingSoonTitle => 'Çevrimiçi satın alma yakında başlayacak';
+  String get stripeCheckoutComingSoonTitle =>
+      'Çevrimiçi satın alma yakında başlayacak';
 
   @override
   String get stripeCheckoutComingSoonDescription =>
@@ -5131,7 +5548,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Tüm veriler ve cihazlarınız arasında senkronizasyon. Aylık veya yıllık.';
 
   @override
-  String get stripeCheckoutFeatureWeather => 'Hava Durumu ve Isıtma: Dış ortam sıcaklığı ve tüketim tek bir grafikte.';
+  String get stripeCheckoutFeatureWeather =>
+      'Hava Durumu ve Isıtma: Dış ortam sıcaklığı ve tüketim tek bir grafikte.';
 
   @override
   String get stripeCheckoutFeatureStatistics =>
@@ -5186,7 +5604,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get stripeCheckoutLifetimeTitle => 'Ömür boyu satın alımlar';
 
   @override
-  String get stripeCheckoutLifetimeDescription => 'Aşağıdaki ürünler, abonelik yerine tek tek de satın alınabilir.';
+  String get stripeCheckoutLifetimeDescription =>
+      'Aşağıdaki ürünler, abonelik yerine tek tek de satın alınabilir.';
 
   @override
   String get stripeCheckoutIncludedInSubscription => 'Aboneliğe dahil olanlar';
@@ -5195,7 +5614,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get stripeCheckoutBuyNow => 'Şimdi satın al';
 
   @override
-  String get stripeCheckoutDirectProvider => 'EHW+ ile doğrudan iletişime geçin';
+  String get stripeCheckoutDirectProvider =>
+      'EHW+ ile doğrudan iletişime geçin';
 
   @override
   String get stripeCheckoutGooglePlay => 'Google Play';
@@ -5204,10 +5624,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get stripeCheckoutAppStore => 'App Store';
 
   @override
-  String get stripeCheckoutPurchaseMethodTitle => 'Nasıl ödeme yapmak istersiniz?';
+  String get stripeCheckoutPurchaseMethodTitle =>
+      'Nasıl ödeme yapmak istersiniz?';
 
   @override
-  String get stripeCheckoutPurchaseMethodDescription => 'Size en uygun satın alma yöntemini seçin.';
+  String get stripeCheckoutPurchaseMethodDescription =>
+      'Size en uygun satın alma yöntemini seçin.';
 
   @override
   String get stripeCheckoutPayDirectly => 'EHW+ ile doğrudan ödeme yapın';
@@ -5217,10 +5639,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'EHW+ müşteri portalında güvenli bir şekilde ödeme yapın ve aboneliğinizi yönetin.';
 
   @override
-  String get stripeCheckoutGooglePlayDescription => 'Google hesabınız üzerinden satın alma ve yönetim.';
+  String get stripeCheckoutGooglePlayDescription =>
+      'Google hesabınız üzerinden satın alma ve yönetim.';
 
   @override
-  String get stripeCheckoutAppStoreDescription => 'Apple hesabınız üzerinden satın alma ve yönetim.';
+  String get stripeCheckoutAppStoreDescription =>
+      'Apple hesabınız üzerinden satın alma ve yönetim.';
 
   @override
   String get stripeCheckoutPayDirectlyButton => 'Doğrudan ödeme yapın';
@@ -5229,10 +5653,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get stripeCheckoutContinueInStore => 'Mağazada devam et';
 
   @override
-  String get stripeCheckoutFailed => 'Ödeme işlemi başlatılamadı. Lütfen daha sonra tekrar deneyin.';
+  String get stripeCheckoutFailed =>
+      'Ödeme işlemi başlatılamadı. Lütfen daha sonra tekrar deneyin.';
 
   @override
-  String get stripePortalFailed => 'Müşteri portalı açılamadı. Lütfen daha sonra tekrar deneyin.';
+  String get stripePortalFailed =>
+      'Müşteri portalı açılamadı. Lütfen daha sonra tekrar deneyin.';
 
   @override
   String stripeSubscriptionUpdated(Object interval, Object date) {
@@ -5240,10 +5666,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String get stripeSubscriptionProviderGoogle => 'Google Play üzerinden abone oldum';
+  String get stripeSubscriptionProviderGoogle =>
+      'Google Play üzerinden abone oldum';
 
   @override
-  String get stripeSubscriptionProviderApple => 'App Store üzerinden abone oldum';
+  String get stripeSubscriptionProviderApple =>
+      'App Store üzerinden abone oldum';
 
   @override
   String get stripeSubscriptionProviderDirect => 'EHW+ üzerinden abone oldum';
@@ -5264,7 +5692,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get stripePurchaseProviderUnknown => 'Satın alındı';
 
   @override
-  String get ehwPlusSyncTrainingAgreementTitle => 'Görüntü tanıma eğitimi için bulut verilerini kullanmak mı?';
+  String get ehwPlusSyncTrainingAgreementTitle =>
+      'Görüntü tanıma eğitimi için bulut verilerini kullanmak mı?';
 
   @override
   String get ehwPlusSyncTrainingAgreementBody =>
@@ -5274,25 +5703,30 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get ehwPlusSyncTrainingAgreementDecline => 'İzin almadan etkinleştir';
 
   @override
-  String get ehwPlusSyncTrainingAgreementConfirm => 'İzin verin ve etkinleştirin';
+  String get ehwPlusSyncTrainingAgreementConfirm =>
+      'İzin verin ve etkinleştirin';
 
   @override
-  String get ehwPlusSyncAiTrainingConsentLabel => 'AI eğitimi için sayaç fotoğraflarına izin ver';
+  String get ehwPlusSyncAiTrainingConsentLabel =>
+      'AI eğitimi için sayaç fotoğraflarına izin ver';
 
   @override
-  String get ehwPlusSyncAiTrainingConsentHint => 'Bu izni her bir nesne için istediğiniz zaman değiştirebilirsiniz.';
+  String get ehwPlusSyncAiTrainingConsentHint =>
+      'Bu izni her bir nesne için istediğiniz zaman değiştirebilirsiniz.';
 
   @override
   String get wearSubscriptionRequired => 'EHW+ aboneliği gereklidir';
 
   @override
-  String get wearTrialDescription => 'Watch uygulamasını 7 gün boyunca ücretsiz deneyin. Otomatik abonelik yoktur.';
+  String get wearTrialDescription =>
+      'Watch uygulamasını 7 gün boyunca ücretsiz deneyin. Otomatik abonelik yoktur.';
 
   @override
   String get wearStartTrial => '7 gün boyunca ücretsiz deneyin';
 
   @override
-  String get wearTrialWaiting => 'Deneme sürümü talep edildi. Telefonunuzda EHW+’yı açın, ardından burayı yenileyin.';
+  String get wearTrialWaiting =>
+      'Deneme sürümü talep edildi. Telefonunuzda EHW+’yı açın, ardından burayı yenileyin.';
 
   @override
   String get wearTrialExpired => 'Duruşma sona erdi';
@@ -5317,7 +5751,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get wearStatistics => 'İstatistikler';
 
   @override
-  String get wearStatisticsEmpty => 'İstatistikleri aktarmak için telefonunuzda EHW+ uygulamasını açın.';
+  String get wearStatisticsEmpty =>
+      'İstatistikleri aktarmak için telefonunuzda EHW+ uygulamasını açın.';
 
   @override
   String get wearStatisticsPeriod => 'Dönem';
@@ -5350,13 +5785,15 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get wearStatisticsEstimates => 'Tahminler dahildir';
 
   @override
-  String get wearStatisticsUsageCosts => 'Kullanım maliyetlerine temel ücretler dahil değildir.';
+  String get wearStatisticsUsageCosts =>
+      'Kullanım maliyetlerine temel ücretler dahil değildir.';
 
   @override
   String get wearStatisticsNoValues => 'Bu dönem için veri bulunmamaktadır.';
 
   @override
-  String get wearStatisticsPending => 'Ölçümler aktarıldıktan sonra istatistikler telefonunuz tarafından güncellenir.';
+  String get wearStatisticsPending =>
+      'Ölçümler aktarıldıktan sonra istatistikler telefonunuz tarafından güncellenir.';
 
   @override
   String get wearCounterTypeElectricity => 'Elektrik sayacı';
@@ -5416,7 +5853,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get wearChooseObject => 'Mülk seçin';
 
   @override
-  String get wearEmpty => 'Mülkleri ve sayaçları aktarmak için telefonunuzda EHW+’yı açın.';
+  String get wearEmpty =>
+      'Mülkleri ve sayaçları aktarmak için telefonunuzda EHW+’yı açın.';
 
   @override
   String get wearRefresh => 'Yenile';
@@ -5465,7 +5903,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   }
 
   @override
-  String get wearWarning => 'Bu ölçüm, beklenen seyirden farklıdır. Lütfen değeri ve ölçüm cihazını kontrol edin.';
+  String get wearWarning =>
+      'Bu ölçüm, beklenen seyirden farklıdır. Lütfen değeri ve ölçüm cihazını kontrol edin.';
 
   @override
   String get wearSavedLocal => 'İzleme listesine eklendi';
@@ -5478,10 +5917,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Bu okuma otomatik olarak içe aktarılamadı. Lütfen telefonunuzdaki EHW+ uygulamasında kontrol edin.';
 
   @override
-  String get wearUnavailable => 'Mülk veya sayaç mevcut değil. Telefonunuzdan EHW+’yı kontrol edin.';
+  String get wearUnavailable =>
+      'Mülk veya sayaç mevcut değil. Telefonunuzdan EHW+’yı kontrol edin.';
 
   @override
-  String get wearInvalid => 'Okuma işlemi gerçekleştirilemedi. Lütfen düzeltin.';
+  String get wearInvalid =>
+      'Okuma işlemi gerçekleştirilemedi. Lütfen düzeltin.';
 
   @override
   String wearSummary(String read, String skipped) {
@@ -5518,7 +5959,8 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get temperatureHeatmapTitle => 'Dış ortam sıcaklıkları';
 
   @override
-  String get temperatureHeatmapUnavailable => 'Şu anda sıcaklık verileri mevcut değildir.';
+  String get temperatureHeatmapUnavailable =>
+      'Şu anda sıcaklık verileri mevcut değildir.';
 
   @override
   String get temperatureHeatmapRetry => 'Tekrar deneyin';
@@ -5547,10 +5989,12 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
   String get homeWidgetObject => 'Mülk';
 
   @override
-  String get homeWidgetChooseObject => 'Bu widget’ı düzenlerken bir özellik seçin.';
+  String get homeWidgetChooseObject =>
+      'Bu widget’ı düzenlerken bir özellik seçin.';
 
   @override
-  String get homeWidgetDescription => 'EHW+\'da bir sayaç seçin ve okuma değerini kaydedin.';
+  String get homeWidgetDescription =>
+      'EHW+\'da bir sayaç seçin ve okuma değerini kaydedin.';
 
   @override
   String get homeWidgetPreviousMeter => 'Önceki sayaç';
@@ -5589,5 +6033,6 @@ class EhwplusAppLocalizationsTr extends EhwplusAppLocalizations {
       'Kaydedilmiş bir ölçüm değerini silmek için telefonunuzdaki EHW+ uygulamasını güncelleyin.';
 
   @override
-  String get wearDiscardPending => 'Okuma işlemini iptal etme. Telefonunuz bağlandığında istek senkronize edilecektir.';
+  String get wearDiscardPending =>
+      'Okuma işlemini iptal etme. Telefonunuz bağlandığında istek senkronize edilecektir.';
 }

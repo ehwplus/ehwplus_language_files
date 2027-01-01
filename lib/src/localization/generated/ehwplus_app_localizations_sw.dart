@@ -9,13 +9,15 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   EhwplusAppLocalizationsSw([String locale = 'sw']) : super(locale);
 
   @override
-  String get accountAbout => 'Je! Akaunti ya mtumiaji ya EHW+ inaweza kufanya nini?';
+  String get accountAbout =>
+      'Je! Akaunti ya mtumiaji ya EHW+ inaweza kufanya nini?';
 
   @override
   String get accountBenefit1 => 'Utambuzi wa ununuzi wa kuaminika zaidi';
 
   @override
-  String get accountBenefit2 => 'Upataji wa upanuzi wote ulionunuliwa kwenye vifaa vingi';
+  String get accountBenefit2 =>
+      'Upataji wa upanuzi wote ulionunuliwa kwenye vifaa vingi';
 
   @override
   String get accountButtonSetup => 'Sanidi akaunti ya mtumiaji ya EHW+';
@@ -32,7 +34,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get accountFaqQ1 => 'Je! Akaunti ya mtumiaji ya EHW+ ni nini?';
 
   @override
-  String get accountFaqQ2 => 'Je! Bado nitapata ununuzi wangu bila akaunti ya mtumiaji ya EHW+?';
+  String get accountFaqQ2 =>
+      'Je! Bado nitapata ununuzi wangu bila akaunti ya mtumiaji ya EHW+?';
 
   @override
   String get accountFaqTitle => 'Maswali yanayoulizwa mara kwa mara:';
@@ -103,7 +106,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get activityWashTemperature => 'Joto';
 
   @override
-  String get activityWithEnergyConsumption => 'Matumizi ya nguvu hupimwa tu kwa shughuli';
+  String get activityWithEnergyConsumption =>
+      'Matumizi ya nguvu hupimwa tu kwa shughuli';
 
   @override
   String get addActivity => 'Ongeza shughuli';
@@ -143,7 +147,10 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get advancePaymentDueDayOptionEndOfMonth => 'Mwisho wa mwezi';
 
   @override
-  String advancePaymentRecommendationMonthly(String recommendedAmount, String currentAmount) {
+  String advancePaymentRecommendationMonthly(
+    String recommendedAmount,
+    String currentAmount,
+  ) {
     return 'Malipo ya awali ya kila mwezi yanayopendekezwa: $recommendedAmount badala ya $currentAmount';
   }
 
@@ -158,12 +165,19 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String advancePaymentRecurringDueEndOfMonthWithAmount(String amount, String cadence) {
+  String advancePaymentRecurringDueEndOfMonthWithAmount(
+    String amount,
+    String cadence,
+  ) {
     return 'Kiasi cha malipo ya awali cha $amount kinapaswa kulipwa siku ya mwisho ya mwezi, $cadence.';
   }
 
   @override
-  String advancePaymentRecurringDueWithAmount(String amount, int day, String cadence) {
+  String advancePaymentRecurringDueWithAmount(
+    String amount,
+    int day,
+    String cadence,
+  ) {
     return 'Kiasi cha malipo ya awali cha $amount kinapaswa kulipwa siku ya $day ya mwezi wa $cadence.';
   }
 
@@ -236,7 +250,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Kwa wastani, kila mtu nchini Ujerumani hutumia lita 127 za maji ya kunywa katika kaya kila siku. Mstari wa bluu unawakilisha maji baridi (60%), maji nyekundu ya moto (40%), yameongezwa kwa idadi ya siku katika kipindi na idadi ya watu.';
 
   @override
-  String get chartHorizontalLines => 'Mistari iliyopigwa imekusudiwa kutoa maoni juu ya matumizi yako mwenyewe.';
+  String get chartHorizontalLines =>
+      'Mistari iliyopigwa imekusudiwa kutoa maoni juu ya matumizi yako mwenyewe.';
 
   @override
   String get chooseActivity => 'Chagua shughuli';
@@ -251,7 +266,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get cometConsentScreenAcceptButton => 'Nataka kutoa maoni';
 
   @override
-  String get cometConsentScreenDataCanBeUsedForTraining => 'Takwimu zinaweza kutumika kuongeza utabiri wa siku zijazo';
+  String get cometConsentScreenDataCanBeUsedForTraining =>
+      'Takwimu zinaweza kutumika kuongeza utabiri wa siku zijazo';
 
   @override
   String get cometConsentScreenDeclineButton => 'Sitaki kutoa maoni';
@@ -265,7 +281,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Maoni hutolewa kiatomati wakati unatumia huduma ya utabiri na unakubali optimization.';
 
   @override
-  String get cometConsentScreenFeedbackTitle => 'Chuo Kikuu cha Goethe kinahitaji maoni yako:';
+  String get cometConsentScreenFeedbackTitle =>
+      'Chuo Kikuu cha Goethe kinahitaji maoni yako:';
 
   @override
   String get cometConsentScreenHeader => 'Mpya: Utabiri bora wa matumizi';
@@ -274,23 +291,27 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get cometConsentScreenHowItWorksTitle => 'Inafanyaje kazi?';
 
   @override
-  String get cometConsentScreenOfflineDescription => 'Utabiri rahisi wa ndani utahesabiwa kwenye kifaa chako.';
+  String get cometConsentScreenOfflineDescription =>
+      'Utabiri rahisi wa ndani utahesabiwa kwenye kifaa chako.';
 
   @override
-  String get cometConsentScreenOfflineDescriptionTitle => 'Bila unganisho la mtandao:';
+  String get cometConsentScreenOfflineDescriptionTitle =>
+      'Bila unganisho la mtandao:';
 
   @override
   String get cometConsentScreenOnlineDescription =>
       'Takwimu zako za matumizi zitatumwa kwa Chuo Kikuu cha Goethe Frankfurt, ambapo utabiri wa mtu binafsi utaundwa na kuonyeshwa kwenye programu.';
 
   @override
-  String get cometConsentScreenOnlineDescriptionTitle => 'Na unganisho la mtandao:';
+  String get cometConsentScreenOnlineDescriptionTitle =>
+      'Na unganisho la mtandao:';
 
   @override
   String get cometConsentScreenToggleLabel => 'Tumia huduma ya utabiri';
 
   @override
-  String get cometSettingsIsPredictionsApiEnabled => 'Tumia API ya utabiri wa Comet kutoka Taasisi ya Goethe';
+  String get cometSettingsIsPredictionsApiEnabled =>
+      'Tumia API ya utabiri wa Comet kutoka Taasisi ya Goethe';
 
   @override
   String get comment => 'Bote';
@@ -347,7 +368,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get commonLoginCanceled => 'Kuingia hakukamilika.';
 
   @override
-  String get commonLoginBrowserError => 'Kivinjari hakikuweza kukamilisha kuingia.';
+  String get commonLoginBrowserError =>
+      'Kivinjari hakikuweza kukamilisha kuingia.';
 
   @override
   String get commonLoginWithBrowser => 'Jaribu njia nyingine';
@@ -389,7 +411,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get commonShare => 'Shiriki';
 
   @override
-  String get logShareFailed => 'Logi hazikuweza kushirikiwa. Tafadhali jaribu tena.';
+  String get logShareFailed =>
+      'Logi hazikuweza kushirikiwa. Tafadhali jaribu tena.';
 
   @override
   String get logShareMail => 'Tuma kwa barua pepe';
@@ -402,13 +425,30 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Barua pepe yenye kiambatisho haipatikani au haiwezi kufunguliwa. Unaweza kushiriki kumbukumbu kwa njia nyingine.';
 
   @override
+  String get logDownload => 'Pakua kumbukumbu';
+
+  @override
+  String get logOpenMail => 'Fungua rasimu ya barua pepe';
+
+  @override
+  String logWebMailHelp(String fileName, String recipient) {
+    return 'Pakua $fileName, kisha fungua rasimu ya barua pepe kwa $recipient na pambanisha faili.';
+  }
+
+  @override
+  String get logWebMailFailed => 'Rasimu ya barua pepe haikuweza kufunguliwa.';
+
+  @override
   String get commonUpdateNow => 'Sasisha sasa';
 
   @override
   String get commonUserLogin => 'Kuingia kwa mtumiaji';
 
   @override
-  String commonUserLoginDescriptionLoggedInNotSubmittedPurchases(int notSubmitted, int total) {
+  String commonUserLoginDescriptionLoggedInNotSubmittedPurchases(
+    int notSubmitted,
+    int total,
+  ) {
     return 'Unatumia akaunti ya EHW+. Phtoken0 kati ya bidhaa zilizonunuliwa za phtoken1 hazikuweza kuokolewa kwenye seva ya EHW+. Tunatumai kurekebisha suala hilo hivi karibuni.';
   }
 
@@ -428,9 +468,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Unatumia akaunti ya EHW+. Bidhaa zilizonunuliwa za phtoken0 zimehifadhiwa kwenye seva ya EHW+.',
-      one: 'Unatumia akaunti ya EHW+. Bidhaa iliyonunuliwa ya phtoken0 imehifadhiwa kwenye seva ya EHW+.',
-      zero: 'Unatumia akaunti ya EHW+. Ikiwa unununua bidhaa katika siku zijazo, zitasawazishwa kwa vifaa vyako vyote.',
+      other:
+          'Unatumia akaunti ya EHW+. Bidhaa zilizonunuliwa za phtoken0 zimehifadhiwa kwenye seva ya EHW+.',
+      one:
+          'Unatumia akaunti ya EHW+. Bidhaa iliyonunuliwa ya phtoken0 imehifadhiwa kwenye seva ya EHW+.',
+      zero:
+          'Unatumia akaunti ya EHW+. Ikiwa unununua bidhaa katika siku zijazo, zitasawazishwa kwa vifaa vyako vyote.',
     );
     return '$_temp0';
   }
@@ -465,7 +508,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Stromgedacht, huduma iliyotolewa na TransnetBW, hutoa habari juu ya utulivu wa gridi ya taifa na mapendekezo juu ya wakati umeme unapaswa kutumiwa kwa upendeleo. Wakati mabadiliko ya nishati yanazidi kuwa ngumu zaidi kwa gridi ya maambukizi, kaya za kusini-magharibi mwa Ujerumani zinahusika. Ili kupokea habari kwa eneo lako, nambari yako ya posta, ikiwa imeingizwa hapa kwenye programu, hupitishwa kwa API ya TransnetBW Stromgedacht. Hakuna data nyingine inayopitishwa au kuunganishwa.';
 
   @override
-  String get consent13StromGedachtTitle => 'Arifa za utulivu wa gridi ya taifa kutoka Stromgedacht';
+  String get consent13StromGedachtTitle =>
+      'Arifa za utulivu wa gridi ya taifa kutoka Stromgedacht';
 
   @override
   String get consent1Hello => 'Hello';
@@ -474,7 +518,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get consent2ThankYou => 'Asante kwa kutumia EHW+!';
 
   @override
-  String get consent3Video => 'Je! Ungependa kutazama video fupi ya utangulizi?';
+  String get consent3Video =>
+      'Je! Ungependa kutazama video fupi ya utangulizi?';
 
   @override
   String get consent4BeforeYouCanContinue => 'Kabla ya kuendelea';
@@ -500,7 +545,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get consumption => 'Matumizi';
 
   @override
-  String get consumptionCacheDebugViewCacheCleared => 'Cache ilisafishwa kwa mafanikio';
+  String get consumptionCacheDebugViewCacheCleared =>
+      'Cache ilisafishwa kwa mafanikio';
 
   @override
   String get consumptionCacheDebugViewClear => 'Futa';
@@ -522,20 +568,23 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get consumptionCacheDebugViewTitle => 'Hifadhi ya matumizi';
 
   @override
-  String get consumptionCacheManagementClearCacheAndSynchronizeButton => 'Wazi na Usawazishaji';
+  String get consumptionCacheManagementClearCacheAndSynchronizeButton =>
+      'Wazi na Usawazishaji';
 
   @override
   String get consumptionCacheManagementClearCacheButton => 'Kashe wazi';
 
   @override
-  String get consumptionCacheManagementClearedSuccessfully => 'Cache ilisafishwa kwa mafanikio';
+  String get consumptionCacheManagementClearedSuccessfully =>
+      'Cache ilisafishwa kwa mafanikio';
 
   @override
   String get consumptionCacheManagementConfirmClearCacheAndSyncMessage =>
       'Takwimu zote zilizohifadhiwa zitafutwa na kupakuliwa tena kutoka kwa seva. Hii inaweza kuchukua muda.';
 
   @override
-  String get consumptionCacheManagementConfirmClearCacheAndSyncTitle => 'Futa kashe na usawazisha?';
+  String get consumptionCacheManagementConfirmClearCacheAndSyncTitle =>
+      'Futa kashe na usawazisha?';
 
   @override
   String get consumptionCacheManagementConfirmClearCacheMessage =>
@@ -545,7 +594,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get consumptionCacheManagementConfirmClearCacheTitle => 'Kashe wazi?';
 
   @override
-  String get consumptionCacheToggleButtonDescription => 'Hifadhi matumizi yaliyohesabiwa na watamiaji inapohitajika';
+  String get consumptionCacheToggleButtonDescription =>
+      'Hifadhi matumizi yaliyohesabiwa na watamiaji inapohitajika';
 
   @override
   String get consumptionCacheToggleButtonTitle => 'Tumia hifadhi ya matumizi';
@@ -562,19 +612,26 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String get consumptionIsNotExclusive => 'Ikiwa matumizi sio ya kipekee kwa shughuli hii, itaonyeshwa kama onyo.';
+  String get consumptionIsNotExclusive =>
+      'Ikiwa matumizi sio ya kipekee kwa shughuli hii, itaonyeshwa kama onyo.';
 
   @override
   String get consumptionIsNotExclusiveTitle => 'Je! Matumizi ni ya kipekee?';
 
   @override
   String consumptionPersonLabel(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'watu', one: 'mtu');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'watu',
+      one: 'mtu',
+    );
     return '$_temp0';
   }
 
   @override
-  String get consumptionWaterColdEqual => 'Maji baridi: sawa na kaya ya wastani.';
+  String get consumptionWaterColdEqual =>
+      'Maji baridi: sawa na kaya ya wastani.';
 
   @override
   String consumptionWaterColdLess(Object percentage) {
@@ -587,27 +644,49 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String consumptionWaterDailyMonthlyPerPerson(Object dailyLiters, Object monthlyCubicMeters, Object unitName) {
+  String consumptionWaterDailyMonthlyPerPerson(
+    Object dailyLiters,
+    Object monthlyCubicMeters,
+    Object unitName,
+  ) {
     return 'Kwa kila mtu, kila mtu hutumia kuhusu lita za phtoken0 kwa siku (≈ phtoken1 phtoken2 kwa mwezi).';
   }
 
   @override
-  String consumptionWaterDailyMonthlySingle(Object dailyLiters, Object monthlyCubicMeters, Object unitName) {
+  String consumptionWaterDailyMonthlySingle(
+    Object dailyLiters,
+    Object monthlyCubicMeters,
+    Object unitName,
+  ) {
     return 'Unatumia kuhusu lita za phtoken0 kwa siku (≈ phtoken1 phtoken2 kwa mwezi).';
   }
 
   @override
-  String consumptionWaterOverallEqual(Object householdSize, Object ofRange, Object personLabel) {
+  String consumptionWaterOverallEqual(
+    Object householdSize,
+    Object ofRange,
+    Object personLabel,
+  ) {
     return 'Matumizi yako ya maji phtoken0 yanafanana na kaya ya wastani na phtoken1 phtoken2.';
   }
 
   @override
-  String consumptionWaterOverallLess(Object householdSize, Object ofRange, Object percentage, Object personLabel) {
+  String consumptionWaterOverallLess(
+    Object householdSize,
+    Object ofRange,
+    Object percentage,
+    Object personLabel,
+  ) {
     return 'Matumizi yako ya maji phtoken0 ni phtoken1 chini kuliko ile ya kaya ya wastani na phtoken2 phtoken3.';
   }
 
   @override
-  String consumptionWaterOverallMore(Object householdSize, Object ofRange, Object percentage, Object personLabel) {
+  String consumptionWaterOverallMore(
+    Object householdSize,
+    Object ofRange,
+    Object percentage,
+    Object personLabel,
+  ) {
     return 'Matumizi yako ya maji phtoken0 ni phtoken1 juu kuliko ile ya wastani wa kaya na phtoken2 phtoken3.';
   }
 
@@ -617,7 +696,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String get consumptionWaterWarmEqual => 'Maji ya moto: sawa na kaya ya wastani.';
+  String get consumptionWaterWarmEqual =>
+      'Maji ya moto: sawa na kaya ya wastani.';
 
   @override
   String consumptionWaterWarmLess(Object percentage) {
@@ -635,7 +715,10 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
+  String consumptionYearlyHouseholdElectricity(
+    Object consumption,
+    Object ofRange,
+  ) {
     return 'Matumizi ya umeme ya kaya yako $ofRange ni $consumption kWh kwa mwaka.';
   }
 
@@ -643,12 +726,19 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get consumptionYearlyDetailedAboutSame => 'karibu sawa na';
 
   @override
-  String consumptionYearlyDetailedAverageHousehold(Object householdSize, Object personLabel) {
+  String consumptionYearlyDetailedAverageHousehold(
+    Object householdSize,
+    Object personLabel,
+  ) {
     return 'Kaya ya wastani na phtoken0 phtoken1';
   }
 
   @override
-  String consumptionYearlyDetailedComparisonEqual(Object householdSize, Object personLabel, Object verbSuffix) {
+  String consumptionYearlyDetailedComparisonEqual(
+    Object householdSize,
+    Object personLabel,
+    Object verbSuffix,
+  ) {
     return 'Wewe matumizi ya matumizi0 karibu sawa na Kaya ya wastani na phtoken0 phtoken1.';
   }
 
@@ -770,7 +860,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get contractCopyDialogOptionYes => 'Ndio';
 
   @override
-  String get contractCopyDialogTitle => 'Je! Unataka kufanya nakala ya mkataba huu?';
+  String get contractCopyDialogTitle =>
+      'Je! Unataka kufanya nakala ya mkataba huu?';
 
   @override
   String get contractCopyDialogWhen => 'Mkataba mpya unaanza lini?';
@@ -854,10 +945,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get contractPaymentRhythm => 'Mzunguko';
 
   @override
-  String get contractPaymentRefundInput => 'Weka kiasi hasi ili kupata marejesho.';
+  String get contractPaymentRefundInput =>
+      'Weka kiasi hasi ili kupata marejesho.';
 
   @override
-  String get contractPaymentSaveFailed => 'Mabadiliko ya malipo hayakuweza kuhifadhiwa.';
+  String get contractPaymentSaveFailed =>
+      'Mabadiliko ya malipo hayakuweza kuhifadhiwa.';
 
   @override
   String get contractPaymentTotal => 'Malipo yote';
@@ -866,10 +959,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get contractPaymentWholePeriod => 'Muda wote wa mkataba';
 
   @override
-  String get contractPaymentWholePeriodHint => 'Pia hubadilisha malipo ya awali yaliyofanywa tayari.';
+  String get contractPaymentWholePeriodHint =>
+      'Pia hubadilisha malipo ya awali yaliyofanywa tayari.';
 
   @override
-  String get contractPaymentsNeedStart => 'Ingiza tarehe ya kuanza kwa mkataba ili kusimamia malipo.';
+  String get contractPaymentsNeedStart =>
+      'Ingiza tarehe ya kuanza kwa mkataba ili kusimamia malipo.';
 
   @override
   String get contractPaymentsPaid => 'Malipo yamefanywa';
@@ -917,10 +1012,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get consumptionPointDeleteConfirm => 'Futa nukta ya matumizi?';
 
   @override
-  String get consumptionPointIdentifier => 'Kitambulisho cha sehemu ya matumizi';
+  String get consumptionPointIdentifier =>
+      'Kitambulisho cha sehemu ya matumizi';
 
   @override
-  String get consumptionPointIdentifierMissing => 'Hakuna kitambulisho kilichohifadhiwa';
+  String get consumptionPointIdentifierMissing =>
+      'Hakuna kitambulisho kilichohifadhiwa';
 
   @override
   String get consumptionPointType => 'Aina ya kituo cha matumizi';
@@ -938,7 +1035,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get costOverviewAdvancePaymentsBar => 'Malipo ya awali yamefanywa';
 
   @override
-  String get costOverviewContractCostsBar => 'Gharama zinazotegemea matumizi + ada za msingi kwa kipindi cha mkataba';
+  String get costOverviewContractCostsBar =>
+      'Gharama zinazotegemea matumizi + ada za msingi kwa kipindi cha mkataba';
 
   @override
   String get costSummary => 'Muhtasari wa gharama';
@@ -1027,13 +1125,16 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get counterColdWater => 'Mita baridi ya maji';
 
   @override
-  String get counterConsiderForTotalConsumptions => 'Fikiria kwa matumizi ya jumla';
+  String get counterConsiderForTotalConsumptions =>
+      'Fikiria kwa matumizi ya jumla';
 
   @override
-  String get counterConsiderForTotalElectricity => 'Fikiria kwa matumizi ya jumla ya umeme';
+  String get counterConsiderForTotalElectricity =>
+      'Fikiria kwa matumizi ya jumla ya umeme';
 
   @override
-  String get counterConsiderForTotalWater => 'Fikiria matumizi ya jumla ya maji';
+  String get counterConsiderForTotalWater =>
+      'Fikiria matumizi ya jumla ya maji';
 
   @override
   String get counterContractCurrentlyUsed => 'Mkataba unaotumika sasa';
@@ -1055,7 +1156,10 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Je, thamani hupungua kwa matumizi (kiashirio cha kiwango, n.k.) au je, thamani huongezeka kwa matumizi (saa za kichomaji, mita ya mafuta, n.k.) au je, kila thamani ya usomaji inajitegemea (matumizi/mavuno)?';
 
   @override
-  String counterDirectionNone(String consumptionElectricity, String consumptionSolar) {
+  String counterDirectionNone(
+    String consumptionElectricity,
+    String consumptionSolar,
+  ) {
     return 'Phtoken0/phtoken1';
   }
 
@@ -1130,16 +1234,20 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get counterLinkMoreRecent => 'Unganisha kaunta ya hivi karibuni';
 
   @override
-  String get counterLinkOutdatedCounters => 'Viunganishi vya kaunta zilizopitwa na wakati';
+  String get counterLinkOutdatedCounters =>
+      'Viunganishi vya kaunta zilizopitwa na wakati';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Kaunta zilizounganishwa na zilizopitwa na wakati';
+  String get counterLinkedOutdatedCounters =>
+      'Kaunta zilizounganishwa na zilizopitwa na wakati';
 
   @override
-  String get counterSelectOutdatedCounters => 'Chagua kaunta zilizopitwa na wakati';
+  String get counterSelectOutdatedCounters =>
+      'Chagua kaunta zilizopitwa na wakati';
 
   @override
-  String get counterMessageRoomOptional => 'Mgawo wa chumba husaidia kwa kuweka vikundi lakini ni hiari.';
+  String get counterMessageRoomOptional =>
+      'Mgawo wa chumba husaidia kwa kuweka vikundi lakini ni hiari.';
 
   @override
   String get counterMeterId => 'Kitambulisho cha mita';
@@ -1162,7 +1270,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get counterMoveDestination => 'Kituo cha mwisho';
 
   @override
-  String get counterMoveFailed => 'Kaunta haikuweza kusogezwa. Angalia vitu vyote viwili na jaribu tena.';
+  String get counterMoveFailed =>
+      'Kaunta haikuweza kusogezwa. Angalia vitu vyote viwili na jaribu tena.';
 
   @override
   String get counterMoveLinked =>
@@ -1207,7 +1316,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get counterProportionateConsumption => 'Matumizi ya sehemu';
 
   @override
-  String get counterPvFeedInCounter => 'Nguvu zinazoweza kurejeshwa (nguvu ya jua na joto na mifumo ya PV/jua)';
+  String get counterPvFeedInCounter =>
+      'Nguvu zinazoweza kurejeshwa (nguvu ya jua na joto na mifumo ya PV/jua)';
 
   @override
   String get counterPvFeedInCounterExplanation =>
@@ -1217,20 +1327,23 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get counterQrCode => 'Msimbo wa QR/msimbo wa bastola';
 
   @override
-  String get counterQrCodeInvalid => 'Tafadhali skana msimbo wa QR/msimbo wa barkodi!';
+  String get counterQrCodeInvalid =>
+      'Tafadhali skana msimbo wa QR/msimbo wa barkodi!';
 
   @override
   String get counterQrCodeNotFound =>
       'Hakuna kaunta inayolingana iliyopatikana kwa msimbo huu wa QR/msimbo wa barkodi!';
 
   @override
-  String get counterQrCodeNotStored => 'Hakuna msimbo wa QR/msimbo wa upau uliohifadhiwa';
+  String get counterQrCodeNotStored =>
+      'Hakuna msimbo wa QR/msimbo wa upau uliohifadhiwa';
 
   @override
   String get counterQrCodeScan => 'Skani msimbo wa QR/msimbo wa bastola';
 
   @override
-  String get counterQrCodeScanHint => 'Skani msimbo wa QR/msimbo wa upau unaohusiana na mita!';
+  String get counterQrCodeScanHint =>
+      'Skani msimbo wa QR/msimbo wa upau unaohusiana na mita!';
 
   @override
   String get counterQrCodeScanTitle => 'Skani msimbo wa QR/msimbo wa bastola';
@@ -1276,7 +1389,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get counterWarmWater => 'Mita ya maji ya joto';
 
   @override
-  String get counterWarmWaterPlusColdWater => 'Ukiondoa maji safi na gharama ya maji ya taka';
+  String get counterWarmWaterPlusColdWater =>
+      'Ukiondoa maji safi na gharama ya maji ya taka';
 
   @override
   String get counterWater => 'Mita za maji';
@@ -1339,7 +1453,10 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String driveSyncStatusLocalHasLatestWithCloud(String cloudDate, String localDate) {
+  String driveSyncStatusLocalHasLatestWithCloud(
+    String cloudDate,
+    String localDate,
+  ) {
     return 'Faili iliyohifadhiwa kwenye kifaa hiki kutoka phtoken0 ni ya kisasa zaidi kuliko faili kwenye wingu kutoka phtoken1';
   }
 
@@ -1352,7 +1469,10 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String driveSyncStatusRemoteHasLatestWithLocal(String cloudDate, String localDate) {
+  String driveSyncStatusRemoteHasLatestWithLocal(
+    String cloudDate,
+    String localDate,
+  ) {
     return 'Faili kwenye wingu kutoka PhToken0 ni ya kisasa zaidi kuliko faili ya ndani kutoka PhToken1';
   }
 
@@ -1422,7 +1542,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Thamani za umeme hazilingani. Angalia usomaji wa uzalishaji, usafirishaji nje kwenye gridi, na uingizaji kutoka gridi.';
 
   @override
-  String get electricityAutarkyZeroConsumption => 'Ujitegemezi hauwezi kuhesabiwa wakati matumizi yote ni 0 kWh.';
+  String get electricityAutarkyZeroConsumption =>
+      'Ujitegemezi hauwezi kuhesabiwa wakati matumizi yote ni 0 kWh.';
 
   @override
   String get electricityAutarkyStorageAssumption =>
@@ -1441,7 +1562,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String get enableCounterViewsMerging => 'Mita za umeme za kikundi zenye nambari ile ile ya mita';
+  String get enableCounterViewsMerging =>
+      'Mita za umeme za kikundi zenye nambari ile ile ya mita';
 
   @override
   String get enterComment => 'Ingiza kumbuka';
@@ -1459,7 +1581,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get errorNoInternet => 'Hakuna mtandao';
 
   @override
-  String get errorReportingAgreement => 'Nakubali utumaji wa ripoti za makosa ya kiufundi kwa EHW+ Services GmbH.';
+  String get errorReportingAgreement =>
+      'Nakubali utumaji wa ripoti za makosa ya kiufundi kwa EHW+ Services GmbH.';
 
   @override
   String get euDisputeResolution =>
@@ -1469,7 +1592,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get existingPhoto => 'Ambatisha picha iliyopo';
 
   @override
-  String get existingPhotoOfMeterReading => 'Je! Ungependa kushikamana na picha iliyopo ya usomaji wa mita?';
+  String get existingPhotoOfMeterReading =>
+      'Je! Ungependa kushikamana na picha iliyopo ya usomaji wa mita?';
 
   @override
   String get explanationManageMoreThanOneObject =>
@@ -1479,7 +1603,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get export => 'Kuuza nje';
 
   @override
-  String get exportExplanation => 'Je! Ni kitu gani kilichopo unataka kuuza nje, kwa mfano kuihamisha kwa kifaa kipya?';
+  String get exportExplanation =>
+      'Je! Ni kitu gani kilichopo unataka kuuza nje, kwa mfano kuihamisha kwa kifaa kipya?';
 
   @override
   String exportObjectDescription(
@@ -1492,7 +1617,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String get exportOptionConsumptionsSubtitle => 'Thamani ya matumizi kwa kila siku tangu usomaji wa kwanza.';
+  String get exportOptionConsumptionsSubtitle =>
+      'Thamani ya matumizi kwa kila siku tangu usomaji wa kwanza.';
 
   @override
   String get exportOptionConsumptionsTitle => 'Matumizi ya kila siku';
@@ -1509,7 +1635,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get exportOptionPdf => 'Faili ya PDF';
 
   @override
-  String get exportOptionReadingsSubtitle => 'Kawaida usomaji wa mita au matumizi na vipindi visivyo kawaida.';
+  String get exportOptionReadingsSubtitle =>
+      'Kawaida usomaji wa mita au matumizi na vipindi visivyo kawaida.';
 
   @override
   String get exportOptionReadingsTitle => 'Maadili ya kusoma';
@@ -1521,7 +1648,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get exportPdfStatistics => 'Takwimu';
 
   @override
-  String get exportPdfStatisticsSubtitle => 'Muhtasari mfupi wa kila mwezi wa matumizi na gharama.';
+  String get exportPdfStatisticsSubtitle =>
+      'Muhtasari mfupi wa kila mwezi wa matumizi na gharama.';
 
   @override
   String get exportPdfStatisticsBillingNotice =>
@@ -1531,10 +1659,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get exportPdfOriginalData => 'Takwimu halisi';
 
   @override
-  String get exportPdfOriginalDataSubtitle => 'Soma za mita zilizorekodiwa au maingizo ya matumizi.';
+  String get exportPdfOriginalDataSubtitle =>
+      'Soma za mita zilizorekodiwa au maingizo ya matumizi.';
 
   @override
-  String get exportPdfStatisticsScope => 'Ni takwimu gani zinapaswa kuonyeshwa?';
+  String get exportPdfStatisticsScope =>
+      'Ni takwimu gani zinapaswa kuonyeshwa?';
 
   @override
   String get exportPdfTotalStatistics => 'Takwimu kwa jumla';
@@ -1561,10 +1691,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get exportPdfAllTime => 'Wakati wote';
 
   @override
-  String get exportPdfSubmittedReadingsOnly => 'Vipimo pekee vilivyowasilishwa kwa mtoa huduma';
+  String get exportPdfSubmittedReadingsOnly =>
+      'Vipimo pekee vilivyowasilishwa kwa mtoa huduma';
 
   @override
-  String get exportPdfNoData => 'Hakuna data inayopatikana kwa kipindi kilichochaguliwa.';
+  String get exportPdfNoData =>
+      'Hakuna data inayopatikana kwa kipindi kilichochaguliwa.';
 
   @override
   String get exportPdfCreatedWith => 'Imetengenezwa kwa kutumia EHW+';
@@ -1623,18 +1755,24 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get exportTabHowToExportOptionShare => 'Shiriki na programu zingine';
 
   @override
-  String get exportTabSnackBarSaveResultMessageError => 'Hitilafu ilitokea wakati wa kuokoa data';
+  String get exportTabSnackBarSaveResultMessageError =>
+      'Hitilafu ilitokea wakati wa kuokoa data';
 
   @override
-  String exportTabSnackBarSaveResultMessageSuccess(Object fileName, Object folder) {
+  String exportTabSnackBarSaveResultMessageSuccess(
+    Object fileName,
+    Object folder,
+  ) {
     return 'Takwimu zimehifadhiwa kwa mafanikio kama phtoken0 kwenye folda phtoken1';
   }
 
   @override
-  String get exportWhere => 'Je! Kitu hicho kinapaswa kusafirishwa katika muundo gani?';
+  String get exportWhere =>
+      'Je! Kitu hicho kinapaswa kusafirishwa katika muundo gani?';
 
   @override
-  String get exportWhichValuesShouldBeExported => 'Je! Ni maadili gani yanayopaswa kusafirishwa?';
+  String get exportWhichValuesShouldBeExported =>
+      'Je! Ni maadili gani yanayopaswa kusafirishwa?';
 
   @override
   String get faqAboutDeveloperBody1 =>
@@ -1645,7 +1783,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Zaidi ya 26% ya uzalishaji wote wa CO2 nchini Ujerumani husababishwa na kaya za kibinafsi. Ikiwa kila mtu anaweza kupunguza matumizi yao hata kidogo, mengi yatakuwa yamepatikana. Asante sana kwa mchango wako!';
 
   @override
-  String get faqAboutDeveloperBody3 => 'Tunakaribisha maoni juu ya jinsi ya kuboresha programu.';
+  String get faqAboutDeveloperBody3 =>
+      'Tunakaribisha maoni juu ya jinsi ya kuboresha programu.';
 
   @override
   String get faqAboutDeveloperBody4 =>
@@ -1669,7 +1808,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Ingia kwa akaunti yako ya EHW+ ili kuona na kupiga kura juu ya mapendekezo ya vipengele.';
 
   @override
-  String get featureVotingOnlyOnGerman => 'Utafiti wa kipengele haujatafsiriwa kwa lugha zingine.';
+  String get featureVotingOnlyOnGerman =>
+      'Utafiti wa kipengele haujatafsiriwa kwa lugha zingine.';
 
   @override
   String get featureVotingUnderConstruction =>
@@ -1709,10 +1849,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get goetheDataDonationApproveButton => 'Idhinisha';
 
   @override
-  String get goetheDataDonationAudienceGovernmentalInstitution => 'Taasisi ya serikali';
+  String get goetheDataDonationAudienceGovernmentalInstitution =>
+      'Taasisi ya serikali';
 
   @override
-  String get goetheDataDonationAudienceNonprofitOrganization => 'Shirika lisilo la faida';
+  String get goetheDataDonationAudienceNonprofitOrganization =>
+      'Shirika lisilo la faida';
 
   @override
   String get goetheDataDonationAudienceOther => 'Mengine';
@@ -1721,13 +1863,16 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get goetheDataDonationAudiencePrivateCompany => 'Kampuni binafsi';
 
   @override
-  String get goetheDataDonationAudiencePrivateResearchInstitute => 'Taasisi ya utafiti ya kibinafsi';
+  String get goetheDataDonationAudiencePrivateResearchInstitute =>
+      'Taasisi ya utafiti ya kibinafsi';
 
   @override
-  String get goetheDataDonationAudienceQuestion => 'Nani anaweza kuwasilisha maombi ya data?';
+  String get goetheDataDonationAudienceQuestion =>
+      'Nani anaweza kuwasilisha maombi ya data?';
 
   @override
-  String get goetheDataDonationAudienceResearchInstitute => 'Taasisi ya utafiti';
+  String get goetheDataDonationAudienceResearchInstitute =>
+      'Taasisi ya utafiti';
 
   @override
   String get goetheDataDonationAudienceUniversity => 'Chuo kikuu';
@@ -1745,7 +1890,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get goetheDataDonationDatasetDescriptionLabel => 'Data iliyohitajika';
 
   @override
-  String get goetheDataDonationDisabled => 'Maombi ya data kwa sasa hayapatikani.';
+  String get goetheDataDonationDisabled =>
+      'Maombi ya data kwa sasa hayapatikani.';
 
   @override
   String get goetheDataDonationExplanation =>
@@ -1771,10 +1917,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get goetheDataDonationPurposeMarketResearch => 'Utafiti wa soko';
 
   @override
-  String get goetheDataDonationPurposePersonalizedMarketing => 'Masoko yaliyobinafsishwa';
+  String get goetheDataDonationPurposePersonalizedMarketing =>
+      'Masoko yaliyobinafsishwa';
 
   @override
-  String get goetheDataDonationPurposeProductDevelopment => 'Maendeleo ya bidhaa';
+  String get goetheDataDonationPurposeProductDevelopment =>
+      'Maendeleo ya bidhaa';
 
   @override
   String get goetheDataDonationPurposeQuestion => 'Kwa madhumuni gani?';
@@ -1783,7 +1931,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get goetheDataDonationPurposeResearch => 'Utafiti';
 
   @override
-  String get goetheDataDonationReceiveQuestion => 'Je, ungependa kupokea maombi ya data?';
+  String get goetheDataDonationReceiveQuestion =>
+      'Je, ungependa kupokea maombi ya data?';
 
   @override
   String get goetheDataDonationReceiveToggle => 'Pokea maombi ya data';
@@ -1795,44 +1944,54 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get goetheDataDonationRequestFallbackTitle => 'Ombi la data';
 
   @override
-  String get goetheDataDonationRequestsApprovedEmpty => 'Hakuna maombi ya data yaliyoidhinishwa.';
+  String get goetheDataDonationRequestsApprovedEmpty =>
+      'Hakuna maombi ya data yaliyoidhinishwa.';
 
   @override
-  String get goetheDataDonationRequestsApprovedTitle => 'Maombi ya data yaliyoidhinishwa';
+  String get goetheDataDonationRequestsApprovedTitle =>
+      'Maombi ya data yaliyoidhinishwa';
 
   @override
-  String get goetheDataDonationRequestsEmpty => 'Kwa sasa hakuna maombi ya data.';
+  String get goetheDataDonationRequestsEmpty =>
+      'Kwa sasa hakuna maombi ya data.';
 
   @override
   String get goetheDataDonationRequestsEnableHint =>
       'Wezesha maombi ya data kwanza katika mipangilio ili kuona na kusimamia maombi.';
 
   @override
-  String get goetheDataDonationRequestsLoadError => 'Maombi ya data hayakuweza kupakiwa.';
+  String get goetheDataDonationRequestsLoadError =>
+      'Maombi ya data hayakuweza kupakiwa.';
 
   @override
   String get goetheDataDonationRequestsOpenSettings => 'Fungua mipangilio';
 
   @override
-  String get goetheDataDonationRequestsPendingEmpty => 'Hakuna maombi ya data yanayosubiri.';
+  String get goetheDataDonationRequestsPendingEmpty =>
+      'Hakuna maombi ya data yanayosubiri.';
 
   @override
-  String get goetheDataDonationRequestsPendingTitle => 'Maombi ya data yanayosubiriwa';
+  String get goetheDataDonationRequestsPendingTitle =>
+      'Maombi ya data yanayosubiriwa';
 
   @override
-  String get goetheDataDonationRequestsRejectedEmpty => 'Hakuna maombi ya data yaliyokataliwa.';
+  String get goetheDataDonationRequestsRejectedEmpty =>
+      'Hakuna maombi ya data yaliyokataliwa.';
 
   @override
-  String get goetheDataDonationRequestsRejectedTitle => 'Maombi ya data yaliyokataliwa';
+  String get goetheDataDonationRequestsRejectedTitle =>
+      'Maombi ya data yaliyokataliwa';
 
   @override
   String get goetheDataDonationRequestsTitle => 'Maombi ya data';
 
   @override
-  String get goetheDataDonationResetDecisionButton => 'Weka alama kama inasubiri';
+  String get goetheDataDonationResetDecisionButton =>
+      'Weka alama kama inasubiri';
 
   @override
-  String get goetheDataDonationSettingsSubtitle => 'Dhibiti maombi ya data za utafiti za Goethe';
+  String get goetheDataDonationSettingsSubtitle =>
+      'Dhibiti maombi ya data za utafiti za Goethe';
 
   @override
   String get goetheDataDonationSettingsTitle => 'Maombi ya data';
@@ -1846,12 +2005,17 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String goetheDataDonationUploadFailed(Object completed, Object total, Object failed) {
+  String goetheDataDonationUploadFailed(
+    Object completed,
+    Object total,
+    Object failed,
+  ) {
     return 'Imepakiwa $completed ya maombi ya data ya $total, $failed ilishindwa.';
   }
 
   @override
-  String get goetheDataDonationUploadPreparing => 'Kuandaa maombi ya data kwa ajili ya kupakia.';
+  String get goetheDataDonationUploadPreparing =>
+      'Kuandaa maombi ya data kwa ajili ya kupakia.';
 
   @override
   String goetheDataDonationUploadProgress(Object current, Object total) {
@@ -1893,10 +2057,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get homeAssistantHourlyValues => 'Thamani za kila saa';
 
   @override
-  String get homeAssistantAccessTokenLabel => 'Tokeni ya ufikiaji yenye muda mrefu';
+  String get homeAssistantAccessTokenLabel =>
+      'Tokeni ya ufikiaji yenye muda mrefu';
 
   @override
-  String get homeAssistantAccessTokenRequired => 'Tafadhali ingiza tokeni ya ufikiaji yenye muda mrefu.';
+  String get homeAssistantAccessTokenRequired =>
+      'Tafadhali ingiza tokeni ya ufikiaji yenye muda mrefu.';
 
   @override
   String get homeAssistantConfigureNow => 'Weka sasa';
@@ -1912,7 +2078,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String get homeAssistantConnectionSuccessful => 'Muunganisho na Home Assistant ulifanikiwa.';
+  String get homeAssistantConnectionSuccessful =>
+      'Muunganisho na Home Assistant ulifanikiwa.';
 
   @override
   String get homeAssistantDefaultActivityLabel => 'Shughuli ya chaguo-msingi';
@@ -1922,7 +2089,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Chagua sensa za matumizi za Home Assistant ambazo zinapaswa kuunda na kusasisha kaunta katika kitu cha sasa cha EHW+.';
 
   @override
-  String get homeAssistantHistoricalConsumptionsTitle => 'Matumizi ya kihistoria ya EHW+';
+  String get homeAssistantHistoricalConsumptionsTitle =>
+      'Matumizi ya kihistoria ya EHW+';
 
   @override
   String get homeAssistantImportFromConfirmation =>
@@ -1953,13 +2121,16 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get homeAssistantLiveMeasurementVoltage => 'Voltiji';
 
   @override
-  String get homeAssistantLiveMeasurementsConnecting => 'Kuunganisha na Home Assistant...';
+  String get homeAssistantLiveMeasurementsConnecting =>
+      'Kuunganisha na Home Assistant...';
 
   @override
-  String get homeAssistantLiveMeasurementsError => 'Data ya moja kwa moja ya Home Assistant haikuweza kupakiwa.';
+  String get homeAssistantLiveMeasurementsError =>
+      'Data ya moja kwa moja ya Home Assistant haikuweza kupakiwa.';
 
   @override
-  String get homeAssistantLiveMeasurementsNoData => 'Hakuna thamani za moja kwa moja zilizogunduliwa kwa kihisi hiki.';
+  String get homeAssistantLiveMeasurementsNoData =>
+      'Hakuna thamani za moja kwa moja zilizogunduliwa kwa kihisi hiki.';
 
   @override
   String get homeAssistantUnsupportedSensors => 'Sensori zisizotumika';
@@ -1973,30 +2144,36 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Hakuna hali ya nambari inayoweza kutumika (kwa mfano, haipatikani au haijulikani).';
 
   @override
-  String get homeAssistantUnsupportedUnit => 'Kitengo hiki hakitumiwi kwa uagizaji wa bidhaa kwa matumizi.';
+  String get homeAssistantUnsupportedUnit =>
+      'Kitengo hiki hakitumiwi kwa uagizaji wa bidhaa kwa matumizi.';
 
   @override
-  String get homeAssistantUnsupportedDeviceClass => 'Aina ya sensa haiwezi kuteuliwa kwa aina ya kipima chaEHW+.';
+  String get homeAssistantUnsupportedDeviceClass =>
+      'Aina ya sensa haiwezi kuteuliwa kwa aina ya kipima chaEHW+.';
 
   @override
-  String get homeAssistantUnsupportedStateClass => 'Muundo wa daraja la jimbo au usomaji wa mita hautaungwa mkono.';
+  String get homeAssistantUnsupportedStateClass =>
+      'Muundo wa daraja la jimbo au usomaji wa mita hautaungwa mkono.';
 
   @override
   String get homeAssistantUnsupportedLiveValue =>
       'Thamani za moja kwa moja au za papo hapo haziwezi kuingizwa kama matumizi ya kihistoria.';
 
   @override
-  String get homeAssistantUnsupportedHistory => 'Hakuna matumizi chanya yanayofaa yaliyopatikana katika historia.';
+  String get homeAssistantUnsupportedHistory =>
+      'Hakuna matumizi chanya yanayofaa yaliyopatikana katika historia.';
 
   @override
   String get homeAssistantDiagnosticsDescription =>
       'Ripoti inaweza kuwa na usomaji wa sensa, majina, vitambulisho vya vifaa, na historia. Unaweza kupitia data hapa chini kabla ya kuiga au kushiriki.';
 
   @override
-  String get homeAssistantDiagnosticsEnvironment => 'Toleo za EHW+ na Home Assistant';
+  String get homeAssistantDiagnosticsEnvironment =>
+      'Toleo za EHW+ na Home Assistant';
 
   @override
-  String get homeAssistantDiagnosticsDiscoveryState => 'Taja wakati sensa zilipogunduliwa';
+  String get homeAssistantDiagnosticsDiscoveryState =>
+      'Taja wakati sensa zilipogunduliwa';
 
   @override
   String get homeAssistantDiagnosticsState => 'Hali ya sasa na sifa zote';
@@ -2008,10 +2185,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get homeAssistantDiagnosticsDevice => 'Maelezo ya kifaa';
 
   @override
-  String get homeAssistantDiagnosticsHistory => 'Mfano wa historia (saa 48, hadi maingizo 200)';
+  String get homeAssistantDiagnosticsHistory =>
+      'Mfano wa historia (saa 48, hadi maingizo 200)';
 
   @override
-  String get homeAssistantDiagnosticsStatistics => 'Takwimu za kila saa (siku 7)';
+  String get homeAssistantDiagnosticsStatistics =>
+      'Takwimu za kila saa (siku 7)';
 
   @override
   String get homeAssistantDiagnosticsCopy => 'Nakili ripoti ya kihisi';
@@ -2020,10 +2199,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get homeAssistantDiagnosticsReload => 'Pakia tena data za utambuzi';
 
   @override
-  String get homeAssistantDiagnosticsLoadFailed => 'Haikuweza kupakiwa. Data nyingine bado inapatikana katika ripoti.';
+  String get homeAssistantDiagnosticsLoadFailed =>
+      'Haikuweza kupakiwa. Data nyingine bado inapatikana katika ripoti.';
 
   @override
-  String get homeAssistantDiagnosticsNotAvailable => 'Hakuna data inayopatikana.';
+  String get homeAssistantDiagnosticsNotAvailable =>
+      'Hakuna data inayopatikana.';
 
   @override
   String get homeAssistantDiagnosticsShareFailed =>
@@ -2064,13 +2245,16 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String get homeAssistantSensorNotFound => 'Haikupatikana katika utafutaji wa mwisho. Kiungo bado kimehifadhiwa.';
+  String get homeAssistantSensorNotFound =>
+      'Haikupatikana katika utafutaji wa mwisho. Kiungo bado kimehifadhiwa.';
 
   @override
-  String get homeAssistantNoAdditionalSensors => 'Hakuna sensa za ziada zinazopatikana.';
+  String get homeAssistantNoAdditionalSensors =>
+      'Hakuna sensa za ziada zinazopatikana.';
 
   @override
-  String get homeAssistantSensorActionFailed => 'Kiungo cha kihisi hakikuweza kubadilishwa. Tafadhali jaribu tena.';
+  String get homeAssistantSensorActionFailed =>
+      'Kiungo cha kihisi hakikuweza kubadilishwa. Tafadhali jaribu tena.';
 
   @override
   String get homeAssistantSensorImportFailed =>
@@ -2089,17 +2273,20 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Hii inaonekana kama URL ya ndani. Usawazishaji hujaribiwa tu wakati kifaa kimeunganishwa kwenye mtandao wa ndani.';
 
   @override
-  String get homeAssistantNoDefaultActivity => 'Hakuna shughuli ya chaguo-msingi';
+  String get homeAssistantNoDefaultActivity =>
+      'Hakuna shughuli ya chaguo-msingi';
 
   @override
   String get homeAssistantNoPushCounters =>
       'Hakuna vipima katika kifaa hiki vinavyoweza kusindikizwa kwenye Home Assistant.';
 
   @override
-  String get homeAssistantNoSensors => 'Hakuna sensa za matumizi zinazofaa zilizopatikana.';
+  String get homeAssistantNoSensors =>
+      'Hakuna sensa za matumizi zinazofaa zilizopatikana.';
 
   @override
-  String get homeAssistantNotConfiguredSubtitle => 'Sawazisha usomaji wa mita na matumizi na Home Assistant.';
+  String get homeAssistantNotConfiguredSubtitle =>
+      'Sawazisha usomaji wa mita na matumizi na Home Assistant.';
 
   @override
   String get homeAssistantPlugTitle => 'Chomeka';
@@ -2122,7 +2309,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get homeAssistantSettingsTitle => 'Msaidizi wa Nyumbani';
 
   @override
-  String get homeAssistantSubscriptionRequired => 'Usajili hai unahitajika kwa usawazishaji wa Home Assistant.';
+  String get homeAssistantSubscriptionRequired =>
+      'Usajili hai unahitajika kwa usawazishaji wa Home Assistant.';
 
   @override
   String get homeAssistantTitle => 'Msaidizi wa Nyumbani';
@@ -2137,13 +2325,15 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get homeAssistantUnlink => 'Ondoa uhusiano';
 
   @override
-  String get homeAssistantUrlInvalid => 'Tafadhali ingiza URL halali ya Home Assistant.';
+  String get homeAssistantUrlInvalid =>
+      'Tafadhali ingiza URL halali ya Home Assistant.';
 
   @override
   String get homeAssistantUrlLabel => 'URL ya Home Assistant';
 
   @override
-  String get homeAssistantUrlRequired => 'Tafadhali ingiza URL ya Home Assistant.';
+  String get homeAssistantUrlRequired =>
+      'Tafadhali ingiza URL ya Home Assistant.';
 
   @override
   String get houseName => 'Jina la nyumba';
@@ -2169,7 +2359,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       columns,
       locale: localeName,
-      other: 'Nguzo mbili tu za kwanza zilitumika, nguzo za PhToken0 zilipuuzwa.',
+      other:
+          'Nguzo mbili tu za kwanza zilitumika, nguzo za PhToken0 zilipuuzwa.',
       one: 'Nguzo mbili tu za kwanza zilitumika. Safu ya tatu ilipuuzwa.',
     );
     return '$_temp0';
@@ -2187,7 +2378,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String get importExplanation => 'Tayari umefanya usomaji wa kukabiliana na unataka kuziingiza?';
+  String get importExplanation =>
+      'Tayari umefanya usomaji wa kukabiliana na unataka kuziingiza?';
 
   @override
   String get importExport => 'Chelezo/rejesha';
@@ -2233,7 +2425,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get involvedCounters => 'Hesabu zinazohusika';
 
   @override
-  String get isLastEntryAtFilteredList => 'Thamani ya zamani zaidi katika orodha iliyochujwa';
+  String get isLastEntryAtFilteredList =>
+      'Thamani ya zamani zaidi katika orodha iliyochujwa';
 
   @override
   String get isOutdatedCounter => 'Counter haitumiki tena';
@@ -2263,7 +2456,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettings => 'Chati za mstari';
 
   @override
-  String get lineChartAppearanceSettingsShowSpots => 'Onyesha (mviringo) matangazo kwenye mistari ya chati';
+  String get lineChartAppearanceSettingsShowSpots =>
+      'Onyesha (mviringo) matangazo kwenye mistari ya chati';
 
   @override
   String get localBackupFolderAccessError =>
@@ -2284,10 +2478,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get localWriteTitle => 'Hifadhi kwenye folda ya kupakua ya ndani';
 
   @override
-  String get manageMoreThanOneObjectStep1 => 'Dhibiti zaidi ya kitu kimoja - Hatua ya 1';
+  String get manageMoreThanOneObjectStep1 =>
+      'Dhibiti zaidi ya kitu kimoja - Hatua ya 1';
 
   @override
-  String get manageMoreThanOneObjectStep2 => 'Dhibiti zaidi ya kitu kimoja - Hatua ya 2';
+  String get manageMoreThanOneObjectStep2 =>
+      'Dhibiti zaidi ya kitu kimoja - Hatua ya 2';
 
   @override
   String get marketLocationId => 'Kitambulisho cha eneo la soko';
@@ -2310,10 +2506,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get messageNoCounters => 'Bado haujaunda counter.';
 
   @override
-  String get messageNoConsumptionPoints => 'Hakuna alama za matumizi zilizoundwa bado.';
+  String get messageNoConsumptionPoints =>
+      'Hakuna alama za matumizi zilizoundwa bado.';
 
   @override
-  String get messageNoRooms => 'Hakuna vyumba bado. Vyumba husaidia mita za kikundi.';
+  String get messageNoRooms =>
+      'Hakuna vyumba bado. Vyumba husaidia mita za kikundi.';
 
   @override
   String get messageNotEnoughData => 'Haitoshi data kuonyesha chati';
@@ -2339,10 +2537,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String get meterReplacementCreateNew => 'Tengeneza mita inayofuata ya aina ile ile';
+  String get meterReplacementCreateNew =>
+      'Tengeneza mita inayofuata ya aina ile ile';
 
   @override
-  String get meterReplacementDescription => 'Je, mita hii imepitwa na wakati na imebadilishwa na mita mpya?';
+  String get meterReplacementDescription =>
+      'Je, mita hii imepitwa na wakati na imebadilishwa na mita mpya?';
 
   @override
   String monthEnd(Object month) {
@@ -2365,7 +2565,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get newPhoto => 'Chukua picha mpya';
 
   @override
-  String get newPhotoOfMeterReading => 'Je! Ungependa kuchukua picha ya usomaji wa mita?';
+  String get newPhotoOfMeterReading =>
+      'Je! Ungependa kuchukua picha ya usomaji wa mita?';
 
   @override
   String get newReading => 'Ingiza usomaji wa sasa';
@@ -2380,7 +2581,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get notificationsEmpty => 'Hakuna arifa';
 
   @override
-  String get notificationsSmartMeterAlertFallback => 'Una tahadhari mpya ya mita smart.';
+  String get notificationsSmartMeterAlertFallback =>
+      'Una tahadhari mpya ya mita smart.';
 
   @override
   String numCounters(int count) {
@@ -2408,7 +2610,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
 
   @override
   String numberOfDetails(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'Maelezo ya phtoken0', one: 'Maelezo 1');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Maelezo ya phtoken0',
+      one: 'Maelezo 1',
+    );
     return '$_temp0';
   }
 
@@ -2626,13 +2833,16 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get powerfoxConnectButton => 'Ungana na Powerfox';
 
   @override
-  String get powerfoxDeviceConnectFailed => 'Kifaa cha Powerfox hakikuweza kuunganishwa.';
+  String get powerfoxDeviceConnectFailed =>
+      'Kifaa cha Powerfox hakikuweza kuunganishwa.';
 
   @override
-  String get powerfoxSessionExpired => 'Kipindi chako cha Powerfox kimekwisha. Tafadhali ingia tena.';
+  String get powerfoxSessionExpired =>
+      'Kipindi chako cha Powerfox kimekwisha. Tafadhali ingia tena.';
 
   @override
-  String get powerfoxSubscriptionRequired => 'Usajili hai wa EHW+ unahitajika kwa ajili ya muunganisho wa Powerfox.';
+  String get powerfoxSubscriptionRequired =>
+      'Usajili hai wa EHW+ unahitajika kwa ajili ya muunganisho wa Powerfox.';
 
   @override
   String get powerfoxDeviceConnected => 'Kifaa cha Powerfox kimeunganishwa';
@@ -2656,13 +2866,16 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get powerfoxDivisionUnknown => 'Haijulikani';
 
   @override
-  String get powerfoxNoDevicesFound => 'Hakuna vifaa vya Powerfox vilivyopatikana';
+  String get powerfoxNoDevicesFound =>
+      'Hakuna vifaa vya Powerfox vilivyopatikana';
 
   @override
-  String get powerfoxNoFlowShopHint => 'Bado huna Flow? Tembelea duka la Powerfox.';
+  String get powerfoxNoFlowShopHint =>
+      'Bado huna Flow? Tembelea duka la Powerfox.';
 
   @override
-  String get powerfoxNoPoweroptiShopHint => 'Bado huna PowerOpti? Tembelea duka la Powerfox.';
+  String get powerfoxNoPoweroptiShopHint =>
+      'Bado huna PowerOpti? Tembelea duka la Powerfox.';
 
   @override
   String get poweroptiUpdateNoticeTitle => 'Jipya: Unganisha PowerOpti na EHW+';
@@ -2692,22 +2905,26 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get powerfoxSurveyAlmostDone => 'Karibu umefika';
 
   @override
-  String get powerfoxSurveyDigitalMeterQuestion => 'Je, una mita ya umeme ya kidijitali?';
+  String get powerfoxSurveyDigitalMeterQuestion =>
+      'Je, una mita ya umeme ya kidijitali?';
 
   @override
-  String get powerfoxSurveyDigitalMeterDescription => 'Bonyeza tu mita iliyowekwa nyumbani kwako.';
+  String get powerfoxSurveyDigitalMeterDescription =>
+      'Bonyeza tu mita iliyowekwa nyumbani kwako.';
 
   @override
   String get powerfoxSurveyDigitalOptionTitle => 'Ndio, kidijitali';
 
   @override
-  String get powerfoxSurveyDigitalOptionDescription => 'Onyesho la kielektroniki lenye tarakimu';
+  String get powerfoxSurveyDigitalOptionDescription =>
+      'Onyesho la kielektroniki lenye tarakimu';
 
   @override
   String get powerfoxSurveyAnalogOptionTitle => 'Hapana, analojia';
 
   @override
-  String get powerfoxSurveyAnalogOptionDescription => 'Mita ya mitambo yenye diski inayozunguka';
+  String get powerfoxSurveyAnalogOptionDescription =>
+      'Mita ya mitambo yenye diski inayozunguka';
 
   @override
   String get powerfoxSurveyDigitalMeterTip =>
@@ -2725,28 +2942,34 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get powerfoxSurveyAutomaticOptionTitle => 'Ndio, kiotomatiki';
 
   @override
-  String get powerfoxSurveyAutomaticOptionDescription => 'Nionyeshe jinsi inavyofanya kazi';
+  String get powerfoxSurveyAutomaticOptionDescription =>
+      'Nionyeshe jinsi inavyofanya kazi';
 
   @override
   String get powerfoxSurveyManualOptionTitle => 'Hapana, asante';
 
   @override
-  String get powerfoxSurveyManualOptionDescription => 'Nitaendelea kuzisoma kwa mkono.';
+  String get powerfoxSurveyManualOptionDescription =>
+      'Nitaendelea kuzisoma kwa mkono.';
 
   @override
-  String get powerfoxSurveyBenefitNoMonthlyReading => 'Hakuna tena usomaji wa mita wa kila mwezi';
+  String get powerfoxSurveyBenefitNoMonthlyReading =>
+      'Hakuna tena usomaji wa mita wa kila mwezi';
 
   @override
-  String get powerfoxSurveyBenefitNoTypos => 'Hakuna makosa ya uandishi katika usomaji wa mita';
+  String get powerfoxSurveyBenefitNoTypos =>
+      'Hakuna makosa ya uandishi katika usomaji wa mita';
 
   @override
-  String get powerfoxSurveyBenefitCurrentConsumption => 'Matumizi daima yako sasisho katika EHW+';
+  String get powerfoxSurveyBenefitCurrentConsumption =>
+      'Matumizi daima yako sasisho katika EHW+';
 
   @override
   String get powerfoxOfferDiscountBadge => 'Punguzo la €5';
 
   @override
-  String get powerfoxOfferCompatibility => 'Inalingana na mita yako ya kidijitali';
+  String get powerfoxOfferCompatibility =>
+      'Inalingana na mita yako ya kidijitali';
 
   @override
   String get powerfoxOfferEyebrow => 'Kwa wateja wa EHW+ pekee';
@@ -2755,7 +2978,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get powerfoxOfferTitle => 'Usisome tena mita yako.';
 
   @override
-  String get powerfoxOfferDescription => 'Powerfox Poweropti huhamisha kiotomatiki usomaji wa mita yako kwEHW+.';
+  String get powerfoxOfferDescription =>
+      'Powerfox Poweropti huhamisha kiotomatiki usomaji wa mita yako kwEHW+.';
 
   @override
   String get powerfoxOfferStepPlace => '1. Unganisha kwenye mita';
@@ -2808,7 +3032,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get updateNoticeDebugResetDone => 'Arifa za sasisho zimesetiwa upya.';
 
   @override
-  String get powerfoxReadingsLoadFailed => 'Matokeo ya Powerfox hayakuweza kupakiwa.';
+  String get powerfoxReadingsLoadFailed =>
+      'Matokeo ya Powerfox hayakuweza kupakiwa.';
 
   @override
   String get powerfoxRefreshDevicesTooltip => 'Sasisha vifaa vya Powerfox';
@@ -2825,7 +3050,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get powerfoxSignedOut => 'Umeondoka Powerfox';
 
   @override
-  String get powerfoxLoginDidNotComplete => 'Uingiaji wa Powerfox haukukamilika. Tafadhali jaribu tena.';
+  String get powerfoxLoginDidNotComplete =>
+      'Uingiaji wa Powerfox haukukamilika. Tafadhali jaribu tena.';
 
   @override
   String get powerfoxUnlink => 'Ondoa uhusiano';
@@ -2853,7 +3079,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Ingiza usomaji wa mita kwa vyumba vingi/nyumba/vitu kama unavyopenda (badala ya kitu kimoja tu)';
 
   @override
-  String get purchasesExtensionMultipleObjectsTitlePart => 'Kusimamia vitu vingi';
+  String get purchasesExtensionMultipleObjectsTitlePart =>
+      'Kusimamia vitu vingi';
 
   @override
   String get purchasesExtensionStatisticsDescription =>
@@ -2863,10 +3090,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get purchasesExtensionStatisticsTitle => 'Takwimu za hali ya juu';
 
   @override
-  String get purchasesExtensionsInWork => 'Viongezeo zaidi vimepangwa. Shiriki katika uchunguzi wa huduma ili kusema.';
+  String get purchasesExtensionsInWork =>
+      'Viongezeo zaidi vimepangwa. Shiriki katika uchunguzi wa huduma ili kusema.';
 
   @override
-  String get purchasesExtensionsSubtitle => 'Nunua mara moja, tumia kabisa (hakuna usajili)';
+  String get purchasesExtensionsSubtitle =>
+      'Nunua mara moja, tumia kabisa (hakuna usajili)';
 
   @override
   String get purchasesExtensionsTitle => 'Viongezeo moja';
@@ -2914,12 +3143,16 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String purchasesSubscribePremiumMonthlyWithNewPrice(String price, String priceNew) {
+  String purchasesSubscribePremiumMonthlyWithNewPrice(
+    String price,
+    String priceNew,
+  ) {
     return 'Usajili unaoweza kufutwa kila mwezi kwa bei ya uaminifu ya phtoken0 kwa mwezi badala ya phtoken1';
   }
 
   @override
-  String get purchasesSubscribePremiumTextLong => 'Upataji wa huduma zote zilizolipwa wakati wa usajili + joto la nje';
+  String get purchasesSubscribePremiumTextLong =>
+      'Upataji wa huduma zote zilizolipwa wakati wa usajili + joto la nje';
 
   @override
   String purchasesSubscribePremiumYearly(String price) {
@@ -2927,7 +3160,10 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String purchasesSubscribePremiumYearlyWithNewPrice(String price, String priceNew) {
+  String purchasesSubscribePremiumYearlyWithNewPrice(
+    String price,
+    String priceNew,
+  ) {
     return 'Usajili unaoweza kufutwa kwa kila mwaka kwa bei ya uaminifu ya phtoken0 kwa mwaka badala ya phtoken1';
   }
 
@@ -2950,7 +3186,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get purchasesCloudUploadFailed => 'Upakiaji umeshindikana';
 
   @override
-  String get purchasesCloudSignInHint => 'Hifadhi ununuzi zako kwenye vifaa vyote';
+  String get purchasesCloudSignInHint =>
+      'Hifadhi ununuzi zako kwenye vifaa vyote';
 
   @override
   String get purchasesOnDeviceShort => 'Kwenye kifaa';
@@ -2965,7 +3202,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get purchasesUpgrade => 'Boresha';
 
   @override
-  String get purchasesDebugCheckout => 'Chagua checkout kwa ajili ya utatuzi wa hitilafu';
+  String get purchasesDebugCheckout =>
+      'Chagua checkout kwa ajili ya utatuzi wa hitilafu';
 
   @override
   String get purchasesDebugCheckoutAutomatic => 'Kiotomatiki';
@@ -2985,7 +3223,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get purchasesWhyBuyTitle => 'Kwa nini ninunue kitu?';
 
   @override
-  String get purchasesYourPurchases => 'Una ufikiaji wa vifurushi vifuatavyo vya malipo:';
+  String get purchasesYourPurchases =>
+      'Una ufikiaji wa vifurushi vifuatavyo vya malipo:';
 
   @override
   String get reading => 'Kusoma kaunta';
@@ -3000,10 +3239,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get readingPrefill => 'Usomaji wa mita za kujaza kiotomatiki';
 
   @override
-  String get readingPrefillDescription => 'Usomaji wa mita kabla ya kujaza kulingana na viingilio vya zamani';
+  String get readingPrefillDescription =>
+      'Usomaji wa mita kabla ya kujaza kulingana na viingilio vya zamani';
 
   @override
-  String get readingPrefillDisableForAllCounters => 'Lemaza kujaza kiotomatiki kwa hesabu zote';
+  String get readingPrefillDisableForAllCounters =>
+      'Lemaza kujaza kiotomatiki kwa hesabu zote';
 
   @override
   String get readingPrefillDisabled => 'Kujaza kiotomatiki';
@@ -3012,7 +3253,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get readingPrefillDisabledToast => 'Kujaza kiotomatiki';
 
   @override
-  String get readingPrefillEnableForAllCounters => 'Wezesha kujaza kiotomatiki kwa hesabu zote';
+  String get readingPrefillEnableForAllCounters =>
+      'Wezesha kujaza kiotomatiki kwa hesabu zote';
 
   @override
   String readingReminder(int count) {
@@ -3069,7 +3311,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get reallyDeleteCounter => 'Je! Una uhakika unataka kufuta kaunta?';
 
   @override
-  String get reallyDeleteCounterLink => 'Je! Una uhakika unataka kufuta kiunga kati ya hesabu?';
+  String get reallyDeleteCounterLink =>
+      'Je! Una uhakika unataka kufuta kiunga kati ya hesabu?';
 
   @override
   String get reallyDeleteDetail => 'Futa kweli maelezo haya?';
@@ -3078,7 +3321,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get reallyDeleteObject => 'Je! Una uhakika unataka kufuta kitu hicho?';
 
   @override
-  String get reallyDeletePhoto => 'Je! Una uhakika unataka kufuta picha ya kusoma mita?';
+  String get reallyDeletePhoto =>
+      'Je! Una uhakika unataka kufuta picha ya kusoma mita?';
 
   @override
   String get reallyDeleteValue => 'Je! Unataka kweli kufuta thamani hii?';
@@ -3093,7 +3337,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get reminderTime => 'Wakati wa ukumbusho';
 
   @override
-  String get reminderWeekdayExplanation => 'Kuna ukumbusho wa kuchukua kusoma sio zaidi ya mara moja kwa siku.';
+  String get reminderWeekdayExplanation =>
+      'Kuna ukumbusho wa kuchukua kusoma sio zaidi ya mara moja kwa siku.';
 
   @override
   String get reminderWeekdayExplanationSeasonal =>
@@ -3115,7 +3360,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get residualGenerationEstimated => 'Kizazi cha mabaki kinakadiriwa';
 
   @override
-  String get restoreDeletedCounter => 'Je! Ungependa kurejesha mita hii iliyofutwa?';
+  String get restoreDeletedCounter =>
+      'Je! Ungependa kurejesha mita hii iliyofutwa?';
 
   @override
   String get room => 'Chumba';
@@ -3191,7 +3437,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String get selectedAtAppStart => 'Kitu cha juu kabisa huchaguliwa katika Anza ya Programu';
+  String get selectedAtAppStart =>
+      'Kitu cha juu kabisa huchaguliwa katika Anza ya Programu';
 
   @override
   String get settingColor => 'Rangi';
@@ -3220,7 +3467,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get settingHouseholdSize => 'Saizi ya kaya';
 
   @override
-  String get settingHouseholdSizeDescription => 'Idadi ya watu katika kaya yako.';
+  String get settingHouseholdSizeDescription =>
+      'Idadi ya watu katika kaya yako.';
 
   @override
   String get settingLanguageMode => 'Lugha';
@@ -3232,7 +3480,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get settingObjectLocation => 'Maelezo ya mali';
 
   @override
-  String get settingObjectLocationExplanation => 'Kuingia eneo husaidia ufahamu na huduma kwa eneo lako.';
+  String get settingObjectLocationExplanation =>
+      'Kuingia eneo husaidia ufahamu na huduma kwa eneo lako.';
 
   @override
   String get settingObjectLocationTitle => 'Kitu chako kiko wapi?';
@@ -3268,7 +3517,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get settingUiModeDark => 'Giza';
 
   @override
-  String get settingUiModeDarkOrLight => 'Kiingiliano cha Mtumiaji wa Giza/Nuru';
+  String get settingUiModeDarkOrLight =>
+      'Kiingiliano cha Mtumiaji wa Giza/Nuru';
 
   @override
   String get settingUiModeLight => 'Mwanga';
@@ -3286,6 +3536,14 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get settingYearlyResetOn => 'on';
 
   @override
+  String get automaticVolumeConversion =>
+      'Badilisha kiotomatiki kati ya lita na mita za ujazo';
+
+  @override
+  String get automaticVolumeConversionObjectScope =>
+      'Inatumika kwa nyumba hii nzima.';
+
+  @override
   String get settings => 'Mipangilio';
 
   @override
@@ -3295,10 +3553,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get settingsOther => 'Mipangilio mingine';
 
   @override
-  String get settingsShowStromGedacht => 'Je! Vidokezo kutoka Stromgedacht juu ya gridi ya nguvu kuonyeshwa?';
+  String get settingsShowStromGedacht =>
+      'Je! Vidokezo kutoka Stromgedacht juu ya gridi ya nguvu kuonyeshwa?';
 
   @override
-  String get settingsShowTabNewsDetailed => 'Je! Tabo ya Habari/Vidokezo inapaswa kuonekana?';
+  String get settingsShowTabNewsDetailed =>
+      'Je! Tabo ya Habari/Vidokezo inapaswa kuonekana?';
 
   @override
   String get showAllYears => 'Onyesha miaka yote';
@@ -3323,13 +3583,15 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get smartMeterCountersTitle => 'Mita za maji ya redio';
 
   @override
-  String get smartMeterErrorNoData => 'Kwa bahati mbaya, hakuna data ambayo programu inaweza kuonyesha.';
+  String get smartMeterErrorNoData =>
+      'Kwa bahati mbaya, hakuna data ambayo programu inaweza kuonyesha.';
 
   @override
   String get smartMeterMisconfiguredWidgetCardButton => 'Sanidi mita smart';
 
   @override
-  String get smartMeterMisconfiguredWidgetCardTitle => 'Tafadhali weka mita yako nzuri kwa usahihi.';
+  String get smartMeterMisconfiguredWidgetCardTitle =>
+      'Tafadhali weka mita yako nzuri kwa usahihi.';
 
   @override
   String get smartMeterNotificationAuthenticationRequired =>
@@ -3348,7 +3610,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get smartMeterProviderUndefined => 'Sio kuweka';
 
   @override
-  String get smartMeterReadingsSyncFailed => 'Ulinganisho wa mita mahiri umeshindikana';
+  String get smartMeterReadingsSyncFailed =>
+      'Ulinganisho wa mita mahiri umeshindikana';
 
   @override
   String get smartMeterServiceProvider => 'Mtoa huduma';
@@ -3360,7 +3623,9 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get smartMeterSettingsScreenSyncingDialogError => 'Kosa';
 
   @override
-  String smartMeterSettingsScreenSyncingDialogErrorMessage(Object errorMessage) {
+  String smartMeterSettingsScreenSyncingDialogErrorMessage(
+    Object errorMessage,
+  ) {
     return 'Kufuatia kosa kulitokea wakati wa maingiliano: phtoken0';
   }
 
@@ -3368,10 +3633,13 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get smartMeterSettingsScreenSyncingDialogErrorOkButton => 'Sawa';
 
   @override
-  String get smartMeterSettingsScreenSyncingDialogHeader => 'Usawazishaji unaendelea';
+  String get smartMeterSettingsScreenSyncingDialogHeader =>
+      'Usawazishaji unaendelea';
 
   @override
-  String smartMeterSettingsScreenSyncingDialogProgress(Object progressInPercent) {
+  String smartMeterSettingsScreenSyncingDialogProgress(
+    Object progressInPercent,
+  ) {
     return 'Maendeleo: phtoken0%';
   }
 
@@ -3402,7 +3670,9 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String smartmeterInfocodeBannerTextInfocodeRohrbruchPoolVorhanden(Object smartmeterId) {
+  String smartmeterInfocodeBannerTextInfocodeRohrbruchPoolVorhanden(
+    Object smartmeterId,
+  ) {
     return 'Mita yako ya maji phtoken0 imegundua matumizi ya juu ya maji, ambayo inaweza kuonyesha kupasuka kwa bomba au kujaza bwawa la kuogelea. Tafadhali angalia usanikishaji wa kaya yako kwa uvujaji mkubwa au mapumziko.';
   }
 
@@ -3450,7 +3720,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Ninakubali kwamba nambari yangu ya posta (ikiwa imetolewa) itapitishwa kwa TransnetBW kupata arifa za Stromgedacht.';
 
   @override
-  String get subscribeToSmartMeterInfocodeEvents => 'Napenda kuarifiwa juu ya matumizi yasiyotarajiwa';
+  String get subscribeToSmartMeterInfocodeEvents =>
+      'Napenda kuarifiwa juu ya matumizi yasiyotarajiwa';
 
   @override
   String get supplementaryPayment => 'Malipo ya ziada';
@@ -3465,7 +3736,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get supportGivePraise => 'Toa sifa';
 
   @override
-  String get supportGivePraiseLong => 'Je! Unapenda programu? Asante! Kueneza neno!';
+  String get supportGivePraiseLong =>
+      'Je! Unapenda programu? Asante! Kueneza neno!';
 
   @override
   String supportGivePraiseRating(String store) {
@@ -3480,7 +3752,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get supportMakeSuggestion => 'Pendekeza kitu';
 
   @override
-  String get supportMakeSuggestionLong => 'Programu inaishi kutoka kwa maoni ya watumiaji. Je! Una maoni?';
+  String get supportMakeSuggestionLong =>
+      'Programu inaishi kutoka kwa maoni ya watumiaji. Je! Una maoni?';
 
   @override
   String get supportQuestion => 'Uliza swali';
@@ -3489,10 +3762,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get supportQuestionBox => 'Ninawezaje kukusaidia?';
 
   @override
-  String get supportQuestionLong => 'Inafanyaje kazi? Inawezekana kabisa? Hapa kuna majibu.';
+  String get supportQuestionLong =>
+      'Inafanyaje kazi? Inawezekana kabisa? Hapa kuna majibu.';
 
   @override
-  String get supportQuestionNotFound => 'Swali lako halikujibiwa? Ningefurahi kusaidia.';
+  String get supportQuestionNotFound =>
+      'Swali lako halikujibiwa? Ningefurahi kusaidia.';
 
   @override
   String get supportRecommend =>
@@ -3502,7 +3777,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get supportReportBug => 'Ripoti mdudu kupitia barua';
 
   @override
-  String get supportReportBugAffectedPages => 'Je! Kosa linatokea kwa kurasa zipi? (ikiwa inatumika)';
+  String get supportReportBugAffectedPages =>
+      'Je! Kosa linatokea kwa kurasa zipi? (ikiwa inatumika)';
 
   @override
   String get supportReportBugLong =>
@@ -3513,10 +3789,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Tafadhali ambatisha skrini kwenye barua, ikiwezekana na alama ya kosa.';
 
   @override
-  String get supportReportBugTextIs => 'Tafadhali eleza kwa kifupi tabia isiyo sahihi ya sasa, i.e. kosa lenyewe.';
+  String get supportReportBugTextIs =>
+      'Tafadhali eleza kwa kifupi tabia isiyo sahihi ya sasa, i.e. kosa lenyewe.';
 
   @override
-  String get supportReportBugTextShould => 'Tafadhali eleza kwa ufupi tabia inayotaka, i.e. jinsi inapaswa kuwa kweli.';
+  String get supportReportBugTextShould =>
+      'Tafadhali eleza kwa ufupi tabia inayotaka, i.e. jinsi inapaswa kuwa kweli.';
 
   @override
   String get swimmingPool => 'Dimbwi la kuogelea';
@@ -3540,10 +3818,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Takwimu zako zimepakiwa kiotomatiki kwenye Hifadhi ya Google baada ya mabadiliko. Takwimu mpya kutoka kwa wingu huondoa tu data za kawaida wakati bonyeza kitu hicho. Akaunti ifuatayo ya Google inatumika:';
 
   @override
-  String get syncObjectIsLocked => 'Takwimu za kitu zinasasishwa na haziwezi kuhaririwa wakati huu.';
+  String get syncObjectIsLocked =>
+      'Takwimu za kitu zinasasishwa na haziwezi kuhaririwa wakati huu.';
 
   @override
-  String get syncShareWithOthersNotInWeb => 'Kutoa ufikiaji kwa sasa inawezekana tu kupitia programu.';
+  String get syncShareWithOthersNotInWeb =>
+      'Kutoa ufikiaji kwa sasa inawezekana tu kupitia programu.';
 
   @override
   String get syncShareWithOthersSubtitle =>
@@ -3553,13 +3833,16 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get syncShareWithOthersTitle => 'Shiriki na wengine?';
 
   @override
-  String get syncStatusFailedLong => 'Imeshindwa kusawazisha, uhariri uko katika hatari yako mwenyewe';
+  String get syncStatusFailedLong =>
+      'Imeshindwa kusawazisha, uhariri uko katika hatari yako mwenyewe';
 
   @override
-  String get syncStatusFailedLongNoAutoSync => 'Imeshindwa kusawazisha, uhariri uko katika hatari yako mwenyewe';
+  String get syncStatusFailedLongNoAutoSync =>
+      'Imeshindwa kusawazisha, uhariri uko katika hatari yako mwenyewe';
 
   @override
-  String get syncStatusSyncRemoteHasLatest => 'Faili kwenye wingu ni ya kisasa zaidi kuliko faili ya ndani';
+  String get syncStatusSyncRemoteHasLatest =>
+      'Faili kwenye wingu ni ya kisasa zaidi kuliko faili ya ndani';
 
   @override
   String get syncWithGoogleDriveDescription =>
@@ -3581,13 +3864,16 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get taxRate => 'Kiwango cha ushuru';
 
   @override
-  String get teaserPurchaseRenewableEnergies => 'Vipimo vya nishati mbadala vinahitaji malipo.';
+  String get teaserPurchaseRenewableEnergies =>
+      'Vipimo vya nishati mbadala vinahitaji malipo.';
 
   @override
-  String get teaserPurchaseVirtualCounter => 'Ongeza hesabu za kawaida na malipo.';
+  String get teaserPurchaseVirtualCounter =>
+      'Ongeza hesabu za kawaida na malipo.';
 
   @override
-  String get teaserPurchaseWaterExtractionCounter => 'Fungua hesabu za uchimbaji wa maji na malipo.';
+  String get teaserPurchaseWaterExtractionCounter =>
+      'Fungua hesabu za uchimbaji wa maji na malipo.';
 
   @override
   String termsOfUsageBlock1(String contact) {
@@ -3595,7 +3881,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String get termsOfUsageBlock1Title => 'Masharti ya Jumla ya Matumizi kwa matumizi ya programu';
+  String get termsOfUsageBlock1Title =>
+      'Masharti ya Jumla ya Matumizi kwa matumizi ya programu';
 
   @override
   String get termsOfUsageBlock2 =>
@@ -3634,7 +3921,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get termsOfUsageBlock4Title => 'Majukumu ya mtumiaji';
 
   @override
-  String get termsOfUsageTitle => 'Masharti ya Jumla ya Matumizi kwa matumizi ya programu';
+  String get termsOfUsageTitle =>
+      'Masharti ya Jumla ya Matumizi kwa matumizi ya programu';
 
   @override
   String get termsOfUsageTitleShort => 'Masharti ya Matumizi';
@@ -3643,7 +3931,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get tibberAccessToken => 'Ufikiaji wa ishara';
 
   @override
-  String get tibberActionSaveAuthorizationSettings => 'Hifadhi mipangilio ya idhini';
+  String get tibberActionSaveAuthorizationSettings =>
+      'Hifadhi mipangilio ya idhini';
 
   @override
   String get tibberBasicAuth => 'Mwandishi wa kimsingi';
@@ -3652,7 +3941,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get tibberBasicAuthEnterPassword => 'Tafadhali ingiza nywila';
 
   @override
-  String get tibberBasicAuthEnterUsername => 'Tafadhali ingiza jina la mtumiaji';
+  String get tibberBasicAuthEnterUsername =>
+      'Tafadhali ingiza jina la mtumiaji';
 
   @override
   String get tibberBasicAuthPassword => 'Nenosiri';
@@ -3665,13 +3955,15 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Fuatilia utumiaji wako kwa wakati halisi na fungua Guzzlers za Nishati zilizofichwa.';
 
   @override
-  String get tibberConsentScreenBenefit1Title => 'Angalia matumizi yako ya umeme';
+  String get tibberConsentScreenBenefit1Title =>
+      'Angalia matumizi yako ya umeme';
 
   @override
   String get tibberConsentScreenConfigureLaterButton => 'Sanidi baadaye';
 
   @override
-  String get tibberConsentScreenConfigureNowButton => 'Sanidi mapigo ya Tibber sasa';
+  String get tibberConsentScreenConfigureNowButton =>
+      'Sanidi mapigo ya Tibber sasa';
 
   @override
   String get tibberConsentScreenDescription =>
@@ -3682,17 +3974,20 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Matumizi yako ya saa kutoka Machi 1 hayatajulikana na kutolewa kwa masomo ya Goethe.';
 
   @override
-  String get tibberConsentScreenGoetheStudyBenefit1Title => 'Je! Ungependa kushiriki katika masomo ya Goethe?';
+  String get tibberConsentScreenGoetheStudyBenefit1Title =>
+      'Je! Ungependa kushiriki katika masomo ya Goethe?';
 
   @override
   String get tibberConsentScreenGoetheStudyParticipationConsentToggle =>
       'Ndio, nataka kushiriki katika masomo ya Goethe';
 
   @override
-  String get tibberConsentScreenGoetheStudySectionHeader => 'Ushiriki katika mradi wa utafiti';
+  String get tibberConsentScreenGoetheStudySectionHeader =>
+      'Ushiriki katika mradi wa utafiti';
 
   @override
-  String get tibberConsentScreenHeader => 'Kipengele kipya: data ya matumizi kutoka kwa Tibber Pulse';
+  String get tibberConsentScreenHeader =>
+      'Kipengele kipya: data ya matumizi kutoka kwa Tibber Pulse';
 
   @override
   String get tibberConsentScreenStoreLink => 'Tembelea Duka la Tibber';
@@ -3708,12 +4003,18 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String tibberConsumptionEntryViewTimeSpan24Hours(Object date, Object startTime) {
+  String tibberConsumptionEntryViewTimeSpan24Hours(
+    Object date,
+    Object startTime,
+  ) {
     return 'Masaa 24 kutoka phtoken0 kwenye phtoken1';
   }
 
   @override
-  String tibberConsumptionEntryViewTimeSpanDefault(Object endDate, Object startTime) {
+  String tibberConsumptionEntryViewTimeSpanDefault(
+    Object endDate,
+    Object startTime,
+  ) {
     return 'Kutoka: phtoken0 hadi phtoken1';
   }
 
@@ -3728,7 +4029,10 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String tibberConsumptionEntryViewTimeSpanOneHour(Object date, Object startTime) {
+  String tibberConsumptionEntryViewTimeSpanOneHour(
+    Object date,
+    Object startTime,
+  ) {
     return 'Saa moja kutoka phtoken0 kwenye phtoken1';
   }
 
@@ -3746,7 +4050,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get tibberEnterAccessToken => 'Tafadhali ingiza ishara ya ufikiaji';
 
   @override
-  String get tibberErrorAccessTokenInvalid => 'Inaonekana kama ishara ya ufikiaji sio sahihi';
+  String get tibberErrorAccessTokenInvalid =>
+      'Inaonekana kama ishara ya ufikiaji sio sahihi';
 
   @override
   String get tibberErrorConnectivityShowCacheInstead =>
@@ -3764,7 +4069,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Kiwango cha kiwango cha API cha Tibber kilizidi. Tafadhali subiri angalau dakika 5 kabla ya kujaribu tena.';
 
   @override
-  String get tibberErrorSmartMeterMisconfigured => 'Mita yako smart inaonekana kuwa mbaya.';
+  String get tibberErrorSmartMeterMisconfigured =>
+      'Mita yako smart inaonekana kuwa mbaya.';
 
   @override
   String tibberErrorUndefined(Object error) {
@@ -3784,25 +4090,32 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Nyumba hii haiungi mkono vipimo vya moja kwa moja au data ya kihistoria. Tafadhali chagua nyumba nyingine.';
 
   @override
-  String get tibberLiveMeasurementCounterCardViewFooter => 'Kipimo cha moja kwa moja';
+  String get tibberLiveMeasurementCounterCardViewFooter =>
+      'Kipimo cha moja kwa moja';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedConsumption => 'Jumla ya matumizi (tangu usiku wa manane)';
+  String get tibberLiveMeasurementWidgetAccumulatedConsumption =>
+      'Jumla ya matumizi (tangu usiku wa manane)';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedConsumptionLastHour => 'Matumizi (saa ya mwisho)';
+  String get tibberLiveMeasurementWidgetAccumulatedConsumptionLastHour =>
+      'Matumizi (saa ya mwisho)';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedCost => 'Gharama iliyokusanywa';
+  String get tibberLiveMeasurementWidgetAccumulatedCost =>
+      'Gharama iliyokusanywa';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedProduction => 'Jumla ya uzalishaji (tangu usiku wa manane)';
+  String get tibberLiveMeasurementWidgetAccumulatedProduction =>
+      'Jumla ya uzalishaji (tangu usiku wa manane)';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedProductionLastHour => 'Uzalishaji (Saa ya Mwisho)';
+  String get tibberLiveMeasurementWidgetAccumulatedProductionLastHour =>
+      'Uzalishaji (Saa ya Mwisho)';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedReward => 'Thawabu iliyokusanywa';
+  String get tibberLiveMeasurementWidgetAccumulatedReward =>
+      'Thawabu iliyokusanywa';
 
   @override
   String get tibberLiveMeasurementWidgetAveragePower => 'Nguvu ya wastani';
@@ -3817,10 +4130,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get tibberLiveMeasurementWidgetCurrentL3 => 'Sasa (L3)';
 
   @override
-  String get tibberLiveMeasurementWidgetLastMeterConsumption => 'Usomaji wa Mita (Matumizi)';
+  String get tibberLiveMeasurementWidgetLastMeterConsumption =>
+      'Usomaji wa Mita (Matumizi)';
 
   @override
-  String get tibberLiveMeasurementWidgetLastMeterProduction => 'Usomaji wa Mita (Uzalishaji)';
+  String get tibberLiveMeasurementWidgetLastMeterProduction =>
+      'Usomaji wa Mita (Uzalishaji)';
 
   @override
   String get tibberLiveMeasurementWidgetMaxPower => 'Nguvu kubwa';
@@ -3835,7 +4150,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get tibberLiveMeasurementWidgetPowerFactor => 'Sababu ya nguvu';
 
   @override
-  String get tibberLiveMeasurementWidgetPowerProduction => 'Uzalishaji wa nguvu';
+  String get tibberLiveMeasurementWidgetPowerProduction =>
+      'Uzalishaji wa nguvu';
 
   @override
   String get tibberLiveMeasurementWidgetTimestamp => 'Timestamp';
@@ -3864,20 +4180,24 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get tibberLiveMeasurementWidgetVoltagePhase3 => 'Voltage (Awamu ya 3)';
 
   @override
-  String get tibberLiveMeasurementsWidgetConnecting => 'Kuunganisha kwa Pulse ya Tibber ...';
+  String get tibberLiveMeasurementsWidgetConnecting =>
+      'Kuunganisha kwa Pulse ya Tibber ...';
 
   @override
   String get tibberLiveMeasurementsWidgetError =>
       'Hitilafu ilitokea wakati wa kuunganisha na kunde wa Tibber. Tafadhali angalia ishara yako ya ufikiaji na unganisho la mtandao.';
 
   @override
-  String get tibberLiveMeasurementsWidgetNotSupported => 'Vipimo vya moja kwa moja haviungwa mkono kwa nyumba hii.';
+  String get tibberLiveMeasurementsWidgetNotSupported =>
+      'Vipimo vya moja kwa moja haviungwa mkono kwa nyumba hii.';
 
   @override
-  String get tibberMessageAccessTokenUpdated => 'Ilifanikiwa kusasisha ishara ya ufikiaji';
+  String get tibberMessageAccessTokenUpdated =>
+      'Ilifanikiwa kusasisha ishara ya ufikiaji';
 
   @override
-  String get tibberStatusWidgetTibberSubscriptionStatus => 'Hali ya usajili wa Tibber';
+  String get tibberStatusWidgetTibberSubscriptionStatus =>
+      'Hali ya usajili wa Tibber';
 
   @override
   String get tibberStatusWidgetTitle => 'Usimamizi wa kache';
@@ -3892,7 +4212,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get tibberSubscriptionStatusLoading => 'Inapakia ...';
 
   @override
-  String get tibberWhereIsMyAccessToken => 'Ninaweza kupata wapi \"ishara ya ufikiaji\"?';
+  String get tibberWhereIsMyAccessToken =>
+      'Ninaweza kupata wapi \"ishara ya ufikiaji\"?';
 
   @override
   String get timeBefore => 'Kabla';
@@ -4050,7 +4371,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
 
   @override
   String unitGJLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'Gigajoules (GJ)', one: 'Gigajoule (GJ)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Gigajoules (GJ)',
+      one: 'Gigajoule (GJ)',
+    );
     return '$_temp0';
   }
 
@@ -4065,7 +4391,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
 
   @override
   String unitHoursLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'Masaa (H)', one: 'Saa');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Masaa (H)',
+      one: 'Saa',
+    );
     return '$_temp0';
   }
 
@@ -4088,7 +4419,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
 
   @override
   String unitKgLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'Kilo (kilo)', one: 'Kilo (kilo)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Kilo (kilo)',
+      one: 'Kilo (kilo)',
+    );
     return '$_temp0';
   }
 
@@ -4100,7 +4436,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
 
   @override
   String unitLitersLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'Lita (ℓ)', one: 'Lita (ℓ)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Lita (ℓ)',
+      one: 'Lita (ℓ)',
+    );
     return '$_temp0';
   }
 
@@ -4132,7 +4473,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
 
   @override
   String unitNoneFormatted(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'vitengo', one: 'Sehemu');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'vitengo',
+      one: 'Sehemu',
+    );
     return '$_temp0';
   }
 
@@ -4168,7 +4514,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get appUpdateRequiredTitle => 'Sasisho linahitajika';
 
   @override
-  String get appUpdateRequiredMessage => 'SasishaEHW+ ili kuendelea kutumia programu.';
+  String get appUpdateRequiredMessage =>
+      'SasishaEHW+ ili kuendelea kutumia programu.';
 
   @override
   String get appUpdateRequiredOpenStore => 'Sasisha sasa';
@@ -4272,20 +4619,30 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Thamani mpya ni kubwa kuliko usomaji wa mita uliopita. Je! Umejaza tank?';
 
   @override
-  String warningReadingOutdatedForYearlyResetCounter(String deviceTypeName, String lastYear, String roomNamePart) {
+  String warningReadingOutdatedForYearlyResetCounter(
+    String deviceTypeName,
+    String lastYear,
+    String roomNamePart,
+  ) {
     return 'Usomaji wa mita ya mwisho kwa mwaka phtoken0 kwa phtoken1 phtoken2is haipo. Hii ni muhimu kwa hesabu sahihi ya matumizi ya jumla ya kila mwaka.';
   }
 
   @override
-  String warningReadingOutdatedFrequency(String deviceTypeName, String outdatedSinceText, String whenNotifyDateText) {
+  String warningReadingOutdatedFrequency(
+    String deviceTypeName,
+    String outdatedSinceText,
+    String whenNotifyDateText,
+  ) {
     return 'Usomaji wa mita wa hivi karibuni kwa $deviceTypeName umepitwa na wakati $outdatedSinceText. $whenNotifyDateText';
   }
 
   @override
-  String get warningReadingSeemsTooBig => 'Thamani mpya ni ya juu kabisa. Je! Usomaji ulichukuliwa kwa usahihi?';
+  String get warningReadingSeemsTooBig =>
+      'Thamani mpya ni ya juu kabisa. Je! Usomaji ulichukuliwa kwa usahihi?';
 
   @override
-  String get warningReadingSeemsTooSmall => 'Thamani mpya ni ya chini kabisa. Ilisomwa kwa usahihi?';
+  String get warningReadingSeemsTooSmall =>
+      'Thamani mpya ni ya chini kabisa. Ilisomwa kwa usahihi?';
 
   @override
   String get warningReadingSmallerThanOldValue2 =>
@@ -4302,7 +4659,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get waterConsumption => 'Matumizi ya maji';
 
   @override
-  String get waterExtractionMinimumLevelLower => 'Kupunguza hufanyika kwa sababu matumizi ni chini kuliko kizingiti.';
+  String get waterExtractionMinimumLevelLower =>
+      'Kupunguza hufanyika kwa sababu matumizi ni chini kuliko kizingiti.';
 
   @override
   String waterMeterEventsInformation(num count, String waterSupplier) {
@@ -4329,10 +4687,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get waterSupplierAlreadySignedIn => 'Tayari umeingia.';
 
   @override
-  String get waterSupplierCreateAccountRequired => 'Tafadhali tengeneza akaunti ya EHW+ au ingia ili uendelee.';
+  String get waterSupplierCreateAccountRequired =>
+      'Tafadhali tengeneza akaunti ya EHW+ au ingia ili uendelee.';
 
   @override
-  String get waterSupplierHint => 'Mtoa maji wako wa eneo, k.m. Huduma za Manispaa za Mock Town';
+  String get waterSupplierHint =>
+      'Mtoa maji wako wa eneo, k.m. Huduma za Manispaa za Mock Town';
 
   @override
   String get waterSupplierReauthenticationRequired =>
@@ -4347,14 +4707,16 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Ombi lako la ufikiaji limeidhinishwa. Kamilisha usanidi sasa!';
 
   @override
-  String get watersupplierAccessRequestDenied => 'Ombi lako la ufikiaji limekataliwa. Unaweza kufuta mita hii.';
+  String get watersupplierAccessRequestDenied =>
+      'Ombi lako la ufikiaji limekataliwa. Unaweza kufuta mita hii.';
 
   @override
   String get watersupplierAccessRequestPending =>
       'Ombi lako la upatikanaji bado linashughulikiwa. Tafadhali kuwa na subira.';
 
   @override
-  String get watersupplierAccessRequestPostponed => 'Ombi lako la upatikanaji bado linakaguliwa. Tafadhali vumilia.';
+  String get watersupplierAccessRequestPostponed =>
+      'Ombi lako la upatikanaji bado linakaguliwa. Tafadhali vumilia.';
 
   @override
   String get watersupplierAccessRequestQ1 =>
@@ -4365,7 +4727,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Je! Tayari umeomba ufikiaji? Ifuatayo, unahitaji kuunda akaunti ya mtumiaji ya EHW+.';
 
   @override
-  String get watersupplierAccessRequestQ3 => 'Je! Tayari umeomba ufikiaji na umepokea nambari yako ya QR?';
+  String get watersupplierAccessRequestQ3 =>
+      'Je! Tayari umeomba ufikiaji na umepokea nambari yako ya QR?';
 
   @override
   String get watersupplierAccessRequestQ4 =>
@@ -4380,7 +4743,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Hautapita! Tafadhali ingiza nambari tatu za mwisho za kitambulisho cha mita tena!';
 
   @override
-  String get watersupplierMeterIdValidationStep => 'Tunaangalia kitambulisho chako cha mita.';
+  String get watersupplierMeterIdValidationStep =>
+      'Tunaangalia kitambulisho chako cha mita.';
 
   @override
   String get watersupplierNoAccess => 'Huna tena idhini ya kupata data.';
@@ -4393,17 +4757,20 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get watersupplierOpenReminderSettings => 'Mipangilio ya Fungua';
 
   @override
-  String get watersupplierRadioMeterDefaultName => 'Mita ya maji baridi ya redio';
+  String get watersupplierRadioMeterDefaultName =>
+      'Mita ya maji baridi ya redio';
 
   @override
   String get watersupplierScanQrCodeApprovalInProgress =>
       'Sasa tunaidhinisha akaunti yako ili uweze kupata usomaji wa mita za redio katika siku zijazo.';
 
   @override
-  String get watersupplierScanQrCodeCommand => 'Scan nambari ya kushoto ya QR (nambari ya uanzishaji)!';
+  String get watersupplierScanQrCodeCommand =>
+      'Scan nambari ya kushoto ya QR (nambari ya uanzishaji)!';
 
   @override
-  String get watersupplierScanQrCodeOffboardingSuccessful => 'Upataji wa mita yako ya maji ya redio umefutwa.';
+  String get watersupplierScanQrCodeOffboardingSuccessful =>
+      'Upataji wa mita yako ya maji ya redio umefutwa.';
 
   @override
   String get watersupplierScanQrCodeScanSuccessful =>
@@ -4421,10 +4788,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Ndio! Mita yako ya maji ya redio ya \"maji baridi\" imeongezwa kwa mafanikio. Unaweza kuipata kati ya mita zingine.';
 
   @override
-  String get watersupplierScanQrCodeValidation => 'Nambari ya QR imegunduliwa, wacha tuithibitishe.';
+  String get watersupplierScanQrCodeValidation =>
+      'Nambari ya QR imegunduliwa, wacha tuithibitishe.';
 
   @override
-  String get watersupplierScanQrCodeValidationFailed => 'Samahani, nambari hiyo sio sahihi. Je! Unataka kujaribu tena?';
+  String get watersupplierScanQrCodeValidationFailed =>
+      'Samahani, nambari hiyo sio sahihi. Je! Unataka kujaribu tena?';
 
   @override
   String get watersupplierScanQrCodeValidationFailedOnboardingScanned =>
@@ -4435,13 +4804,15 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Uligundua nambari ya kufutwa badala ya nambari ya uanzishaji. Tafadhali jaribu tena!';
 
   @override
-  String get watersupplierScanRevokeQrCodeCommand => 'Scan nambari ya kulia ya QR (Rudia nambari)!';
+  String get watersupplierScanRevokeQrCodeCommand =>
+      'Scan nambari ya kulia ya QR (Rudia nambari)!';
 
   @override
   String get watersupplierUnlinkRadioMeterButtonDelete => 'Futa mita ya redio';
 
   @override
-  String get watersupplierUnlinkRadioMeterButtonRevoke => 'Scan Reflecation Code';
+  String get watersupplierUnlinkRadioMeterButtonRevoke =>
+      'Scan Reflecation Code';
 
   @override
   String get watersupplierUnlinkRadioMeterDescription1 =>
@@ -4456,7 +4827,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Meteri ya redio haikuweza kufutwa. Tafadhali jaribu tena baadaye.';
 
   @override
-  String get watersupplierUnlinkRadioMeterTitle => 'Kusitisha ufikiaji wa mita ya redio';
+  String get watersupplierUnlinkRadioMeterTitle =>
+      'Kusitisha ufikiaji wa mita ya redio';
 
   @override
   String get watersupplierUnlinkRadioMeterAccessRequestDescription =>
@@ -4473,7 +4845,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Utapata nambari ya mita ya maji ya WV ndani ya kifuniko cha mita yako ya maji ya redio, au katika barua ya ukaribisho, au katika taarifa ya mwaka.';
 
   @override
-  String get accessRequestFlowMissingAccountData => 'Akaunti yako inakosa anwani ya barua pepe.';
+  String get accessRequestFlowMissingAccountData =>
+      'Akaunti yako inakosa anwani ya barua pepe.';
 
   @override
   String get accessRequestFlowMissingInput =>
@@ -4490,7 +4863,11 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String accessRequestFlowDigitRangeInput(String value, int minDigits, int maxDigits) {
+  String accessRequestFlowDigitRangeInput(
+    String value,
+    int minDigits,
+    int maxDigits,
+  ) {
     return 'Tafadhali ingiza $value na $minDigits kwa tarakimu $maxDigits.';
   }
 
@@ -4508,7 +4885,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Tafadhali ingiza nambari yako ya mita yenye angalau tarakimu 7 na nambari yako ya mteja.';
 
   @override
-  String get accessRequestFlowRegularMeterIdWarning => 'Tafadhali ingiza nambari ya mita yenye angalau tarakimu saba.';
+  String get accessRequestFlowRegularMeterIdWarning =>
+      'Tafadhali ingiza nambari ya mita yenye angalau tarakimu saba.';
 
   @override
   String get accessRequestFlowSuccess => 'Ombi la ufikiaji limetengenezwa.';
@@ -4523,16 +4901,19 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Mitambo hii imeidhinishwa kwa akaunti yako. Mitambo iliyokosekana inaweza kuongezwa tena kwenye kitu hiki.';
 
   @override
-  String get accessRequestFlowAuthorizedMetersEmpty => 'Hakuna mita iliyokubaliwa iliyopatikana kwa akaunti yako.';
+  String get accessRequestFlowAuthorizedMetersEmpty =>
+      'Hakuna mita iliyokubaliwa iliyopatikana kwa akaunti yako.';
 
   @override
-  String get accessRequestFlowAuthorizedMetersLoadFailed => 'Mitambo iliyokubaliwa haikuweza kupakiwa.';
+  String get accessRequestFlowAuthorizedMetersLoadFailed =>
+      'Mitambo iliyokubaliwa haikuweza kupakiwa.';
 
   @override
   String get accessRequestFlowAuthorizedMetersRestore => 'Rejesha mita';
 
   @override
-  String get accessRequestFlowAuthorizedMetersRestoreFailed => 'Mita haikuweza kurejeshwa.';
+  String get accessRequestFlowAuthorizedMetersRestoreFailed =>
+      'Mita haikuweza kurejeshwa.';
 
   @override
   String get accessRequestFlowAuthorizedMetersStatusAdded => 'Imeongezwa';
@@ -4577,7 +4958,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get zipCode => 'nambari ya zip';
 
   @override
-  String get zipCodeValidationGeneral => 'Tafadhali ingiza nambari ya posta halali.';
+  String get zipCodeValidationGeneral =>
+      'Tafadhali ingiza nambari ya posta halali.';
 
   @override
   String zipCodeValidationLength(int digits) {
@@ -4585,7 +4967,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String get zipCodeValidationOnlyNumbers => 'Nambari halali ya zip ina nambari tu';
+  String get zipCodeValidationOnlyNumbers =>
+      'Nambari halali ya zip ina nambari tu';
 
   @override
   String get changelogEmpty => 'Hakuna maelezo ya toleo yanayopatikana.';
@@ -4627,7 +5010,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get ehwPlusSyncActivated => 'EHW+ Cloud sasa ni usawazishaji wako.';
 
   @override
-  String get ehwPlusSyncActivateFailed => 'Haikuwezekana kuwasha usawazishaji wa wingu wa EHW+.';
+  String get ehwPlusSyncActivateFailed =>
+      'Haikuwezekana kuwasha usawazishaji wa wingu wa EHW+.';
 
   @override
   String get ehwPlusSyncHubIntro =>
@@ -4663,10 +5047,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get ehwPlusSyncCloudStatusMissing => 'Hakuna nakala ya wingu bado.';
 
   @override
-  String get ehwPlusSyncCloudStatusUnavailable => 'Haikuweza kupakia hali ya wingu ya EHW+.';
+  String get ehwPlusSyncCloudStatusUnavailable =>
+      'Haikuweza kupakia hali ya wingu ya EHW+.';
 
   @override
-  String get ehwPlusSyncSyncingSelection => 'Kuwasilisha kitu hiki kwa wingu laEHW+…';
+  String get ehwPlusSyncSyncingSelection =>
+      'Kuwasilisha kitu hiki kwa wingu laEHW+…';
 
   @override
   String get ehwPlusSyncConflictsHeader => 'Migogoro';
@@ -4732,7 +5118,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String get ehwPlusSyncOutcomeDropLocal => 'Ondoa kipengee hiki ili kuendana na wingu.';
+  String get ehwPlusSyncOutcomeDropLocal =>
+      'Ondoa kipengee hiki ili kuendana na wingu.';
 
   @override
   String get ehwPlusSyncStatusCreated => 'Imetengenezwa kwenye wingu';
@@ -4753,7 +5140,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get syncProviderActive => 'Mtoa huduma wa sinkronisho hai';
 
   @override
-  String get syncProviderNoneActive => 'Hakuna usawazishaji ulioteuliwa. Chagua njia inayopatikana hapa chini.';
+  String get syncProviderNoneActive =>
+      'Hakuna usawazishaji ulioteuliwa. Chagua njia inayopatikana hapa chini.';
 
   @override
   String get syncTurnOff => 'Zima usawazishaji';
@@ -4791,7 +5179,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get syncProviderSegmentEhwPlusShort => 'Wingu';
 
   @override
-  String get syncProviderNoneSummary => 'Data zako zitabaki tu kwenye kifaa hiki na hazitasawazishwa.';
+  String get syncProviderNoneSummary =>
+      'Data zako zitabaki tu kwenye kifaa hiki na hazitasawazishwa.';
 
   @override
   String get syncUseProvider => 'Tumia kwa kusawazisha';
@@ -4825,17 +5214,20 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get syncProviderNotSignedIn => 'Haujaingia';
 
   @override
-  String get syncNeedsEhwPlusAccount => 'Ingia kwa kutumia akaunti yako ya EHW+ ili kutumia EHW+ Cloud.';
+  String get syncNeedsEhwPlusAccount =>
+      'Ingia kwa kutumia akaunti yako ya EHW+ ili kutumia EHW+ Cloud.';
 
   @override
   String get syncNeedsGoogleAccount =>
       'Ingia kwa kutumia Google ili kutumia Google Drive Sync. Fungua maelezo ya Google Drive hapa chini ili kuunganisha.';
 
   @override
-  String get syncErrorNetwork => 'Hakuna muunganisho. Angalia mtandao wako na ujaribu tena.';
+  String get syncErrorNetwork =>
+      'Hakuna muunganisho. Angalia mtandao wako na ujaribu tena.';
 
   @override
-  String get syncErrorSessionExpired => 'Kikao chako cha EHW+ kimekwisha muda wake. Ingia tena na jaribu tena.';
+  String get syncErrorSessionExpired =>
+      'Kikao chako cha EHW+ kimekwisha muda wake. Ingia tena na jaribu tena.';
 
   @override
   String get syncErrorAccessDenied =>
@@ -4846,19 +5238,23 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Nyumba hii ni kubwa mno kusawazisha kwa sasa. Jaribu tena baadaye au wasiliana na usaidizi.';
 
   @override
-  String get syncErrorServiceUnavailable => 'EHW+ Wingu halipatikani kwa sasa. Jaribu tena baadaye.';
+  String get syncErrorServiceUnavailable =>
+      'EHW+ Wingu halipatikani kwa sasa. Jaribu tena baadaye.';
 
   @override
-  String get syncErrorNotReady => 'Ulinganisho wa wingu bado haujakamilika. Subiri kidogo kisha jaribu tena.';
+  String get syncErrorNotReady =>
+      'Ulinganisho wa wingu bado haujakamilika. Subiri kidogo kisha jaribu tena.';
 
   @override
-  String get syncErrorUnknown => 'Ulinganisho ulishindikana. Tafadhali jaribu tena.';
+  String get syncErrorUnknown =>
+      'Ulinganisho ulishindikana. Tafadhali jaribu tena.';
 
   @override
   String get syncTurnedOff => 'Ulinganisho wa wingu umezimwa.';
 
   @override
-  String get syncTurnOffFailed => 'Haikuwezekana kuzima usawazishaji. Tafadhali jaribu tena.';
+  String get syncTurnOffFailed =>
+      'Haikuwezekana kuzima usawazishaji. Tafadhali jaribu tena.';
 
   @override
   String get syncNoHomesYet => 'Hakuna nyumba za kusawazisha bado.';
@@ -4884,7 +5280,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get ehwPlusSyncAutoSyncLabel => 'Sawazisha kitu hiki';
 
   @override
-  String get ehwPlusSyncAutoSyncLimit => 'Unaweza kusawazisha vitu viwili tu. Zima kimoja kwanza.';
+  String get ehwPlusSyncAutoSyncLimit =>
+      'Unaweza kusawazisha vitu viwili tu. Zima kimoja kwanza.';
 
   @override
   String get ehwPlusSyncSideLocal => 'Kifaa hiki';
@@ -4908,20 +5305,23 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get ehwPlusSyncDiffPanelTitle => 'Kifaa hiki dhidi ya wingu';
 
   @override
-  String get ehwPlusSyncDiffPanelEmpty => 'Hakukuwa na migongano ya uwanja kwenye muunganisho wa mwisho.';
+  String get ehwPlusSyncDiffPanelEmpty =>
+      'Hakukuwa na migongano ya uwanja kwenye muunganisho wa mwisho.';
 
   @override
   String get ehwPlusSyncRemoveFromCloud => 'Ondoa kutoka kwenye wingu';
 
   @override
-  String get ehwPlusSyncRemoveFromCloudConfirmTitle => 'Ondoa kitu hiki kutoka kwenye wingu laEHW+?';
+  String get ehwPlusSyncRemoveFromCloudConfirmTitle =>
+      'Ondoa kitu hiki kutoka kwenye wingu laEHW+?';
 
   @override
   String get ehwPlusSyncRemoveFromCloudConfirmBody =>
       'Nakala kwenye seva za EHW+ itafutwa. Data kwenye kifaa hiki inahifadhiwa. Unaweza kuchagua tena kitu baadaye ili kupakia nakala mpya.';
 
   @override
-  String get ehwPlusSyncRemovedFromCloud => 'Imeondolewa kitu hiki kutoka kwenye wingu laEHW+.';
+  String get ehwPlusSyncRemovedFromCloud =>
+      'Imeondolewa kitu hiki kutoka kwenye wingu laEHW+.';
 
   @override
   String get ehwPlusSyncPhotosSectionTitle => 'Picha zilizosanidishwa';
@@ -4944,7 +5344,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get ehwPlusSyncPhotosLoading => 'Inapakia picha…';
 
   @override
-  String get ehwPlusSyncPhotosUnavailable => 'Picha za wingu hazipatikani kwa sasa.';
+  String get ehwPlusSyncPhotosUnavailable =>
+      'Picha za wingu hazipatikani kwa sasa.';
 
   @override
   String get ehwPlusSyncPhotosUnassigned => 'Picha nyingine';
@@ -4967,7 +5368,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get ehwPlusSyncHistoryLoading => 'Inapakia historia…';
 
   @override
-  String get ehwPlusSyncHistoryUnavailable => 'Historia ya kusawazisha haipatikani kwa sasa.';
+  String get ehwPlusSyncHistoryUnavailable =>
+      'Historia ya kusawazisha haipatikani kwa sasa.';
 
   @override
   String get ehwPlusSyncRestoreTitle => 'Rejesha toleo hili?';
@@ -4987,7 +5389,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String get ehwPlusSyncRestoreNoDiff => 'Picha hii fupi inaendana na kile kilicho kwenye kifaa hiki.';
+  String get ehwPlusSyncRestoreNoDiff =>
+      'Picha hii fupi inaendana na kile kilicho kwenye kifaa hiki.';
 
   @override
   String get ehwPlusSyncRestoreExplorerHint =>
@@ -5058,20 +5461,24 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get ehwPlusSyncRestoreConfirm => 'Rejesha na kusawazisha';
 
   @override
-  String get ehwPlusSyncRestoreFailed => 'Haikuweza kurejesha toleo hilo la historia.';
+  String get ehwPlusSyncRestoreFailed =>
+      'Haikuweza kurejesha toleo hilo la historia.';
 
   @override
   String get ehwPlusSyncRestoreApiMissing =>
       'Restore inahitaji API mpya ya EHW+ Cloud (maelezo ya historia bado hayajawekwa).';
 
   @override
-  String get ehwPlusSyncRestoreBusy => 'Subiri usawazishaji wa sasa ukamilike, kisha jaribu tena.';
+  String get ehwPlusSyncRestoreBusy =>
+      'Subiri usawazishaji wa sasa ukamilike, kisha jaribu tena.';
 
   @override
-  String get ehwPlusSyncPhotoUploadStarted => 'Upakiaji wa picha ya mita ulianza nyuma ya pazia.';
+  String get ehwPlusSyncPhotoUploadStarted =>
+      'Upakiaji wa picha ya mita ulianza nyuma ya pazia.';
 
   @override
-  String get ehwPlusSyncPhotoUploadSucceeded => 'Picha za mita zimepakuliwa kwenye Wingu la EHW+.';
+  String get ehwPlusSyncPhotoUploadSucceeded =>
+      'Picha za mita zimepakuliwa kwenye Wingu la EHW+.';
 
   @override
   String get ehwPlusSyncPhotoUploadFailed =>
@@ -5086,10 +5493,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Picha hazikuweza kufika kwenye wingu laEHW+. Usomaji wako umehifadhiwa kwenye kifaa hiki.';
 
   @override
-  String get ehwPlusSyncStatePhotosPending => 'Data zinaendana · picha zina pakia';
+  String get ehwPlusSyncStatePhotosPending =>
+      'Data zinaendana · picha zina pakia';
 
   @override
-  String get ehwPlusSyncStatePhotosFailed => 'Data imehifadhiwa · picha hazijasawazishwa';
+  String get ehwPlusSyncStatePhotosFailed =>
+      'Data imehifadhiwa · picha hazijasawazishwa';
 
   @override
   String ehwPlusSyncRestoreListSummary(int localCount, int cloudCount) {
@@ -5115,7 +5524,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get ehwPlusSyncDiffFieldLastUpdated => 'Ilisasishwa mwisho';
 
   @override
-  String get stripeCheckoutComingSoonTitle => 'Ununuzi mtandaoni unakuja hivi karibuni';
+  String get stripeCheckoutComingSoonTitle =>
+      'Ununuzi mtandaoni unakuja hivi karibuni';
 
   @override
   String get stripeCheckoutComingSoonDescription =>
@@ -5132,7 +5542,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Ufahamu kamili na usawazishaji kati ya vifaa vyako. Kila mwezi au kila mwaka.';
 
   @override
-  String get stripeCheckoutFeatureWeather => 'Hali ya hewa na kupasha joto: Joto la nje na matumizi katika chati moja.';
+  String get stripeCheckoutFeatureWeather =>
+      'Hali ya hewa na kupasha joto: Joto la nje na matumizi katika chati moja.';
 
   @override
   String get stripeCheckoutFeatureStatistics =>
@@ -5191,7 +5602,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Vifaa vifuatavyo pia vinaweza kununuliwa kimoja kimoja kama mbadala wa usajili.';
 
   @override
-  String get stripeCheckoutIncludedInSubscription => 'Imejumuishwa katika usajili';
+  String get stripeCheckoutIncludedInSubscription =>
+      'Imejumuishwa katika usajili';
 
   @override
   String get stripeCheckoutBuyNow => 'Nunua sasa';
@@ -5209,7 +5621,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get stripeCheckoutPurchaseMethodTitle => 'Ungependa kulipa vipi?';
 
   @override
-  String get stripeCheckoutPurchaseMethodDescription => 'Chagua njia ya ununuzi inayokufaa.';
+  String get stripeCheckoutPurchaseMethodDescription =>
+      'Chagua njia ya ununuzi inayokufaa.';
 
   @override
   String get stripeCheckoutPayDirectly => 'Lipa moja kwa moja kwa EHW+';
@@ -5219,10 +5632,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Lipa kwa usalama na usimamie usajili wako kwenye lango la wateja la EHW+.';
 
   @override
-  String get stripeCheckoutGooglePlayDescription => 'Ununuzi na usimamizi kupitia akaunti yako ya Google.';
+  String get stripeCheckoutGooglePlayDescription =>
+      'Ununuzi na usimamizi kupitia akaunti yako ya Google.';
 
   @override
-  String get stripeCheckoutAppStoreDescription => 'Ununuzi na usimamizi kupitia akaunti yako ya Apple.';
+  String get stripeCheckoutAppStoreDescription =>
+      'Ununuzi na usimamizi kupitia akaunti yako ya Apple.';
 
   @override
   String get stripeCheckoutPayDirectlyButton => 'Lipa moja kwa moja';
@@ -5231,10 +5646,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get stripeCheckoutContinueInStore => 'Endelea dukani';
 
   @override
-  String get stripeCheckoutFailed => 'Haikuweza kuanza malipo. Tafadhali jaribu tena baadaye.';
+  String get stripeCheckoutFailed =>
+      'Haikuweza kuanza malipo. Tafadhali jaribu tena baadaye.';
 
   @override
-  String get stripePortalFailed => 'Haikuweza kufungua lango la mteja. Tafadhali jaribu tena baadaye.';
+  String get stripePortalFailed =>
+      'Haikuweza kufungua lango la mteja. Tafadhali jaribu tena baadaye.';
 
   @override
   String stripeSubscriptionUpdated(Object interval, Object date) {
@@ -5242,7 +5659,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String get stripeSubscriptionProviderGoogle => 'Imesajiliwa kupitia Google Play';
+  String get stripeSubscriptionProviderGoogle =>
+      'Imesajiliwa kupitia Google Play';
 
   @override
   String get stripeSubscriptionProviderApple => 'Imesajiliwa kupitia App Store';
@@ -5266,7 +5684,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get stripePurchaseProviderUnknown => 'Imenunuliwa';
 
   @override
-  String get ehwPlusSyncTrainingAgreementTitle => 'Tumia data za wingu kwa mafunzo ya utambuzi wa picha?';
+  String get ehwPlusSyncTrainingAgreementTitle =>
+      'Tumia data za wingu kwa mafunzo ya utambuzi wa picha?';
 
   @override
   String get ehwPlusSyncTrainingAgreementBody =>
@@ -5279,22 +5698,26 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get ehwPlusSyncTrainingAgreementConfirm => 'Ruhusu na washa';
 
   @override
-  String get ehwPlusSyncAiTrainingConsentLabel => 'Ruhusu picha za mita kwa mafunzo ya AI';
+  String get ehwPlusSyncAiTrainingConsentLabel =>
+      'Ruhusu picha za mita kwa mafunzo ya AI';
 
   @override
-  String get ehwPlusSyncAiTrainingConsentHint => 'Unaweza kubadilisha ruhusa hii kwa kila kitu wakati wowote.';
+  String get ehwPlusSyncAiTrainingConsentHint =>
+      'Unaweza kubadilisha ruhusa hii kwa kila kitu wakati wowote.';
 
   @override
   String get wearSubscriptionRequired => 'Usajili wa EHW+ unahitajika';
 
   @override
-  String get wearTrialDescription => 'Jaribu programu ya Watch bila malipo kwa siku 7. Hakuna usajili wa kiotomatiki.';
+  String get wearTrialDescription =>
+      'Jaribu programu ya Watch bila malipo kwa siku 7. Hakuna usajili wa kiotomatiki.';
 
   @override
   String get wearStartTrial => 'Jaribu bure kwa siku 7';
 
   @override
-  String get wearTrialWaiting => 'Jaribio limeombwa. Fungua EHW+ kwenye simu yako, kisha sasisha hapa.';
+  String get wearTrialWaiting =>
+      'Jaribio limeombwa. Fungua EHW+ kwenye simu yako, kisha sasisha hapa.';
 
   @override
   String get wearTrialExpired => 'Kesi ya Watch imekwisha';
@@ -5319,7 +5742,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get wearStatistics => 'Takwimu';
 
   @override
-  String get wearStatisticsEmpty => 'Fungua EHW+ kwenye simu yako ili kuhamisha takwimu.';
+  String get wearStatisticsEmpty =>
+      'Fungua EHW+ kwenye simu yako ili kuhamisha takwimu.';
 
   @override
   String get wearStatisticsPeriod => 'Mwisho';
@@ -5352,13 +5776,15 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get wearStatisticsEstimates => 'Inajumuisha makadirio';
 
   @override
-  String get wearStatisticsUsageCosts => 'Gharama za matumizi hazijumuishi ada za msingi.';
+  String get wearStatisticsUsageCosts =>
+      'Gharama za matumizi hazijumuishi ada za msingi.';
 
   @override
   String get wearStatisticsNoValues => 'Hakuna data kwa kipindi hiki.';
 
   @override
-  String get wearStatisticsPending => 'Takwimu husasishwa na simu yako baada ya vipimo kuhamishwa.';
+  String get wearStatisticsPending =>
+      'Takwimu husasishwa na simu yako baada ya vipimo kuhamishwa.';
 
   @override
   String get wearCounterTypeElectricity => 'Mita ya umeme';
@@ -5370,7 +5796,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get wearCounterTypeElectricityBack => 'Mita ya kuingiza umeme (PV)';
 
   @override
-  String get wearCounterTypeElectricityGenerated => 'Mita ya uzalishaji wa umeme';
+  String get wearCounterTypeElectricityGenerated =>
+      'Mita ya uzalishaji wa umeme';
 
   @override
   String get wearCounterTypeWallbox => 'Sanduku la ukutani';
@@ -5400,7 +5827,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get wearCounterTypeWaterCold => 'Mpimomaji wa maji baridi';
 
   @override
-  String get wearCounterTypeWaterExtraction => 'Mita ya uchimbaji maji (ya bustani)';
+  String get wearCounterTypeWaterExtraction =>
+      'Mita ya uchimbaji maji (ya bustani)';
 
   @override
   String get wearCounterTypeWaterWarm => 'Mita ya maji ya moto';
@@ -5418,7 +5846,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get wearChooseObject => 'Chagua mali';
 
   @override
-  String get wearEmpty => 'Fungua EHW+ kwenye simu yako ili kuhamisha mali na mita.';
+  String get wearEmpty =>
+      'Fungua EHW+ kwenye simu yako ili kuhamisha mali na mita.';
 
   @override
   String get wearRefresh => 'Boresha';
@@ -5467,7 +5896,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   }
 
   @override
-  String get wearWarning => 'Usomaji huu ni tofauti na mtiririko uliokusudiwa. Tafadhali angalia thamani na kipimo.';
+  String get wearWarning =>
+      'Usomaji huu ni tofauti na mtiririko uliokusudiwa. Tafadhali angalia thamani na kipimo.';
 
   @override
   String get wearSavedLocal => 'Imehifadhiwa kwenye saa';
@@ -5480,10 +5910,12 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Usomaji huu haukuweza kuingizwa kiotomatiki. Tafadhali ukague katika EHW+ kwenye simu yako.';
 
   @override
-  String get wearUnavailable => 'Mali au mita haipatikani. Angalia EHW+ kwenye simu yako.';
+  String get wearUnavailable =>
+      'Mali au mita haipatikani. Angalia EHW+ kwenye simu yako.';
 
   @override
-  String get wearInvalid => 'Haikuwezekana kuingiza kusoma. Tafadhali kirekebishe.';
+  String get wearInvalid =>
+      'Haikuwezekana kuingiza kusoma. Tafadhali kirekebishe.';
 
   @override
   String wearSummary(String read, String skipped) {
@@ -5520,7 +5952,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get temperatureHeatmapTitle => 'Joto la nje';
 
   @override
-  String get temperatureHeatmapUnavailable => 'Data ya joto kwa sasa haipatikani.';
+  String get temperatureHeatmapUnavailable =>
+      'Data ya joto kwa sasa haipatikani.';
 
   @override
   String get temperatureHeatmapRetry => 'Jaribu tena';
@@ -5552,7 +5985,8 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
   String get homeWidgetChooseObject => 'Chagua mali unapohariri widget hii.';
 
   @override
-  String get homeWidgetDescription => 'Chagua mita na rekodi usomaji katika EHW+.';
+  String get homeWidgetDescription =>
+      'Chagua mita na rekodi usomaji katika EHW+.';
 
   @override
   String get homeWidgetPreviousMeter => 'Mita ya awali';
@@ -5587,8 +6021,10 @@ class EhwplusAppLocalizationsSw extends EhwplusAppLocalizations {
       'Tupa kumbukumbu hii na uhamishaji wowote uliosubiriwa? Soma zilizohifadhiwa tayari kwenye simu yako zitahifadhiwa.';
 
   @override
-  String get wearDiscardUpdatePhone => 'Sasisha EHW+ kwenye simu yako ili kuondoa usomaji uliohifadhiwa.';
+  String get wearDiscardUpdatePhone =>
+      'Sasisha EHW+ kwenye simu yako ili kuondoa usomaji uliohifadhiwa.';
 
   @override
-  String get wearDiscardPending => 'Kutupa kusoma. Ombi litaendana na wakati simu yako itakapounganishwa.';
+  String get wearDiscardPending =>
+      'Kutupa kusoma. Ombi litaendana na wakati simu yako itakapounganishwa.';
 }

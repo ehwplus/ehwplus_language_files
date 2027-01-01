@@ -38,7 +38,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get accountFaqTitle => '자주 묻는 질문:';
 
   @override
-  String get accountThankYouForPurchase => '감사합니다! 지금 EHW+ 사용자 계정으로 구매를 보호하시겠습니까?';
+  String get accountThankYouForPurchase =>
+      '감사합니다! 지금 EHW+ 사용자 계정으로 구매를 보호하시겠습니까?';
 
   @override
   String get accountUpdateInfo => '신규: EHW+ 사용자 계정';
@@ -47,7 +48,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get activitiesDefinitionsTab => '활동';
 
   @override
-  String get activitiesDescription => '계량기 지침을 활동과 연결하세요. 예: 냉수 계량기 및 전기 계량기로 세탁 활동을 기록.';
+  String get activitiesDescription =>
+      '계량기 지침을 활동과 연결하세요. 예: 냉수 계량기 및 전기 계량기로 세탁 활동을 기록.';
 
   @override
   String get activitiesTimelineEmpty => '아직 활동이 기록되지 않았습니다.';
@@ -141,7 +143,10 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get advancePaymentDueDayOptionEndOfMonth => '월말';
 
   @override
-  String advancePaymentRecommendationMonthly(String recommendedAmount, String currentAmount) {
+  String advancePaymentRecommendationMonthly(
+    String recommendedAmount,
+    String currentAmount,
+  ) {
     return '권장 월 선납금: $currentAmount 대신 $recommendedAmount';
   }
 
@@ -156,12 +161,19 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   }
 
   @override
-  String advancePaymentRecurringDueEndOfMonthWithAmount(String amount, String cadence) {
+  String advancePaymentRecurringDueEndOfMonthWithAmount(
+    String amount,
+    String cadence,
+  ) {
     return '$amount의 선납금은 해당 월의 마지막 날인 $cadence까지 납부해야 합니다.';
   }
 
   @override
-  String advancePaymentRecurringDueWithAmount(String amount, int day, String cadence) {
+  String advancePaymentRecurringDueWithAmount(
+    String amount,
+    int day,
+    String cadence,
+  ) {
     return '$amount의 선불금은 $cadence년 월 $day일에 납부해야 합니다.';
   }
 
@@ -226,7 +238,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
       '점선 곡선은 이전 기간을 나타냅니다. 예: \"최근 14일\"을 선택하면 최근 28일이 표시되며, 그중 오래된 14일은 점선으로 표시됩니다.';
 
   @override
-  String get chartHorizontalLineElectricityGas => '초록색 선은 매우 좋은 소비량, 노란색 선은 좋은 소비량, 빨간색 선은 독일 평균 소비량을 나타냅니다.';
+  String get chartHorizontalLineElectricityGas =>
+      '초록색 선은 매우 좋은 소비량, 노란색 선은 좋은 소비량, 빨간색 선은 독일 평균 소비량을 나타냅니다.';
 
   @override
   String get chartHorizontalLineWater =>
@@ -248,16 +261,19 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get cometConsentScreenAcceptButton => '피드백 제공을 원합니다';
 
   @override
-  String get cometConsentScreenDataCanBeUsedForTraining => '데이터는 향후 예측 최적화를 위해 사용될 수 있습니다';
+  String get cometConsentScreenDataCanBeUsedForTraining =>
+      '데이터는 향후 예측 최적화를 위해 사용될 수 있습니다';
 
   @override
   String get cometConsentScreenDeclineButton => '피드백 제공을 원하지 않습니다';
 
   @override
-  String get cometConsentScreenFeedbackDescription => '예측 서비스는 무료이지만, 연구팀에서는 서비스의 정확도에 대한 피드백이 필요합니다.';
+  String get cometConsentScreenFeedbackDescription =>
+      '예측 서비스는 무료이지만, 연구팀에서는 서비스의 정확도에 대한 피드백이 필요합니다.';
 
   @override
-  String get cometConsentScreenFeedbackMethod => '예측 서비스를 사용하고 최적화에 동의하면 피드백이 자동으로 제공됩니다.';
+  String get cometConsentScreenFeedbackMethod =>
+      '예측 서비스를 사용하고 최적화에 동의하면 피드백이 자동으로 제공됩니다.';
 
   @override
   String get cometConsentScreenFeedbackTitle => '괴테대학교는 귀하의 피드백이 필요합니다:';
@@ -275,7 +291,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get cometConsentScreenOfflineDescriptionTitle => '인터넷 연결 없음:';
 
   @override
-  String get cometConsentScreenOnlineDescription => '귀하의 소비 데이터는 프랑크푸르트 괴테대학교로 전송되며, 그곳에서 개인별 예측을 생성해 앱에 표시합니다.';
+  String get cometConsentScreenOnlineDescription =>
+      '귀하의 소비 데이터는 프랑크푸르트 괴테대학교로 전송되며, 그곳에서 개인별 예측을 생성해 앱에 표시합니다.';
 
   @override
   String get cometConsentScreenOnlineDescriptionTitle => '인터넷 연결 시:';
@@ -392,7 +409,22 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get logShareOther => '다른 방법을 공유해 주세요';
 
   @override
-  String get logMailFailed => '첨부 파일이 포함된 이메일을 사용할 수 없거나 열 수 없습니다. 다른 방법으로 로그를 공유할 수 있습니다.';
+  String get logMailFailed =>
+      '첨부 파일이 포함된 이메일을 사용할 수 없거나 열 수 없습니다. 다른 방법으로 로그를 공유할 수 있습니다.';
+
+  @override
+  String get logDownload => '로그 다운로드';
+
+  @override
+  String get logOpenMail => '이메일 초안 열기';
+
+  @override
+  String logWebMailHelp(String fileName, String recipient) {
+    return '$fileName 파일을 다운로드한 다음, $recipient에게 보낼 이메일 초안을 열고 해당 파일을 첨부하세요.';
+  }
+
+  @override
+  String get logWebMailFailed => '이메일 초안을 열 수 없습니다.';
 
   @override
   String get commonUpdateNow => '지금 업데이트';
@@ -401,7 +433,10 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get commonUserLogin => '사용자 로그인';
 
   @override
-  String commonUserLoginDescriptionLoggedInNotSubmittedPurchases(int notSubmitted, int total) {
+  String commonUserLoginDescriptionLoggedInNotSubmittedPurchases(
+    int notSubmitted,
+    int total,
+  ) {
     return '귀하는 EHW+ 계정을 사용 중입니다. 구매한 $total개 제품 중 $notSubmitted개가 EHW+ 서버에 저장되지 못했습니다. 곧 문제를 해결할 예정입니다.';
   }
 
@@ -502,7 +537,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get consumptionCacheDebugViewClearCache => '캐시 지우기';
 
   @override
-  String get consumptionCacheDebugViewClearCacheConfirmation => '이 개체에 대한 모든 소비 캐시를 지우시겠습니까? 저장된 모든 소비 데이터가 제거됩니다.';
+  String get consumptionCacheDebugViewClearCacheConfirmation =>
+      '이 개체에 대한 모든 소비 캐시를 지우시겠습니까? 저장된 모든 소비 데이터가 제거됩니다.';
 
   @override
   String get consumptionCacheDebugViewEntries => '항목';
@@ -514,29 +550,35 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get consumptionCacheDebugViewTitle => '소비 캐시';
 
   @override
-  String get consumptionCacheManagementClearCacheAndSynchronizeButton => '캐시 삭제 및 동기화';
+  String get consumptionCacheManagementClearCacheAndSynchronizeButton =>
+      '캐시 삭제 및 동기화';
 
   @override
   String get consumptionCacheManagementClearCacheButton => '캐시 삭제';
 
   @override
-  String get consumptionCacheManagementClearedSuccessfully => '캐시가 성공적으로 삭제되었습니다';
+  String get consumptionCacheManagementClearedSuccessfully =>
+      '캐시가 성공적으로 삭제되었습니다';
 
   @override
   String get consumptionCacheManagementConfirmClearCacheAndSyncMessage =>
       '모든 캐시 데이터가 삭제되고 서버에서 다시 다운로드됩니다. 시간이 다소 걸릴 수 있습니다.';
 
   @override
-  String get consumptionCacheManagementConfirmClearCacheAndSyncTitle => '캐시 삭제 및 동기화?';
+  String get consumptionCacheManagementConfirmClearCacheAndSyncTitle =>
+      '캐시 삭제 및 동기화?';
 
   @override
-  String get consumptionCacheManagementConfirmClearCacheMessage => '모든 캐시된 소비 데이터가 영구적으로 삭제됩니다. 이후 동기화할 수 있습니다.';
+  String get consumptionCacheManagementConfirmClearCacheMessage =>
+      '모든 캐시된 소비 데이터가 영구적으로 삭제됩니다. 이후 동기화할 수 있습니다.';
 
   @override
-  String get consumptionCacheManagementConfirmClearCacheTitle => '캐시를 삭제하시겠습니까?';
+  String get consumptionCacheManagementConfirmClearCacheTitle =>
+      '캐시를 삭제하시겠습니까?';
 
   @override
-  String get consumptionCacheToggleButtonDescription => '계산된 소비를 캐시하고 필요할 때마다 재사용';
+  String get consumptionCacheToggleButtonDescription =>
+      '계산된 소비를 캐시하고 필요할 때마다 재사용';
 
   @override
   String get consumptionCacheToggleButtonTitle => '소비 캐시 사용';
@@ -560,7 +602,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
 
   @override
   String consumptionPersonLabel(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '인', one: '인');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '인',
+      one: '인',
+    );
     return '$_temp0';
   }
 
@@ -578,27 +625,49 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   }
 
   @override
-  String consumptionWaterDailyMonthlyPerPerson(Object dailyLiters, Object monthlyCubicMeters, Object unitName) {
+  String consumptionWaterDailyMonthlyPerPerson(
+    Object dailyLiters,
+    Object monthlyCubicMeters,
+    Object unitName,
+  ) {
     return '1인당 소비량은 하루 약 $dailyLiters리터 (월 약 $monthlyCubicMeters $unitName).';
   }
 
   @override
-  String consumptionWaterDailyMonthlySingle(Object dailyLiters, Object monthlyCubicMeters, Object unitName) {
+  String consumptionWaterDailyMonthlySingle(
+    Object dailyLiters,
+    Object monthlyCubicMeters,
+    Object unitName,
+  ) {
     return '귀하는 소비합니다 하루 약 $dailyLiters리터 (월 약 $monthlyCubicMeters $unitName).';
   }
 
   @override
-  String consumptionWaterOverallEqual(Object householdSize, Object ofRange, Object personLabel) {
+  String consumptionWaterOverallEqual(
+    Object householdSize,
+    Object ofRange,
+    Object personLabel,
+  ) {
     return '귀하의 수도 소비량 $ofRange은(는) 평균 $householdSize $personLabel 가구와 비슷합니다.';
   }
 
   @override
-  String consumptionWaterOverallLess(Object householdSize, Object ofRange, Object percentage, Object personLabel) {
+  String consumptionWaterOverallLess(
+    Object householdSize,
+    Object ofRange,
+    Object percentage,
+    Object personLabel,
+  ) {
     return '귀하의 수도 소비량 $ofRange은(는) 평균 $householdSize $personLabel 가구보다 $percentage 낮습니다.';
   }
 
   @override
-  String consumptionWaterOverallMore(Object householdSize, Object ofRange, Object percentage, Object personLabel) {
+  String consumptionWaterOverallMore(
+    Object householdSize,
+    Object ofRange,
+    Object percentage,
+    Object personLabel,
+  ) {
     return '귀하의 수도 소비량 $ofRange은(는) 평균 $householdSize $personLabel 가구보다 $percentage 높습니다.';
   }
 
@@ -626,7 +695,10 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   }
 
   @override
-  String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
+  String consumptionYearlyHouseholdElectricity(
+    Object consumption,
+    Object ofRange,
+  ) {
     return '귀하의 가정용 전기 사용량 $ofRange은 연간 $consumption kWh입니다.';
   }
 
@@ -634,12 +706,19 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get consumptionYearlyDetailedAboutSame => '평균과 비슷하게';
 
   @override
-  String consumptionYearlyDetailedAverageHousehold(Object householdSize, Object personLabel) {
+  String consumptionYearlyDetailedAverageHousehold(
+    Object householdSize,
+    Object personLabel,
+  ) {
     return ' 평균 $householdSize $personLabel 가구와 비교하여';
   }
 
   @override
-  String consumptionYearlyDetailedComparisonEqual(Object householdSize, Object personLabel, Object verbSuffix) {
+  String consumptionYearlyDetailedComparisonEqual(
+    Object householdSize,
+    Object personLabel,
+    Object verbSuffix,
+  ) {
     return '귀하는 소비하고 있습니다$verbSuffix 평균과 비슷하게 평균 $householdSize $personLabel 가구와 비교하여.';
   }
 
@@ -748,7 +827,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get continueAcceptPart1 => 'EHW+ 앱을 사용함으로써 귀하는 다음에 동의합니다';
 
   @override
-  String get continueAcceptPart2 => '. 익명화 및 개인 데이터의 수집 및 사용에 관한 자세한 내용은 다음을 참조하십시오 ';
+  String get continueAcceptPart2 =>
+      '. 익명화 및 개인 데이터의 수집 및 사용에 관한 자세한 내용은 다음을 참조하십시오 ';
 
   @override
   String get contract => '계약';
@@ -788,7 +868,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
 
   @override
   String contractReminderCancellationPeriod(int weeks) {
-    String _temp0 = intl.Intl.pluralLogic(weeks, locale: localeName, other: '취소 기간$weeks주', one: '취소 기간: 1주일');
+    String _temp0 = intl.Intl.pluralLogic(
+      weeks,
+      locale: localeName,
+      other: '취소 기간$weeks주',
+      one: '취소 기간: 1주일',
+    );
     return '$_temp0';
   }
 
@@ -832,7 +917,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get contractPaymentPlanDelete => '결제 일정 삭제';
 
   @override
-  String get contractPaymentPlanDeleteConfirmation => '이 계약에 대한 모든 선급금은 삭제됩니다. 그 외의 지급 내역과 최종 청구서는 그대로 유지됩니다.';
+  String get contractPaymentPlanDeleteConfirmation =>
+      '이 계약에 대한 모든 선급금은 삭제됩니다. 그 외의 지급 내역과 최종 청구서는 그대로 유지됩니다.';
 
   @override
   String get contractPaymentRhythm => '주파수';
@@ -1039,7 +1125,10 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
       '사용(레벨 표시기 등)에 따라 값이 감소합니까, 아니면 사용(버너 시간, 오일 미터 등)에 따라 값이 증가합니까, 아니면 각 판독 값이 독립적입니까(소비/수율)?';
 
   @override
-  String counterDirectionNone(String consumptionElectricity, String consumptionSolar) {
+  String counterDirectionNone(
+    String consumptionElectricity,
+    String consumptionSolar,
+  ) {
     return '$consumptionElectricity/$consumptionSolar';
   }
 
@@ -1072,7 +1161,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get counterFactor => '계수';
 
   @override
-  String get counterFactorDescription => '소비는 비례적으로만 귀하에게 할당됩니까? 0.1(10%)에서 1.0(100%) 사이의 값으로 비율을 입력합니다.';
+  String get counterFactorDescription =>
+      '소비는 비례적으로만 귀하에게 할당됩니까? 0.1(10%)에서 1.0(100%) 사이의 값으로 비율을 입력합니다.';
 
   @override
   String get counterFractionDigits => '소수 자릿수';
@@ -1148,7 +1238,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get counterMoveFailed => '카운터를 이동할 수 없습니다. 두 개체를 모두 확인한 후 다시 시도해 주세요.';
 
   @override
-  String get counterMoveLinked => '이 계량기를 이동하기 전에 다른 계량기, 활동 또는 특정 대상에 대한 스마트 계량기 서비스로 연결된 링크를 제거하십시오.';
+  String get counterMoveLinked =>
+      '이 계량기를 이동하기 전에 다른 계량기, 활동 또는 특정 대상에 대한 스마트 계량기 서비스로 연결된 링크를 제거하십시오.';
 
   @override
   String counterMoveSelectDestination(String source) {
@@ -1279,7 +1370,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get createAccount => '계정 생성/로그인';
 
   @override
-  String get csvImportWithFactor => '계량기 지침값에 1.0이 아닌 변환 계수를 곱해야 합니까? 예를 들어 Wh 값을 kWh로 변환하려면 0.001을 곱해야 합니다.';
+  String get csvImportWithFactor =>
+      '계량기 지침값에 1.0이 아닌 변환 계수를 곱해야 합니까? 예를 들어 Wh 값을 kWh로 변환하려면 0.001을 곱해야 합니다.';
 
   @override
   String get currency => '통화';
@@ -1319,7 +1411,10 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   }
 
   @override
-  String driveSyncStatusLocalHasLatestWithCloud(String cloudDate, String localDate) {
+  String driveSyncStatusLocalHasLatestWithCloud(
+    String cloudDate,
+    String localDate,
+  ) {
     return '$localDate의 로컬 파일이 클라우드의 $cloudDate 파일보다 최신입니다';
   }
 
@@ -1332,7 +1427,10 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   }
 
   @override
-  String driveSyncStatusRemoteHasLatestWithLocal(String cloudDate, String localDate) {
+  String driveSyncStatusRemoteHasLatestWithLocal(
+    String cloudDate,
+    String localDate,
+  ) {
     return '클라우드의 $cloudDate 파일이 로컬의 $localDate 파일보다 최신입니다';
   }
 
@@ -1394,20 +1492,24 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get electricityAutarkyGridExportRevenue => '전력 공급 보상금';
 
   @override
-  String get electricityAutarkyMissingReadings => '이 기간에 포함된 전기 계량기에 대한 중복 측정값이 충분하지 않습니다.';
+  String get electricityAutarkyMissingReadings =>
+      '이 기간에 포함된 전기 계량기에 대한 중복 측정값이 충분하지 않습니다.';
 
   @override
-  String get electricityAutarkyInvalidBalance => '전력 수치가 일치하지 않습니다. 발전량, 계통 송출량 및 계통 도입량 측정값을 확인해 주십시오.';
+  String get electricityAutarkyInvalidBalance =>
+      '전력 수치가 일치하지 않습니다. 발전량, 계통 송출량 및 계통 도입량 측정값을 확인해 주십시오.';
 
   @override
-  String get electricityAutarkyZeroConsumption => '총 소비량이 0 kWh인 경우 자급률을 계산할 수 없습니다.';
+  String get electricityAutarkyZeroConsumption =>
+      '총 소비량이 0 kWh인 경우 자급률을 계산할 수 없습니다.';
 
   @override
   String get electricityAutarkyStorageAssumption =>
       '이 추정치는 포함된 모든 계량기가 측정하는 일수를 기준으로 합니다. 배터리 손실이나 충전량 변화는 별도로 반영되지 않습니다.';
 
   @override
-  String get electricityAutarkyNoFeedInAssumption => '전력 공급 계량기가 포함되어 있지 않으므로, 이 견적은 전력망으로 공급된 전력이 0 kWh라고 가정합니다.';
+  String get electricityAutarkyNoFeedInAssumption =>
+      '전력 공급 계량기가 포함되어 있지 않으므로, 이 견적은 전력망으로 공급된 전력이 0 kWh라고 가정합니다.';
 
   @override
   String get electricityGenerated => '전기 생산';
@@ -1436,7 +1538,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get errorNoInternet => '네트워크 없음';
 
   @override
-  String get errorReportingAgreement => '기술 오류 보고서를 EHW+ Services GmbH에 전송하는 데 동의합니다.';
+  String get errorReportingAgreement =>
+      '기술 오류 보고서를 EHW+ Services GmbH에 전송하는 데 동의합니다.';
 
   @override
   String get euDisputeResolution =>
@@ -1449,7 +1552,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get existingPhotoOfMeterReading => '계량기 지침의 기존 사진을 첨부하시겠습니까?';
 
   @override
-  String get explanationManageMoreThanOneObject => '관리하려는 부동산이 여러 개 있습니까? 그렇다면 현재 객체에 이름을 지정한 후 다른 객체를 생성하세요.';
+  String get explanationManageMoreThanOneObject =>
+      '관리하려는 부동산이 여러 개 있습니까? 그렇다면 현재 객체에 이름을 지정한 후 다른 객체를 생성하세요.';
 
   @override
   String get export => '내보내기';
@@ -1602,7 +1706,10 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get exportTabSnackBarSaveResultMessageError => '데이터 저장 중 오류가 발생했습니다';
 
   @override
-  String exportTabSnackBarSaveResultMessageSuccess(Object fileName, Object folder) {
+  String exportTabSnackBarSaveResultMessageSuccess(
+    Object fileName,
+    Object folder,
+  ) {
     return '데이터가 $folder 폴더의 $fileName으로 성공적으로 저장되었습니다';
   }
 
@@ -1624,7 +1731,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get faqAboutDeveloperBody3 => '앱 개선을 위한 제안을 환영합니다.';
 
   @override
-  String get faqAboutDeveloperBody4 => '다만, 모든 제안을 반영할 수 없으며 새로운 기능 구현에는 시간이 소요된다는 점을 양해해 주시기 바랍니다.';
+  String get faqAboutDeveloperBody4 =>
+      '다만, 모든 제안을 반영할 수 없으며 새로운 기능 구현에는 시간이 소요된다는 점을 양해해 주시기 바랍니다.';
 
   @override
   String get faqAboutDeveloperTitle => 'EHW+의 배후에는 누가 있나요?';
@@ -1636,7 +1744,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get featureVoting => '기능 투표';
 
   @override
-  String get featureVotingIntro => '언제든지 마음을 바꿀 수 있습니다. 투표한 기능이 구현되면 투표가 취소됩니다.';
+  String get featureVotingIntro =>
+      '언제든지 마음을 바꿀 수 있습니다. 투표한 기능이 구현되면 투표가 취소됩니다.';
 
   @override
   String get featureVotingLoginRequired => 'EHW+ 계정으로 로그인하여 기능 제안을 확인하고 투표하세요.';
@@ -1728,7 +1837,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get goetheDataDonationHeader => '데이터 요청';
 
   @override
-  String get goetheDataDonationIntro => '데이터 요청을 받을지 여부와 요청을 허용할 수 있는 조직 및 목적을 결정합니다.';
+  String get goetheDataDonationIntro =>
+      '데이터 요청을 받을지 여부와 요청을 허용할 수 있는 조직 및 목적을 결정합니다.';
 
   @override
   String get goetheDataDonationMeterLabel => '미터';
@@ -1776,7 +1886,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get goetheDataDonationRequestsEmpty => '현재 데이터 요청이 없습니다.';
 
   @override
-  String get goetheDataDonationRequestsEnableHint => '먼저 설정에서 데이터 요청을 활성화하여 요청을 보고 관리하세요.';
+  String get goetheDataDonationRequestsEnableHint =>
+      '먼저 설정에서 데이터 요청을 활성화하여 요청을 보고 관리하세요.';
 
   @override
   String get goetheDataDonationRequestsLoadError => '데이터 요청을 로드할 수 없습니다.';
@@ -1817,7 +1928,11 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   }
 
   @override
-  String goetheDataDonationUploadFailed(Object completed, Object total, Object failed) {
+  String goetheDataDonationUploadFailed(
+    Object completed,
+    Object total,
+    Object failed,
+  ) {
     return '$total 데이터 요청 중 $completed를 업로드했으나, $failed에서 오류가 발생했습니다.';
   }
 
@@ -1830,7 +1945,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   }
 
   @override
-  String get googleAnalyticsAgreement => '나는 앱 사용에 관한 익명 데이터를 EHW+ Services GmbH로 전송하는 데 동의합니다.';
+  String get googleAnalyticsAgreement =>
+      '나는 앱 사용에 관한 익명 데이터를 EHW+ Services GmbH로 전송하는 데 동의합니다.';
 
   @override
   String googleApiAgreement(String appNameShort) {
@@ -1850,7 +1966,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get heater => '난방기';
 
   @override
-  String get heatmapLegendDisclaimer => '안내: 색이 칠해진 칸에는 추정값이 포함되어 있습니다. 실제 소비량/생산량을 확인하려면 가능한 경우 누락된 계량기 값을 입력해 주세요.';
+  String get heatmapLegendDisclaimer =>
+      '안내: 색이 칠해진 칸에는 추정값이 포함되어 있습니다. 실제 소비량/생산량을 확인하려면 가능한 경우 누락된 계량기 값을 입력해 주세요.';
 
   @override
   String get heatmapLegendTitle => '히트맵 정보';
@@ -1887,7 +2004,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get homeAssistantDefaultActivityLabel => '기본 활동';
 
   @override
-  String get homeAssistantHistoricalConsumptionsDescription => '현재 EHW+ 개체에서 카운터를 생성하고 업데이트해야 하는 홈 어시스턴트 소비 센서를 선택합니다.';
+  String get homeAssistantHistoricalConsumptionsDescription =>
+      '현재 EHW+ 개체에서 카운터를 생성하고 업데이트해야 하는 홈 어시스턴트 소비 센서를 선택합니다.';
 
   @override
   String get homeAssistantHistoricalConsumptionsTitle => '과거 EHW+ 소비량';
@@ -1924,10 +2042,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get homeAssistantLiveMeasurementsConnecting => '홈 어시스턴트에 연결하기...';
 
   @override
-  String get homeAssistantLiveMeasurementsError => '홈 어시스턴트 라이브 데이터를 로드할 수 없습니다.';
+  String get homeAssistantLiveMeasurementsError =>
+      '홈 어시스턴트 라이브 데이터를 로드할 수 없습니다.';
 
   @override
-  String get homeAssistantLiveMeasurementsNoData => '이 센서에 대한 실시간 값이 감지되지 않았습니다.';
+  String get homeAssistantLiveMeasurementsNoData =>
+      '이 센서에 대한 실시간 값이 감지되지 않았습니다.';
 
   @override
   String get homeAssistantUnsupportedSensors => '지원되지 않는 센서';
@@ -1937,19 +2057,23 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
       '현재 이 센서들은 EHW+의 과거 사용량 데이터에는 사용할 수 없습니다. 센서를 확장하여 진단 데이터를 불러온 다음, EHW+ 지원팀에 보고서를 공유하십시오.';
 
   @override
-  String get homeAssistantUnsupportedState => '사용 가능한 수치 상태가 아닙니다(예: 사용 불가 또는 알 수 없음).';
+  String get homeAssistantUnsupportedState =>
+      '사용 가능한 수치 상태가 아닙니다(예: 사용 불가 또는 알 수 없음).';
 
   @override
   String get homeAssistantUnsupportedUnit => '이 단위는 소비 목적의 수입에 대해 지원되지 않습니다.';
 
   @override
-  String get homeAssistantUnsupportedDeviceClass => 'EHW+ 계량기 유형에는 센서 유형을 할당할 수 없습니다.';
+  String get homeAssistantUnsupportedDeviceClass =>
+      'EHW+ 계량기 유형에는 센서 유형을 할당할 수 없습니다.';
 
   @override
-  String get homeAssistantUnsupportedStateClass => '지정된 클래스 또는 계량기 검침 형식이 지원되지 않습니다.';
+  String get homeAssistantUnsupportedStateClass =>
+      '지정된 클래스 또는 계량기 검침 형식이 지원되지 않습니다.';
 
   @override
-  String get homeAssistantUnsupportedLiveValue => '실시간 또는 순간 값은 과거 소비량으로 가져올 수 없습니다.';
+  String get homeAssistantUnsupportedLiveValue =>
+      '실시간 또는 순간 값은 과거 소비량으로 가져올 수 없습니다.';
 
   @override
   String get homeAssistantUnsupportedHistory => '병력에서 적절한 양성 소견은 발견되지 않았습니다.';
@@ -1986,13 +2110,15 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get homeAssistantDiagnosticsReload => '진단 데이터 다시 불러오기';
 
   @override
-  String get homeAssistantDiagnosticsLoadFailed => '로드할 수 없습니다. 보고서의 다른 데이터는 계속 사용할 수 있습니다.';
+  String get homeAssistantDiagnosticsLoadFailed =>
+      '로드할 수 없습니다. 보고서의 다른 데이터는 계속 사용할 수 있습니다.';
 
   @override
   String get homeAssistantDiagnosticsNotAvailable => '데이터가 없습니다.';
 
   @override
-  String get homeAssistantDiagnosticsShareFailed => '해당 보고서는 공유할 수 없습니다. 대신 복사해 가실 수 있습니다.';
+  String get homeAssistantDiagnosticsShareFailed =>
+      '해당 보고서는 공유할 수 없습니다. 대신 복사해 가실 수 있습니다.';
 
   @override
   String get homeAssistantRefreshSensors => '센서 초기화';
@@ -2001,7 +2127,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get homeAssistantSensorsLoading => '센서 불러오는 중…';
 
   @override
-  String get homeAssistantSensorsLoadFailed => '센서를 불러올 수 없습니다. Home Assistant와의 연결 상태를 확인한 후 다시 시도해 주세요.';
+  String get homeAssistantSensorsLoadFailed =>
+      '센서를 불러올 수 없습니다. Home Assistant와의 연결 상태를 확인한 후 다시 시도해 주세요.';
 
   @override
   String get homeAssistantRetry => '다시 시도해 보세요';
@@ -2028,16 +2155,19 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   }
 
   @override
-  String get homeAssistantSensorNotFound => '지난번 검색 결과에서 찾을 수 없습니다. 링크는 여전히 저장되어 있습니다.';
+  String get homeAssistantSensorNotFound =>
+      '지난번 검색 결과에서 찾을 수 없습니다. 링크는 여전히 저장되어 있습니다.';
 
   @override
   String get homeAssistantNoAdditionalSensors => '사용 가능한 추가 센서가 없습니다.';
 
   @override
-  String get homeAssistantSensorActionFailed => '센서 연결을 변경할 수 없습니다. 다시 시도해 주십시오.';
+  String get homeAssistantSensorActionFailed =>
+      '센서 연결을 변경할 수 없습니다. 다시 시도해 주십시오.';
 
   @override
-  String get homeAssistantSensorImportFailed => '센서는 연결되어 있지만, 사용량 데이터를 가져올 수 없습니다. 연결 상태를 확인한 후 다시 동기화를 시도해 주세요.';
+  String get homeAssistantSensorImportFailed =>
+      '센서는 연결되어 있지만, 사용량 데이터를 가져올 수 없습니다. 연결 상태를 확인한 후 다시 동기화를 시도해 주세요.';
 
   @override
   String homeAssistantUnlinkConfirmation(String sensorName) {
@@ -2048,19 +2178,22 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get homeAssistantLoadSensors => '로드 센서';
 
   @override
-  String get homeAssistantLocalUrlWarning => '로컬 URL처럼 보입니다. 동기화는 디바이스가 로컬 네트워크에 연결되어 있는 동안에만 시도됩니다.';
+  String get homeAssistantLocalUrlWarning =>
+      '로컬 URL처럼 보입니다. 동기화는 디바이스가 로컬 네트워크에 연결되어 있는 동안에만 시도됩니다.';
 
   @override
   String get homeAssistantNoDefaultActivity => '기본 활동 없음';
 
   @override
-  String get homeAssistantNoPushCounters => '이 객체에는 홈 어시스턴트로 푸시할 수 있는 카운터가 없습니다.';
+  String get homeAssistantNoPushCounters =>
+      '이 객체에는 홈 어시스턴트로 푸시할 수 있는 카운터가 없습니다.';
 
   @override
   String get homeAssistantNoSensors => '적합한 소비 센서를 찾을 수 없습니다.';
 
   @override
-  String get homeAssistantNotConfiguredSubtitle => '계량기 판독값과 소비량을 홈 어시스턴트와 동기화하세요.';
+  String get homeAssistantNotConfiguredSubtitle =>
+      '계량기 판독값과 소비량을 홈 어시스턴트와 동기화하세요.';
 
   @override
   String get homeAssistantPlugTitle => '플러그';
@@ -2069,19 +2202,22 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get homeAssistantPlugUnavailable => '플러그를 사용할 수 없습니다.';
 
   @override
-  String get homeAssistantPushCountersDescription => '변경 후 소비 통계를 홈 어시스턴트에게 푸시해야 하는 EHW+ 카운터를 선택합니다.';
+  String get homeAssistantPushCountersDescription =>
+      '변경 후 소비 통계를 홈 어시스턴트에게 푸시해야 하는 EHW+ 카운터를 선택합니다.';
 
   @override
   String get homeAssistantPushCountersTitle => 'EHW+ 카운터 푸시';
 
   @override
-  String get homeAssistantSettingsDescription => 'EHW+를 홈 어시스턴트 인스턴스와 연결하여 선택한 센서에서 계량기 판독값을 가져오거나 EHW+ 통계를 푸시하세요.';
+  String get homeAssistantSettingsDescription =>
+      'EHW+를 홈 어시스턴트 인스턴스와 연결하여 선택한 센서에서 계량기 판독값을 가져오거나 EHW+ 통계를 푸시하세요.';
 
   @override
   String get homeAssistantSettingsTitle => '홈 어시스턴트';
 
   @override
-  String get homeAssistantSubscriptionRequired => '홈 어시스턴트 동기화를 위해서는 활성 구독이 필요합니다.';
+  String get homeAssistantSubscriptionRequired =>
+      '홈 어시스턴트 동기화를 위해서는 활성 구독이 필요합니다.';
 
   @override
   String get homeAssistantTitle => '홈 어시스턴트';
@@ -2225,7 +2361,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettingsShowSpots => '차트 선 위에 (원형) 점 표시';
 
   @override
-  String get localBackupFolderAccessError => '백업 폴더에 저장할 수 없습니다. 쓰기 권한이 있는 폴더를 선택하고 액세스 권한을 부여하십시오.';
+  String get localBackupFolderAccessError =>
+      '백업 폴더에 저장할 수 없습니다. 쓰기 권한이 있는 폴더를 선택하고 액세스 권한을 부여하십시오.';
 
   @override
   String get localBackupFolderSelect => '백업 폴더 선택';
@@ -2251,7 +2388,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get marketLocationId => '시장 위치 ID';
 
   @override
-  String get marketLocationIdDescription => '시장 위치 ID는 항상 11자리 숫자로 구성됩니다. 일반적으로 최근 전기 또는 가스 요금서에서 확인할 수 있습니다.';
+  String get marketLocationIdDescription =>
+      '시장 위치 ID는 항상 11자리 숫자로 구성됩니다. 일반적으로 최근 전기 또는 가스 요금서에서 확인할 수 있습니다.';
 
   @override
   String get messageNoConsumptions =>
@@ -2365,7 +2503,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
 
   @override
   String numberOfDetails(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count개 세부 정보', one: '1개 세부 정보');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count개 세부 정보',
+      one: '1개 세부 정보',
+    );
     return '$_temp0';
   }
 
@@ -2403,7 +2546,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get paidAdvancePayments => '선납금';
 
   @override
-  String get parsingObjectError => '객체를 해석할 수 없습니다. 개발자에게 문의해주세요. 앱을 삭제하면 데이터가 손실될 수 있습니다.';
+  String get parsingObjectError =>
+      '객체를 해석할 수 없습니다. 개발자에게 문의해주세요. 앱을 삭제하면 데이터가 손실될 수 있습니다.';
 
   @override
   String get per => '당';
@@ -2496,7 +2640,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get pricePerUnitWaterWarm => '온수 가열 비용';
 
   @override
-  String get priceSubmissionAgreement => '전기/가스/수도 요금을 단위당 EHW+ 서버로 전송하는 것에 동의합니다.';
+  String get priceSubmissionAgreement =>
+      '전기/가스/수도 요금을 단위당 EHW+ 서버로 전송하는 것에 동의합니다.';
 
   @override
   String privacyBlock1Text(String contact) {
@@ -2504,7 +2649,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   }
 
   @override
-  String get privacyBlock1Text2 => '앱 사용을 위해서는 다음 이용 약관에 동의해야 합니다. 주의 깊게 읽어보시기 바랍니다.';
+  String get privacyBlock1Text2 =>
+      '앱 사용을 위해서는 다음 이용 약관에 동의해야 합니다. 주의 깊게 읽어보시기 바랍니다.';
 
   @override
   String get privacyBlock1Title => '개발자';
@@ -2586,7 +2732,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get powerfoxSessionExpired => 'Powerfox 세션이 만료되었습니다. 다시 로그인해 주세요.';
 
   @override
-  String get powerfoxSubscriptionRequired => 'Powerfox 연동을 이용하려면 유효한 EHW+ 구독이 필요합니다.';
+  String get powerfoxSubscriptionRequired =>
+      'Powerfox 연동을 이용하려면 유효한 EHW+ 구독이 필요합니다.';
 
   @override
   String get powerfoxDeviceConnected => 'Powerfox 기기 연결됨';
@@ -2616,7 +2763,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get powerfoxNoFlowShopHint => '아직 Flow가 없으신가요? Powerfox 샵을 방문해 보세요.';
 
   @override
-  String get powerfoxNoPoweroptiShopHint => '아직 PowerOpti를 가지고 계시지 않으신가요? Powerfox 쇼핑몰을 방문해 보세요.';
+  String get powerfoxNoPoweroptiShopHint =>
+      '아직 PowerOpti를 가지고 계시지 않으신가요? Powerfox 쇼핑몰을 방문해 보세요.';
 
   @override
   String get poweroptiUpdateNoticeTitle => '새로운 기능: PowerOpti를 EHW+와 연동하세요';
@@ -2649,7 +2797,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get powerfoxSurveyDigitalMeterQuestion => '디지털 전기 계량기가 있으신가요?';
 
   @override
-  String get powerfoxSurveyDigitalMeterDescription => '집에 설치된 계량기를 가볍게 터치하기만 하면 됩니다.';
+  String get powerfoxSurveyDigitalMeterDescription =>
+      '집에 설치된 계량기를 가볍게 터치하기만 하면 됩니다.';
 
   @override
   String get powerfoxSurveyDigitalOptionTitle => '네, 디지털';
@@ -2664,13 +2813,16 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get powerfoxSurveyAnalogOptionDescription => '회전 디스크가 장착된 기계식 계량기';
 
   @override
-  String get powerfoxSurveyDigitalMeterTip => '팁: 디지털 계량기는 회전 디스크가 없으며, 숫자와 “kWh”라는 표시가 있는 디스플레이가 있습니다.';
+  String get powerfoxSurveyDigitalMeterTip =>
+      '팁: 디지털 계량기는 회전 디스크가 없으며, 숫자와 “kWh”라는 표시가 있는 디스플레이가 있습니다.';
 
   @override
-  String get powerfoxSurveyAutomaticReadingsQuestion => '앞으로 계량기 검침 결과를 자동으로 받아보시겠습니까?';
+  String get powerfoxSurveyAutomaticReadingsQuestion =>
+      '앞으로 계량기 검침 결과를 자동으로 받아보시겠습니까?';
 
   @override
-  String get powerfoxSurveyAutomaticReadingsDescription => '그러면 전기 계량기 검침값이 별도로 확인하거나 직접 입력할 필요 없이 EHW+에 바로 표시됩니다.';
+  String get powerfoxSurveyAutomaticReadingsDescription =>
+      '그러면 전기 계량기 검침값이 별도로 확인하거나 직접 입력할 필요 없이 EHW+에 바로 표시됩니다.';
 
   @override
   String get powerfoxSurveyAutomaticOptionTitle => '네, 자동으로';
@@ -2706,7 +2858,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get powerfoxOfferTitle => '이제 더 이상 계량기를 확인할 필요가 없습니다.';
 
   @override
-  String get powerfoxOfferDescription => '파워폭스 파워옵티는 계량기 검침값을 EHW+로 자동으로 전송합니다.';
+  String get powerfoxOfferDescription =>
+      '파워폭스 파워옵티는 계량기 검침값을 EHW+로 자동으로 전송합니다.';
 
   @override
   String get powerfoxOfferStepPlace => '1. 계량기에 부착하십시오';
@@ -2739,7 +2892,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get powerfoxSurveyConfirmationTitle => '답변해 주셔서 감사합니다!';
 
   @override
-  String get powerfoxSurveyConfirmationDescription => '평소처럼 EHW+에서 계량기 검침값을 계속 입력하시면 됩니다. 저희가 적시에 안내해 드리겠습니다.';
+  String get powerfoxSurveyConfirmationDescription =>
+      '평소처럼 EHW+에서 계량기 검침값을 계속 입력하시면 됩니다. 저희가 적시에 안내해 드리겠습니다.';
 
   @override
   String get powerfoxSurveyConfirmationClose => '닫기';
@@ -2748,7 +2902,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get updateNoticeDebugTitle => '업데이트 공지';
 
   @override
-  String get updateNoticeDebugDescription => '닫은 모든 업데이트 알림을 삭제합니다. 앱을 다시 실행하면 해당 알림이 다시 표시될 수 있습니다.';
+  String get updateNoticeDebugDescription =>
+      '닫은 모든 업데이트 알림을 삭제합니다. 앱을 다시 실행하면 해당 알림이 다시 표시될 수 있습니다.';
 
   @override
   String get updateNoticeDebugReset => '업데이트 알림 초기화';
@@ -2774,7 +2929,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get powerfoxSignedOut => 'Powerfox에서 로그아웃되었습니다.';
 
   @override
-  String get powerfoxLoginDidNotComplete => 'Powerfox 로그인이 완료되지 않았습니다. 다시 시도해 주세요.';
+  String get powerfoxLoginDidNotComplete =>
+      'Powerfox 로그인이 완료되지 않았습니다. 다시 시도해 주세요.';
 
   @override
   String get powerfoxUnlink => '연결 해제';
@@ -2794,22 +2950,26 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
       '앱이 Testflight를 통해 설치되었습니다. 구매 기능은 App Store를 통해 설치한 앱에서만 작동합니다.';
 
   @override
-  String get purchasesEarlyBirdSubscription => '참고: 이 첫 고객용 구독을 해지하면 이후에는 다시 구독할 수 없습니다.';
+  String get purchasesEarlyBirdSubscription =>
+      '참고: 이 첫 고객용 구독을 해지하면 이후에는 다시 구독할 수 없습니다.';
 
   @override
-  String get purchasesExtensionMultipleObjectsDescription => '한 개의 객체 대신 원하는 만큼의 아파트/주택/객체에 대해 계량기 지침을 입력할 수 있습니다.';
+  String get purchasesExtensionMultipleObjectsDescription =>
+      '한 개의 객체 대신 원하는 만큼의 아파트/주택/객체에 대해 계량기 지침을 입력할 수 있습니다.';
 
   @override
   String get purchasesExtensionMultipleObjectsTitlePart => '여러 객체 관리';
 
   @override
-  String get purchasesExtensionStatisticsDescription => '전기/가스/수도 등의 연간/월간/주간 소비량 + 기간 조정 + 상세 비용 개요 + Excel 내보기에 접근';
+  String get purchasesExtensionStatisticsDescription =>
+      '전기/가스/수도 등의 연간/월간/주간 소비량 + 기간 조정 + 상세 비용 개요 + Excel 내보기에 접근';
 
   @override
   String get purchasesExtensionStatisticsTitle => '확장 통계';
 
   @override
-  String get purchasesExtensionsInWork => '추가 확장 기능이 계획되어 있습니다. 기능 설문에 참여해 의견을 들려주세요.';
+  String get purchasesExtensionsInWork =>
+      '추가 확장 기능이 계획되어 있습니다. 기능 설문에 참여해 의견을 들려주세요.';
 
   @override
   String get purchasesExtensionsSubtitle => '한 번 구매하면 영구 사용(구독 아님)';
@@ -2821,7 +2981,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get purchasesIOSRestorePurchases => '구매 내역 복원';
 
   @override
-  String get purchasesIOSRestorePurchasesDescription => '과거에 AppStore에서 이미 구매한 항목이 있다면, 여기에서 복원할 수 있습니다.';
+  String get purchasesIOSRestorePurchasesDescription =>
+      '과거에 AppStore에서 이미 구매한 항목이 있다면, 여기에서 복원할 수 있습니다.';
 
   @override
   String get purchasesPurchased => '구매 완료';
@@ -2859,12 +3020,16 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   }
 
   @override
-  String purchasesSubscribePremiumMonthlyWithNewPrice(String price, String priceNew) {
+  String purchasesSubscribePremiumMonthlyWithNewPrice(
+    String price,
+    String priceNew,
+  ) {
     return '월 $price의 로열티 가격(기존 $priceNew)으로 월 단위 해지 가능 구독';
   }
 
   @override
-  String get purchasesSubscribePremiumTextLong => '구독 기간 동안 모든 유료 기능 + 실외 기온 데이터에 접근';
+  String get purchasesSubscribePremiumTextLong =>
+      '구독 기간 동안 모든 유료 기능 + 실외 기온 데이터에 접근';
 
   @override
   String purchasesSubscribePremiumYearly(String price) {
@@ -2872,7 +3037,10 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   }
 
   @override
-  String purchasesSubscribePremiumYearlyWithNewPrice(String price, String priceNew) {
+  String purchasesSubscribePremiumYearlyWithNewPrice(
+    String price,
+    String priceNew,
+  ) {
     return '연 $price의 로열티 가격(기존 $priceNew)으로 연 단위 해지 가능 구독';
   }
 
@@ -2919,10 +3087,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get purchasesDebugCheckoutStripe => '스트라이프';
 
   @override
-  String get purchasesWebLegalNote => '법적 사유로 인해 구매는 PlayStore 서비스가 있는 Android 폰 또는 iPhone에서만 가능합니다.';
+  String get purchasesWebLegalNote =>
+      '법적 사유로 인해 구매는 PlayStore 서비스가 있는 Android 폰 또는 iPhone에서만 가능합니다.';
 
   @override
-  String get purchasesWhyBuyText => '구매를 통해 앱 공개에 따른 비용을 분담하고, 향후 개발을 지원하게 됩니다.';
+  String get purchasesWhyBuyText =>
+      '구매를 통해 앱 공개에 따른 비용을 분담하고, 향후 개발을 지원하게 됩니다.';
 
   @override
   String get purchasesWhyBuyTitle => '구매해야 하는 이유는?';
@@ -2959,7 +3129,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
 
   @override
   String readingReminder(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '지침 알림', one: '지침 알림');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '지침 알림',
+      one: '지침 알림',
+    );
     return '$_temp0';
   }
 
@@ -3034,7 +3209,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get reminderWeekdayExplanation => '하루에 한 번 이상 지침 알림이 전송되지 않습니다.';
 
   @override
-  String get reminderWeekdayExplanationSeasonal => '계절별 소비가 있는 계량기의 경우, 소비가 있는 달에만 알림이 전송됩니다(작년 값이 있을 때만 작동).';
+  String get reminderWeekdayExplanationSeasonal =>
+      '계절별 소비가 있는 계량기의 경우, 소비가 있는 달에만 알림이 전송됩니다(작년 값이 있을 때만 작동).';
 
   @override
   String get requestAccess => '접근 권한 요청';
@@ -3137,7 +3313,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get settingCounterColor => '이 카운터의 색상';
 
   @override
-  String get settingCounterColorDescription => '이 카운터의 기본 색상이 마음에 들지 않는다면, 다른 색상을 지정할 수 있습니다.';
+  String get settingCounterColorDescription =>
+      '이 카운터의 기본 색상이 마음에 들지 않는다면, 다른 색상을 지정할 수 있습니다.';
 
   @override
   String get settingCounterTypeColor => '이 계량기 유형의 색상';
@@ -3146,7 +3323,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get settingCounterTypeColorAdvanced => '전문가용 색상 선택기';
 
   @override
-  String get settingCounterTypeColorDescription => '기본 색상이 마음에 들지 않는 경우 다른 색상을 지정할 수 있습니다.';
+  String get settingCounterTypeColorDescription =>
+      '기본 색상이 마음에 들지 않는 경우 다른 색상을 지정할 수 있습니다.';
 
   @override
   String get settingEAuto => '전기차';
@@ -3167,7 +3345,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get settingObjectLocation => '개체 세부 정보';
 
   @override
-  String get settingObjectLocationExplanation => '위치를 입력하면 지역에 맞는 정보와 서비스를 제공하는 데 도움이 됩니다.';
+  String get settingObjectLocationExplanation =>
+      '위치를 입력하면 지역에 맞는 정보와 서비스를 제공하는 데 도움이 됩니다.';
 
   @override
   String get settingObjectLocationTitle => '귀하의 객체는 어디에 위치해 있습니까?';
@@ -3221,6 +3400,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get settingYearlyResetOn => '해당일';
 
   @override
+  String get automaticVolumeConversion => '리터와 입방미터 간을 자동으로 전환합니다';
+
+  @override
+  String get automaticVolumeConversionObjectScope => '이 집 전체에 적용됩니다.';
+
+  @override
   String get settings => '설정';
 
   @override
@@ -3248,7 +3433,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get signInWithGoogle => 'Google로 로그인';
 
   @override
-  String get signInWithSocialAccount => 'EHW+ 계정을 생성하거나 로그인할 때 사용할 소셜 계정을 선택하세요';
+  String get signInWithSocialAccount =>
+      'EHW+ 계정을 생성하거나 로그인할 때 사용할 소셜 계정을 선택하세요';
 
   @override
   String get sinceInitialReading => '초기 지침 이후';
@@ -3266,7 +3452,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get smartMeterMisconfiguredWidgetCardTitle => '스마트 미터를 올바르게 설정하세요.';
 
   @override
-  String get smartMeterNotificationAuthenticationRequired => '예상치 못한 데이터 사용량 알림을 받으려면 로그인해야 합니다.';
+  String get smartMeterNotificationAuthenticationRequired =>
+      '예상치 못한 데이터 사용량 알림을 받으려면 로그인해야 합니다.';
 
   @override
   String get smartMeterObtainDataAutomatically => '데이터 자동 가져오기';
@@ -3293,7 +3480,9 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get smartMeterSettingsScreenSyncingDialogError => '오류';
 
   @override
-  String smartMeterSettingsScreenSyncingDialogErrorMessage(Object errorMessage) {
+  String smartMeterSettingsScreenSyncingDialogErrorMessage(
+    Object errorMessage,
+  ) {
     return '동기화 중 다음 오류가 발생했습니다: $errorMessage';
   }
 
@@ -3304,7 +3493,9 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get smartMeterSettingsScreenSyncingDialogHeader => '동기화 진행 중';
 
   @override
-  String smartMeterSettingsScreenSyncingDialogProgress(Object progressInPercent) {
+  String smartMeterSettingsScreenSyncingDialogProgress(
+    Object progressInPercent,
+  ) {
     return '진행률: $progressInPercent%';
   }
 
@@ -3335,7 +3526,9 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   }
 
   @override
-  String smartmeterInfocodeBannerTextInfocodeRohrbruchPoolVorhanden(Object smartmeterId) {
+  String smartmeterInfocodeBannerTextInfocodeRohrbruchPoolVorhanden(
+    Object smartmeterId,
+  ) {
     return '귀하의 수도 계량기 $smartmeterId에서 비정상적으로 높은 수량이 감지되었습니다. 이는 배관 파열 또는 수영장 물 채우기 때문일 수 있습니다. 가정 내 배관을 점검해 주세요.';
   }
 
@@ -3379,10 +3572,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get stove => '난로';
 
   @override
-  String get stromGedachtAgreement => '제 우편번호(제공된 경우)가 StromGedacht 공지를 조회하기 위해 TransnetBW로 전송되는 것에 동의합니다.';
+  String get stromGedachtAgreement =>
+      '제 우편번호(제공된 경우)가 StromGedacht 공지를 조회하기 위해 TransnetBW로 전송되는 것에 동의합니다.';
 
   @override
-  String get subscribeToSmartMeterInfocodeEvents => '예상치 못한 소비 발생 시 알림을 받고 싶습니다';
+  String get subscribeToSmartMeterInfocodeEvents =>
+      '예상치 못한 소비 발생 시 알림을 받고 싶습니다';
 
   @override
   String get supplementaryPayment => '추가 납부금';
@@ -3437,13 +3632,16 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get supportReportBugAffectedPages => '오류가 발생하는 페이지는 어디인가요? (해당하는 경우)';
 
   @override
-  String get supportReportBugLong => '좋은 앱이지만, 가끔 문제가 발생할 수 있습니다. 오류 보고는 앱 개선에 큰 도움이 됩니다.';
+  String get supportReportBugLong =>
+      '좋은 앱이지만, 가끔 문제가 발생할 수 있습니다. 오류 보고는 앱 개선에 큰 도움이 됩니다.';
 
   @override
-  String get supportReportBugScreenshotsPlease => '메일에 스크린샷을 첨부해 주세요. 가능하면 오류가 표시된 부분을 표시해주세요.';
+  String get supportReportBugScreenshotsPlease =>
+      '메일에 스크린샷을 첨부해 주세요. 가능하면 오류가 표시된 부분을 표시해주세요.';
 
   @override
-  String get supportReportBugTextIs => '현재의 잘못된 동작을 간단히 설명해 주세요. 즉, 발생한 오류 자체를 설명하세요.';
+  String get supportReportBugTextIs =>
+      '현재의 잘못된 동작을 간단히 설명해 주세요. 즉, 발생한 오류 자체를 설명하세요.';
 
   @override
   String get supportReportBugTextShould => '원래 기대되는 동작을 간단히 설명해 주세요.';
@@ -3462,7 +3660,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
       'EHW+에 Google Drive 접근 권한을 부여하면, 앱은 앱에서 생성한 파일에 대해 읽기 및 쓰기 권한을 갖게 됩니다. 그러나 다른 계정에서 생성된 파일은 앱에서 확인할 수 없어 Google Drive를 통한 여러 계정 간 데이터 공유는 불가능합니다.';
 
   @override
-  String get syncDriveLoggedIn => '귀하의 데이터는 여러 기기 간 자동으로 동기화됩니다. 다음 Google 계정이 사용됩니다:';
+  String get syncDriveLoggedIn =>
+      '귀하의 데이터는 여러 기기 간 자동으로 동기화됩니다. 다음 Google 계정이 사용됩니다:';
 
   @override
   String get syncDriveLoggedInNoAuto =>
@@ -3475,7 +3674,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get syncShareWithOthersNotInWeb => '접근 권한 부여는 현재 앱에서만 가능합니다.';
 
   @override
-  String get syncShareWithOthersSubtitle => '다른 Google 사용자와 함께 계량기 지침을 입력하려면 EHW+에 Google Drive 전체 접근 권한을 부여해야 합니다.';
+  String get syncShareWithOthersSubtitle =>
+      '다른 Google 사용자와 함께 계량기 지침을 입력하려면 EHW+에 Google Drive 전체 접근 권한을 부여해야 합니다.';
 
   @override
   String get syncShareWithOthersTitle => '다른 사람과 공유하시겠습니까?';
@@ -3490,7 +3690,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get syncStatusSyncRemoteHasLatest => '클라우드 파일이 로컬 파일보다 최신입니다';
 
   @override
-  String get syncWithGoogleDriveDescription => '계량기 지침이 유실되면 안 되니, 지금 Google Drive와 동기화하세요!';
+  String get syncWithGoogleDriveDescription =>
+      '계량기 지침이 유실되면 안 되니, 지금 Google Drive와 동기화하세요!';
 
   @override
   String get tabCounters => '계량기';
@@ -3588,7 +3789,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get tibberBasicAuthUsername => '사용자 이름';
 
   @override
-  String get tibberConsentScreenBenefit1Description => '실시간 소비량을 추적하고 숨겨진 에너지 낭비 요소를 찾아보세요.';
+  String get tibberConsentScreenBenefit1Description =>
+      '실시간 소비량을 추적하고 숨겨진 에너지 낭비 요소를 찾아보세요.';
 
   @override
   String get tibberConsentScreenBenefit1Title => '전력 소비 확인';
@@ -3604,13 +3806,15 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
       'Tibber 고객이거나 고객이 될 예정인가요? 이제 Pulse를 통한 향상된 에너지 모니터링을 지원합니다. 단, Pulse의 과거 데이터는 활성 Tibber 계약이 있는 고객에게만 제공됩니다.';
 
   @override
-  String get tibberConsentScreenGoetheStudyBenefit1Description => '3월 1일부터의 시간별 소비량이 익명 처리되어 괴테 연구에 제공됩니다.';
+  String get tibberConsentScreenGoetheStudyBenefit1Description =>
+      '3월 1일부터의 시간별 소비량이 익명 처리되어 괴테 연구에 제공됩니다.';
 
   @override
   String get tibberConsentScreenGoetheStudyBenefit1Title => '괴테 연구에 참여하시겠습니까?';
 
   @override
-  String get tibberConsentScreenGoetheStudyParticipationConsentToggle => '예, 괴테 연구에 참여하겠습니다';
+  String get tibberConsentScreenGoetheStudyParticipationConsentToggle =>
+      '예, 괴테 연구에 참여하겠습니다';
 
   @override
   String get tibberConsentScreenGoetheStudySectionHeader => '연구 프로젝트 참여';
@@ -3632,12 +3836,18 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   }
 
   @override
-  String tibberConsumptionEntryViewTimeSpan24Hours(Object date, Object startTime) {
+  String tibberConsumptionEntryViewTimeSpan24Hours(
+    Object date,
+    Object startTime,
+  ) {
     return '$date $startTime부터 24시간';
   }
 
   @override
-  String tibberConsumptionEntryViewTimeSpanDefault(Object endDate, Object startTime) {
+  String tibberConsumptionEntryViewTimeSpanDefault(
+    Object endDate,
+    Object startTime,
+  ) {
     return '기간: $startTime부터 $endDate까지';
   }
 
@@ -3652,7 +3862,10 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   }
 
   @override
-  String tibberConsumptionEntryViewTimeSpanOneHour(Object date, Object startTime) {
+  String tibberConsumptionEntryViewTimeSpanOneHour(
+    Object date,
+    Object startTime,
+  ) {
     return '$date $startTime부터 1시간';
   }
 
@@ -3673,13 +3886,15 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get tibberErrorAccessTokenInvalid => '액세스 토큰이 올바르지 않은 것 같습니다';
 
   @override
-  String get tibberErrorConnectivityShowCacheInstead => '최근 소비 데이터를 가져올 수 없습니다. 대신 캐시된 값을 표시합니다.';
+  String get tibberErrorConnectivityShowCacheInstead =>
+      '최근 소비 데이터를 가져올 수 없습니다. 대신 캐시된 값을 표시합니다.';
 
   @override
   String get tibberErrorNoHomes => '이 계정과 연결된 주택 정보가 없습니다';
 
   @override
-  String get tibberErrorNoSubscription => 'API를 통한 전체 과거 데이터 접근을 위해서는 선택한 주택에 대해 활성화된 Tibber 전기 계약이 필요합니다.';
+  String get tibberErrorNoSubscription =>
+      'API를 통한 전체 과거 데이터 접근을 위해서는 선택한 주택에 대해 활성화된 Tibber 전기 계약이 필요합니다.';
 
   @override
   String get tibberErrorRateLimit => 'Tibber API 요금 제한을 초과했습니다. 5분 후 다시 시도하세요.';
@@ -3708,10 +3923,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get tibberLiveMeasurementCounterCardViewFooter => '실시간 측정';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedConsumption => '총 소비량(자정 이후)';
+  String get tibberLiveMeasurementWidgetAccumulatedConsumption =>
+      '총 소비량(자정 이후)';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedConsumptionLastHour => '최근 1시간 소비량';
+  String get tibberLiveMeasurementWidgetAccumulatedConsumptionLastHour =>
+      '최근 1시간 소비량';
 
   @override
   String get tibberLiveMeasurementWidgetAccumulatedCost => '총 비용';
@@ -3720,7 +3937,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get tibberLiveMeasurementWidgetAccumulatedProduction => '총 생산량(자정 이후)';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedProductionLastHour => '최근 1시간 생산량';
+  String get tibberLiveMeasurementWidgetAccumulatedProductionLastHour =>
+      '최근 1시간 생산량';
 
   @override
   String get tibberLiveMeasurementWidgetAccumulatedReward => '총 보상';
@@ -3788,10 +4006,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get tibberLiveMeasurementsWidgetConnecting => 'Tibber Pulse에 연결 중...';
 
   @override
-  String get tibberLiveMeasurementsWidgetError => 'Tibber Pulse 연결 중 오류가 발생했습니다. 액세스 토큰 및 인터넷 연결을 확인하세요.';
+  String get tibberLiveMeasurementsWidgetError =>
+      'Tibber Pulse 연결 중 오류가 발생했습니다. 액세스 토큰 및 인터넷 연결을 확인하세요.';
 
   @override
-  String get tibberLiveMeasurementsWidgetNotSupported => '이 주택은 실시간 측정을 지원하지 않습니다.';
+  String get tibberLiveMeasurementsWidgetNotSupported =>
+      '이 주택은 실시간 측정을 지원하지 않습니다.';
 
   @override
   String get tibberMessageAccessTokenUpdated => '액세스 토큰이 성공적으로 업데이트되었습니다';
@@ -3956,7 +4176,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
 
   @override
   String unitCubicMetersLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '세제곱미터(m³)', one: '세제곱미터(m³)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '세제곱미터(m³)',
+      one: '세제곱미터(m³)',
+    );
     return '$_temp0';
   }
 
@@ -3965,7 +4190,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
 
   @override
   String unitGJLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '기가줄(GJ)', one: '기가줄(GJ)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '기가줄(GJ)',
+      one: '기가줄(GJ)',
+    );
     return '$_temp0';
   }
 
@@ -3980,7 +4210,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
 
   @override
   String unitHoursLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '시간(h)', one: '시간');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '시간(h)',
+      one: '시간',
+    );
     return '$_temp0';
   }
 
@@ -3989,7 +4224,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
 
   @override
   String unitKWhLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '킬로와트시(kWh)', one: '킬로와트시(kWh)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '킬로와트시(kWh)',
+      one: '킬로와트시(kWh)',
+    );
     return '$_temp0';
   }
 
@@ -3998,7 +4238,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
 
   @override
   String unitKgLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '킬로그램(kg)', one: '킬로그램(kg)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '킬로그램(kg)',
+      one: '킬로그램(kg)',
+    );
     return '$_temp0';
   }
 
@@ -4010,7 +4255,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
 
   @override
   String unitLitersLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '리터(ℓ)', one: '리터(ℓ)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '리터(ℓ)',
+      one: '리터(ℓ)',
+    );
     return '$_temp0';
   }
 
@@ -4019,7 +4269,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
 
   @override
   String unitMWhLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '메가와트시(MWh)', one: '메가와트시(MWh)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '메가와트시(MWh)',
+      one: '메가와트시(MWh)',
+    );
     return '$_temp0';
   }
 
@@ -4037,7 +4292,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
 
   @override
   String unitNoneFormatted(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '단위들', one: '단위');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '단위들',
+      one: '단위',
+    );
     return '$_temp0';
   }
 
@@ -4052,7 +4312,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
 
   @override
   String unitSquareMetersLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '제곱미터(m²)', one: '제곱미터(m²)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '제곱미터(m²)',
+      one: '제곱미터(m²)',
+    );
     return '$_temp0';
   }
 
@@ -4080,13 +4345,15 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get updateObjectName => '객체 이름 변경';
 
   @override
-  String get upgradeDescription => '앱은 더 많은 기능을 제공합니다. 더 나은 비용 개요, 더 많은 통계, Excel 내보내기, 더 많은 계량기 등.';
+  String get upgradeDescription =>
+      '앱은 더 많은 기능을 제공합니다. 더 나은 비용 개요, 더 많은 통계, Excel 내보내기, 더 많은 계량기 등.';
 
   @override
   String get useDismissibleSettings => '스와이프로 삭제';
 
   @override
-  String get useDismissibleSettingsDetailed => '계량기, 계약 등을 옆으로 스와이프하여 삭제할 수 있습니다.';
+  String get useDismissibleSettingsDetailed =>
+      '계량기, 계약 등을 옆으로 스와이프하여 삭제할 수 있습니다.';
 
   @override
   String get usedForPaymentsRepayments => '기본 가격 및 보너스';
@@ -4116,13 +4383,15 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get virtualCounterMasterCounterAttach => '메인 계량기 선택';
 
   @override
-  String get virtualCounterMasterCounterDescription => '정보: 메인 계량기는 가상 계량기 계산의 기준이 됩니다. 예: 메인 전기 계량기 또는 메인 수도 계량기.';
+  String get virtualCounterMasterCounterDescription =>
+      '정보: 메인 계량기는 가상 계량기 계산의 기준이 됩니다. 예: 메인 전기 계량기 또는 메인 수도 계량기.';
 
   @override
   String get virtualCounterMetersToBeAdded => '가산할 계량기';
 
   @override
-  String get virtualCounterMetersToBeAddedDescription => '메인 계량기에 어떤 계량기 지침을 더해야 하나요? 예: 발전 계량기.';
+  String get virtualCounterMetersToBeAddedDescription =>
+      '메인 계량기에 어떤 계량기 지침을 더해야 하나요? 예: 발전 계량기.';
 
   @override
   String get virtualCounterMetersToBeSubtracted => '차감할 계량기';
@@ -4132,7 +4401,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
       '메인 계량기에서 어떤 계량기 지침을 빼야 하나요? 예: \"히트펌프 계량기\", \"전기 역송전 계량기\".';
 
   @override
-  String get virtualCounterNotConfigured => '가상 계량기 설정을 확인하세요. 현재는 아무것도 계산할 수 없습니다.';
+  String get virtualCounterNotConfigured =>
+      '가상 계량기 설정을 확인하세요. 현재는 아무것도 계산할 수 없습니다.';
 
   @override
   String get wallbox => '월박스';
@@ -4144,7 +4414,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get warning => '경고';
 
   @override
-  String get warningCounterReplacementDetected => '새 값이 이전 계량기 지침보다 작습니다. 계량기를 교체하셨습니까?';
+  String get warningCounterReplacementDetected =>
+      '새 값이 이전 계량기 지침보다 작습니다. 계량기를 교체하셨습니까?';
 
   @override
   String warningNextReminderText(String date) {
@@ -4158,20 +4429,32 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
 
   @override
   String warningReadingBiggerThanOldValue(String isOilCounter) {
-    String _temp0 = intl.Intl.selectLogic(isOilCounter, {'true': ' 탱크를 보충하셨습니까?', 'other': ''});
+    String _temp0 = intl.Intl.selectLogic(isOilCounter, {
+      'true': ' 탱크를 보충하셨습니까?',
+      'other': '',
+    });
     return '새 값이 이전 계량기 지침보다 큽니다.$_temp0';
   }
 
   @override
-  String get warningReadingBiggerThanOldValueOilVolume => '새 값이 이전 계량기 지침보다 큽니다. 탱크를 보충하셨습니까?';
+  String get warningReadingBiggerThanOldValueOilVolume =>
+      '새 값이 이전 계량기 지침보다 큽니다. 탱크를 보충하셨습니까?';
 
   @override
-  String warningReadingOutdatedForYearlyResetCounter(String deviceTypeName, String lastYear, String roomNamePart) {
+  String warningReadingOutdatedForYearlyResetCounter(
+    String deviceTypeName,
+    String lastYear,
+    String roomNamePart,
+  ) {
     return '연간 초기화가 설정된 $deviceTypeName$roomNamePart의 $lastYear년 최종 계량기 지침이 없습니다. 총 연간 소비량을 정확히 계산하기 위해 필요합니다.';
   }
 
   @override
-  String warningReadingOutdatedFrequency(String deviceTypeName, String outdatedSinceText, String whenNotifyDateText) {
+  String warningReadingOutdatedFrequency(
+    String deviceTypeName,
+    String outdatedSinceText,
+    String whenNotifyDateText,
+  ) {
     return '$deviceTypeName의 최신 계량기 판독값이 $outdatedSinceText부터 최신이 아닙니다. $whenNotifyDateText';
   }
 
@@ -4182,7 +4465,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get warningReadingSeemsTooSmall => '새 값이 상당히 작습니다. 지침을 정확히 읽으셨나요?';
 
   @override
-  String get warningReadingSmallerThanOldValue2 => '새 값이 이전 계량기 지침보다 작습니다. 지침을 정확히 읽으셨나요?';
+  String get warningReadingSmallerThanOldValue2 =>
+      '새 값이 이전 계량기 지침보다 작습니다. 지침을 정확히 읽으셨나요?';
 
   @override
   String get warningYearlyReset => '연초 0 지침';
@@ -4201,8 +4485,10 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '귀하의 무선 수도 계량기들 $waterSupplier가 예상치 못한 소비를 감지했습니다. 원하시면 이러한 경우 알림을 받을 수 있습니다.',
-      one: '귀하의 무선 수도 계량기 $waterSupplier가 예상치 못한 소비를 감지했습니다. 원하시면 이러한 경우 알림을 받을 수 있습니다.',
+      other:
+          '귀하의 무선 수도 계량기들 $waterSupplier가 예상치 못한 소비를 감지했습니다. 원하시면 이러한 경우 알림을 받을 수 있습니다.',
+      one:
+          '귀하의 무선 수도 계량기 $waterSupplier가 예상치 못한 소비를 감지했습니다. 원하시면 이러한 경우 알림을 받을 수 있습니다.',
     );
     return '$_temp0';
   }
@@ -4219,46 +4505,58 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get waterSupplierAlreadySignedIn => '이미 로그인되어 있습니다.';
 
   @override
-  String get waterSupplierCreateAccountRequired => '계속하려면 EHW+ 계정을 만들거나 로그인하세요.';
+  String get waterSupplierCreateAccountRequired =>
+      '계속하려면 EHW+ 계정을 만들거나 로그인하세요.';
 
   @override
   String get waterSupplierHint => '현지 수도 공급업체(예: Stadtwerke Musterstadt)';
 
   @override
-  String get waterSupplierReauthenticationRequired => '기존 스마트 수도 계량기를 계속 사용하려면 다시 로그인하세요.';
+  String get waterSupplierReauthenticationRequired =>
+      '기존 스마트 수도 계량기를 계속 사용하려면 다시 로그인하세요.';
 
   @override
-  String get waterSupplierUnknown => '안타깝게도 아직 고객님의 물 공급업체를 알지 못합니다. 언제든지 문의해 주세요. 전기와 가스만 제공하는 공급업체는 여기에 표시되지 않습니다.';
+  String get waterSupplierUnknown =>
+      '안타깝게도 아직 고객님의 물 공급업체를 알지 못합니다. 언제든지 문의해 주세요. 전기와 가스만 제공하는 공급업체는 여기에 표시되지 않습니다.';
 
   @override
-  String get watersupplierAccessRequestApprovedPendingOnboarding => '귀하의 액세스 요청이 승인되었습니다. 지금 바로 설정을 완료하세요!';
+  String get watersupplierAccessRequestApprovedPendingOnboarding =>
+      '귀하의 액세스 요청이 승인되었습니다. 지금 바로 설정을 완료하세요!';
 
   @override
-  String get watersupplierAccessRequestDenied => '액세스 요청이 거부되었습니다. 이 미터를 삭제할 수 있습니다.';
+  String get watersupplierAccessRequestDenied =>
+      '액세스 요청이 거부되었습니다. 이 미터를 삭제할 수 있습니다.';
 
   @override
-  String get watersupplierAccessRequestPending => '액세스 요청이 아직 처리 중입니다. 잠시만 기다려주세요.';
+  String get watersupplierAccessRequestPending =>
+      '액세스 요청이 아직 처리 중입니다. 잠시만 기다려주세요.';
 
   @override
-  String get watersupplierAccessRequestPostponed => '귀하의 접근 요청은 현재 검토 중입니다. 잠시만 기다려 주십시오.';
+  String get watersupplierAccessRequestPostponed =>
+      '귀하의 접근 요청은 현재 검토 중입니다. 잠시만 기다려 주십시오.';
 
   @override
-  String get watersupplierAccessRequestQ1 => '수도 공급업체의 집수 구역에 있는 부동산의 소유주이며 무선 검침에 액세스하고 싶으신가요?';
+  String get watersupplierAccessRequestQ1 =>
+      '수도 공급업체의 집수 구역에 있는 부동산의 소유주이며 무선 검침에 액세스하고 싶으신가요?';
 
   @override
-  String get watersupplierAccessRequestQ2 => '이미 접근 권한을 요청하셨나요? 다음 단계로 EHW+ 사용자 계정을 생성해야 합니다.';
+  String get watersupplierAccessRequestQ2 =>
+      '이미 접근 권한을 요청하셨나요? 다음 단계로 EHW+ 사용자 계정을 생성해야 합니다.';
 
   @override
   String get watersupplierAccessRequestQ3 => '접근 권한을 요청하고 QR 코드를 이미 받으셨나요?';
 
   @override
-  String get watersupplierAccessRequestQ4 => '배관 파손이나 변기 물 흐름과 같은 상황에 대비하여 계량기 경고 알림을 받고 싶으신가요?';
+  String get watersupplierAccessRequestQ4 =>
+      '배관 파손이나 변기 물 흐름과 같은 상황에 대비하여 계량기 경고 알림을 받고 싶으신가요?';
 
   @override
-  String get watersupplierCompleteMeterIdServerErrorTryAgain => '죄송합니다. 서버 문제로 인해 처리되지 않았습니다. 나중에 다시 시도해 주세요!';
+  String get watersupplierCompleteMeterIdServerErrorTryAgain =>
+      '죄송합니다. 서버 문제로 인해 처리되지 않았습니다. 나중에 다시 시도해 주세요!';
 
   @override
-  String get watersupplierCompleteMeterIdTryAgain => '통과할 수 없습니다! 계량기 ID의 마지막 세 자리를 다시 입력하세요!';
+  String get watersupplierCompleteMeterIdTryAgain =>
+      '통과할 수 없습니다! 계량기 ID의 마지막 세 자리를 다시 입력하세요!';
 
   @override
   String get watersupplierMeterIdValidationStep => '계량기 ID를 확인하고 있습니다.';
@@ -4277,19 +4575,23 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get watersupplierRadioMeterDefaultName => '무선 냉수 계량기';
 
   @override
-  String get watersupplierScanQrCodeApprovalInProgress => '향후 무선 계량기 지침에 접근할 수 있도록 귀하의 계정을 승인 중입니다.';
+  String get watersupplierScanQrCodeApprovalInProgress =>
+      '향후 무선 계량기 지침에 접근할 수 있도록 귀하의 계정을 승인 중입니다.';
 
   @override
   String get watersupplierScanQrCodeCommand => '왼쪽 QR 코드(활성화 코드)를 스캔하세요!';
 
   @override
-  String get watersupplierScanQrCodeOffboardingSuccessful => '무선 수도 계량기 접근이 취소되었습니다.';
+  String get watersupplierScanQrCodeOffboardingSuccessful =>
+      '무선 수도 계량기 접근이 취소되었습니다.';
 
   @override
-  String get watersupplierScanQrCodeScanSuccessful => '좋습니다. 활성화 코드가 유효해 보입니다! 계량기 ID의 마지막 세 자리를 입력하세요!';
+  String get watersupplierScanQrCodeScanSuccessful =>
+      '좋습니다. 활성화 코드가 유효해 보입니다! 계량기 ID의 마지막 세 자리를 입력하세요!';
 
   @override
-  String get watersupplierScanQrCodeScanSuccessfulNoteAboutMeterIds => '참고: 원래의 계량기 ID는 8자 이상일 수 있습니다.';
+  String get watersupplierScanQrCodeScanSuccessfulNoteAboutMeterIds =>
+      '참고: 원래의 계량기 ID는 8자 이상일 수 있습니다.';
 
   @override
   String get watersupplierScanQrCodeTitle => '무선 계량기 활성화';
@@ -4299,19 +4601,24 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
       '축하합니다! \"냉수\" 유형의 무선 수도 계량기가 성공적으로 추가되었습니다. 다른 계량기 목록에서 확인할 수 있습니다.';
 
   @override
-  String get watersupplierScanQrCodeValidation => 'QR 코드를 감지했습니다. 유효성을 확인해 보겠습니다.';
+  String get watersupplierScanQrCodeValidation =>
+      'QR 코드를 감지했습니다. 유효성을 확인해 보겠습니다.';
 
   @override
-  String get watersupplierScanQrCodeValidationFailed => '죄송합니다. 코드가 올바르지 않습니다. 다시 시도하시겠습니까?';
+  String get watersupplierScanQrCodeValidationFailed =>
+      '죄송합니다. 코드가 올바르지 않습니다. 다시 시도하시겠습니까?';
 
   @override
-  String get watersupplierScanQrCodeValidationFailedOnboardingScanned => '무효화 코드 대신 활성화 코드를 스캔하셨습니다. 다시 시도하세요!';
+  String get watersupplierScanQrCodeValidationFailedOnboardingScanned =>
+      '무효화 코드 대신 활성화 코드를 스캔하셨습니다. 다시 시도하세요!';
 
   @override
-  String get watersupplierScanQrCodeValidationFailedRevokeScanned => '활성화 코드 대신 무효화 코드를 스캔하셨습니다. 다시 시도하세요!';
+  String get watersupplierScanQrCodeValidationFailedRevokeScanned =>
+      '활성화 코드 대신 무효화 코드를 스캔하셨습니다. 다시 시도하세요!';
 
   @override
-  String get watersupplierScanRevokeQrCodeCommand => '오른쪽 QR 코드(무효화 코드)를 스캔하세요!';
+  String get watersupplierScanRevokeQrCodeCommand =>
+      '오른쪽 QR 코드(무효화 코드)를 스캔하세요!';
 
   @override
   String get watersupplierUnlinkRadioMeterButtonDelete => '무선 계량기 삭제';
@@ -4320,14 +4627,16 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get watersupplierUnlinkRadioMeterButtonRevoke => '무효화 코드 스캔';
 
   @override
-  String get watersupplierUnlinkRadioMeterDescription1 => '활성화 코드를 무효화하지 않고 무선 계량기를 삭제하시겠습니까?';
+  String get watersupplierUnlinkRadioMeterDescription1 =>
+      '활성화 코드를 무효화하지 않고 무선 계량기를 삭제하시겠습니까?';
 
   @override
   String get watersupplierUnlinkRadioMeterDescription2 =>
       '무선 계량기 데이터 접근을 더 이상 원하지 않으시나요? 참고: 무효화 코드를 스캔하면 활성화 코드는 더 이상 유효하지 않습니다. 활성화 코드를 사용했던 모든 사용자 계정은 접근 권한을 잃습니다.';
 
   @override
-  String get watersupplierUnlinkRadioMeterFailure => '라디오 미터를 삭제할 수 없습니다. 나중에 다시 시도하세요.';
+  String get watersupplierUnlinkRadioMeterFailure =>
+      '라디오 미터를 삭제할 수 없습니다. 나중에 다시 시도하세요.';
 
   @override
   String get watersupplierUnlinkRadioMeterTitle => '무선 계량기 접근 종료';
@@ -4343,13 +4652,16 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get accessRequestFlowMeterId => 'WV 계량기 번호';
 
   @override
-  String get accessRequestFlowMeterIdHint => 'WV 계량기 번호는 라디오식 수도 계량기 덮개 안쪽이나 안내 편지, 또는 연간 명세서에서 확인하실 수 있습니다.';
+  String get accessRequestFlowMeterIdHint =>
+      'WV 계량기 번호는 라디오식 수도 계량기 덮개 안쪽이나 안내 편지, 또는 연간 명세서에서 확인하실 수 있습니다.';
 
   @override
-  String get accessRequestFlowMissingAccountData => '귀하의 계정에 이메일 주소가 등록되어 있지 않습니다.';
+  String get accessRequestFlowMissingAccountData =>
+      '귀하의 계정에 이메일 주소가 등록되어 있지 않습니다.';
 
   @override
-  String get accessRequestFlowMissingInput => 'WV 계량기 번호를 정확히 6자리로 입력하고 고객 번호도 함께 입력해 주십시오.';
+  String get accessRequestFlowMissingInput =>
+      'WV 계량기 번호를 정확히 6자리로 입력하고 고객 번호도 함께 입력해 주십시오.';
 
   @override
   String accessRequestFlowRequiredInput(String value) {
@@ -4362,7 +4674,11 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   }
 
   @override
-  String accessRequestFlowDigitRangeInput(String value, int minDigits, int maxDigits) {
+  String accessRequestFlowDigitRangeInput(
+    String value,
+    int minDigits,
+    int maxDigits,
+  ) {
     return '$value을 입력하실 때, $minDigits을 $maxDigits자리로 입력해 주십시오.';
   }
 
@@ -4372,13 +4688,16 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   }
 
   @override
-  String get accessRequestFlowRegularMeterIdHint => '수도 계량기에 표시된 계량기 번호를 입력하세요. 예: 8 AXI10 0796 2977.';
+  String get accessRequestFlowRegularMeterIdHint =>
+      '수도 계량기에 표시된 계량기 번호를 입력하세요. 예: 8 AXI10 0796 2977.';
 
   @override
-  String get accessRequestFlowRegularMeterIdMissingInput => '7자리 이상의 계량기 번호와 고객 번호를 입력해 주십시오.';
+  String get accessRequestFlowRegularMeterIdMissingInput =>
+      '7자리 이상의 계량기 번호와 고객 번호를 입력해 주십시오.';
 
   @override
-  String get accessRequestFlowRegularMeterIdWarning => '7자리 이상의 계량기 번호를 입력해 주십시오.';
+  String get accessRequestFlowRegularMeterIdWarning =>
+      '7자리 이상의 계량기 번호를 입력해 주십시오.';
 
   @override
   String get accessRequestFlowSuccess => '접근 요청이 생성되었습니다.';
@@ -4393,16 +4712,19 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
       '이 계량기들은 귀하의 계정에 대해 승인된 것입니다. 누락된 계량기는 이 개체에 다시 추가할 수 있습니다.';
 
   @override
-  String get accessRequestFlowAuthorizedMetersEmpty => '귀하의 계정에 대해 승인된 계량기가 발견되지 않았습니다.';
+  String get accessRequestFlowAuthorizedMetersEmpty =>
+      '귀하의 계정에 대해 승인된 계량기가 발견되지 않았습니다.';
 
   @override
-  String get accessRequestFlowAuthorizedMetersLoadFailed => '승인된 계량기를 불러올 수 없습니다.';
+  String get accessRequestFlowAuthorizedMetersLoadFailed =>
+      '승인된 계량기를 불러올 수 없습니다.';
 
   @override
   String get accessRequestFlowAuthorizedMetersRestore => '계량기 복구';
 
   @override
-  String get accessRequestFlowAuthorizedMetersRestoreFailed => '계량기를 복구할 수 없었습니다.';
+  String get accessRequestFlowAuthorizedMetersRestoreFailed =>
+      '계량기를 복구할 수 없었습니다.';
 
   @override
   String get accessRequestFlowAuthorizedMetersStatusAdded => '추가됨';
@@ -4440,7 +4762,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get youtubeConsent2 => '항상 Youtube 콘텐츠 표시';
 
   @override
-  String get youtubeConsent3 => '외부 콘텐츠 표시를 허용합니다. 이로 인해 개인 데이터가 제3자 플랫폼으로 전송될 수 있습니다. 자세한 내용은 당사의 개인정보 보호정책을 참조하세요.';
+  String get youtubeConsent3 =>
+      '외부 콘텐츠 표시를 허용합니다. 이로 인해 개인 데이터가 제3자 플랫폼으로 전송될 수 있습니다. 자세한 내용은 당사의 개인정보 보호정책을 참조하세요.';
 
   @override
   String get zipCode => '우편번호';
@@ -4522,7 +4845,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get ehwPlusSyncManagedSectionTitle => '동기화 상태';
 
   @override
-  String get ehwPlusSyncManagedSectionEmpty => '위의 개체를 선택하면 구름 상태, 이력 및 병합 내역을 확인할 수 있습니다.';
+  String get ehwPlusSyncManagedSectionEmpty =>
+      '위의 개체를 선택하면 구름 상태, 이력 및 병합 내역을 확인할 수 있습니다.';
 
   @override
   String get ehwPlusSyncCloudStatusLoading => 'EHW+ 클라우드 상태 불러오는 중…';
@@ -4561,7 +4885,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get ehwPlusSyncResolutionMixed => '혼합';
 
   @override
-  String get ehwPlusSyncConflictExplorerHint => '각 행에서 ‘이 기기’ 또는 ‘클라우드’를 탭하세요. 혼합된 업로드를 적용하세요.';
+  String get ehwPlusSyncConflictExplorerHint =>
+      '각 행에서 ‘이 기기’ 또는 ‘클라우드’를 탭하세요. 혼합된 업로드를 적용하세요.';
 
   @override
   String get ehwPlusSyncKeepVersionLabel => '이 버전을 유지하세요';
@@ -4620,7 +4945,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get syncProviderActive => 'Active Sync 제공자';
 
   @override
-  String get syncProviderNoneActive => '동기화 방법이 선택되지 않았습니다. 아래에서 사용 가능한 방법을 선택하세요.';
+  String get syncProviderNoneActive =>
+      '동기화 방법이 선택되지 않았습니다. 아래에서 사용 가능한 방법을 선택하세요.';
 
   @override
   String get syncTurnOff => '동기화 끄기';
@@ -4658,7 +4984,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get syncProviderSegmentEhwPlusShort => '클라우드';
 
   @override
-  String get syncProviderNoneSummary => '사용자의 데이터는 이 기기에만 저장되며, 다른 기기와 동기화되지 않습니다.';
+  String get syncProviderNoneSummary =>
+      '사용자의 데이터는 이 기기에만 저장되며, 다른 기기와 동기화되지 않습니다.';
 
   @override
   String get syncUseProvider => '동기화 용도로 사용';
@@ -4695,26 +5022,31 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get syncNeedsEhwPlusAccount => 'EHW+ Cloud를 사용하려면 EHW+ 계정으로 로그인하세요.';
 
   @override
-  String get syncNeedsGoogleAccount => 'Google Drive 동기화 기능을 사용하려면 Google로 로그인하세요. 연결하려면 아래의 Google Drive 링크를 열어주세요.';
+  String get syncNeedsGoogleAccount =>
+      'Google Drive 동기화 기능을 사용하려면 Google로 로그인하세요. 연결하려면 아래의 Google Drive 링크를 열어주세요.';
 
   @override
   String get syncErrorNetwork => '연결되지 않았습니다. 네트워크 상태를 확인한 후 다시 시도해 주세요.';
 
   @override
-  String get syncErrorSessionExpired => 'EHW+ 세션이 만료되었습니다. 다시 로그인한 후 다시 시도해 주세요.';
+  String get syncErrorSessionExpired =>
+      'EHW+ 세션이 만료되었습니다. 다시 로그인한 후 다시 시도해 주세요.';
 
   @override
   String get syncErrorAccessDenied =>
       '이 계정에서는 클라우드 동기화 기능을 사용할 수 없습니다. 다시 로그인하거나, EHW+ 요금제에 클라우드 동기화 기능이 포함되어 있는지 확인해 주세요.';
 
   @override
-  String get syncErrorPayloadTooLarge => '이 주택은 규모가 너무 커서 현재 동기화할 수 없습니다. 나중에 다시 시도하거나 고객 지원팀에 문의해 주세요.';
+  String get syncErrorPayloadTooLarge =>
+      '이 주택은 규모가 너무 커서 현재 동기화할 수 없습니다. 나중에 다시 시도하거나 고객 지원팀에 문의해 주세요.';
 
   @override
-  String get syncErrorServiceUnavailable => 'EHW+ 클라우드 서비스를 일시적으로 이용할 수 없습니다. 잠시 후 다시 시도해 주세요.';
+  String get syncErrorServiceUnavailable =>
+      'EHW+ 클라우드 서비스를 일시적으로 이용할 수 없습니다. 잠시 후 다시 시도해 주세요.';
 
   @override
-  String get syncErrorNotReady => '클라우드 동기화 기능이 아직 준비되지 않았습니다. 잠시 기다렸다가 다시 시도해 주세요.';
+  String get syncErrorNotReady =>
+      '클라우드 동기화 기능이 아직 준비되지 않았습니다. 잠시 기다렸다가 다시 시도해 주세요.';
 
   @override
   String get syncErrorUnknown => '동기화에 실패했습니다. 다시 시도해 주세요.';
@@ -4749,7 +5081,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get ehwPlusSyncAutoSyncLabel => '이 개체를 동기화';
 
   @override
-  String get ehwPlusSyncAutoSyncLimit => '최대 2개의 객체를 동기화할 수 있습니다. 먼저 하나를 비활성화하세요.';
+  String get ehwPlusSyncAutoSyncLimit =>
+      '최대 2개의 객체를 동기화할 수 있습니다. 먼저 하나를 비활성화하세요.';
 
   @override
   String get ehwPlusSyncSideLocal => '이 장치';
@@ -4779,7 +5112,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get ehwPlusSyncRemoveFromCloud => '클라우드에서 삭제';
 
   @override
-  String get ehwPlusSyncRemoveFromCloudConfirmTitle => 'EHW+ Cloud에서 이 개체를 삭제하시겠습니까?';
+  String get ehwPlusSyncRemoveFromCloudConfirmTitle =>
+      'EHW+ Cloud에서 이 개체를 삭제하시겠습니까?';
 
   @override
   String get ehwPlusSyncRemoveFromCloudConfirmBody =>
@@ -4855,7 +5189,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get ehwPlusSyncRestoreNoDiff => '이 스냅샷은 이 장치에 있는 내용과 일치합니다.';
 
   @override
-  String get ehwPlusSyncRestoreExplorerHint => '변경될 항목만 나열됩니다. 변경되지 않은 계량기, 방, 사진은 숨겨진 상태로 유지됩니다.';
+  String get ehwPlusSyncRestoreExplorerHint =>
+      '변경될 항목만 나열됩니다. 변경되지 않은 계량기, 방, 사진은 숨겨진 상태로 유지됩니다.';
 
   @override
   String get ehwPlusSyncRestoreOnlyLocal => '이 기기에서만';
@@ -4925,7 +5260,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get ehwPlusSyncRestoreFailed => '해당 기록 버전을 복원할 수 없습니다.';
 
   @override
-  String get ehwPlusSyncRestoreApiMissing => '복원 기능에는 최신 버전의 EHW+ 클라우드 API가 필요합니다(이력 세부 정보는 아직 배포되지 않았습니다).';
+  String get ehwPlusSyncRestoreApiMissing =>
+      '복원 기능에는 최신 버전의 EHW+ 클라우드 API가 필요합니다(이력 세부 정보는 아직 배포되지 않았습니다).';
 
   @override
   String get ehwPlusSyncRestoreBusy => '현재 동기화가 완료될 때까지 기다린 후 다시 시도해 주세요.';
@@ -4937,13 +5273,16 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get ehwPlusSyncPhotoUploadSucceeded => 'EHW+ 클라우드에 업로드된 계량기 사진.';
 
   @override
-  String get ehwPlusSyncPhotoUploadFailed => '계량기 사진을 업로드할 수 없습니다. 측정값은 이 기기에 저장되었습니다.';
+  String get ehwPlusSyncPhotoUploadFailed =>
+      '계량기 사진을 업로드할 수 없습니다. 측정값은 이 기기에 저장되었습니다.';
 
   @override
-  String get ehwPlusSyncPhotoUploadStorageFailed => '사진 저장 기능을 사용할 수 없습니다. 읽은 내용은 이 기기에 저장됩니다.';
+  String get ehwPlusSyncPhotoUploadStorageFailed =>
+      '사진 저장 기능을 사용할 수 없습니다. 읽은 내용은 이 기기에 저장됩니다.';
 
   @override
-  String get ehwPlusSyncPhotoUploadApiFailed => '사진이 EHW+ Cloud로 전송되지 않았습니다. 읽은 내용은 이 기기에 저장됩니다.';
+  String get ehwPlusSyncPhotoUploadApiFailed =>
+      '사진이 EHW+ Cloud로 전송되지 않았습니다. 읽은 내용은 이 기기에 저장됩니다.';
 
   @override
   String get ehwPlusSyncStatePhotosPending => '데이터 동기화 · 사진 업로드 중';
@@ -4988,22 +5327,28 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get stripeCheckoutPremiumTitle => 'EHW+ 프리미엄';
 
   @override
-  String get stripeCheckoutPremiumDescription => '모든 기기에서 완벽한 분석 정보와 동기화 기능을 이용하세요. 월간 또는 연간 요금제.';
+  String get stripeCheckoutPremiumDescription =>
+      '모든 기기에서 완벽한 분석 정보와 동기화 기능을 이용하세요. 월간 또는 연간 요금제.';
 
   @override
-  String get stripeCheckoutFeatureWeather => '날씨와 난방: 실외 온도와 에너지 소비량을 하나의 차트로 한눈에 확인하세요.';
+  String get stripeCheckoutFeatureWeather =>
+      '날씨와 난방: 실외 온도와 에너지 소비량을 하나의 차트로 한눈에 확인하세요.';
 
   @override
-  String get stripeCheckoutFeatureStatistics => '통계: 전년 대비 비교, 상세한 비용 개요, 기간 맞춤 설정, 엑셀로 내보내기.';
+  String get stripeCheckoutFeatureStatistics =>
+      '통계: 전년 대비 비교, 상세한 비용 개요, 기간 맞춤 설정, 엑셀로 내보내기.';
 
   @override
-  String get stripeCheckoutFeatureCloudSync => '클라우드 동기화: 휴대폰, 태블릿, 웹에서 두 개의 부동산 정보와 무제한의 계량기 정보를 확인할 수 있습니다.';
+  String get stripeCheckoutFeatureCloudSync =>
+      '클라우드 동기화: 휴대폰, 태블릿, 웹에서 두 개의 부동산 정보와 무제한의 계량기 정보를 확인할 수 있습니다.';
 
   @override
-  String get stripeCheckoutFeatureMultipleProperties => '여러 부동산: 아파트나 주택을 각각의 부동산 단위로 별도로 관리할 수 있습니다.';
+  String get stripeCheckoutFeatureMultipleProperties =>
+      '여러 부동산: 아파트나 주택을 각각의 부동산 단위로 별도로 관리할 수 있습니다.';
 
   @override
-  String get stripeCheckoutFeatureAdditionalMeters => '추가 계량기: 태양광 발전 시스템, 태양열 시스템 및 물 사용량을 측정하는 계량기.';
+  String get stripeCheckoutFeatureAdditionalMeters =>
+      '추가 계량기: 태양광 발전 시스템, 태양열 시스템 및 물 사용량을 측정하는 계량기.';
 
   @override
   String get stripeCheckoutPriceLoading => '가격 불러오는 중…';
@@ -5042,7 +5387,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get stripeCheckoutLifetimeTitle => '평생 구매';
 
   @override
-  String get stripeCheckoutLifetimeDescription => '구독 대신 다음 항목을 개별적으로 구매할 수도 있습니다.';
+  String get stripeCheckoutLifetimeDescription =>
+      '구독 대신 다음 항목을 개별적으로 구매할 수도 있습니다.';
 
   @override
   String get stripeCheckoutIncludedInSubscription => '구독에 포함된 항목';
@@ -5069,13 +5415,16 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get stripeCheckoutPayDirectly => 'EHW+를 통해 직접 결제하세요';
 
   @override
-  String get stripeCheckoutPayDirectlyDescription => 'EHW+ 고객 포털에서 안전하게 결제하고 구독을 관리하세요.';
+  String get stripeCheckoutPayDirectlyDescription =>
+      'EHW+ 고객 포털에서 안전하게 결제하고 구독을 관리하세요.';
 
   @override
-  String get stripeCheckoutGooglePlayDescription => 'Google 계정을 통해 구매 및 관리할 수 있습니다.';
+  String get stripeCheckoutGooglePlayDescription =>
+      'Google 계정을 통해 구매 및 관리할 수 있습니다.';
 
   @override
-  String get stripeCheckoutAppStoreDescription => 'Apple 계정을 통해 구매 및 관리할 수 있습니다.';
+  String get stripeCheckoutAppStoreDescription =>
+      'Apple 계정을 통해 구매 및 관리할 수 있습니다.';
 
   @override
   String get stripeCheckoutPayDirectlyButton => '직접 결제하기';
@@ -5135,7 +5484,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get ehwPlusSyncAiTrainingConsentLabel => 'AI 훈련을 위해 계량기 사진 사용을 허용합니다';
 
   @override
-  String get ehwPlusSyncAiTrainingConsentHint => '이 권한은 각 개체에 대해 언제든지 변경할 수 있습니다.';
+  String get ehwPlusSyncAiTrainingConsentHint =>
+      '이 권한은 각 개체에 대해 언제든지 변경할 수 있습니다.';
 
   @override
   String get wearSubscriptionRequired => 'EHW+ 구독이 필요합니다';
@@ -5147,16 +5497,19 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get wearStartTrial => '7일간 무료로 체험해 보세요';
 
   @override
-  String get wearTrialWaiting => '체험판 신청을 요청합니다. 휴대폰에서 EHW+를 실행한 후, 이 페이지를 새로 고침해 주세요.';
+  String get wearTrialWaiting =>
+      '체험판 신청을 요청합니다. 휴대폰에서 EHW+를 실행한 후, 이 페이지를 새로 고침해 주세요.';
 
   @override
   String get wearTrialExpired => '시청 재판이 종료되었습니다';
 
   @override
-  String get wearSubscribeOnPhone => '휴대폰에서 EHW+를 구독하여 계속해서 측정값을 기록하세요. 저장된 측정값은 언제든지 전송할 수 있습니다.';
+  String get wearSubscribeOnPhone =>
+      '휴대폰에서 EHW+를 구독하여 계속해서 측정값을 기록하세요. 저장된 측정값은 언제든지 전송할 수 있습니다.';
 
   @override
-  String get wearAccessSyncRequired => '휴대폰에서 EHW+ 앱을 실행하여 Watch 액세스 권한을 업데이트하세요. 두 앱 모두 최신 버전이어야 합니다.';
+  String get wearAccessSyncRequired =>
+      '휴대폰에서 EHW+ 앱을 실행하여 Watch 액세스 권한을 업데이트하세요. 두 앱 모두 최신 버전이어야 합니다.';
 
   @override
   String wearTrialUntil(String date) {
@@ -5330,7 +5683,8 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get wearConflict => '이 읽기 자료를 자동으로 가져올 수 없습니다. 휴대폰의 EHW+에서 확인해 주세요.';
 
   @override
-  String get wearUnavailable => '해당 부동산 또는 계량기를 확인할 수 없습니다. 휴대폰에서 EHW+를 확인해 주세요.';
+  String get wearUnavailable =>
+      '해당 부동산 또는 계량기를 확인할 수 없습니다. 휴대폰에서 EHW+를 확인해 주세요.';
 
   @override
   String get wearInvalid => '읽기 데이터를 가져올 수 없습니다. 수정해 주십시오.';
@@ -5347,10 +5701,12 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   String get wearPendingHint => '다시 연결한 후 휴대폰에서 EHW+를 실행하여 보류 중인 측정값을 가져오세요.';
 
   @override
-  String get wearStorageError => '데이터를 저장하거나 불러올 수 없습니다. 입력 내용이 확인되지 않았습니다. 다시 시도해 주세요.';
+  String get wearStorageError =>
+      '데이터를 저장하거나 불러올 수 없습니다. 입력 내용이 확인되지 않았습니다. 다시 시도해 주세요.';
 
   @override
-  String get wearSyncError => '전송할 수 없습니다. 저장된 측정값은 시계에 그대로 남아 있습니다. 다시 연결한 후 다시 시도해 주세요.';
+  String get wearSyncError =>
+      '전송할 수 없습니다. 저장된 측정값은 시계에 그대로 남아 있습니다. 다시 연결한 후 다시 시도해 주세요.';
 
   @override
   String get wearSkipped => '건뜜';
@@ -5423,13 +5779,15 @@ class EhwplusAppLocalizationsKo extends EhwplusAppLocalizations {
   }
 
   @override
-  String get wearReadingConfigurationChanged => '계량기 설정이 변경되었습니다. 휴대폰의 EHW+ 앱에서 이 측정값을 확인해 주세요.';
+  String get wearReadingConfigurationChanged =>
+      '계량기 설정이 변경되었습니다. 휴대폰의 EHW+ 앱에서 이 측정값을 확인해 주세요.';
 
   @override
   String get wearDiscardReading => '읽기 취소';
 
   @override
-  String get wearDiscardReadingConfirmation => '이 항목과 전송 대기 중인 데이터를 모두 삭제하시겠습니까? 휴대폰에 이미 저장된 측정값은 그대로 유지됩니다.';
+  String get wearDiscardReadingConfirmation =>
+      '이 항목과 전송 대기 중인 데이터를 모두 삭제하시겠습니까? 휴대폰에 이미 저장된 측정값은 그대로 유지됩니다.';
 
   @override
   String get wearDiscardUpdatePhone => '휴대폰에서 EHW+를 업데이트하여 저장된 측정값을 삭제하세요.';

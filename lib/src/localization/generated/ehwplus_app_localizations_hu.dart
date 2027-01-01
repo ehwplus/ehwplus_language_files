@@ -15,7 +15,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get accountBenefit1 => 'Megbízhatóbb vásárlási felismerés';
 
   @override
-  String get accountBenefit2 => 'Hozzáférés minden megvásárolt bővítményhez több eszközön is';
+  String get accountBenefit2 =>
+      'Hozzáférés minden megvásárolt bővítményhez több eszközön is';
 
   @override
   String get accountButtonSetup => 'EHW+ felhasználói fiók beállítása';
@@ -32,7 +33,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get accountFaqQ1 => 'Mi az EHW+ felhasználói fiók?';
 
   @override
-  String get accountFaqQ2 => 'EHW+ felhasználói fiók nélkül is hozzáférhetek a vásárlásaimhoz?';
+  String get accountFaqQ2 =>
+      'EHW+ felhasználói fiók nélkül is hozzáférhetek a vásárlásaimhoz?';
 
   @override
   String get accountFaqTitle => 'Gyakran ismételt kérdések:';
@@ -52,7 +54,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Kapcsolja össze a mérőórák leolvasását a tevékenységekkel, pl. mosás hidegvízmérőkkel és villanyórákkal.';
 
   @override
-  String get activitiesTimelineEmpty => 'Még nem rögzítettek semmilyen tevékenységet.';
+  String get activitiesTimelineEmpty =>
+      'Még nem rögzítettek semmilyen tevékenységet.';
 
   @override
   String get activitiesTimelineTab => 'Idővonal';
@@ -103,7 +106,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get activityWashTemperature => 'Hőmérséklet';
 
   @override
-  String get activityWithEnergyConsumption => 'Az energiafogyasztást csak a tevékenységhez mérik';
+  String get activityWithEnergyConsumption =>
+      'Az energiafogyasztást csak a tevékenységhez mérik';
 
   @override
   String get addActivity => 'Tevékenység hozzáadása';
@@ -143,7 +147,10 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get advancePaymentDueDayOptionEndOfMonth => 'Hónap vége';
 
   @override
-  String advancePaymentRecommendationMonthly(String recommendedAmount, String currentAmount) {
+  String advancePaymentRecommendationMonthly(
+    String recommendedAmount,
+    String currentAmount,
+  ) {
     return 'Ajánlott havi előlegfizetés: $recommendedAmount a $currentAmount helyett';
   }
 
@@ -158,20 +165,29 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String advancePaymentRecurringDueEndOfMonthWithAmount(String amount, String cadence) {
+  String advancePaymentRecurringDueEndOfMonthWithAmount(
+    String amount,
+    String cadence,
+  ) {
     return '$amount előlegét a hónap utolsó napján, $cadence kell befizetni.';
   }
 
   @override
-  String advancePaymentRecurringDueWithAmount(String amount, int day, String cadence) {
+  String advancePaymentRecurringDueWithAmount(
+    String amount,
+    int day,
+    String cadence,
+  ) {
     return '$amount előlegének fizetési határideje a hónap $day. napja, $cadence.';
   }
 
   @override
-  String get ammeterConsumptionByDevices => 'Villamosenergia-fogyasztás eszközök szerint';
+  String get ammeterConsumptionByDevices =>
+      'Villamosenergia-fogyasztás eszközök szerint';
 
   @override
-  String get ammeterConsumptionByRooms => 'Villamosenergia-fogyasztás helyiségenként';
+  String get ammeterConsumptionByRooms =>
+      'Villamosenergia-fogyasztás helyiségenként';
 
   @override
   String get appBarExpandedMode => 'Alkalmazás sáv háttérképpel';
@@ -217,7 +233,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get cancellationPeriod => 'Lemondási időszak';
 
   @override
-  String get changeCounterOrder => 'Ha szükséges, megváltoztathatja a sorrendet';
+  String get changeCounterOrder =>
+      'Ha szükséges, megváltoztathatja a sorrendet';
 
   @override
   String get chartDottedLinesNonSeasonal =>
@@ -236,7 +253,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Németországban átlagosan minden egyes ember naponta 127 liter ivóvizet használ a háztartásában. A kék vonal a hideg vizet (60%), a piros vonal a meleg vizet (40%) jelöli, extrapolálva az adott időszak napjainak és a személyek számának függvényében.';
 
   @override
-  String get chartHorizontalLines => 'A szaggatott vonalak célja, hogy visszajelzést adjon a saját fogyasztásáról.';
+  String get chartHorizontalLines =>
+      'A szaggatott vonalak célja, hogy visszajelzést adjon a saját fogyasztásáról.';
 
   @override
   String get chooseActivity => 'Válasszon tevékenységet';
@@ -266,10 +284,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'A visszajelzés automatikusan megtörténik, amikor Ön használja az előrejelző szolgáltatást, és beleegyezik az optimalizálásba.';
 
   @override
-  String get cometConsentScreenFeedbackTitle => 'A Goethe Egyetemnek szüksége van a visszajelzéseire:';
+  String get cometConsentScreenFeedbackTitle =>
+      'A Goethe Egyetemnek szüksége van a visszajelzéseire:';
 
   @override
-  String get cometConsentScreenHeader => 'Újdonság: jobb fogyasztási előrejelzések';
+  String get cometConsentScreenHeader =>
+      'Újdonság: jobb fogyasztási előrejelzések';
 
   @override
   String get cometConsentScreenHowItWorksTitle => 'Hogyan működik?';
@@ -279,20 +299,24 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Egy egyszerűsített helyi előrejelzés kerül kiszámításra az Ön készülékén.';
 
   @override
-  String get cometConsentScreenOfflineDescriptionTitle => 'Internetkapcsolat nélkül:';
+  String get cometConsentScreenOfflineDescriptionTitle =>
+      'Internetkapcsolat nélkül:';
 
   @override
   String get cometConsentScreenOnlineDescription =>
       'Az Ön fogyasztási adatait elküldjük a Goethe Egyetem Frankfurtba, ahol egyéni előrejelzés készül, és megjelenik az alkalmazásban.';
 
   @override
-  String get cometConsentScreenOnlineDescriptionTitle => 'Internetkapcsolattal:';
+  String get cometConsentScreenOnlineDescriptionTitle =>
+      'Internetkapcsolattal:';
 
   @override
-  String get cometConsentScreenToggleLabel => 'Előrejelző szolgáltatás használata';
+  String get cometConsentScreenToggleLabel =>
+      'Előrejelző szolgáltatás használata';
 
   @override
-  String get cometSettingsIsPredictionsApiEnabled => 'A Goethe Intézet COMET Forecast API-jának használata';
+  String get cometSettingsIsPredictionsApiEnabled =>
+      'A Goethe Intézet COMET Forecast API-jának használata';
 
   @override
   String get comment => 'Megjegyzés';
@@ -349,7 +373,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get commonLoginCanceled => 'A bejelentkezés nem sikerült.';
 
   @override
-  String get commonLoginBrowserError => 'A böngésző nem tudta végrehajtani a bejelentkezést.';
+  String get commonLoginBrowserError =>
+      'A böngésző nem tudta végrehajtani a bejelentkezést.';
 
   @override
   String get commonLoginWithBrowser => 'Próbáld meg másképp!';
@@ -391,7 +416,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get commonShare => 'Megosztás';
 
   @override
-  String get logShareFailed => 'A naplófájlokat nem sikerült megosztani. Kérjük, próbálja meg újra.';
+  String get logShareFailed =>
+      'A naplófájlokat nem sikerült megosztani. Kérjük, próbálja meg újra.';
 
   @override
   String get logShareMail => 'Elküldés e-mailben';
@@ -404,13 +430,30 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'A mellékletet tartalmazó e-mail nem érhető el, vagy nem sikerült megnyitni. A naplófájlokat más módon is megoszthatja.';
 
   @override
+  String get logDownload => 'Naplófájlok letöltése';
+
+  @override
+  String get logOpenMail => 'E-mail-tervezet megnyitása';
+
+  @override
+  String logWebMailHelp(String fileName, String recipient) {
+    return 'Töltse le a $fileName fájlt, majd nyissa meg a $recipient címzettnek szóló e-mail-tervezetet, és csatolja hozzá a fájlt.';
+  }
+
+  @override
+  String get logWebMailFailed => 'Az e-mail-tervezetet nem sikerült megnyitni.';
+
+  @override
   String get commonUpdateNow => 'Frissítés most';
 
   @override
   String get commonUserLogin => 'Felhasználói bejelentkezés';
 
   @override
-  String commonUserLoginDescriptionLoggedInNotSubmittedPurchases(int notSubmitted, int total) {
+  String commonUserLoginDescriptionLoggedInNotSubmittedPurchases(
+    int notSubmitted,
+    int total,
+  ) {
     return 'Az EHW+ fiókot használja. Az $total webhelyen vásárolt termékek közül $notSubmitted nem menthető az EHW+ szerverre. Reméljük, hogy a problémát hamarosan megoldjuk.';
   }
 
@@ -419,7 +462,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count a vásárlások az EHW+ fiókon keresztül szinkronizálva lettek.',
+      other:
+          '$count a vásárlások az EHW+ fiókon keresztül szinkronizálva lettek.',
       one: 'Egy vásárlás szinkronizálásra került az EHW+ fiókon keresztül.',
     );
     return '$_temp0';
@@ -430,9 +474,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Az EHW+ fiókot használja. Az $count webhelyen vásárolt termékek az EHW+ szerverre lettek mentve.',
-      one: 'Az EHW+ fiókot használja. Az $count vásárolt termék az EHW+ szerveren lett elmentve.',
-      zero: 'Ön az EHW+ fiókot használja. Ha a jövőben termékeket vásárol, azok szinkronizálódnak az összes eszközén.',
+      other:
+          'Az EHW+ fiókot használja. Az $count webhelyen vásárolt termékek az EHW+ szerverre lettek mentve.',
+      one:
+          'Az EHW+ fiókot használja. Az $count vásárolt termék az EHW+ szerveren lett elmentve.',
+      zero:
+          'Ön az EHW+ fiókot használja. Ha a jövőben termékeket vásárol, azok szinkronizálódnak az összes eszközén.',
     );
     return '$_temp0';
   }
@@ -467,7 +514,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'A TransnetBW által nyújtott StromGedacht szolgáltatás információt nyújt a hálózat stabilitásáról és ajánlásokat tesz arra vonatkozóan, hogy mikor érdemes előnyben részesíteni az áram felhasználását. Mivel az energiaátállás egyre nagyobb kihívást jelent az átviteli hálózat számára, a délnyugat-németországi háztartásokat is bevonják. Az Ön tartózkodási helyére vonatkozó információkhoz az irányítószámát, ha itt adja meg az alkalmazásban, továbbítja a TransnetBW StromGedacht API-nak. Más adat nem kerül továbbításra vagy összekapcsolásra.';
 
   @override
-  String get consent13StromGedachtTitle => 'Hálózati stabilitási értesítések a StromGedacht-tól';
+  String get consent13StromGedachtTitle =>
+      'Hálózati stabilitási értesítések a StromGedacht-tól';
 
   @override
   String get consent1Hello => 'Hello';
@@ -502,7 +550,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get consumption => 'Fogyasztás';
 
   @override
-  String get consumptionCacheDebugViewCacheCleared => 'Cache erfolgreich geleert';
+  String get consumptionCacheDebugViewCacheCleared =>
+      'Cache erfolgreich geleert';
 
   @override
   String get consumptionCacheDebugViewClear => 'Löschen';
@@ -524,27 +573,32 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get consumptionCacheDebugViewTitle => 'Verbrauchscache';
 
   @override
-  String get consumptionCacheManagementClearCacheAndSynchronizeButton => 'Clear & sync';
+  String get consumptionCacheManagementClearCacheAndSynchronizeButton =>
+      'Clear & sync';
 
   @override
-  String get consumptionCacheManagementClearCacheButton => 'Gyorsítótár törlése';
+  String get consumptionCacheManagementClearCacheButton =>
+      'Gyorsítótár törlése';
 
   @override
-  String get consumptionCacheManagementClearedSuccessfully => 'A gyorsítótár sikeresen törlődött';
+  String get consumptionCacheManagementClearedSuccessfully =>
+      'A gyorsítótár sikeresen törlődött';
 
   @override
   String get consumptionCacheManagementConfirmClearCacheAndSyncMessage =>
       'Minden gyorsítótárazott adat törlődik és újra letöltődik a szerverről. Ez eltarthat egy ideig.';
 
   @override
-  String get consumptionCacheManagementConfirmClearCacheAndSyncTitle => 'Cache törlése és szinkronizálás?';
+  String get consumptionCacheManagementConfirmClearCacheAndSyncTitle =>
+      'Cache törlése és szinkronizálás?';
 
   @override
   String get consumptionCacheManagementConfirmClearCacheMessage =>
       'Minden gyorsítótárazott fogyasztási adat véglegesen törlődik. Később szinkronizálhatja őket.';
 
   @override
-  String get consumptionCacheManagementConfirmClearCacheTitle => 'Törölje a gyorsítótárat?';
+  String get consumptionCacheManagementConfirmClearCacheTitle =>
+      'Törölje a gyorsítótárat?';
 
   @override
   String get consumptionCacheToggleButtonDescription =>
@@ -573,12 +627,18 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
 
   @override
   String consumptionPersonLabel(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'emberek', one: 'személy');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'emberek',
+      one: 'személy',
+    );
     return '$_temp0';
   }
 
   @override
-  String get consumptionWaterColdEqual => 'Hideg víz: körülbelül annyi, mint egy átlagos háztartásban.';
+  String get consumptionWaterColdEqual =>
+      'Hideg víz: körülbelül annyi, mint egy átlagos háztartásban.';
 
   @override
   String consumptionWaterColdLess(Object percentage) {
@@ -591,27 +651,49 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String consumptionWaterDailyMonthlyPerPerson(Object dailyLiters, Object monthlyCubicMeters, Object unitName) {
+  String consumptionWaterDailyMonthlyPerPerson(
+    Object dailyLiters,
+    Object monthlyCubicMeters,
+    Object unitName,
+  ) {
     return 'Ez fejenként körülbelül $dailyLiters liter naponta (≈ $monthlyCubicMeters $unitName havonta) felel meg.';
   }
 
   @override
-  String consumptionWaterDailyMonthlySingle(Object dailyLiters, Object monthlyCubicMeters, Object unitName) {
+  String consumptionWaterDailyMonthlySingle(
+    Object dailyLiters,
+    Object monthlyCubicMeters,
+    Object unitName,
+  ) {
     return 'Naponta körülbelül $dailyLiters liter folyadékot fogyaszt (≈ $monthlyCubicMeters $unitName havonta).';
   }
 
   @override
-  String consumptionWaterOverallEqual(Object householdSize, Object ofRange, Object personLabel) {
+  String consumptionWaterOverallEqual(
+    Object householdSize,
+    Object ofRange,
+    Object personLabel,
+  ) {
     return 'A vízfogyasztása $ofRange megegyezik egy átlagos háztartás vízfogyasztásával $householdSize $personLabel.';
   }
 
   @override
-  String consumptionWaterOverallLess(Object householdSize, Object ofRange, Object percentage, Object personLabel) {
+  String consumptionWaterOverallLess(
+    Object householdSize,
+    Object ofRange,
+    Object percentage,
+    Object personLabel,
+  ) {
     return 'A vízfogyasztása $ofRange $percentage alacsonyabb, mint egy átlagos háztartásé $householdSize $personLabel.';
   }
 
   @override
-  String consumptionWaterOverallMore(Object householdSize, Object ofRange, Object percentage, Object personLabel) {
+  String consumptionWaterOverallMore(
+    Object householdSize,
+    Object ofRange,
+    Object percentage,
+    Object personLabel,
+  ) {
     return 'A vízfogyasztása $ofRange $percentage magasabb, mint egy átlagos háztartásé $householdSize $personLabel.';
   }
 
@@ -621,7 +703,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String get consumptionWaterWarmEqual => 'Melegvíz: körülbelül annyi, mint egy átlagos háztartásban.';
+  String get consumptionWaterWarmEqual =>
+      'Melegvíz: körülbelül annyi, mint egy átlagos háztartásban.';
 
   @override
   String consumptionWaterWarmLess(Object percentage) {
@@ -639,20 +722,31 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String consumptionYearlyHouseholdElectricity(Object consumption, Object ofRange) {
+  String consumptionYearlyHouseholdElectricity(
+    Object consumption,
+    Object ofRange,
+  ) {
     return 'A háztartás villamosenergia-fogyasztása $ofRange, ami évente $consumption kWh-t tesz ki.';
   }
 
   @override
-  String get consumptionYearlyDetailedAboutSame => 'körülbelül ugyanannyi, mint';
+  String get consumptionYearlyDetailedAboutSame =>
+      'körülbelül ugyanannyi, mint';
 
   @override
-  String consumptionYearlyDetailedAverageHousehold(Object householdSize, Object personLabel) {
+  String consumptionYearlyDetailedAverageHousehold(
+    Object householdSize,
+    Object personLabel,
+  ) {
     return 'egy átlagos háztartás, amelynek tagjai $householdSize $personLabel';
   }
 
   @override
-  String consumptionYearlyDetailedComparisonEqual(Object householdSize, Object personLabel, Object verbSuffix) {
+  String consumptionYearlyDetailedComparisonEqual(
+    Object householdSize,
+    Object personLabel,
+    Object verbSuffix,
+  ) {
     return '$verbSuffix-t fogyaszt, ami körülbelül egy átlagos háztartás fogyasztásának felel meg ($householdSize $personLabel).';
   }
 
@@ -758,7 +852,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get contactTitle => 'Képviseli:';
 
   @override
-  String get continueAcceptPart1 => 'Az EHW+ alkalmazás használatával Ön elfogadja a következőket';
+  String get continueAcceptPart1 =>
+      'Az EHW+ alkalmazás használatával Ön elfogadja a következőket';
 
   @override
   String get continueAcceptPart2 =>
@@ -774,7 +869,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get contractCopyDialogOptionYes => 'Igen';
 
   @override
-  String get contractCopyDialogTitle => 'Szeretne másolatot készíteni erről a szerződésről?';
+  String get contractCopyDialogTitle =>
+      'Szeretne másolatot készíteni erről a szerződésről?';
 
   @override
   String get contractCopyDialogWhen => 'Mikor kezdődik az új szerződés?';
@@ -858,10 +954,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get contractPaymentRhythm => 'Frekvencia';
 
   @override
-  String get contractPaymentRefundInput => 'A visszatérítéshez adjon meg negatív összeget.';
+  String get contractPaymentRefundInput =>
+      'A visszatérítéshez adjon meg negatív összeget.';
 
   @override
-  String get contractPaymentSaveFailed => 'A fizetési módosításokat nem sikerült elmenteni.';
+  String get contractPaymentSaveFailed =>
+      'A fizetési módosításokat nem sikerült elmenteni.';
 
   @override
   String get contractPaymentTotal => 'Kifizetések összesen';
@@ -870,10 +968,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get contractPaymentWholePeriod => 'A szerződés teljes időtartama';
 
   @override
-  String get contractPaymentWholePeriodHint => 'Ezenkívül módosítja a már befizetett előlegeket is.';
+  String get contractPaymentWholePeriodHint =>
+      'Ezenkívül módosítja a már befizetett előlegeket is.';
 
   @override
-  String get contractPaymentsNeedStart => 'Adja meg a szerződés kezdő dátumát a kifizetések kezeléséhez.';
+  String get contractPaymentsNeedStart =>
+      'Adja meg a szerződés kezdő dátumát a kifizetések kezeléséhez.';
 
   @override
   String get contractPaymentsPaid => 'Teljesített kifizetések';
@@ -918,7 +1018,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get consumptionPoint => 'Fogyasztási pont';
 
   @override
-  String get consumptionPointDeleteConfirm => 'Törölni szeretné a fogyasztási pontot?';
+  String get consumptionPointDeleteConfirm =>
+      'Törölni szeretné a fogyasztási pontot?';
 
   @override
   String get consumptionPointIdentifier => 'Fogyasztási pont azonosítója';
@@ -1032,13 +1133,16 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get counterColdWater => 'Hidegvízmérő';
 
   @override
-  String get counterConsiderForTotalConsumptions => 'Tekintsük a teljes fogyasztást';
+  String get counterConsiderForTotalConsumptions =>
+      'Tekintsük a teljes fogyasztást';
 
   @override
-  String get counterConsiderForTotalElectricity => 'Tekintsük a teljes villamosenergia-fogyasztást';
+  String get counterConsiderForTotalElectricity =>
+      'Tekintsük a teljes villamosenergia-fogyasztást';
 
   @override
-  String get counterConsiderForTotalWater => 'Tekintsük a teljes vízfogyasztást';
+  String get counterConsiderForTotalWater =>
+      'Tekintsük a teljes vízfogyasztást';
 
   @override
   String get counterContractCurrentlyUsed => 'Jelenleg használt szerződés';
@@ -1060,7 +1164,10 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Az érték a használattal csökken (szintjelző stb.), vagy az érték a használattal nő (égőórák, olajmérő stb.), vagy az egyes leolvasási értékek függetlenek (fogyasztás/hozam)?';
 
   @override
-  String counterDirectionNone(String consumptionElectricity, String consumptionSolar) {
+  String counterDirectionNone(
+    String consumptionElectricity,
+    String consumptionSolar,
+  ) {
     return '$consumptionElectricity/$consumptionSolar';
   }
 
@@ -1138,13 +1245,15 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get counterLinkOutdatedCounters => 'Elavult számlálók linkjei';
 
   @override
-  String get counterLinkedOutdatedCounters => 'Összekapcsolt, elavult számlálók';
+  String get counterLinkedOutdatedCounters =>
+      'Összekapcsolt, elavult számlálók';
 
   @override
   String get counterSelectOutdatedCounters => 'Elavult számlálók kiválasztása';
 
   @override
-  String get counterMessageRoomOptional => 'A szobabeosztás segít a csoportosításban, de nem kötelező.';
+  String get counterMessageRoomOptional =>
+      'A szobabeosztás segít a csoportosításban, de nem kötelező.';
 
   @override
   String get counterMeterId => 'Mérőazonosító';
@@ -1213,7 +1322,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get counterProportionateConsumption => 'Arányos fogyasztás';
 
   @override
-  String get counterPvFeedInCounter => 'Megújuló energiák (napenergia és hő PV/napelemes rendszerekkel)';
+  String get counterPvFeedInCounter =>
+      'Megújuló energiák (napenergia és hő PV/napelemes rendszerekkel)';
 
   @override
   String get counterPvFeedInCounterExplanation =>
@@ -1223,10 +1333,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get counterQrCode => 'QR-kód/vonalkód';
 
   @override
-  String get counterQrCodeInvalid => 'Kérjük, olvassa be a QR-kódot vagy a vonalkódot!';
+  String get counterQrCodeInvalid =>
+      'Kérjük, olvassa be a QR-kódot vagy a vonalkódot!';
 
   @override
-  String get counterQrCodeNotFound => 'Ehhez a QR-kódhoz/vonalkódhoz nem találtunk megfelelő leolvasót!';
+  String get counterQrCodeNotFound =>
+      'Ehhez a QR-kódhoz/vonalkódhoz nem találtunk megfelelő leolvasót!';
 
   @override
   String get counterQrCodeNotStored => 'Nem mentettek el QR-kódot/vonalkódot';
@@ -1235,7 +1347,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get counterQrCodeScan => 'QR-kód/vonalkód beolvasása';
 
   @override
-  String get counterQrCodeScanHint => 'Olvassa be a mérőórához tartozó QR-kódot/vonalkódot!';
+  String get counterQrCodeScanHint =>
+      'Olvassa be a mérőórához tartozó QR-kódot/vonalkódot!';
 
   @override
   String get counterQrCodeScanTitle => 'QR-kód/vonalkód beolvasása';
@@ -1281,7 +1394,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get counterWarmWater => 'Melegvíz-mérő';
 
   @override
-  String get counterWarmWaterPlusColdWater => 'Az édesvíz- és szennyvízköltségek nélkül';
+  String get counterWarmWaterPlusColdWater =>
+      'Az édesvíz- és szennyvízköltségek nélkül';
 
   @override
   String get counterWater => 'Vízmérők';
@@ -1333,7 +1447,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get driveSyncNow => 'Szinkronizálás most';
 
   @override
-  String get driveSyncStatusComparing => 'Összehasonlítás a kiszolgálón lévő fájlokkal';
+  String get driveSyncStatusComparing =>
+      'Összehasonlítás a kiszolgálón lévő fájlokkal';
 
   @override
   String get driveSyncStatusFailed => 'Nem sikerült szinkronizálni';
@@ -1344,7 +1459,10 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String driveSyncStatusLocalHasLatestWithCloud(String cloudDate, String localDate) {
+  String driveSyncStatusLocalHasLatestWithCloud(
+    String cloudDate,
+    String localDate,
+  ) {
     return 'Az $localDate webhelyről erre az eszközre mentett fájl naprakészebb, mint a $cloudDate webhelyről a felhőbe mentett fájl.';
   }
 
@@ -1357,7 +1475,10 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String driveSyncStatusRemoteHasLatestWithLocal(String cloudDate, String localDate) {
+  String driveSyncStatusRemoteHasLatestWithLocal(
+    String cloudDate,
+    String localDate,
+  ) {
     return 'A $cloudDate felhőben található fájl naprakészebb, mint a $localDate helyi fájl.';
   }
 
@@ -1394,7 +1515,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get electricityAutarkyBalanceTitle => 'Villamosenergia-mérleg';
 
   @override
-  String get electricityAutarkyHouseholdConsumption => 'Háztartási felhasználás';
+  String get electricityAutarkyHouseholdConsumption =>
+      'Háztartási felhasználás';
 
   @override
   String get electricityAutarkyShareLabel => 'Önellátás';
@@ -1447,7 +1569,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String get enableCounterViewsMerging => 'Az azonos mérőszámmal rendelkező villamosenergia-mérők összesítése';
+  String get enableCounterViewsMerging =>
+      'Az azonos mérőszámmal rendelkező villamosenergia-mérők összesítése';
 
   @override
   String get enterComment => 'Adjon meg egy jegyzetet';
@@ -1476,7 +1599,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get existingPhoto => 'Csatolja a meglévő fényképet';
 
   @override
-  String get existingPhotoOfMeterReading => 'Szeretne csatolni egy meglévő fényképet a mérőórák leolvasásáról?';
+  String get existingPhotoOfMeterReading =>
+      'Szeretne csatolni egy meglévő fényképet a mérőórák leolvasásáról?';
 
   @override
   String get explanationManageMoreThanOneObject =>
@@ -1531,7 +1655,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get exportPdfStatistics => 'Statisztikák';
 
   @override
-  String get exportPdfStatisticsSubtitle => 'A fogyasztásról és a költségekről szóló rövid havi áttekintés.';
+  String get exportPdfStatisticsSubtitle =>
+      'A fogyasztásról és a költségekről szóló rövid havi áttekintés.';
 
   @override
   String get exportPdfStatisticsBillingNotice =>
@@ -1541,10 +1666,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get exportPdfOriginalData => 'Eredeti adatok';
 
   @override
-  String get exportPdfOriginalDataSubtitle => 'Rögzített mérőállások vagy fogyasztási adatok.';
+  String get exportPdfOriginalDataSubtitle =>
+      'Rögzített mérőállások vagy fogyasztási adatok.';
 
   @override
-  String get exportPdfStatisticsScope => 'Mely statisztikákat kell megjeleníteni?';
+  String get exportPdfStatisticsScope =>
+      'Mely statisztikákat kell megjeleníteni?';
 
   @override
   String get exportPdfTotalStatistics => 'Átfogó statisztikák';
@@ -1571,10 +1698,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get exportPdfAllTime => 'Összesen';
 
   @override
-  String get exportPdfSubmittedReadingsOnly => 'Kizárólag a szolgáltatónak benyújtott mérési eredmények';
+  String get exportPdfSubmittedReadingsOnly =>
+      'Kizárólag a szolgáltatónak benyújtott mérési eredmények';
 
   @override
-  String get exportPdfNoData => 'A kiválasztott időszakra vonatkozóan nincs rendelkezésre álló adat.';
+  String get exportPdfNoData =>
+      'A kiválasztott időszakra vonatkozóan nincs rendelkezésre álló adat.';
 
   @override
   String get exportPdfCreatedWith => 'EHW+ segítségével készült';
@@ -1633,10 +1762,14 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get exportTabHowToExportOptionShare => 'Megosztás más alkalmazásokkal';
 
   @override
-  String get exportTabSnackBarSaveResultMessageError => 'Hiba történt az adatok mentése közben';
+  String get exportTabSnackBarSaveResultMessageError =>
+      'Hiba történt az adatok mentése közben';
 
   @override
-  String exportTabSnackBarSaveResultMessageSuccess(Object fileName, Object folder) {
+  String exportTabSnackBarSaveResultMessageSuccess(
+    Object fileName,
+    Object folder,
+  ) {
     return 'Az adatok sikeresen lettek mentve a $fileName néven a $folder mappába.';
   }
 
@@ -1644,7 +1777,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get exportWhere => 'Milyen formátumban kell exportálni az objektumot?';
 
   @override
-  String get exportWhichValuesShouldBeExported => 'Mely értékeket kell exportálni?';
+  String get exportWhichValuesShouldBeExported =>
+      'Mely értékeket kell exportálni?';
 
   @override
   String get faqAboutDeveloperBody1 =>
@@ -1655,7 +1789,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'A németországi CO2-kibocsátás több mint 26%-át a magánháztartások okozzák. Ha mindenki csak egy kicsit is csökkenteni tudja a fogyasztását, máris sokat elértünk. Köszönjük szépen a hozzájárulását!';
 
   @override
-  String get faqAboutDeveloperBody3 => 'Szívesen fogadjuk az alkalmazás fejlesztésére vonatkozó javaslatokat.';
+  String get faqAboutDeveloperBody3 =>
+      'Szívesen fogadjuk az alkalmazás fejlesztésére vonatkozó javaslatokat.';
 
   @override
   String get faqAboutDeveloperBody4 =>
@@ -1679,7 +1814,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Jelentkezzen be EHW+ fiókjával, hogy megtekinthesse és szavazhasson a funkciójavaslatokra.';
 
   @override
-  String get featureVotingOnlyOnGerman => 'A funkciófelmérés nincs lefordítva más nyelvekre.';
+  String get featureVotingOnlyOnGerman =>
+      'A funkciófelmérés nincs lefordítva más nyelvekre.';
 
   @override
   String get featureVotingUnderConstruction =>
@@ -1719,10 +1855,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get goetheDataDonationApproveButton => 'Jóváhagyás';
 
   @override
-  String get goetheDataDonationAudienceGovernmentalInstitution => 'Kormányzati intézmény';
+  String get goetheDataDonationAudienceGovernmentalInstitution =>
+      'Kormányzati intézmény';
 
   @override
-  String get goetheDataDonationAudienceNonprofitOrganization => 'Nonprofit szervezet';
+  String get goetheDataDonationAudienceNonprofitOrganization =>
+      'Nonprofit szervezet';
 
   @override
   String get goetheDataDonationAudienceOther => 'Egyéb';
@@ -1731,10 +1869,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get goetheDataDonationAudiencePrivateCompany => 'Magánvállalkozás';
 
   @override
-  String get goetheDataDonationAudiencePrivateResearchInstitute => 'Magán kutatóintézet';
+  String get goetheDataDonationAudiencePrivateResearchInstitute =>
+      'Magán kutatóintézet';
 
   @override
-  String get goetheDataDonationAudienceQuestion => 'Ki nyújthat be adatigénylést?';
+  String get goetheDataDonationAudienceQuestion =>
+      'Ki nyújthat be adatigénylést?';
 
   @override
   String get goetheDataDonationAudienceResearchInstitute => 'Kutatóintézet';
@@ -1755,7 +1895,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get goetheDataDonationDatasetDescriptionLabel => 'Kért adatok';
 
   @override
-  String get goetheDataDonationDisabled => 'Az adatkérések jelenleg nem érhetők el.';
+  String get goetheDataDonationDisabled =>
+      'Az adatkérések jelenleg nem érhetők el.';
 
   @override
   String get goetheDataDonationExplanation =>
@@ -1781,7 +1922,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get goetheDataDonationPurposeMarketResearch => 'Piackutatás';
 
   @override
-  String get goetheDataDonationPurposePersonalizedMarketing => 'Személyre szabott marketing';
+  String get goetheDataDonationPurposePersonalizedMarketing =>
+      'Személyre szabott marketing';
 
   @override
   String get goetheDataDonationPurposeProductDevelopment => 'Termékfejlesztés';
@@ -1793,7 +1935,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get goetheDataDonationPurposeResearch => 'Kutatás';
 
   @override
-  String get goetheDataDonationReceiveQuestion => 'Szeretne adatigényléseket kapni?';
+  String get goetheDataDonationReceiveQuestion =>
+      'Szeretne adatigényléseket kapni?';
 
   @override
   String get goetheDataDonationReceiveToggle => 'Adatkérések fogadása';
@@ -1805,44 +1948,53 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get goetheDataDonationRequestFallbackTitle => 'Adatkérés';
 
   @override
-  String get goetheDataDonationRequestsApprovedEmpty => 'Nincs jóváhagyott adatigénylés.';
+  String get goetheDataDonationRequestsApprovedEmpty =>
+      'Nincs jóváhagyott adatigénylés.';
 
   @override
-  String get goetheDataDonationRequestsApprovedTitle => 'Jóváhagyott adatigénylések';
+  String get goetheDataDonationRequestsApprovedTitle =>
+      'Jóváhagyott adatigénylések';
 
   @override
-  String get goetheDataDonationRequestsEmpty => 'Jelenleg nincsenek adatigénylések.';
+  String get goetheDataDonationRequestsEmpty =>
+      'Jelenleg nincsenek adatigénylések.';
 
   @override
   String get goetheDataDonationRequestsEnableHint =>
       'A kérelmek megtekintéséhez és kezeléséhez először engedélyezze az adatkéréseket a beállításokban.';
 
   @override
-  String get goetheDataDonationRequestsLoadError => 'Az adatkéréseket nem sikerült betölteni.';
+  String get goetheDataDonationRequestsLoadError =>
+      'Az adatkéréseket nem sikerült betölteni.';
 
   @override
   String get goetheDataDonationRequestsOpenSettings => 'Beállítások megnyitása';
 
   @override
-  String get goetheDataDonationRequestsPendingEmpty => 'Nincs függőben lévő adatigénylés.';
+  String get goetheDataDonationRequestsPendingEmpty =>
+      'Nincs függőben lévő adatigénylés.';
 
   @override
   String get goetheDataDonationRequestsPendingTitle => 'Függő adatigénylések';
 
   @override
-  String get goetheDataDonationRequestsRejectedEmpty => 'Nincs elutasított adatigénylés.';
+  String get goetheDataDonationRequestsRejectedEmpty =>
+      'Nincs elutasított adatigénylés.';
 
   @override
-  String get goetheDataDonationRequestsRejectedTitle => 'Elutasított adatigénylések';
+  String get goetheDataDonationRequestsRejectedTitle =>
+      'Elutasított adatigénylések';
 
   @override
   String get goetheDataDonationRequestsTitle => 'Adatkérések';
 
   @override
-  String get goetheDataDonationResetDecisionButton => 'Függőben lévőnek jelölni';
+  String get goetheDataDonationResetDecisionButton =>
+      'Függőben lévőnek jelölni';
 
   @override
-  String get goetheDataDonationSettingsSubtitle => 'Goethe kutatási adatok iránti kérelmek kezelése';
+  String get goetheDataDonationSettingsSubtitle =>
+      'Goethe kutatási adatok iránti kérelmek kezelése';
 
   @override
   String get goetheDataDonationSettingsTitle => 'Adatkérések';
@@ -1856,12 +2008,17 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String goetheDataDonationUploadFailed(Object completed, Object total, Object failed) {
+  String goetheDataDonationUploadFailed(
+    Object completed,
+    Object total,
+    Object failed,
+  ) {
     return 'Feltöltés: $completed a $total adatlekérdezések közül, a $failed nem sikerült.';
   }
 
   @override
-  String get goetheDataDonationUploadPreparing => 'Adatkérések előkészítése feltöltéshez.';
+  String get goetheDataDonationUploadPreparing =>
+      'Adatkérések előkészítése feltöltéshez.';
 
   @override
   String goetheDataDonationUploadProgress(Object current, Object total) {
@@ -1903,10 +2060,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get homeAssistantHourlyValues => 'Óránkénti értékek';
 
   @override
-  String get homeAssistantAccessTokenLabel => 'Hosszú élettartamú hozzáférési token';
+  String get homeAssistantAccessTokenLabel =>
+      'Hosszú élettartamú hozzáférési token';
 
   @override
-  String get homeAssistantAccessTokenRequired => 'Kérjük, adjon meg egy hosszú élettartamú hozzáférési jelszót.';
+  String get homeAssistantAccessTokenRequired =>
+      'Kérjük, adjon meg egy hosszú élettartamú hozzáférési jelszót.';
 
   @override
   String get homeAssistantConfigureNow => 'Állítsa be most';
@@ -1922,7 +2081,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String get homeAssistantConnectionSuccessful => 'A kapcsolat az otthoni asszisztenshez sikeres volt.';
+  String get homeAssistantConnectionSuccessful =>
+      'A kapcsolat az otthoni asszisztenshez sikeres volt.';
 
   @override
   String get homeAssistantDefaultActivityLabel => 'Alapértelmezett tevékenység';
@@ -1932,14 +2092,16 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Válassza ki a Home Assistant fogyasztásérzékelőket, amelyeknek számlálókat kell létrehozniuk és frissíteniük az aktuális EHW+ objektumban.';
 
   @override
-  String get homeAssistantHistoricalConsumptionsTitle => 'Történelmi EHW+ fogyasztás';
+  String get homeAssistantHistoricalConsumptionsTitle =>
+      'Történelmi EHW+ fogyasztás';
 
   @override
   String get homeAssistantImportFromConfirmation =>
       'A mérő fogyasztási előzményeit aHome Assistant segítségével a kiválasztott kezdési időpont alapján állítjuk helyre. Az ezen időpontot megelőző értékeket töröljük.';
 
   @override
-  String get homeAssistantImportFrom => 'Használja a következő forrásból származó értékeket:';
+  String get homeAssistantImportFrom =>
+      'Használja a következő forrásból származó értékeket:';
 
   @override
   String get homeAssistantImportAllHistory => 'Az összes elérhető előzmény';
@@ -1948,7 +2110,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get homeAssistantLinkSensor => 'Link érzékelő';
 
   @override
-  String get homeAssistantLiveMeasurementApparentPower => 'Látszólagos teljesítmény';
+  String get homeAssistantLiveMeasurementApparentPower =>
+      'Látszólagos teljesítmény';
 
   @override
   String get homeAssistantLiveMeasurementCurrent => 'Jelenlegi';
@@ -1957,19 +2120,23 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get homeAssistantLiveMeasurementPower => 'Teljesítmény';
 
   @override
-  String get homeAssistantLiveMeasurementReactivePower => 'Reaktív teljesítmény';
+  String get homeAssistantLiveMeasurementReactivePower =>
+      'Reaktív teljesítmény';
 
   @override
   String get homeAssistantLiveMeasurementVoltage => 'Feszültség';
 
   @override
-  String get homeAssistantLiveMeasurementsConnecting => 'Csatlakozás az otthoni asszisztenshez...';
+  String get homeAssistantLiveMeasurementsConnecting =>
+      'Csatlakozás az otthoni asszisztenshez...';
 
   @override
-  String get homeAssistantLiveMeasurementsError => 'A Home Assistant élő adatokat nem lehetett betölteni.';
+  String get homeAssistantLiveMeasurementsError =>
+      'A Home Assistant élő adatokat nem lehetett betölteni.';
 
   @override
-  String get homeAssistantLiveMeasurementsNoData => 'Az érzékelőnél nem észleltek élő értékeket.';
+  String get homeAssistantLiveMeasurementsNoData =>
+      'Az érzékelőnél nem észleltek élő értékeket.';
 
   @override
   String get homeAssistantUnsupportedSensors => 'Nem támogatott érzékelők';
@@ -1983,10 +2150,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Nincs használható numerikus állapot (például nem elérhető vagy ismeretlen).';
 
   @override
-  String get homeAssistantUnsupportedUnit => 'Ez az egység nem támogatott a fogyasztási célú behozatalok esetében.';
+  String get homeAssistantUnsupportedUnit =>
+      'Ez az egység nem támogatott a fogyasztási célú behozatalok esetében.';
 
   @override
-  String get homeAssistantUnsupportedDeviceClass => 'Az érzékelő típusa nem rendelhető hozzá egy EHW+ mérőtípushoz.';
+  String get homeAssistantUnsupportedDeviceClass =>
+      'Az érzékelő típusa nem rendelhető hozzá egy EHW+ mérőtípushoz.';
 
   @override
   String get homeAssistantUnsupportedStateClass =>
@@ -1997,38 +2166,46 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Az élő vagy pillanatnyi értékeket nem lehet múltbeli fogyasztásként importálni.';
 
   @override
-  String get homeAssistantUnsupportedHistory => 'Az anamnézisben nem találtak megfelelő pozitív fogyasztást.';
+  String get homeAssistantUnsupportedHistory =>
+      'Az anamnézisben nem találtak megfelelő pozitív fogyasztást.';
 
   @override
   String get homeAssistantDiagnosticsDescription =>
       'A jelentés tartalmazhat érzékelőadatokat, neveket, eszközazonosítókat és előzményeket. Az adatok másolása vagy megosztása előtt áttekintheti az alábbiakat.';
 
   @override
-  String get homeAssistantDiagnosticsEnvironment => 'EHW+- és Home Assistant-verziók';
+  String get homeAssistantDiagnosticsEnvironment =>
+      'EHW+- és Home Assistant-verziók';
 
   @override
-  String get homeAssistantDiagnosticsDiscoveryState => 'Adja meg, mikor fedezték fel az érzékelőket';
+  String get homeAssistantDiagnosticsDiscoveryState =>
+      'Adja meg, mikor fedezték fel az érzékelőket';
 
   @override
-  String get homeAssistantDiagnosticsState => 'Jelenlegi állapot és az összes attribútum';
+  String get homeAssistantDiagnosticsState =>
+      'Jelenlegi állapot és az összes attribútum';
 
   @override
-  String get homeAssistantDiagnosticsEntity => 'Szervezeti és integrációs részletek';
+  String get homeAssistantDiagnosticsEntity =>
+      'Szervezeti és integrációs részletek';
 
   @override
   String get homeAssistantDiagnosticsDevice => 'Az eszköz adatai';
 
   @override
-  String get homeAssistantDiagnosticsHistory => 'Előzményekből vett minta (48 óra, legfeljebb 200 bejegyzés)';
+  String get homeAssistantDiagnosticsHistory =>
+      'Előzményekből vett minta (48 óra, legfeljebb 200 bejegyzés)';
 
   @override
-  String get homeAssistantDiagnosticsStatistics => 'Óránkénti statisztikák (7 nap)';
+  String get homeAssistantDiagnosticsStatistics =>
+      'Óránkénti statisztikák (7 nap)';
 
   @override
   String get homeAssistantDiagnosticsCopy => 'Érzékelői jelentés másolása';
 
   @override
-  String get homeAssistantDiagnosticsReload => 'Diagnosztikai adatok újratöltése';
+  String get homeAssistantDiagnosticsReload =>
+      'Diagnosztikai adatok újratöltése';
 
   @override
   String get homeAssistantDiagnosticsLoadFailed =>
@@ -2038,7 +2215,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get homeAssistantDiagnosticsNotAvailable => 'Nincs elérhető adat.';
 
   @override
-  String get homeAssistantDiagnosticsShareFailed => 'A jelentést nem lehetett megosztani. Ehelyett másolhatja.';
+  String get homeAssistantDiagnosticsShareFailed =>
+      'A jelentést nem lehetett megosztani. Ehelyett másolhatja.';
 
   @override
   String get homeAssistantRefreshSensors => 'Érzékelők frissítése';
@@ -2075,13 +2253,15 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String get homeAssistantSensorNotFound => 'Az utolsó keresés során nem található. A link továbbra is el van mentve.';
+  String get homeAssistantSensorNotFound =>
+      'Az utolsó keresés során nem található. A link továbbra is el van mentve.';
 
   @override
   String get homeAssistantNoAdditionalSensors => 'Nincs további érzékelő.';
 
   @override
-  String get homeAssistantSensorActionFailed => 'Az érzékelő kapcsolata nem módosítható. Kérjük, próbálja meg újra.';
+  String get homeAssistantSensorActionFailed =>
+      'Az érzékelő kapcsolata nem módosítható. Kérjük, próbálja meg újra.';
 
   @override
   String get homeAssistantSensorImportFailed =>
@@ -2100,14 +2280,16 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Ez úgy néz ki, mint egy helyi URL. A szinkronizálás csak akkor történik meg, ha a készülék a helyi hálózathoz van csatlakoztatva.';
 
   @override
-  String get homeAssistantNoDefaultActivity => 'Nincs alapértelmezett tevékenység';
+  String get homeAssistantNoDefaultActivity =>
+      'Nincs alapértelmezett tevékenység';
 
   @override
   String get homeAssistantNoPushCounters =>
       'Ezen az objektumon nincsenek olyan számlálók, amelyek a Home Assistantba küldhetők.';
 
   @override
-  String get homeAssistantNoSensors => 'Nem találtak megfelelő fogyasztásérzékelőket.';
+  String get homeAssistantNoSensors =>
+      'Nem találtak megfelelő fogyasztásérzékelőket.';
 
   @override
   String get homeAssistantNotConfiguredSubtitle =>
@@ -2134,7 +2316,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get homeAssistantSettingsTitle => 'Otthoni asszisztens';
 
   @override
-  String get homeAssistantSubscriptionRequired => 'A Home Assistant szinkronizálásához aktív előfizetés szükséges.';
+  String get homeAssistantSubscriptionRequired =>
+      'A Home Assistant szinkronizálásához aktív előfizetés szükséges.';
 
   @override
   String get homeAssistantTitle => 'Otthoni asszisztens';
@@ -2149,13 +2332,15 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get homeAssistantUnlink => 'Unlink';
 
   @override
-  String get homeAssistantUrlInvalid => 'Kérjük, adjon meg egy érvényes Home Assistant URL-címet.';
+  String get homeAssistantUrlInvalid =>
+      'Kérjük, adjon meg egy érvényes Home Assistant URL-címet.';
 
   @override
   String get homeAssistantUrlLabel => 'Főoldal asszisztens URL';
 
   @override
-  String get homeAssistantUrlRequired => 'Kérjük, adja meg az otthoni asszisztens URL-címét.';
+  String get homeAssistantUrlRequired =>
+      'Kérjük, adja meg az otthoni asszisztens URL-címét.';
 
   @override
   String get houseName => 'Ház neve';
@@ -2181,8 +2366,10 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       columns,
       locale: localeName,
-      other: 'Csak az első két oszlopot használták, a $columns oszlopokat figyelmen kívül hagyták.',
-      one: 'Csak az első két oszlopot használták fel. A harmadik oszlopot figyelmen kívül hagytuk.',
+      other:
+          'Csak az első két oszlopot használták, a $columns oszlopokat figyelmen kívül hagyták.',
+      one:
+          'Csak az első két oszlopot használták fel. A harmadik oszlopot figyelmen kívül hagytuk.',
     );
     return '$_temp0';
   }
@@ -2199,13 +2386,15 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String get importExplanation => 'Már elkészítette az ellenértékeket, és be akarja illeszteni őket?';
+  String get importExplanation =>
+      'Már elkészítette az ellenértékeket, és be akarja illeszteni őket?';
 
   @override
   String get importExport => 'Biztonsági mentés/visszaállítás';
 
   @override
-  String get importNewOrExistingCounter => 'Új vagy meglévő számlálóhoz hozzáadni?';
+  String get importNewOrExistingCounter =>
+      'Új vagy meglévő számlálóhoz hozzáadni?';
 
   @override
   String get importNotPossible => 'Importálás nem lehetséges';
@@ -2275,17 +2464,20 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get lineChartAppearanceSettings => 'Vonaldiagramok megjelenése';
 
   @override
-  String get lineChartAppearanceSettingsShowSpots => '(Kör alakú) foltok megjelenítése a diagramok vonalain';
+  String get lineChartAppearanceSettingsShowSpots =>
+      '(Kör alakú) foltok megjelenítése a diagramok vonalain';
 
   @override
   String get localBackupFolderAccessError =>
       'Nem sikerült menteni a biztonsági mentési mappába. Válasszon ki egy írható mappát, és adjon hozzáférési jogosultságot.';
 
   @override
-  String get localBackupFolderSelect => 'Válassza ki a biztonsági mentés mappáját';
+  String get localBackupFolderSelect =>
+      'Válassza ki a biztonsági mentés mappáját';
 
   @override
-  String get localBackupTitle => 'A helyi biztonsági másolatok automatikus mentése';
+  String get localBackupTitle =>
+      'A helyi biztonsági másolatok automatikus mentése';
 
   @override
   String localWriteSubtitle(Object folder) {
@@ -2296,10 +2488,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get localWriteTitle => 'Mentés a helyi letöltési mappába';
 
   @override
-  String get manageMoreThanOneObjectStep1 => 'Több objektum kezelése - 1. lépés';
+  String get manageMoreThanOneObjectStep1 =>
+      'Több objektum kezelése - 1. lépés';
 
   @override
-  String get manageMoreThanOneObjectStep2 => 'Több objektum kezelése - 2. lépés';
+  String get manageMoreThanOneObjectStep2 =>
+      'Több objektum kezelése - 2. lépés';
 
   @override
   String get marketLocationId => 'Piaci hely azonosítója';
@@ -2322,13 +2516,16 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get messageNoCounters => 'Ön még nem hozott létre számlálót.';
 
   @override
-  String get messageNoConsumptionPoints => 'Még nem hoztak létre fogyasztási pontokat.';
+  String get messageNoConsumptionPoints =>
+      'Még nem hoztak létre fogyasztási pontokat.';
 
   @override
-  String get messageNoRooms => 'Még nincsenek szobák. Szobák segítenek a csoportos mérők.';
+  String get messageNoRooms =>
+      'Még nincsenek szobák. Szobák segítenek a csoportos mérők.';
 
   @override
-  String get messageNotEnoughData => 'Nincs elég adat a diagram megjelenítéséhez';
+  String get messageNotEnoughData =>
+      'Nincs elég adat a diagram megjelenítéséhez';
 
   @override
   String get meterCardLastUpdatedLabel => 'Frissített';
@@ -2343,7 +2540,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get meterReadingsFilterAll => 'Mindent megmutatni';
 
   @override
-  String get meterReadingsFilterComments => 'Csak a megjegyzésekkel ellátott bejegyzések megjelenítése';
+  String get meterReadingsFilterComments =>
+      'Csak a megjegyzésekkel ellátott bejegyzések megjelenítése';
 
   @override
   String meterReadingsFilterSubmitted(String state) {
@@ -2351,10 +2549,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String get meterReplacementCreateNew => 'Későbbi azonos típusú mérő létrehozása';
+  String get meterReplacementCreateNew =>
+      'Későbbi azonos típusú mérő létrehozása';
 
   @override
-  String get meterReplacementDescription => 'Ez a mérő elavult, és már lecserélték egy új mérőre?';
+  String get meterReplacementDescription =>
+      'Ez a mérő elavult, és már lecserélték egy új mérőre?';
 
   @override
   String monthEnd(Object month) {
@@ -2377,7 +2577,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get newPhoto => 'Új fénykép készítése';
 
   @override
-  String get newPhotoOfMeterReading => 'Szeretne fényképet készíteni a mérőóráról?';
+  String get newPhotoOfMeterReading =>
+      'Szeretne fényképet készíteni a mérőóráról?';
 
   @override
   String get newReading => 'Adja meg az aktuális értéket';
@@ -2392,7 +2593,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get notificationsEmpty => 'Nincsenek értesítések';
 
   @override
-  String get notificationsSmartMeterAlertFallback => 'Új intelligens mérőóra riasztása van.';
+  String get notificationsSmartMeterAlertFallback =>
+      'Új intelligens mérőóra riasztása van.';
 
   @override
   String numCounters(int count) {
@@ -2420,7 +2622,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
 
   @override
   String numberOfDetails(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count részletek', one: '1 részlet');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count részletek',
+      one: '1 részlet',
+    );
     return '$_temp0';
   }
 
@@ -2638,13 +2845,16 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get powerfoxConnectButton => 'Csatlakozás a Powerfoxhoz';
 
   @override
-  String get powerfoxDeviceConnectFailed => 'A Powerfox eszköz csatlakoztatása nem sikerült.';
+  String get powerfoxDeviceConnectFailed =>
+      'A Powerfox eszköz csatlakoztatása nem sikerült.';
 
   @override
-  String get powerfoxSessionExpired => 'A Powerfox-munkamenete lejárt. Kérjük, jelentkezzen be újra.';
+  String get powerfoxSessionExpired =>
+      'A Powerfox-munkamenete lejárt. Kérjük, jelentkezzen be újra.';
 
   @override
-  String get powerfoxSubscriptionRequired => 'A Powerfox-integrációhoz érvényes „EHW+” előfizetés szükséges.';
+  String get powerfoxSubscriptionRequired =>
+      'A Powerfox-integrációhoz érvényes „EHW+” előfizetés szükséges.';
 
   @override
   String get powerfoxDeviceConnected => 'A Powerfox eszköz csatlakoztatva';
@@ -2653,7 +2863,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get powerfoxDeviceLabel => 'Powerfox készülék';
 
   @override
-  String get powerfoxLoginAndUnlink => 'Bejelentkezés és a kapcsolat megszüntetése';
+  String get powerfoxLoginAndUnlink =>
+      'Bejelentkezés és a kapcsolat megszüntetése';
 
   @override
   String get powerfoxDeviceMissing => 'Hiányzik a Powerfox eszköz.';
@@ -2671,13 +2882,16 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get powerfoxNoDevicesFound => 'Nem találtak Powerfox-eszközöket';
 
   @override
-  String get powerfoxNoFlowShopHint => 'Még nincs Flow-od? Látogass el a Powerfox boltba!';
+  String get powerfoxNoFlowShopHint =>
+      'Még nincs Flow-od? Látogass el a Powerfox boltba!';
 
   @override
-  String get powerfoxNoPoweroptiShopHint => 'Még nincs PowerOpti-d? Látogass el a Powerfox boltba!';
+  String get powerfoxNoPoweroptiShopHint =>
+      'Még nincs PowerOpti-d? Látogass el a Powerfox boltba!';
 
   @override
-  String get poweroptiUpdateNoticeTitle => 'Újdonság: Csatlakoztassa a PowerOpti-t az EHW+ weboldalhoz';
+  String get poweroptiUpdateNoticeTitle =>
+      'Újdonság: Csatlakoztassa a PowerOpti-t az EHW+ weboldalhoz';
 
   @override
   String get poweroptiUpdateNoticeMessage =>
@@ -2704,22 +2918,26 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get powerfoxSurveyAlmostDone => 'Már majdnem ott vagyunk';
 
   @override
-  String get powerfoxSurveyDigitalMeterQuestion => 'Van digitális villanyórája?';
+  String get powerfoxSurveyDigitalMeterQuestion =>
+      'Van digitális villanyórája?';
 
   @override
-  String get powerfoxSurveyDigitalMeterDescription => 'Egyszerűen érintse meg az otthonában felszerelt mérőórát.';
+  String get powerfoxSurveyDigitalMeterDescription =>
+      'Egyszerűen érintse meg az otthonában felszerelt mérőórát.';
 
   @override
   String get powerfoxSurveyDigitalOptionTitle => 'Igen, digitális';
 
   @override
-  String get powerfoxSurveyDigitalOptionDescription => 'Elektronikus kijelző számjegyekkel';
+  String get powerfoxSurveyDigitalOptionDescription =>
+      'Elektronikus kijelző számjegyekkel';
 
   @override
   String get powerfoxSurveyAnalogOptionTitle => 'Nem, analóg';
 
   @override
-  String get powerfoxSurveyAnalogOptionDescription => 'Forgó tárcsás mechanikus mérőműszer';
+  String get powerfoxSurveyAnalogOptionDescription =>
+      'Forgó tárcsás mechanikus mérőműszer';
 
   @override
   String get powerfoxSurveyDigitalMeterTip =>
@@ -2737,34 +2955,40 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get powerfoxSurveyAutomaticOptionTitle => 'Igen, automatikusan';
 
   @override
-  String get powerfoxSurveyAutomaticOptionDescription => 'Mutasd meg, hogyan működik!';
+  String get powerfoxSurveyAutomaticOptionDescription =>
+      'Mutasd meg, hogyan működik!';
 
   @override
   String get powerfoxSurveyManualOptionTitle => 'Nem, köszönöm';
 
   @override
-  String get powerfoxSurveyManualOptionDescription => 'Továbbra is kézzel fogom elolvasni őket';
+  String get powerfoxSurveyManualOptionDescription =>
+      'Továbbra is kézzel fogom elolvasni őket';
 
   @override
-  String get powerfoxSurveyBenefitNoMonthlyReading => 'Nincs többé havi fogyasztásleolvasás';
+  String get powerfoxSurveyBenefitNoMonthlyReading =>
+      'Nincs többé havi fogyasztásleolvasás';
 
   @override
   String get powerfoxSurveyBenefitNoTypos => 'A mérőállásokban nincs elírás';
 
   @override
-  String get powerfoxSurveyBenefitCurrentConsumption => 'A fogyasztási adatok mindig naprakészek az EHW+-ban';
+  String get powerfoxSurveyBenefitCurrentConsumption =>
+      'A fogyasztási adatok mindig naprakészek az EHW+-ban';
 
   @override
   String get powerfoxOfferDiscountBadge => '5 €\nKEDVEZMÉNY';
 
   @override
-  String get powerfoxOfferCompatibility => 'Illeszkedik a digitális mérőműszeréhez';
+  String get powerfoxOfferCompatibility =>
+      'Illeszkedik a digitális mérőműszeréhez';
 
   @override
   String get powerfoxOfferEyebrow => 'Kizárólag az EHW+-ügyfelek számára';
 
   @override
-  String get powerfoxOfferTitle => 'Soha többé nem kell leolvasnod a fogyasztásmérődet.';
+  String get powerfoxOfferTitle =>
+      'Soha többé nem kell leolvasnod a fogyasztásmérődet.';
 
   @override
   String get powerfoxOfferDescription =>
@@ -2777,7 +3001,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get powerfoxOfferStepWifi => '2. Csatlakozz a Wi-Fi-hez';
 
   @override
-  String get powerfoxOfferStepReadings => '3. A mérési eredmények beérkeznek az EHW+ rendszerbe';
+  String get powerfoxOfferStepReadings =>
+      '3. A mérési eredmények beérkeznek az EHW+ rendszerbe';
 
   @override
   String get powerfoxOfferCodeTitle => 'A 5 eurós kedvezményre jogosító kódod';
@@ -2815,19 +3040,23 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Törli az összes elutasított frissítési értesítést. Az alkalmazás újraindítása után ezek újra megjelenhetnek.';
 
   @override
-  String get updateNoticeDebugReset => 'A frissítési értesítések visszaállítása';
+  String get updateNoticeDebugReset =>
+      'A frissítési értesítések visszaállítása';
 
   @override
-  String get updateNoticeDebugResetDone => 'A frissítési értesítések visszaálltak az alapértelmezett állapotra.';
+  String get updateNoticeDebugResetDone =>
+      'A frissítési értesítések visszaálltak az alapértelmezett állapotra.';
 
   @override
-  String get powerfoxReadingsLoadFailed => 'A Powerfox mérési eredményei nem töltődtek be.';
+  String get powerfoxReadingsLoadFailed =>
+      'A Powerfox mérési eredményei nem töltődtek be.';
 
   @override
   String get powerfoxRefreshDevicesTooltip => 'A Powerfox-eszközök frissítése';
 
   @override
-  String get powerfoxRememberSession => 'Maradjon bejelentkezve ezen az eszközön';
+  String get powerfoxRememberSession =>
+      'Maradjon bejelentkezve ezen az eszközön';
 
   @override
   String powerfoxSessionDurationHint(int minutes) {
@@ -2838,7 +3067,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get powerfoxSignedOut => 'Kijelentkezett a Powerfoxból';
 
   @override
-  String get powerfoxLoginDidNotComplete => 'A Powerfox-ba való bejelentkezés nem sikerült. Kérjük, próbálja meg újra.';
+  String get powerfoxLoginDidNotComplete =>
+      'A Powerfox-ba való bejelentkezés nem sikerült. Kérjük, próbálja meg újra.';
 
   @override
   String get powerfoxUnlink => 'Kapcsolat megszüntetése';
@@ -2847,7 +3077,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get purchasesBuyNow => 'Vásároljon most';
 
   @override
-  String get purchasesDisabledOnIOS => 'Alkalmazáson belüli vásárlások letiltva';
+  String get purchasesDisabledOnIOS =>
+      'Alkalmazáson belüli vásárlások letiltva';
 
   @override
   String get purchasesDisabledOnIOSDescription =>
@@ -2866,7 +3097,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Adja meg a mérőórák leolvasását tetszőleges számú lakás/ház/objektum esetében (nem csak egy objektum esetében).';
 
   @override
-  String get purchasesExtensionMultipleObjectsTitlePart => 'Több objektum kezelése';
+  String get purchasesExtensionMultipleObjectsTitlePart =>
+      'Több objektum kezelése';
 
   @override
   String get purchasesExtensionStatisticsDescription =>
@@ -2880,7 +3112,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'További bővítéseket terveznek. Vegyen részt a funkciókra vonatkozó felmérésben, hogy elmondhassa véleményét.';
 
   @override
-  String get purchasesExtensionsSubtitle => 'Egyszeri vásárlás, állandó használat (nincs előfizetés)';
+  String get purchasesExtensionsSubtitle =>
+      'Egyszeri vásárlás, állandó használat (nincs előfizetés)';
 
   @override
   String get purchasesExtensionsTitle => 'Egyszeri kiterjesztések';
@@ -2928,7 +3161,10 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String purchasesSubscribePremiumMonthlyWithNewPrice(String price, String priceNew) {
+  String purchasesSubscribePremiumMonthlyWithNewPrice(
+    String price,
+    String priceNew,
+  ) {
     return 'Havi előfizetés, amely havonta lemondható, hűségáron: $price helyett $priceNew';
   }
 
@@ -2942,7 +3178,10 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String purchasesSubscribePremiumYearlyWithNewPrice(String price, String priceNew) {
+  String purchasesSubscribePremiumYearlyWithNewPrice(
+    String price,
+    String priceNew,
+  ) {
     return 'Évente felmondható előfizetés hűségáron: $price évente, ahelyett, hogy $priceNew';
   }
 
@@ -2965,7 +3204,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get purchasesCloudUploadFailed => 'A feltöltés nem sikerült';
 
   @override
-  String get purchasesCloudSignInHint => 'A vásárlások biztonsági mentése az összes eszközön';
+  String get purchasesCloudSignInHint =>
+      'A vásárlások biztonsági mentése az összes eszközön';
 
   @override
   String get purchasesOnDeviceShort => 'Az eszközön';
@@ -2980,7 +3220,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get purchasesUpgrade => 'Frissítés';
 
   @override
-  String get purchasesDebugCheckout => 'A hibakereséshez válassza a „Checkout” lehetőséget';
+  String get purchasesDebugCheckout =>
+      'A hibakereséshez válassza a „Checkout” lehetőséget';
 
   @override
   String get purchasesDebugCheckoutAutomatic => 'Automatikus';
@@ -3000,7 +3241,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get purchasesWhyBuyTitle => 'Miért kellene vásárolnom valamit?';
 
   @override
-  String get purchasesYourPurchases => 'A következő prémium csomagokhoz férhet hozzá:';
+  String get purchasesYourPurchases =>
+      'A következő prémium csomagokhoz férhet hozzá:';
 
   @override
   String get reading => 'Számláló olvasás';
@@ -3015,10 +3257,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get readingPrefill => 'Automatikusan kitöltődő mérőóra-leolvasás';
 
   @override
-  String get readingPrefillDescription => 'Előre feltöltött mérőórák leolvasása a korábbi bejegyzések alapján';
+  String get readingPrefillDescription =>
+      'Előre feltöltött mérőórák leolvasása a korábbi bejegyzések alapján';
 
   @override
-  String get readingPrefillDisableForAllCounters => 'Automatikus kitöltés kikapcsolása minden számláló esetében';
+  String get readingPrefillDisableForAllCounters =>
+      'Automatikus kitöltés kikapcsolása minden számláló esetében';
 
   @override
   String get readingPrefillDisabled => 'Automatikus kitöltés letiltva';
@@ -3027,7 +3271,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get readingPrefillDisabledToast => 'Automatikus kitöltés letiltva';
 
   @override
-  String get readingPrefillEnableForAllCounters => 'Automatikus kitöltés engedélyezése minden számlálóhoz';
+  String get readingPrefillEnableForAllCounters =>
+      'Automatikus kitöltés engedélyezése minden számlálóhoz';
 
   @override
   String readingReminder(int count) {
@@ -3084,16 +3329,19 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get reallyDeleteCounter => 'Biztos, hogy törölni akarja a számlálót?';
 
   @override
-  String get reallyDeleteCounterLink => 'Biztos, hogy törölni akarja a számlálók közötti kapcsolatot?';
+  String get reallyDeleteCounterLink =>
+      'Biztos, hogy törölni akarja a számlálók közötti kapcsolatot?';
 
   @override
   String get reallyDeleteDetail => 'Tényleg törölni ezt a részletet?';
 
   @override
-  String get reallyDeleteObject => 'Biztos, hogy törölni szeretné az objektumot?';
+  String get reallyDeleteObject =>
+      'Biztos, hogy törölni szeretné az objektumot?';
 
   @override
-  String get reallyDeletePhoto => 'Biztos, hogy törölni akarja a mérőóra-leolvasó fotót?';
+  String get reallyDeletePhoto =>
+      'Biztos, hogy törölni akarja a mérőóra-leolvasó fotót?';
 
   @override
   String get reallyDeleteValue => 'Tényleg törölni szeretné ezt az értéket?';
@@ -3108,7 +3356,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get reminderTime => 'Emlékeztető idő';
 
   @override
-  String get reminderWeekdayExplanation => 'Emlékeztető, hogy naponta legfeljebb egyszer kell leolvasni a mérőszámot.';
+  String get reminderWeekdayExplanation =>
+      'Emlékeztető, hogy naponta legfeljebb egyszer kell leolvasni a mérőszámot.';
 
   @override
   String get reminderWeekdayExplanationSeasonal =>
@@ -3130,7 +3379,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get residualGenerationEstimated => 'Becsült maradványtermelés';
 
   @override
-  String get restoreDeletedCounter => 'Szeretné visszaállítani ezt a törölt mérőórát?';
+  String get restoreDeletedCounter =>
+      'Szeretné visszaállítani ezt a törölt mérőórát?';
 
   @override
   String get room => 'Szoba';
@@ -3206,7 +3456,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String get selectedAtAppStart => 'Az alkalmazás indításakor a legfelső objektum van kiválasztva';
+  String get selectedAtAppStart =>
+      'Az alkalmazás indításakor a legfelső objektum van kiválasztva';
 
   @override
   String get settingColor => 'Színes';
@@ -3222,7 +3473,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get settingCounterTypeColor => 'Szín ehhez a számlálótípushoz';
 
   @override
-  String get settingCounterTypeColorAdvanced => 'Színválasztó szakértők számára';
+  String get settingCounterTypeColorAdvanced =>
+      'Színválasztó szakértők számára';
 
   @override
   String get settingCounterTypeColorDescription =>
@@ -3263,7 +3515,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get settingObjectTypeHouse => 'Ház';
 
   @override
-  String get settingShowCounterReadingsChart => 'Mutasd a mérőóra leolvasási diagramját';
+  String get settingShowCounterReadingsChart =>
+      'Mutasd a mérőóra leolvasási diagramját';
 
   @override
   String get settingShowHeatmap => 'Hőtérkép megjelenítése';
@@ -3302,6 +3555,14 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get settingYearlyResetOn => 'a  oldalon';
 
   @override
+  String get automaticVolumeConversion =>
+      'Automatikus váltás liter és köbméter között';
+
+  @override
+  String get automaticVolumeConversionObjectScope =>
+      'Ez az egész házra vonatkozik.';
+
+  @override
   String get settings => 'Beállítások';
 
   @override
@@ -3315,7 +3576,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Meg kell-e jeleníteni a StromGedachtól származó, az elektromos hálózatra vonatkozó tippeket?';
 
   @override
-  String get settingsShowTabNewsDetailed => 'Legyen látható a Hírek/Tippek fül?';
+  String get settingsShowTabNewsDetailed =>
+      'Legyen látható a Hírek/Tippek fül?';
 
   @override
   String get showAllYears => 'Minden év megjelenítése';
@@ -3340,13 +3602,16 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get smartMeterCountersTitle => 'Rádiós vízmérők';
 
   @override
-  String get smartMeterErrorNoData => 'Sajnos nincsenek olyan adatok, amelyeket az alkalmazás meg tudna jeleníteni.';
+  String get smartMeterErrorNoData =>
+      'Sajnos nincsenek olyan adatok, amelyeket az alkalmazás meg tudna jeleníteni.';
 
   @override
-  String get smartMeterMisconfiguredWidgetCardButton => 'Állítsa be az intelligens mérőórát';
+  String get smartMeterMisconfiguredWidgetCardButton =>
+      'Állítsa be az intelligens mérőórát';
 
   @override
-  String get smartMeterMisconfiguredWidgetCardTitle => 'Kérjük, állítsa be helyesen az intelligens fogyasztásmérőt.';
+  String get smartMeterMisconfiguredWidgetCardTitle =>
+      'Kérjük, állítsa be helyesen az intelligens fogyasztásmérőt.';
 
   @override
   String get smartMeterNotificationAuthenticationRequired =>
@@ -3365,19 +3630,23 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get smartMeterProviderUndefined => 'Nincs beállítva';
 
   @override
-  String get smartMeterReadingsSyncFailed => 'Az intelligens mérő szinkronizálása nem sikerült';
+  String get smartMeterReadingsSyncFailed =>
+      'Az intelligens mérő szinkronizálása nem sikerült';
 
   @override
   String get smartMeterServiceProvider => 'Szolgáltató';
 
   @override
-  String get smartMeterSettingsScreenSyncButton => 'Fogyasztási adatok szinkronizálása';
+  String get smartMeterSettingsScreenSyncButton =>
+      'Fogyasztási adatok szinkronizálása';
 
   @override
   String get smartMeterSettingsScreenSyncingDialogError => 'Hiba';
 
   @override
-  String smartMeterSettingsScreenSyncingDialogErrorMessage(Object errorMessage) {
+  String smartMeterSettingsScreenSyncingDialogErrorMessage(
+    Object errorMessage,
+  ) {
     return 'A szinkronizálás során a következő hiba történt: $errorMessage';
   }
 
@@ -3385,10 +3654,13 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get smartMeterSettingsScreenSyncingDialogErrorOkButton => 'Oké';
 
   @override
-  String get smartMeterSettingsScreenSyncingDialogHeader => 'Szinkronizálás folyamatban';
+  String get smartMeterSettingsScreenSyncingDialogHeader =>
+      'Szinkronizálás folyamatban';
 
   @override
-  String smartMeterSettingsScreenSyncingDialogProgress(Object progressInPercent) {
+  String smartMeterSettingsScreenSyncingDialogProgress(
+    Object progressInPercent,
+  ) {
     return 'Haladás: $progressInPercent %';
   }
 
@@ -3419,7 +3691,9 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String smartmeterInfocodeBannerTextInfocodeRohrbruchPoolVorhanden(Object smartmeterId) {
+  String smartmeterInfocodeBannerTextInfocodeRohrbruchPoolVorhanden(
+    Object smartmeterId,
+  ) {
     return 'A vízórád $smartmeterId szokatlanul magas vízfogyasztást észlelt, ami csőtörésre vagy úszómedence feltöltésére utalhat. Kérjük, ellenőrizd a háztartásod vízvezeték-rendszerét, hogy nincs-e nagyobb szivárgás vagy törés.';
   }
 
@@ -3467,7 +3741,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Hozzájárulok ahhoz, hogy az irányítószámomat (ha megadom) továbbítsák a TransnetBW-nek a StromGedacht értesítések lekérdezése céljából.';
 
   @override
-  String get subscribeToSmartMeterInfocodeEvents => 'Szeretnék értesítést kapni a váratlan fogyasztásról';
+  String get subscribeToSmartMeterInfocodeEvents =>
+      'Szeretnék értesítést kapni a váratlan fogyasztásról';
 
   @override
   String get supplementaryPayment => 'Kiegészítő kifizetés';
@@ -3482,7 +3757,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get supportGivePraise => 'Adj dicséretet';
 
   @override
-  String get supportGivePraiseLong => 'Tetszik az alkalmazás? Köszönjük! Terjessze az igét!';
+  String get supportGivePraiseLong =>
+      'Tetszik az alkalmazás? Köszönjük! Terjessze az igét!';
 
   @override
   String supportGivePraiseRating(String store) {
@@ -3497,7 +3773,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get supportMakeSuggestion => 'Javasoljon valamit';
 
   @override
-  String get supportMakeSuggestionLong => 'Az alkalmazás a felhasználók javaslataiból él. Van javaslata?';
+  String get supportMakeSuggestionLong =>
+      'Az alkalmazás a felhasználók javaslataiból él. Van javaslata?';
 
   @override
   String get supportQuestion => 'Kérdezzen';
@@ -3506,10 +3783,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get supportQuestionBox => 'Miben segíthetek?';
 
   @override
-  String get supportQuestionLong => 'Hogyan működik? Lehetséges ez egyáltalán? Íme a válaszok.';
+  String get supportQuestionLong =>
+      'Hogyan működik? Lehetséges ez egyáltalán? Íme a válaszok.';
 
   @override
-  String get supportQuestionNotFound => 'Nem kaptál választ a kérdésedre? Szívesen segítek.';
+  String get supportQuestionNotFound =>
+      'Nem kaptál választ a kérdésedre? Szívesen segítek.';
 
   @override
   String get supportRecommend =>
@@ -3519,7 +3798,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get supportReportBug => 'Hibajelentés e-mailben';
 
   @override
-  String get supportReportBugAffectedPages => 'Mely oldalakon jelentkezik a hiba? (ha van ilyen)';
+  String get supportReportBugAffectedPages =>
+      'Mely oldalakon jelentkezik a hiba? (ha van ilyen)';
 
   @override
   String get supportReportBugLong =>
@@ -3530,7 +3810,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Kérjük, csatoljon egy képernyőképet a levélben, lehetőleg a hiba megjelölésével.';
 
   @override
-  String get supportReportBugTextIs => 'Kérjük, röviden írja le a jelenlegi hibás viselkedést, azaz magát a hibát.';
+  String get supportReportBugTextIs =>
+      'Kérjük, röviden írja le a jelenlegi hibás viselkedést, azaz magát a hibát.';
 
   @override
   String get supportReportBugTextShould =>
@@ -3558,7 +3839,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Az adatok a módosítás után automatikusan feltöltődnek a Google Drive-ra. A felhőből származó újabb adatok csak akkor írják felül a helyi adatokat, ha rákattint az objektumra. A következő Google-fiókot használja:';
 
   @override
-  String get syncObjectIsLocked => 'Az objektumadatok frissítés alatt állnak, és ez idő alatt nem szerkeszthetők.';
+  String get syncObjectIsLocked =>
+      'Az objektumadatok frissítés alatt állnak, és ez idő alatt nem szerkeszthetők.';
 
   @override
   String get syncShareWithOthersNotInWeb =>
@@ -3572,13 +3854,16 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get syncShareWithOthersTitle => 'Megosztani másokkal?';
 
   @override
-  String get syncStatusFailedLong => 'Nem sikerült szinkronizálni, a szerkesztés saját felelősségre történik';
+  String get syncStatusFailedLong =>
+      'Nem sikerült szinkronizálni, a szerkesztés saját felelősségre történik';
 
   @override
-  String get syncStatusFailedLongNoAutoSync => 'Nem sikerült szinkronizálni, a szerkesztés saját felelősségre történik';
+  String get syncStatusFailedLongNoAutoSync =>
+      'Nem sikerült szinkronizálni, a szerkesztés saját felelősségre történik';
 
   @override
-  String get syncStatusSyncRemoteHasLatest => 'A felhőben lévő fájl naprakészebb, mint a helyi fájl';
+  String get syncStatusSyncRemoteHasLatest =>
+      'A felhőben lévő fájl naprakészebb, mint a helyi fájl';
 
   @override
   String get syncWithGoogleDriveDescription =>
@@ -3600,13 +3885,16 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get taxRate => 'Adókulcs';
 
   @override
-  String get teaserPurchaseRenewableEnergies => 'A megújuló energia számlálói prémiumot igényelnek.';
+  String get teaserPurchaseRenewableEnergies =>
+      'A megújuló energia számlálói prémiumot igényelnek.';
 
   @override
-  String get teaserPurchaseVirtualCounter => 'Virtuális számlálók hozzáadása a Prémiummal.';
+  String get teaserPurchaseVirtualCounter =>
+      'Virtuális számlálók hozzáadása a Prémiummal.';
 
   @override
-  String get teaserPurchaseWaterExtractionCounter => 'Oldja fel a vízkivételi számlálókat a Prémiummal.';
+  String get teaserPurchaseWaterExtractionCounter =>
+      'Oldja fel a vízkivételi számlálókat a Prémiummal.';
 
   @override
   String termsOfUsageBlock1(String contact) {
@@ -3614,7 +3902,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String get termsOfUsageBlock1Title => 'Az alkalmazás használatának általános feltételei';
+  String get termsOfUsageBlock1Title =>
+      'Az alkalmazás használatának általános feltételei';
 
   @override
   String get termsOfUsageBlock2 =>
@@ -3653,7 +3942,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get termsOfUsageBlock4Title => 'A felhasználó felelősségei';
 
   @override
-  String get termsOfUsageTitle => 'Az alkalmazás használatának általános feltételei';
+  String get termsOfUsageTitle =>
+      'Az alkalmazás használatának általános feltételei';
 
   @override
   String get termsOfUsageTitleShort => 'Használati feltételek';
@@ -3662,7 +3952,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get tibberAccessToken => 'Hozzáférési jelszó';
 
   @override
-  String get tibberActionSaveAuthorizationSettings => 'Engedélyezési beállítások mentése';
+  String get tibberActionSaveAuthorizationSettings =>
+      'Engedélyezési beállítások mentése';
 
   @override
   String get tibberBasicAuth => 'Alapvető engedélyezés';
@@ -3671,7 +3962,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get tibberBasicAuthEnterPassword => 'Kérjük, adja meg a jelszót';
 
   @override
-  String get tibberBasicAuthEnterUsername => 'Kérjük, adja meg a felhasználónevét';
+  String get tibberBasicAuthEnterUsername =>
+      'Kérjük, adja meg a felhasználónevét';
 
   @override
   String get tibberBasicAuthPassword => 'Jelszó';
@@ -3684,13 +3976,15 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Kövesse nyomon fogyasztását valós időben, és fedezze fel a rejtett energiafalókat.';
 
   @override
-  String get tibberConsentScreenBenefit1Title => 'A villamosenergia-fogyasztás megtekintése';
+  String get tibberConsentScreenBenefit1Title =>
+      'A villamosenergia-fogyasztás megtekintése';
 
   @override
   String get tibberConsentScreenConfigureLaterButton => 'Későbbi beállítások';
 
   @override
-  String get tibberConsentScreenConfigureNowButton => 'Állítsa be a Tibber Pulse-t most';
+  String get tibberConsentScreenConfigureNowButton =>
+      'Állítsa be a Tibber Pulse-t most';
 
   @override
   String get tibberConsentScreenDescription =>
@@ -3701,17 +3995,20 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'A március 1-jei óránkénti fogyasztásodat anonimizáljuk, és a Goethe-tanulmányhoz biztosítjuk.';
 
   @override
-  String get tibberConsentScreenGoetheStudyBenefit1Title => 'Szeretne részt venni a Goethe-tanulmányban?';
+  String get tibberConsentScreenGoetheStudyBenefit1Title =>
+      'Szeretne részt venni a Goethe-tanulmányban?';
 
   @override
   String get tibberConsentScreenGoetheStudyParticipationConsentToggle =>
       'Igen, részt kívánok venni a Goethe-tanulmányban';
 
   @override
-  String get tibberConsentScreenGoetheStudySectionHeader => 'Részvétel a kutatási projektben';
+  String get tibberConsentScreenGoetheStudySectionHeader =>
+      'Részvétel a kutatási projektben';
 
   @override
-  String get tibberConsentScreenHeader => 'Új funkció: Tibber Pulse fogyasztási adatai';
+  String get tibberConsentScreenHeader =>
+      'Új funkció: Tibber Pulse fogyasztási adatai';
 
   @override
   String get tibberConsentScreenStoreLink => 'Látogasson el a Tibber üzletbe';
@@ -3727,12 +4024,18 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String tibberConsumptionEntryViewTimeSpan24Hours(Object date, Object startTime) {
+  String tibberConsumptionEntryViewTimeSpan24Hours(
+    Object date,
+    Object startTime,
+  ) {
     return '24 óra az $startTime weboldalról: $date';
   }
 
   @override
-  String tibberConsumptionEntryViewTimeSpanDefault(Object endDate, Object startTime) {
+  String tibberConsumptionEntryViewTimeSpanDefault(
+    Object endDate,
+    Object startTime,
+  ) {
     return 'Feladó: $startTime címzett: $endDate';
   }
 
@@ -3747,7 +4050,10 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String tibberConsumptionEntryViewTimeSpanOneHour(Object date, Object startTime) {
+  String tibberConsumptionEntryViewTimeSpanOneHour(
+    Object date,
+    Object startTime,
+  ) {
     return '$startTime-tól egy órányira, $date';
   }
 
@@ -3765,14 +4071,16 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get tibberEnterAccessToken => 'Kérjük, adja meg a hozzáférési jelszót';
 
   @override
-  String get tibberErrorAccessTokenInvalid => 'Úgy tűnik, hogy a hozzáférési token érvénytelen.';
+  String get tibberErrorAccessTokenInvalid =>
+      'Úgy tűnik, hogy a hozzáférési token érvénytelen.';
 
   @override
   String get tibberErrorConnectivityShowCacheInstead =>
       'Nem sikerült lekérdezni a legutóbbi fogyasztási adatokat. Ehelyett a gyorsítótárazott értékeket mutatja.';
 
   @override
-  String get tibberErrorNoHomes => 'Ehhez a számlához nincsenek otthonok társítva';
+  String get tibberErrorNoHomes =>
+      'Ehhez a számlához nincsenek otthonok társítva';
 
   @override
   String get tibberErrorNoSubscription =>
@@ -3807,22 +4115,28 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get tibberLiveMeasurementCounterCardViewFooter => 'Élő mérés';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedConsumption => 'Teljes fogyasztás (éjfél óta)';
+  String get tibberLiveMeasurementWidgetAccumulatedConsumption =>
+      'Teljes fogyasztás (éjfél óta)';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedConsumptionLastHour => 'Fogyasztás (utolsó óra)';
+  String get tibberLiveMeasurementWidgetAccumulatedConsumptionLastHour =>
+      'Fogyasztás (utolsó óra)';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedCost => 'Felhalmozott költség';
+  String get tibberLiveMeasurementWidgetAccumulatedCost =>
+      'Felhalmozott költség';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedProduction => 'Teljes termelés (éjfél óta)';
+  String get tibberLiveMeasurementWidgetAccumulatedProduction =>
+      'Teljes termelés (éjfél óta)';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedProductionLastHour => 'Termelés (utolsó óra)';
+  String get tibberLiveMeasurementWidgetAccumulatedProductionLastHour =>
+      'Termelés (utolsó óra)';
 
   @override
-  String get tibberLiveMeasurementWidgetAccumulatedReward => 'Felhalmozott jutalom';
+  String get tibberLiveMeasurementWidgetAccumulatedReward =>
+      'Felhalmozott jutalom';
 
   @override
   String get tibberLiveMeasurementWidgetAveragePower => 'Átlagos teljesítmény';
@@ -3837,10 +4151,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get tibberLiveMeasurementWidgetCurrentL3 => 'Áram (L3)';
 
   @override
-  String get tibberLiveMeasurementWidgetLastMeterConsumption => 'Mérőállás (fogyasztás)';
+  String get tibberLiveMeasurementWidgetLastMeterConsumption =>
+      'Mérőállás (fogyasztás)';
 
   @override
-  String get tibberLiveMeasurementWidgetLastMeterProduction => 'Mérőórák leolvasása (termelés)';
+  String get tibberLiveMeasurementWidgetLastMeterProduction =>
+      'Mérőórák leolvasása (termelés)';
 
   @override
   String get tibberLiveMeasurementWidgetMaxPower => 'Maximális teljesítmény';
@@ -3875,29 +4191,36 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get tibberLiveMeasurementWidgetUnitW => 'W';
 
   @override
-  String get tibberLiveMeasurementWidgetVoltagePhase1 => 'Feszültség (1. fázis)';
+  String get tibberLiveMeasurementWidgetVoltagePhase1 =>
+      'Feszültség (1. fázis)';
 
   @override
-  String get tibberLiveMeasurementWidgetVoltagePhase2 => 'Feszültség (2. fázis)';
+  String get tibberLiveMeasurementWidgetVoltagePhase2 =>
+      'Feszültség (2. fázis)';
 
   @override
-  String get tibberLiveMeasurementWidgetVoltagePhase3 => 'Feszültség (3. fázis)';
+  String get tibberLiveMeasurementWidgetVoltagePhase3 =>
+      'Feszültség (3. fázis)';
 
   @override
-  String get tibberLiveMeasurementsWidgetConnecting => 'Csatlakozás a Tibber Pulse-hoz...';
+  String get tibberLiveMeasurementsWidgetConnecting =>
+      'Csatlakozás a Tibber Pulse-hoz...';
 
   @override
   String get tibberLiveMeasurementsWidgetError =>
       'Hiba történt a Tibber Pulse-hoz való csatlakozás közben. Kérjük, ellenőrizze a hozzáférési jelszót és az internetkapcsolatot.';
 
   @override
-  String get tibberLiveMeasurementsWidgetNotSupported => 'Az élő mérések nem támogatottak ebben az otthonban.';
+  String get tibberLiveMeasurementsWidgetNotSupported =>
+      'Az élő mérések nem támogatottak ebben az otthonban.';
 
   @override
-  String get tibberMessageAccessTokenUpdated => 'Sikeresen frissítette a hozzáférési tokent';
+  String get tibberMessageAccessTokenUpdated =>
+      'Sikeresen frissítette a hozzáférési tokent';
 
   @override
-  String get tibberStatusWidgetTibberSubscriptionStatus => 'Tibber előfizetés állapota';
+  String get tibberStatusWidgetTibberSubscriptionStatus =>
+      'Tibber előfizetés állapota';
 
   @override
   String get tibberStatusWidgetTitle => 'Cache kezelés';
@@ -3912,7 +4235,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get tibberSubscriptionStatusLoading => 'betöltés...';
 
   @override
-  String get tibberWhereIsMyAccessToken => 'Hol találom a \"hozzáférési jelszavamat\"?';
+  String get tibberWhereIsMyAccessToken =>
+      'Hol találom a \"hozzáférési jelszavamat\"?';
 
   @override
   String get timeBefore => 'A  előtt';
@@ -4056,7 +4380,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
 
   @override
   String unitCubicMetersLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'Köbméter (m³)', one: 'Köbméter (m³)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Köbméter (m³)',
+      one: 'Köbméter (m³)',
+    );
     return '$_temp0';
   }
 
@@ -4065,7 +4394,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
 
   @override
   String unitGJLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'Gigajoule (GJ)', one: 'Gigajoule (GJ)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Gigajoule (GJ)',
+      one: 'Gigajoule (GJ)',
+    );
     return '$_temp0';
   }
 
@@ -4080,7 +4414,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
 
   @override
   String unitHoursLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'Órák (h)', one: 'Óra');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Órák (h)',
+      one: 'Óra',
+    );
     return '$_temp0';
   }
 
@@ -4103,7 +4442,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
 
   @override
   String unitKgLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'Kilogramm (kg)', one: 'Kilogramm (kg)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Kilogramm (kg)',
+      one: 'Kilogramm (kg)',
+    );
     return '$_temp0';
   }
 
@@ -4115,7 +4459,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
 
   @override
   String unitLitersLong(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'Liter (ℓ)', one: 'Liter (ℓ)');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Liter (ℓ)',
+      one: 'Liter (ℓ)',
+    );
     return '$_temp0';
   }
 
@@ -4147,7 +4496,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
 
   @override
   String unitNoneFormatted(num count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: 'egységek', one: 'egység');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'egységek',
+      one: 'egység',
+    );
     return '$_temp0';
   }
 
@@ -4183,7 +4537,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get appUpdateRequiredTitle => 'Frissítés szükséges';
 
   @override
-  String get appUpdateRequiredMessage => 'Frissítse az EHW+-t, hogy továbbra is használhassa az alkalmazást.';
+  String get appUpdateRequiredMessage =>
+      'Frissítse az EHW+-t, hogy továbbra is használhassa az alkalmazást.';
 
   @override
   String get appUpdateRequiredOpenStore => 'Frissítsd most!';
@@ -4202,7 +4557,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get useDismissibleSettings => 'Törlés húzás mozdulattal';
 
   @override
-  String get useDismissibleSettingsDetailed => 'A számlálók, szerződések stb. törölhetők egy oldalsó mozdulattal.';
+  String get useDismissibleSettingsDetailed =>
+      'A számlálók, szerződések stb. törölhetők egy oldalsó mozdulattal.';
 
   @override
   String get usedForPaymentsRepayments => 'Alapár és bónusz';
@@ -4229,7 +4585,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get virtualCounterMasterCounter => 'Főmérő';
 
   @override
-  String get virtualCounterMasterCounterAttach => 'Válassza ki a fő mérőeszközt';
+  String get virtualCounterMasterCounterAttach =>
+      'Válassza ki a fő mérőeszközt';
 
   @override
   String get virtualCounterMasterCounterDescription =>
@@ -4278,7 +4635,10 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
 
   @override
   String warningReadingBiggerThanOldValue(String isOilCounter) {
-    String _temp0 = intl.Intl.selectLogic(isOilCounter, {'true': ' Feltöltötte a tankot?', 'other': ''});
+    String _temp0 = intl.Intl.selectLogic(isOilCounter, {
+      'true': ' Feltöltötte a tankot?',
+      'other': '',
+    });
     return 'Az új érték magasabb, mint az előző mérőállás.$_temp0';
   }
 
@@ -4287,20 +4647,30 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Az új érték magasabb, mint az előző mérőállás. Feltöltötte a tartályt?';
 
   @override
-  String warningReadingOutdatedForYearlyResetCounter(String deviceTypeName, String lastYear, String roomNamePart) {
+  String warningReadingOutdatedForYearlyResetCounter(
+    String deviceTypeName,
+    String lastYear,
+    String roomNamePart,
+  ) {
     return 'Hiányzik az év végi mérőállás ($lastYear) a $deviceTypeName $roomNamePart számláról. Ez szükséges az éves teljes fogyasztás helyes kiszámításához.';
   }
 
   @override
-  String warningReadingOutdatedFrequency(String deviceTypeName, String outdatedSinceText, String whenNotifyDateText) {
+  String warningReadingOutdatedFrequency(
+    String deviceTypeName,
+    String outdatedSinceText,
+    String whenNotifyDateText,
+  ) {
     return 'A $deviceTypeName legutóbbi mérőállása elavult $outdatedSinceText. $whenNotifyDateText';
   }
 
   @override
-  String get warningReadingSeemsTooBig => 'Az új érték meglehetősen magas. Helyesen végezték el a leolvasást?';
+  String get warningReadingSeemsTooBig =>
+      'Az új érték meglehetősen magas. Helyesen végezték el a leolvasást?';
 
   @override
-  String get warningReadingSeemsTooSmall => 'Az új érték meglehetősen alacsony. Helyesen olvasták le?';
+  String get warningReadingSeemsTooSmall =>
+      'Az új érték meglehetősen alacsony. Helyesen olvasták le?';
 
   @override
   String get warningReadingSmallerThanOldValue2 =>
@@ -4349,7 +4719,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Kérjük, hozzon létre egy EHW+ fiókot, vagy jelentkezzen be, hogy folytatni tudja.';
 
   @override
-  String get waterSupplierHint => 'Az Ön helyi vízszolgáltatója, pl. Stadtwerke Musterstadt';
+  String get waterSupplierHint =>
+      'Az Ön helyi vízszolgáltatója, pl. Stadtwerke Musterstadt';
 
   @override
   String get waterSupplierReauthenticationRequired =>
@@ -4364,7 +4735,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Hozzáférési kérelmét jóváhagytuk. Kérjük, végezze el most a beállítást!';
 
   @override
-  String get watersupplierAccessRequestDenied => 'Az Ön hozzáférési kérelmét elutasítottuk. Ezt a mérőt törölheti.';
+  String get watersupplierAccessRequestDenied =>
+      'Az Ön hozzáférési kérelmét elutasítottuk. Ezt a mérőt törölheti.';
 
   @override
   String get watersupplierAccessRequestPending =>
@@ -4383,7 +4755,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Kért már hozzáférést? Ezután létre kell hoznia egy EHW+ felhasználói fiókot.';
 
   @override
-  String get watersupplierAccessRequestQ3 => 'Már igényelt hozzáférést és megkapta a QR-kódot?';
+  String get watersupplierAccessRequestQ3 =>
+      'Már igényelt hozzáférést és megkapta a QR-kódot?';
 
   @override
   String get watersupplierAccessRequestQ4 =>
@@ -4398,10 +4771,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Nem mehetsz át! Kérjük, adja meg újra a mérőóra azonosítójának utolsó három számjegyét!';
 
   @override
-  String get watersupplierMeterIdValidationStep => 'Ellenőrizzük a mérőóra azonosítóját.';
+  String get watersupplierMeterIdValidationStep =>
+      'Ellenőrizzük a mérőóra azonosítóját.';
 
   @override
-  String get watersupplierNoAccess => 'Már nincs jogosultsága az adatok lekérdezésére.';
+  String get watersupplierNoAccess =>
+      'Már nincs jogosultsága az adatok lekérdezésére.';
 
   @override
   String get watersupplierNoAccessDetailedMessage =>
@@ -4418,10 +4793,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Most engedélyezzük a fiókját, hogy a jövőben hozzáférhessen a rádiós mérőórák leolvasásához.';
 
   @override
-  String get watersupplierScanQrCodeCommand => 'Szkennelje be a bal oldali QR-kódot (aktiváló kód)!';
+  String get watersupplierScanQrCodeCommand =>
+      'Szkennelje be a bal oldali QR-kódot (aktiváló kód)!';
 
   @override
-  String get watersupplierScanQrCodeOffboardingSuccessful => 'A rádiós vízmérőjéhez való hozzáférést törölték.';
+  String get watersupplierScanQrCodeOffboardingSuccessful =>
+      'A rádiós vízmérőjéhez való hozzáférést törölték.';
 
   @override
   String get watersupplierScanQrCodeScanSuccessful =>
@@ -4439,10 +4816,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Ez az! A \"Hideg víz\" típusú rádiós vízmérődet sikeresen hozzáadtuk. Megtalálható a többi vízmérő között.';
 
   @override
-  String get watersupplierScanQrCodeValidation => 'QR-kódot észleltünk, validáljuk.';
+  String get watersupplierScanQrCodeValidation =>
+      'QR-kódot észleltünk, validáljuk.';
 
   @override
-  String get watersupplierScanQrCodeValidationFailed => 'Sajnálom, a kód érvénytelen. Szeretné újra megpróbálni?';
+  String get watersupplierScanQrCodeValidationFailed =>
+      'Sajnálom, a kód érvénytelen. Szeretné újra megpróbálni?';
 
   @override
   String get watersupplierScanQrCodeValidationFailedOnboardingScanned =>
@@ -4453,13 +4832,15 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Az aktiváló kód helyett a visszavonási kódot olvasta be. Kérjük, próbálja meg újra!';
 
   @override
-  String get watersupplierScanRevokeQrCodeCommand => 'Szkennelje be a megfelelő QR-kódot (visszavonó kód)!';
+  String get watersupplierScanRevokeQrCodeCommand =>
+      'Szkennelje be a megfelelő QR-kódot (visszavonó kód)!';
 
   @override
   String get watersupplierUnlinkRadioMeterButtonDelete => 'Rádiómérő törlése';
 
   @override
-  String get watersupplierUnlinkRadioMeterButtonRevoke => 'Visszavonási kód beolvasása';
+  String get watersupplierUnlinkRadioMeterButtonRevoke =>
+      'Visszavonási kód beolvasása';
 
   @override
   String get watersupplierUnlinkRadioMeterDescription1 =>
@@ -4474,14 +4855,16 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'A rádiókészüléket nem lehetett törölni. Kérjük, próbálja meg később újra.';
 
   @override
-  String get watersupplierUnlinkRadioMeterTitle => 'Rádiómérő hozzáférésének megszüntetése';
+  String get watersupplierUnlinkRadioMeterTitle =>
+      'Rádiómérő hozzáférésének megszüntetése';
 
   @override
   String get watersupplierUnlinkRadioMeterAccessRequestDescription =>
       'Ha ezt a rádiómérőt törli, a rádiómérő leolvasási adataihoz való hozzáférési jogosultsága visszavonásra kerül. Később új hozzáférési kérelmet nyújthat be.';
 
   @override
-  String get accessRequestFlowFailure => 'A hozzáférési kérelem létrehozása nem sikerült.';
+  String get accessRequestFlowFailure =>
+      'A hozzáférési kérelem létrehozása nem sikerült.';
 
   @override
   String get accessRequestFlowMeterId => 'WV-mérő száma';
@@ -4491,7 +4874,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'A WV-mérőszámot a rádiós vízmérő fedelének belső oldalán, az üdvözlőlevélben vagy az éves elszámolásban találja meg.';
 
   @override
-  String get accessRequestFlowMissingAccountData => 'A fiókjából hiányzik az e-mail-cím.';
+  String get accessRequestFlowMissingAccountData =>
+      'A fiókjából hiányzik az e-mail-cím.';
 
   @override
   String get accessRequestFlowMissingInput =>
@@ -4508,7 +4892,11 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String accessRequestFlowDigitRangeInput(String value, int minDigits, int maxDigits) {
+  String accessRequestFlowDigitRangeInput(
+    String value,
+    int minDigits,
+    int maxDigits,
+  ) {
     return 'Kérjük, írja be a $value címet a $minDigits oldalra, $maxDigits számjegyben.';
   }
 
@@ -4526,7 +4914,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Kérjük, adja meg legalább 7 számjegyű mérőszámát és ügyfélszámát.';
 
   @override
-  String get accessRequestFlowRegularMeterIdWarning => 'Kérjük, adjon meg legalább 7 számjegyből álló mérőszámot.';
+  String get accessRequestFlowRegularMeterIdWarning =>
+      'Kérjük, adjon meg legalább 7 számjegyből álló mérőszámot.';
 
   @override
   String get accessRequestFlowSuccess => 'A hozzáférési kérelem létrehozva.';
@@ -4541,32 +4930,38 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Ezek a mérőórák az Ön fiókjához vannak jóváhagyva. A hiányzó mérőórákat újra hozzá lehet adni ehhez az objektumhoz.';
 
   @override
-  String get accessRequestFlowAuthorizedMetersEmpty => 'A fiókjához nem találtunk jóváhagyott mérőórákat.';
+  String get accessRequestFlowAuthorizedMetersEmpty =>
+      'A fiókjához nem találtunk jóváhagyott mérőórákat.';
 
   @override
-  String get accessRequestFlowAuthorizedMetersLoadFailed => 'A jóváhagyott mérőórák betöltése nem sikerült.';
+  String get accessRequestFlowAuthorizedMetersLoadFailed =>
+      'A jóváhagyott mérőórák betöltése nem sikerült.';
 
   @override
   String get accessRequestFlowAuthorizedMetersRestore => 'Mérő visszaállítása';
 
   @override
-  String get accessRequestFlowAuthorizedMetersRestoreFailed => 'A mérőórát nem sikerült helyreállítani.';
+  String get accessRequestFlowAuthorizedMetersRestoreFailed =>
+      'A mérőórát nem sikerült helyreállítani.';
 
   @override
   String get accessRequestFlowAuthorizedMetersStatusAdded => 'Hozzáadva';
 
   @override
-  String get accessRequestFlowAuthorizedMetersStatusMissing => 'Nem került hozzáadásra';
+  String get accessRequestFlowAuthorizedMetersStatusMissing =>
+      'Nem került hozzáadásra';
 
   @override
-  String get accessRequestFlowAuthorizedMetersStepButton => 'Mérőórák ellenőrzése';
+  String get accessRequestFlowAuthorizedMetersStepButton =>
+      'Mérőórák ellenőrzése';
 
   @override
   String get accessRequestFlowAuthorizedMetersStepDescription =>
       'Ellenőrizze, hogy fiókja mely mérőórákhoz fér hozzá, és adja hozzá a hiányzó mérőórákat ehhez az objektumhoz.';
 
   @override
-  String get accessRequestFlowAuthorizedMetersStepTitle => 'Mérőórák ellenőrzése';
+  String get accessRequestFlowAuthorizedMetersStepTitle =>
+      'Mérőórák ellenőrzése';
 
   @override
   String get accessRequestFlowAuthorizedMetersTitle => 'Méter';
@@ -4595,7 +4990,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get zipCode => 'irányítószám';
 
   @override
-  String get zipCodeValidationGeneral => 'Kérjük, adjon meg egy érvényes irányítószámot';
+  String get zipCodeValidationGeneral =>
+      'Kérjük, adjon meg egy érvényes irányítószámot';
 
   @override
   String zipCodeValidationLength(int digits) {
@@ -4603,7 +4999,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String get zipCodeValidationOnlyNumbers => 'Az érvényes irányítószám csak számokból áll';
+  String get zipCodeValidationOnlyNumbers =>
+      'Az érvényes irányítószám csak számokból áll';
 
   @override
   String get changelogEmpty => 'Nincs elérhető kiadási jegyzet.';
@@ -4615,7 +5012,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get changelogImprovements => 'Fejlesztések';
 
   @override
-  String get changelogLoadFailed => 'A kiadási megjegyzéseket nem sikerült betölteni.';
+  String get changelogLoadFailed =>
+      'A kiadási megjegyzéseket nem sikerült betölteni.';
 
   @override
   String get changelogNew => 'Új';
@@ -4636,16 +5034,19 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'EHW+ Az alkalmazás a felhő segítségével tartja szinkronban az objektumokat. Jelentkezz be, válassz ki legfeljebb 2 objektumot, és itt kezelheted az állapotukat és az egyesítéseket.';
 
   @override
-  String get ehwPlusSyncUseAsPrimary => 'A szinkronizáláshoz használja a „EHW+ Cloud” szolgáltatást';
+  String get ehwPlusSyncUseAsPrimary =>
+      'A szinkronizáláshoz használja a „EHW+ Cloud” szolgáltatást';
 
   @override
   String get ehwPlusSyncIsPrimary => 'EHW+ A Cloud az Ön szinkronizálója.';
 
   @override
-  String get ehwPlusSyncActivated => 'EHW+ A felhő mostantól a szinkronizálásod.';
+  String get ehwPlusSyncActivated =>
+      'EHW+ A felhő mostantól a szinkronizálásod.';
 
   @override
-  String get ehwPlusSyncActivateFailed => 'Nem sikerült engedélyezni az „EHW+” felhőalapú szinkronizálást.';
+  String get ehwPlusSyncActivateFailed =>
+      'Nem sikerült engedélyezni az „EHW+” felhőalapú szinkronizálást.';
 
   @override
   String get ehwPlusSyncHubIntro =>
@@ -4681,10 +5082,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get ehwPlusSyncCloudStatusMissing => 'Még nincs felhőalapú másolat.';
 
   @override
-  String get ehwPlusSyncCloudStatusUnavailable => 'Nem sikerült betölteni a EHW+ felhőállapotát.';
+  String get ehwPlusSyncCloudStatusUnavailable =>
+      'Nem sikerült betölteni a EHW+ felhőállapotát.';
 
   @override
-  String get ehwPlusSyncSyncingSelection => 'Az objektum szinkronizálása a EHW+ Cloud szolgáltatással…';
+  String get ehwPlusSyncSyncingSelection =>
+      'Az objektum szinkronizálása a EHW+ Cloud szolgáltatással…';
 
   @override
   String get ehwPlusSyncConflictsHeader => 'Konfliktusok';
@@ -4750,7 +5153,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String get ehwPlusSyncOutcomeDropLocal => 'Távolítsd el ezt az elemet, hogy megegyezzen a felhővel.';
+  String get ehwPlusSyncOutcomeDropLocal =>
+      'Távolítsd el ezt az elemet, hogy megegyezzen a felhővel.';
 
   @override
   String get ehwPlusSyncStatusCreated => 'Felhőalapúan létrehozva';
@@ -4759,13 +5163,15 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get ehwPlusSyncStatusFastForward => 'Feltöltve (gyors előretekerés)';
 
   @override
-  String get ehwPlusSyncStatusUpdateRequired => 'A szerveren frissebb adatok találhatók';
+  String get ehwPlusSyncStatusUpdateRequired =>
+      'A szerveren frissebb adatok találhatók';
 
   @override
   String get ehwPlusSyncStatusMerged => 'Összevonva a szerverrel';
 
   @override
-  String get ehwPlusSyncStatusConflict => 'Konfliktus — az alábbiak szerint oldja meg';
+  String get ehwPlusSyncStatusConflict =>
+      'Konfliktus — az alábbiak szerint oldja meg';
 
   @override
   String get syncProviderActive => 'Aktív szinkronizálási szolgáltató';
@@ -4853,10 +5259,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Jelentkezz be a Google-fiókoddal az „Google Drive Sync” használatához. A csatlakozáshoz nyisd meg az alábbi Google Drive oldalt.';
 
   @override
-  String get syncErrorNetwork => 'Nincs kapcsolat. Ellenőrizze a hálózatot, majd próbálja meg újra.';
+  String get syncErrorNetwork =>
+      'Nincs kapcsolat. Ellenőrizze a hálózatot, majd próbálja meg újra.';
 
   @override
-  String get syncErrorSessionExpired => 'Az „EHW+” munkamenete lejárt. Jelentkezzen be újra, majd próbálja meg újra.';
+  String get syncErrorSessionExpired =>
+      'Az „EHW+” munkamenete lejárt. Jelentkezzen be újra, majd próbálja meg újra.';
 
   @override
   String get syncErrorAccessDenied =>
@@ -4875,13 +5283,15 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'A felhőalapú szinkronizálás még nem áll rendelkezésre. Kérjük, várjon egy pillanatot, majd próbálja meg újra.';
 
   @override
-  String get syncErrorUnknown => 'A szinkronizálás sikertelen volt. Kérjük, próbálja meg újra.';
+  String get syncErrorUnknown =>
+      'A szinkronizálás sikertelen volt. Kérjük, próbálja meg újra.';
 
   @override
   String get syncTurnedOff => 'A felhőalapú szinkronizálás ki van kapcsolva.';
 
   @override
-  String get syncTurnOffFailed => 'Nem sikerült kikapcsolni a szinkronizálást. Kérjük, próbálja meg újra.';
+  String get syncTurnOffFailed =>
+      'Nem sikerült kikapcsolni a szinkronizálást. Kérjük, próbálja meg újra.';
 
   @override
   String get syncNoHomesYet => 'Még nincs szinkronizálandó otthon.';
@@ -4907,7 +5317,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get ehwPlusSyncAutoSyncLabel => 'Ezt az objektumot szinkronizálja';
 
   @override
-  String get ehwPlusSyncAutoSyncLimit => 'Legfeljebb 2 objektumot szinkronizálhat. Először kapcsoljon ki egyet.';
+  String get ehwPlusSyncAutoSyncLimit =>
+      'Legfeljebb 2 objektumot szinkronizálhat. Először kapcsoljon ki egyet.';
 
   @override
   String get ehwPlusSyncSideLocal => 'Ez a készülék';
@@ -4922,7 +5333,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get ehwPlusSyncStateOutOfSync => 'Nincs szinkronban';
 
   @override
-  String get ehwPlusSyncStateChecking => 'A szinkronizálás állapotának ellenőrzése…';
+  String get ehwPlusSyncStateChecking =>
+      'A szinkronizálás állapotának ellenőrzése…';
 
   @override
   String get ehwPlusSyncStateMissingCloud => 'Még nem a felhőben';
@@ -4931,7 +5343,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get ehwPlusSyncDiffPanelTitle => 'Ez az eszköz kontra a felhő';
 
   @override
-  String get ehwPlusSyncDiffPanelEmpty => 'Az utolsó szinkronizálás során nem merült fel mezőütközés.';
+  String get ehwPlusSyncDiffPanelEmpty =>
+      'Az utolsó szinkronizálás során nem merült fel mezőütközés.';
 
   @override
   String get ehwPlusSyncRemoveFromCloud => 'Törlés a felhőből';
@@ -4945,7 +5358,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'A EHW+ szervereken található másolat törlésre kerül. Az eszközön található adatok megmaradnak. Később újra kiválaszthatja az objektumot, hogy új másolatot töltsön fel.';
 
   @override
-  String get ehwPlusSyncRemovedFromCloud => 'Ezt az objektumot eltávolítottuk a EHW+ Cloud szolgáltatásból.';
+  String get ehwPlusSyncRemovedFromCloud =>
+      'Ezt az objektumot eltávolítottuk a EHW+ Cloud szolgáltatásból.';
 
   @override
   String get ehwPlusSyncPhotosSectionTitle => 'Szinkronizált képek';
@@ -4968,7 +5382,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get ehwPlusSyncPhotosLoading => 'Képek betöltése…';
 
   @override
-  String get ehwPlusSyncPhotosUnavailable => 'A felhőképek jelenleg nem érhetők el.';
+  String get ehwPlusSyncPhotosUnavailable =>
+      'A felhőképek jelenleg nem érhetők el.';
 
   @override
   String get ehwPlusSyncPhotosUnassigned => 'Egyéb fotók';
@@ -4991,7 +5406,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get ehwPlusSyncHistoryLoading => 'Előzmények betöltése…';
 
   @override
-  String get ehwPlusSyncHistoryUnavailable => 'A szinkronizálási előzmények jelenleg nem érhetők el.';
+  String get ehwPlusSyncHistoryUnavailable =>
+      'A szinkronizálási előzmények jelenleg nem érhetők el.';
 
   @override
   String get ehwPlusSyncRestoreTitle => 'Visszaállítani ezt a verziót?';
@@ -5011,7 +5427,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String get ehwPlusSyncRestoreNoDiff => 'Ez a pillanatfelvétel megegyezik az eszközön található adatokkal.';
+  String get ehwPlusSyncRestoreNoDiff =>
+      'Ez a pillanatfelvétel megegyezik az eszközön található adatokkal.';
 
   @override
   String get ehwPlusSyncRestoreExplorerHint =>
@@ -5021,7 +5438,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get ehwPlusSyncRestoreOnlyLocal => 'Kizárólag ezen az eszközön';
 
   @override
-  String get ehwPlusSyncRestoreOnlySnapshot => 'Csak ebben a pillanatfelvételben';
+  String get ehwPlusSyncRestoreOnlySnapshot =>
+      'Csak ebben a pillanatfelvételben';
 
   @override
   String get ehwPlusSyncRestoreWillUpdate => 'Kicserélésre kerül';
@@ -5082,7 +5500,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get ehwPlusSyncRestoreConfirm => 'Visszaállítás és szinkronizálás';
 
   @override
-  String get ehwPlusSyncRestoreFailed => 'Nem sikerült visszaállítani azt a verziót.';
+  String get ehwPlusSyncRestoreFailed =>
+      'Nem sikerült visszaállítani azt a verziót.';
 
   @override
   String get ehwPlusSyncRestoreApiMissing =>
@@ -5093,10 +5512,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Várja meg, amíg a jelenlegi szinkronizálás befejeződik, majd próbálja meg újra.';
 
   @override
-  String get ehwPlusSyncPhotoUploadStarted => 'A mérőadatok feltöltése elindult a háttérben.';
+  String get ehwPlusSyncPhotoUploadStarted =>
+      'A mérőadatok feltöltése elindult a háttérben.';
 
   @override
-  String get ehwPlusSyncPhotoUploadSucceeded => 'A EHW+ felhőbe feltöltött mérőórás fotók.';
+  String get ehwPlusSyncPhotoUploadSucceeded =>
+      'A EHW+ felhőbe feltöltött mérőórás fotók.';
 
   @override
   String get ehwPlusSyncPhotoUploadFailed =>
@@ -5111,10 +5532,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'A fotók nem tudtak felkerülni az EHW+ felhőbe. Az olvasási előrehaladásod ezen az eszközön van elmentve.';
 
   @override
-  String get ehwPlusSyncStatePhotosPending => 'Adatok szinkronizálva · fotók feltöltése';
+  String get ehwPlusSyncStatePhotosPending =>
+      'Adatok szinkronizálva · fotók feltöltése';
 
   @override
-  String get ehwPlusSyncStatePhotosFailed => 'Az adatok mentve · a fotók nem szinkronizálódtak';
+  String get ehwPlusSyncStatePhotosFailed =>
+      'Az adatok mentve · a fotók nem szinkronizálódtak';
 
   @override
   String ehwPlusSyncRestoreListSummary(int localCount, int cloudCount) {
@@ -5140,7 +5563,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get ehwPlusSyncDiffFieldLastUpdated => 'Utolsó frissítés';
 
   @override
-  String get stripeCheckoutComingSoonTitle => 'Hamarosan elérhető lesz az online vásárlás';
+  String get stripeCheckoutComingSoonTitle =>
+      'Hamarosan elérhető lesz az online vásárlás';
 
   @override
   String get stripeCheckoutComingSoonDescription =>
@@ -5217,7 +5641,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Az alábbi termékek előfizetés helyett külön-külön is megvásárolhatók.';
 
   @override
-  String get stripeCheckoutIncludedInSubscription => 'Az előfizetés tartalmazza';
+  String get stripeCheckoutIncludedInSubscription =>
+      'Az előfizetés tartalmazza';
 
   @override
   String get stripeCheckoutBuyNow => 'Vásároljon most';
@@ -5235,7 +5660,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get stripeCheckoutPurchaseMethodTitle => 'Hogyan szeretne fizetni?';
 
   @override
-  String get stripeCheckoutPurchaseMethodDescription => 'Válassza ki az Önnek legmegfelelőbb vásárlási módot.';
+  String get stripeCheckoutPurchaseMethodDescription =>
+      'Válassza ki az Önnek legmegfelelőbb vásárlási módot.';
 
   @override
   String get stripeCheckoutPayDirectly => 'Fizessen közvetlenül a EHW+ oldalon';
@@ -5245,10 +5671,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Fizessen biztonságosan, és kezelje előfizetését az EHW+ ügyfélportálon.';
 
   @override
-  String get stripeCheckoutGooglePlayDescription => 'Vásárlás és kezelés a Google-fiókodon keresztül.';
+  String get stripeCheckoutGooglePlayDescription =>
+      'Vásárlás és kezelés a Google-fiókodon keresztül.';
 
   @override
-  String get stripeCheckoutAppStoreDescription => 'Vásárlás és kezelés az Apple-fiókodon keresztül.';
+  String get stripeCheckoutAppStoreDescription =>
+      'Vásárlás és kezelés az Apple-fiókodon keresztül.';
 
   @override
   String get stripeCheckoutPayDirectlyButton => 'Közvetlenül fizessen';
@@ -5257,10 +5685,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get stripeCheckoutContinueInStore => 'Folytatás az üzletben';
 
   @override
-  String get stripeCheckoutFailed => 'A fizetési folyamatot nem sikerült elindítani. Kérjük, próbálja meg később újra.';
+  String get stripeCheckoutFailed =>
+      'A fizetési folyamatot nem sikerült elindítani. Kérjük, próbálja meg később újra.';
 
   @override
-  String get stripePortalFailed => 'Nem sikerült megnyitni az ügyfélportált. Kérjük, próbálja meg később újra.';
+  String get stripePortalFailed =>
+      'Nem sikerült megnyitni az ügyfélportált. Kérjük, próbálja meg később újra.';
 
   @override
   String stripeSubscriptionUpdated(Object interval, Object date) {
@@ -5268,7 +5698,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String get stripeSubscriptionProviderGoogle => 'Előfizetés a Google Playen keresztül';
+  String get stripeSubscriptionProviderGoogle =>
+      'Előfizetés a Google Playen keresztül';
 
   @override
   String get stripeSubscriptionProviderApple => 'Feliratkozás: App Store';
@@ -5280,10 +5711,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get stripeSubscriptionProviderUnknown => 'Feliratkozott';
 
   @override
-  String get stripePurchaseProviderApple => 'A „App Store” kiállításon vásároltam';
+  String get stripePurchaseProviderApple =>
+      'A „App Store” kiállításon vásároltam';
 
   @override
-  String get stripePurchaseProviderGoogle => 'Az „Play Store” kiállításon vásároltam';
+  String get stripePurchaseProviderGoogle =>
+      'Az „Play Store” kiállításon vásároltam';
 
   @override
   String get stripePurchaseProviderDirect => 'EHW+-on keresztül vásároltam';
@@ -5292,7 +5725,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get stripePurchaseProviderUnknown => 'Megvásárolva';
 
   @override
-  String get ehwPlusSyncTrainingAgreementTitle => 'Használjuk a felhőalapú adatokat a képfelismerés betanításához?';
+  String get ehwPlusSyncTrainingAgreementTitle =>
+      'Használjuk a felhőalapú adatokat a képfelismerés betanításához?';
 
   @override
   String get ehwPlusSyncTrainingAgreementBody =>
@@ -5305,7 +5739,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get ehwPlusSyncTrainingAgreementConfirm => 'Engedélyezés és aktiválás';
 
   @override
-  String get ehwPlusSyncAiTrainingConsentLabel => 'Engedélyezze a mérőórák fényképezését az AI-képzéshez';
+  String get ehwPlusSyncAiTrainingConsentLabel =>
+      'Engedélyezze a mérőórák fényképezését az AI-képzéshez';
 
   @override
   String get ehwPlusSyncAiTrainingConsentHint =>
@@ -5315,13 +5750,15 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get wearSubscriptionRequired => 'EHW+-előfizetés szükséges';
 
   @override
-  String get wearTrialDescription => 'Próbáld ki a Watch alkalmazást 7 napig ingyen. Nincs automatikus előfizetés.';
+  String get wearTrialDescription =>
+      'Próbáld ki a Watch alkalmazást 7 napig ingyen. Nincs automatikus előfizetés.';
 
   @override
   String get wearStartTrial => 'Próbáld ki ingyen 7 napig!';
 
   @override
-  String get wearTrialWaiting => 'Próbaverzió igénylése. Nyissa meg az EHW+-t a telefonján, majd frissítse az oldalt.';
+  String get wearTrialWaiting =>
+      'Próbaverzió igénylése. Nyissa meg az EHW+-t a telefonján, majd frissítse az oldalt.';
 
   @override
   String get wearTrialExpired => 'A megfigyelési eljárás lezárult';
@@ -5346,7 +5783,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get wearStatistics => 'Statisztikák';
 
   @override
-  String get wearStatisticsEmpty => 'Nyisd meg az EHW+-t a telefonodon a statisztikák átviteléhez.';
+  String get wearStatisticsEmpty =>
+      'Nyisd meg az EHW+-t a telefonodon a statisztikák átviteléhez.';
 
   @override
   String get wearStatisticsPeriod => 'Időszak';
@@ -5379,13 +5817,15 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get wearStatisticsEstimates => 'Becsléseket is tartalmaz';
 
   @override
-  String get wearStatisticsUsageCosts => 'A használati költségek nem tartalmazzák az alapdíjakat.';
+  String get wearStatisticsUsageCosts =>
+      'A használati költségek nem tartalmazzák az alapdíjakat.';
 
   @override
   String get wearStatisticsNoValues => 'Erre az időszakra nincs adat.';
 
   @override
-  String get wearStatisticsPending => 'A statisztikákat a telefon frissíti az adatok átvitelét követően.';
+  String get wearStatisticsPending =>
+      'A statisztikákat a telefon frissíti az adatok átvitelét követően.';
 
   @override
   String get wearCounterTypeElectricity => 'Villamosenergia-fogyasztásmérő';
@@ -5394,10 +5834,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get wearCounterTypeAmmeter => 'Árammérő készülék';
 
   @override
-  String get wearCounterTypeElectricityBack => 'Villamosenergia-visszatápláló mérő (napelemes)';
+  String get wearCounterTypeElectricityBack =>
+      'Villamosenergia-visszatápláló mérő (napelemes)';
 
   @override
-  String get wearCounterTypeElectricityGenerated => 'Villamosenergia-termelési mérő';
+  String get wearCounterTypeElectricityGenerated =>
+      'Villamosenergia-termelési mérő';
 
   @override
   String get wearCounterTypeWallbox => 'Wallbox';
@@ -5495,7 +5937,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   }
 
   @override
-  String get wearWarning => 'Ez az érték eltér a várt értéktől. Kérjük, ellenőrizze az értéket és a mérőt.';
+  String get wearWarning =>
+      'Ez az érték eltér a várt értéktől. Kérjük, ellenőrizze az értéket és a mérőt.';
 
   @override
   String get wearSavedLocal => 'Megőrzve a figyelőlistán';
@@ -5508,10 +5951,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Ez az olvasmány nem importálható automatikusan. Kérjük, nézze át az EHW+-ban a telefonján.';
 
   @override
-  String get wearUnavailable => 'Az ingatlan vagy a fogyasztásmérő nem elérhető. Ellenőrizze az EHW+-t a telefonján.';
+  String get wearUnavailable =>
+      'Az ingatlan vagy a fogyasztásmérő nem elérhető. Ellenőrizze az EHW+-t a telefonján.';
 
   @override
-  String get wearInvalid => 'Az olvasási adatokat nem sikerült importálni. Kérjük, javítsa ki!';
+  String get wearInvalid =>
+      'Az olvasási adatokat nem sikerült importálni. Kérjük, javítsa ki!';
 
   @override
   String wearSummary(String read, String skipped) {
@@ -5548,7 +5993,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get temperatureHeatmapTitle => 'Külső hőmérséklet';
 
   @override
-  String get temperatureHeatmapUnavailable => 'A hőmérsékleti adatok jelenleg nem állnak rendelkezésre.';
+  String get temperatureHeatmapUnavailable =>
+      'A hőmérsékleti adatok jelenleg nem állnak rendelkezésre.';
 
   @override
   String get temperatureHeatmapRetry => 'Próbáld meg újra';
@@ -5577,10 +6023,12 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
   String get homeWidgetObject => 'Ingatlan';
 
   @override
-  String get homeWidgetChooseObject => 'A widget szerkesztésekor válasszon ki egy ingatlant.';
+  String get homeWidgetChooseObject =>
+      'A widget szerkesztésekor válasszon ki egy ingatlant.';
 
   @override
-  String get homeWidgetDescription => 'Válasszon ki egy mérőórát, és rögzítse az állást az EHW+ alkalmazásban.';
+  String get homeWidgetDescription =>
+      'Válasszon ki egy mérőórát, és rögzítse az állást az EHW+ alkalmazásban.';
 
   @override
   String get homeWidgetPreviousMeter => 'Előző mérőóra';
@@ -5615,7 +6063,8 @@ class EhwplusAppLocalizationsHu extends EhwplusAppLocalizations {
       'Törölje ezt a bejegyzést és az összes függőben lévő adatátvitelt? A telefonjára már mentett mérési eredmények megmaradnak.';
 
   @override
-  String get wearDiscardUpdatePhone => 'Frissítse az EHW+-t a telefonján, hogy törölje a mentett mérési értéket.';
+  String get wearDiscardUpdatePhone =>
+      'Frissítse az EHW+-t a telefonján, hogy törölje a mentett mérési értéket.';
 
   @override
   String get wearDiscardPending =>
